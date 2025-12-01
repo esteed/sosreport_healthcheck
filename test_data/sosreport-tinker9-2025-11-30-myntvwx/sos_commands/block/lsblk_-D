@@ -1,6 +1,0 @@
-NAME             DISC-ALN DISC-GRAN DISC-MAX DISC-ZERO
-sda                     0        0B       0B         0
-├─sda1                  0        0B       0B         0
-└─sda2                  0        0B       0B         0
-  └─ol_vbox-root        0        0B       0B         0
-sr0                     0        0B       0B         0

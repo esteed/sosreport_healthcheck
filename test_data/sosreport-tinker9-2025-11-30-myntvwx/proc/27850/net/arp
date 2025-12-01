@@ -1,9 +1,0 @@
-IP address       HW type     Flags       HW address            Mask     Device
-192.168.1.1      0x1         0x2         f4:92:bf:7f:c6:1c     *        enp0s3
-192.168.1.133    0x1         0x2         cc:f7:35:cc:fa:61     *        enp0s3
-192.168.1.12     0x1         0x2         04:7c:16:40:a6:65     *        enp0s3
-192.168.1.191    0x1         0x2         20:a1:71:f1:8a:a9     *        enp0s3
-192.168.1.198    0x1         0x2         24:4c:e3:e9:7f:51     *        enp0s3
-192.168.1.10     0x1         0x2         fc:34:97:18:48:f0     *        enp0s3
-192.168.1.129    0x1         0x2         1c:fe:2b:a3:9a:86     *        enp0s3
-192.168.1.159    0x1         0x2         68:9a:87:17:1d:4d     *        enp0s3

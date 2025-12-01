@@ -1,7 +1,0 @@
-ol_mvs--orpd--02-swap: 0 83886080 linear 8:3 272631808
-ol_mvs--orpd--02-root: 0 209715200 linear 8:3 2048
-mpatho: 0 6442450944 multipath 1 queue_if_no_path 1 alua 1 1 service-time 0 2 2 8:80 1 1 8:64 1 1 
-mpathn: 0 157286400 multipath 1 queue_if_no_path 1 alua 1 1 service-time 0 2 2 8:128 1 1 8:96 1 1 
-mpathm: 0 419430400 multipath 1 queue_if_no_path 1 alua 1 1 service-time 0 2 2 8:144 1 1 8:112 1 1 
-mpathh: 0 209715200 multipath 1 queue_if_no_path 1 alua 1 1 service-time 0 2 2 8:48 1 1 8:32 1 1 
-ol_mvs--orpd--02-home: 0 62914560 linear 8:3 209717248

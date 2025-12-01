@@ -1,8 +1,0 @@
-total=9272 N0=9578
-file=5040 N0=5466
-anon=4100 N0=3960
-unevictable=132 N0=152
-hierarchical_total=9272 N0=9272
-hierarchical_file=5040 N0=5040
-hierarchical_anon=4100 N0=4100
-hierarchical_unevictable=132 N0=132

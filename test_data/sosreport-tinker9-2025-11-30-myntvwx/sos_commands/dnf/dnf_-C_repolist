@@ -1,8 +1,0 @@
-repo id                     repo name
-elastic-9.x                 Elastic repository for 9.x packages
-mysql-connectors-community  MySQL Connectors Community
-mysql-tools-community       MySQL Tools Community
-mysql80-community           MySQL 8.0 Community Server
-ol9_UEKR7                   Oracle Linux 9 UEK Release 7 (x86_64)
-ol9_appstream               Oracle Linux 9 Application Stream Packages (x86_64)
-ol9_baseos_latest           Oracle Linux 9 BaseOS Latest (x86_64)

@@ -1,9 +1,0 @@
-   Static hostname: mvs-ordv-01.mayvl.local
-         Icon name: computer-server
-           Chassis: server
-        Machine ID: d7dad2e865124affba0a90ac24a93006
-           Boot ID: 9f6c459f214242c1b96d032ebdcec618
-  Operating System: Oracle Linux Server 8.10
-       CPE OS Name: cpe:/o:oracle:linux:8:10:server
-            Kernel: Linux 5.4.17-2136.348.3.el8uek.x86_64
-      Architecture: x86-64

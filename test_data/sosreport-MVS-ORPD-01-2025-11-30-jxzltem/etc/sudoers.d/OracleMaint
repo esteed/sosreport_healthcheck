@@ -1,4 +1,0 @@
-User_Alias ORACLE_MAINT = oracle
-Cmnd_Alias ORACLE_MAINT_CMDS = /opt/LifeKeeper/bin/*
-Defaults:oracle !requiretty
-ORACLE_MAINT ALL= NOPASSWD: ORACLE_MAINT_CMDS

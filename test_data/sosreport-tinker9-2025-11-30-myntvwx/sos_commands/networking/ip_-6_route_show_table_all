@@ -1,8 +1,0 @@
-::1 dev lo proto kernel metric 256 pref medium
-fd21:7013:b596:1::/64 via fe80::aaca:77ff:fe8d:c5da dev enp0s3 proto ra metric 100 pref medium
-fd7e:bfc8:f47c:1701::/64 dev enp0s3 proto ra metric 100 pref medium
-fe80::/64 dev enp0s3 proto kernel metric 1024 pref medium
-local ::1 dev lo table local proto kernel metric 0 pref medium
-local fd7e:bfc8:f47c:1701:a00:27ff:fec8:a721 dev enp0s3 table local proto kernel metric 0 pref medium
-local fe80::a00:27ff:fec8:a721 dev enp0s3 table local proto kernel metric 0 pref medium
-multicast ff00::/8 dev enp0s3 table local proto kernel metric 256 pref medium

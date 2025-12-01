@@ -1,5 +1,0 @@
-[<0>] hrtimer_nanosleep+0xbc/0x1b0
-[<0>] __x64_sys_nanosleep+0x86/0xae
-[<0>] x64_sys_call+0x1367/0x1d2e
-[<0>] do_syscall_64+0x58/0x21c
-[<0>] entry_SYSCALL_64_after_hwframe+0x17b/0x0

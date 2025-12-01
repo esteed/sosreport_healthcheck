@@ -1,6 +1,0 @@
-Personalities : [raid1] 
-md0 : active raid1 nbd1[2](W) dm-3[0]
-      3221225472 blocks super non-persistent [2/2] [UU]
-      bitmap: 4/6144 pages [16KB], 256KB chunk, file: /opt/LifeKeeper/bitmap__u02_MMS_DEV
-
-unused devices: <none>

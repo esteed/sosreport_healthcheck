@@ -1,5 +1,0 @@
-[<0>] do_sigtimedwait.isra.42+0x183/0x201
-[<0>] __x64_sys_rt_sigtimedwait+0x6f/0xd0
-[<0>] x64_sys_call+0x694/0x1d2e
-[<0>] do_syscall_64+0x58/0x21c
-[<0>] entry_SYSCALL_64_after_hwframe+0x17b/0x0

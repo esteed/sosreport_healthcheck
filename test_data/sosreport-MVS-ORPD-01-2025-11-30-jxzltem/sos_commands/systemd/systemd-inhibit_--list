@@ -1,6 +1,0 @@
-     Who: NetworkManager (UID 0/root, PID 1409/NetworkManager)
-    What: sleep
-     Why: NetworkManager needs to turn off networks
-    Mode: delay
-
-1 inhibitors listed.

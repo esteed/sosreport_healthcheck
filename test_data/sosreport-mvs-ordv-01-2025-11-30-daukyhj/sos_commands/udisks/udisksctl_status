@@ -1,8 +1,0 @@
-MODEL                     REVISION  SERIAL               DEVICE
---------------------------------------------------------------------------
-HPE LOGICAL VOLUME        3.53      PWXKV0CRHF3EBW       sda     
-Nimble Server             1.0       561fcb46c3315e106c9ce900a0acdc80 dm-5 sdc sdd
-Nimble Server             1.0       5e9e36cbb179f1e56c9ce900a0acdc80 dm-3 sde sdf
-Nimble Server             1.0       6340a1d74a94db036c9ce900a0acdc80 dm-4 sdg sdi
-Nimble Server             1.0       099aed450ea2df5e6c9ce900a0acdc80 dm-6 sdh sdj
-Generic- SD/MMC CRW       1.00      29203008282014000    sdb     

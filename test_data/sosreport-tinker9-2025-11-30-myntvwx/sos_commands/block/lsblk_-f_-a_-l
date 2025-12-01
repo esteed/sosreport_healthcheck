@@ -1,6 +1,0 @@
-NAME         FSTYPE      FSVER    LABEL UUID                                   FSAVAIL FSUSE% MOUNTPOINTS
-sda                                                                                           
-sda1         xfs                        904e93a5-ab77-4633-bd7a-41482241a457    525.5M    45% /boot
-sda2         LVM2_member LVM2 001       MfvpeX-tNB3-c9yo-llKS-JqoQ-XfOP-ZzUtzv                
-sr0                                                                                           
-ol_vbox-root xfs                        1221f4bd-3d52-44aa-b0a0-3688286d4efc     38.8G    21% /

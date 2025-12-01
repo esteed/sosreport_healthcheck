@@ -1,8 +1,0 @@
-r:uprobes/s1_50033__readline_102_exit /usr/lib64/libreadline.so.7.0:0x0000000000019720
-r:uprobes/s1_50033__readline_100_exit /usr/bin/bash:0x00000000000b1980
-p:uprobes/s1_50034__bind_variable_103_enter /usr/bin/bash:0x000000000004ee50
-p:uprobes/s1_50037__unbind_variable_104_enter /usr/bin/bash:0x00000000000506a0
-p:uprobes/s1_50019__PyRun_StringFlags_107_enter /usr/lib64/libpython3.6m.so.1.0:0x000000000020b230
-p:uprobes/s1_50021__pam_open_session_120_enter /usr/lib64/libpam.so.0.84.2:0x0000000000008300
-r:uprobes/s1_50021__pam_authenticate_116_exit /usr/lib64/libpam.so.0.84.2:0x0000000000003050
-p:uprobes/s1_50021__pam_authenticate_115_enter /usr/lib64/libpam.so.0.84.2:0x0000000000003050

@@ -1,7 +1,0 @@
-ol_mvs--orpd--02-swap: 0 83886080 linear 
-ol_mvs--orpd--02-root: 0 209715200 linear 
-mpatho: 0 6442450944 multipath 2 0 1 0 1 1 A 0 2 2 8:80 A 1 0 1 8:64 A 1 0 1 
-mpathn: 0 157286400 multipath 2 0 1 0 1 1 A 0 2 2 8:128 A 1 0 1 8:96 A 1 4096 1 
-mpathm: 0 419430400 multipath 2 0 1 0 1 1 A 0 2 2 8:144 A 1 0 1 8:112 A 1 0 1 
-mpathh: 0 209715200 multipath 2 0 1 0 1 1 A 0 2 2 8:48 A 1 0 1 8:32 A 1 0 1 
-ol_mvs--orpd--02-home: 0 62914560 linear 

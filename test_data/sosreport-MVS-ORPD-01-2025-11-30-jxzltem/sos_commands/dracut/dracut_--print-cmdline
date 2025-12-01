@@ -1,3 +1,0 @@
- rd.lvm.lv=ol/swap 
- rd.lvm.lv=ol/root 
- resume=/dev/mapper/ol-swap root=/dev/mapper/ol-root rootfstype=xfs rootflags=rw,relatime,attr2,inode64,logbufs=8,logbsize=32k,sunit=512,swidth=512,noquota

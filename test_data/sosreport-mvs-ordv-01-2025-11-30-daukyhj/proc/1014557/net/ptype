@@ -1,6 +1,0 @@
-Type Device      Function
-0800          ip_rcv
-0004          llc_rcv
-0806          arp_rcv
-00f8          dsa_switch_rcv
-86dd          ipv6_rcv

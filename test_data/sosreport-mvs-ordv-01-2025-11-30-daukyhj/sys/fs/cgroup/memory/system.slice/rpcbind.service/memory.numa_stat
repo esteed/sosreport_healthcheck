@@ -1,8 +1,0 @@
-total=301 N0=380
-file=165 N0=187
-anon=136 N0=193
-unevictable=0 N0=0
-hierarchical_total=301 N0=301
-hierarchical_file=165 N0=165
-hierarchical_anon=136 N0=136
-hierarchical_unevictable=0 N0=0

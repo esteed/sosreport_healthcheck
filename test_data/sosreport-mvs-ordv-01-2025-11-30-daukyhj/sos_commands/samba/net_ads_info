@@ -1,9 +1,0 @@
-LDAP server: 10.120.0.201
-LDAP server name: MVS-DC22-01.mayvl.local
-Realm: MAYVL.LOCAL
-Bind Path: dc=MAYVL,dc=LOCAL
-LDAP port: 389
-Server time: Sun, 30 Nov 2025 19:53:55 CST
-KDC server: 10.120.0.201
-Server time offset: 0
-Last machine account password change: Wed, 01 May 2024 16:12:38 CDT

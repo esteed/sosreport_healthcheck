@@ -1,7 +1,0 @@
-[REDIRECTED] /etc/systemd/system/dbus-org.freedesktop.timedate1.service → /usr/lib/systemd/system/dbus-org.freedesktop.timedate1.service
-[REDIRECTED] /etc/systemd/system/default.target → /usr/lib/systemd/system/default.target
-[MASKED]     /etc/systemd/system/systemd-timedated.service → /usr/lib/systemd/system/systemd-timedated.service
-[EXTENDED]   /usr/lib/systemd/system/NetworkManager-dispatcher.service → /usr/lib/systemd/system/NetworkManager-dispatcher.service.d/10-persist.conf
-[EXTENDED]   /usr/lib/systemd/system/systemd-udev-trigger.service → /usr/lib/systemd/system/systemd-udev-trigger.service.d/systemd-udev-trigger-no-reload.conf
-
-5 overridden configuration files found.

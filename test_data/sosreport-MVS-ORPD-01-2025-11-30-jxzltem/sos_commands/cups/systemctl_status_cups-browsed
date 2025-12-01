@@ -1,3 +1,0 @@
-● cups-browsed.service - Make remote CUPS printers available locally
-   Loaded: loaded (/usr/lib/systemd/system/cups-browsed.service; disabled; vendor preset: disabled)
-   Active: inactive (dead)

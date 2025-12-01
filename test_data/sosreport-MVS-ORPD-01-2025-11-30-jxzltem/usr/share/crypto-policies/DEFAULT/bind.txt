@@ -1,9 +1,0 @@
-disable-algorithms "." {
-RSAMD5;
-ECCGOST;
-DSA;
-NSEC3DSA;
-};
-disable-ds-digests "." {
-GOST;
-};

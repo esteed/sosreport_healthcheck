@@ -1,2 +1,0 @@
-Startup finished in 3.594s (kernel) + 3.539s (initrd) + 44.720s (userspace) = 51.854s
-lifekeeper-multi-user.target reached after 44.713s in userspace

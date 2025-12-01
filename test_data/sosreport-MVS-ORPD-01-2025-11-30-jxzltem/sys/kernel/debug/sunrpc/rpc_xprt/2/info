@@ -1,4 +1,0 @@
-netid: local
-addr:  /var/run/rpcbind.sock
-port:  0
-state: 0x12

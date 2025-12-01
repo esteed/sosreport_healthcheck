@@ -1,9 +1,0 @@
-{
-  "name": "lib",
-  "dependencies": {
-    "@anthropic-ai/claude-code": {
-      "version": "2.0.55",
-      "overridden": false
-    }
-  }
-}

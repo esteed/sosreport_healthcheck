@@ -1,5 +1,0 @@
-0.0.0.0 dev lo lladdr 00:00:00:00:00:00 NOARP 
-::1 dev lo lladdr 00:00:00:00:00:00 NOARP 
-ff02::1:ffc8:a721 dev enp0s3 lladdr 33:33:ff:c8:a7:21 NOARP 
-ff02::2 dev enp0s3 lladdr 33:33:00:00:00:02 NOARP 
-ff02::16 dev enp0s3 lladdr 33:33:00:00:00:16 NOARP 

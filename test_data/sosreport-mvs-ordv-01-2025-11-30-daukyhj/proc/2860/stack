@@ -1,8 +1,0 @@
-[<0>] poll_schedule_timeout.constprop.16+0x46/0x6e
-[<0>] do_select+0x6ba/0x7b2
-[<0>] core_sys_select+0x1b7/0x3c7
-[<0>] do_pselect.constprop.15+0xba/0xf0
-[<0>] __x64_sys_pselect6+0x6b/0x84
-[<0>] x64_sys_call+0x1b7b/0x1d2e
-[<0>] do_syscall_64+0x58/0x21c
-[<0>] entry_SYSCALL_64_after_hwframe+0x17b/0x0

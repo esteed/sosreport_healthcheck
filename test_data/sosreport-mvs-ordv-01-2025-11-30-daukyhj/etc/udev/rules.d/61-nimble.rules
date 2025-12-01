@@ -1,8 +1,0 @@
-##
-## Copyright 2014-2015 Nimble Storage, Inc.  All rights reserved.
-##
-#
-# import NLT_HOME to invoke other scripts 
-KERNEL=="sd*[!0-9]", ACTION=="add", ENV{ID_SERIAL}=="*6c9ce9*", IMPORT{program}="/etc/udev/get_nlt_home.sh"
-# Append path GID to ID_SERIAL for nimble devices
-KERNEL=="sd*[!0-9]", ACTION=="add", ENV{ID_SERIAL}=="*6c9ce9*", PROGRAM="$env{NLT_HOME}/bin/lower_tier_dm.sh /dev/%k $env{ID_SERIAL}", ENV{NIMBLE_SERIAL_MAGID}="%c"

@@ -1,8 +1,0 @@
-TYPE=Ethernet
-NAME=LAN-bond-ens1f0
-UUID=e0c162bd-1aef-418f-b2c6-223cfaaa8a48
-DEVICE=ens1f0
-ONBOOT=yes
-MASTER_UUID=63608a2a-d1fb-4c29-9f85-184ecbdedf60
-MASTER=LAN-bond
-SLAVE=yes

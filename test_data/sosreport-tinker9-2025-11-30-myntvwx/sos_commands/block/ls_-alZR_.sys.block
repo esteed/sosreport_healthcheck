@@ -1,7 +1,0 @@
-/sys/block:
-total 0
-drwxr-xr-x  2 root root ? 0 Nov 28 06:47 .
-dr-xr-xr-x 13 root root ? 0 Nov 28 06:47 ..
-lrwxrwxrwx  1 root root ? 0 Nov 28 06:47 dm-0 -> ../devices/virtual/block/dm-0
-lrwxrwxrwx  1 root root ? 0 Nov 28 06:47 sda -> ../devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda
-lrwxrwxrwx  1 root root ? 0 Nov 28 13:42 sr0 -> ../devices/pci0000:00/0000:00:01.1/ata2/host2/target2:0:0/2:0:0:0/block/sr0

@@ -1,5 +1,0 @@
-[device]
-managed=true
-perm-hw-addr-fake=00:00:00:00:00:00
-connection-uuid=e864daee-5717-49ee-b563-d849b476138a
-nm-owned=false

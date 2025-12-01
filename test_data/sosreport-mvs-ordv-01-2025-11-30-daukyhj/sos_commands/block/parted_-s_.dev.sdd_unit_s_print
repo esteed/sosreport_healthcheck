@@ -1,9 +1,0 @@
-Model: Nimble Server (scsi)
-Disk /dev/sdd: 209715200s
-Sector size (logical/physical): 512B/512B
-Partition Table: loop
-Disk Flags: 
-
-Number  Start  End         Size        File system  Flags
- 1      0s     209715199s  209715200s  xfs
-

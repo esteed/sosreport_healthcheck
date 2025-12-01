@@ -1,8 +1,0 @@
-/var/lib/rpm:
-total 170044
-drwxr-xr-x.  2 root root system_u:object_r:rpm_var_lib_t:s0        91 Mar  7  2025 .
-drwxr-xr-x. 27 root root system_u:object_r:var_lib_t:s0          4096 Oct 27 20:22 ..
--rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0         0 Jun 11 21:31 .rpm.lock
--rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0 174088192 Nov 30 18:49 rpmdb.sqlite
--rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0     32768 Nov 30 19:09 rpmdb.sqlite-shm
--rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0         0 Nov 30 18:49 rpmdb.sqlite-wal

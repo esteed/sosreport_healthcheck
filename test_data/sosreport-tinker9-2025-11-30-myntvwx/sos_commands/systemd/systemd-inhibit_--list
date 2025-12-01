@@ -1,4 +1,0 @@
-WHO            UID USER PID COMM           WHAT  WHY                                       MODE
-NetworkManager 0   root 694 NetworkManager sleep NetworkManager needs to turn off networks delay
-
-1 inhibitors listed.

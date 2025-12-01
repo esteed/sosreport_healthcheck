@@ -1,9 +1,0 @@
-Model: Linux device-mapper (linear) (dm)
-Disk /dev/dm-2: 62914560s
-Sector size (logical/physical): 512B/4096B
-Partition Table: loop
-Disk Flags: 
-
-Number  Start  End        Size       File system  Flags
- 1      0s     62914559s  62914560s  xfs
-

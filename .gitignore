@@ -43,6 +43,7 @@ Thumbs.db
 # Test data
 test_sosreport/
 sample_sosreport/
+test_data/
 
 # Logs
 *.log

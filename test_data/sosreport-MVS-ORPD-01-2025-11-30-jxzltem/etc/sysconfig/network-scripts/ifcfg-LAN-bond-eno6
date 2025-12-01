@@ -1,8 +1,0 @@
-TYPE=Ethernet
-NAME=LAN-bond-eno6
-UUID=26d192dc-3d8b-47af-83c0-386ac9ef1295
-DEVICE=eno6
-ONBOOT=yes
-MASTER_UUID=63608a2a-d1fb-4c29-9f85-184ecbdedf60
-MASTER=LAN-bond
-SLAVE=yes

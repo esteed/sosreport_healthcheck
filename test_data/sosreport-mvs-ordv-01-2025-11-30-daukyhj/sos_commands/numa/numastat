@@ -1,7 +1,0 @@
-                           node0
-numa_hit             33341895305
-numa_miss                      0
-numa_foreign                   0
-interleave_hit             22269
-local_node           33341895305
-other_node                     0

@@ -1,8 +1,0 @@
-Name                  Maj Min Stat Open Targ Event  UUID                                                                
-ol_mvs--orpd--02-swap 252   1 L--w    2    1      0 LVM-t8fGBJyFBiOenBsh8g3ufj3xW5x2JpIffXrvUeWt8oN2sRtmy2WVVppeXXTOpCU4
-ol_mvs--orpd--02-root 252   0 L--w    1    1      0 LVM-t8fGBJyFBiOenBsh8g3ufj3xW5x2JpIfHeQM6yDnx3mg0tSqSAurCCP9MqbEnc1w
-mpatho                252   3 L--w    1    1      3 mpath-25e9e36cbb179f1e56c9ce900a0acdc80                             
-mpathn                252   4 L--w    2    1      4 mpath-26340a1d74a94db036c9ce900a0acdc80                             
-mpathm                252   6 L--w    1    1      4 mpath-2099aed450ea2df5e6c9ce900a0acdc80                             
-mpathh                252   5 L--w    1    1      4 mpath-2561fcb46c3315e106c9ce900a0acdc80                             
-ol_mvs--orpd--02-home 252   2 L--w    1    1      0 LVM-t8fGBJyFBiOenBsh8g3ufj3xW5x2JpIfwyv9Q0k7MPqt0b0I54nenMV2okPlLSkJ

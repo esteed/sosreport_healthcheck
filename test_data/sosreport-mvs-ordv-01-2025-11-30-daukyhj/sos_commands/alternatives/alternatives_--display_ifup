@@ -1,5 +1,0 @@
-ifup - status is auto.
- link currently points to /usr/libexec/nm-ifup
-/usr/libexec/nm-ifup - priority 50
- slave ifdown: /usr/libexec/nm-ifdown
-Current `best' version is /usr/libexec/nm-ifup.

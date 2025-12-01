@@ -1,4 +1,0 @@
-#%PAM-1.0
-auth       requisite    pam_listfile.so file=/opt/LifeKeeper/etc/groups item=group sense=allow onerr=fail
-auth       include      system-auth
-

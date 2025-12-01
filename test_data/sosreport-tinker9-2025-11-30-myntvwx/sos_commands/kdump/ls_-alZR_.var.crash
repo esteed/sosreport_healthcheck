@@ -1,4 +1,0 @@
-/var/crash:
-total 4
-drwxr-xr-x.  2 root root system_u:object_r:kdump_crash_t:s0    6 Oct 10 08:11 .
-drwxr-xr-x. 19 root root system_u:object_r:var_t:s0         4096 Oct 27 17:25 ..

@@ -1,6 +1,0 @@
-# LVM uses devices listed in this file.
-# Created by LVM command vgs pid 16025 at Mon Oct 27 17:28:30 2025
-# HASH=2573060321
-PRODUCT_UUID=9cdb561f-1f54-d341-81ac-b98d7e7e7f5f
-VERSION=1.1.7
-IDTYPE=sys_wwid IDNAME=t10.ATA_VBOX_HARDDISK_VB76152e8e-9d60fee4 DEVNAME=/dev/sda2 PVID=MfvpeXtNB3c9yollKSJqoQXfOPZzUtzv PART=2

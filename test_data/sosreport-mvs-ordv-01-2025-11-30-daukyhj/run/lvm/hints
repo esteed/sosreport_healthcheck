@@ -1,8 +1,0 @@
-# Created by lvs pid 331100 Fri Oct 17 02:34:23 2025
-hints_version: 2.1
-global_filter:a|.*|
-filter:r|/dev/nbd.*|r|/dev/block/.*|a/.*/
-scan_lvs:0
-devices_file:.
-scan:/dev/sda3 pvid:uz2fDf14BbEIOhh4hk5v04SmjXlCJ1DP devn:8:3 vg:ol_mvs-orpd-02
-devs_hash: 62334793 17
