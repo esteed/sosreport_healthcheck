@@ -1,0 +1,8 @@
+total=505 N0=642
+file=0 N0=59
+anon=505 N0=583
+unevictable=0 N0=0
+hierarchical_total=505 N0=505
+hierarchical_file=0 N0=0
+hierarchical_anon=505 N0=505
+hierarchical_unevictable=0 N0=0

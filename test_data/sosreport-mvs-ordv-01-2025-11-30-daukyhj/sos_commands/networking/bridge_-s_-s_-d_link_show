@@ -1,0 +1,4 @@
+8: ens1f0: <BROADCAST,MULTICAST,SLAVE,UP,LOWER_UP> mtu 1500 master LAN-bond 
+    hwmode VEPA 
+9: ens1f1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 
+    hwmode VEPA 

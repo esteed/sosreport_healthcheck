@@ -1,0 +1,27 @@
+CPUidle driver: intel_idle
+CPUidle governor: menu
+analyzing CPU 0:
+
+Number of idle states: 4
+Available idle states: POLL C1 C1E C6
+POLL:
+Flags/Description: CPUIDLE CORE POLL IDLE
+Latency: 0
+Usage: 1219234670
+Duration: 1484003226
+C1:
+Flags/Description: MWAIT 0x00
+Latency: 2
+Usage: 999361382
+Duration: 14554333354
+C1E:
+Flags/Description: MWAIT 0x01
+Latency: 10
+Usage: 1421016702
+Duration: 512626329014
+C6:
+Flags/Description: MWAIT 0x20
+Latency: 133
+Usage: 1141734504
+Duration: 3270792050812
+

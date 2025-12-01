@@ -1,0 +1,1 @@
+BOOT_IMAGE=(hd0,msdos1)/vmlinuz-5.15.0-313.189.5.2.el9uek.x86_64 root=/dev/mapper/ol_vbox-root ro crashkernel=1G-64G:448M,64G-:512M rd.lvm.lv=ol_vbox/root selinux=0

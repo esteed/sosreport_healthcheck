@@ -1,0 +1,16 @@
+libnssckbi.so.x86_64	auto  	/usr/lib64/pkcs11/p11-kit-trust.so
+python              	auto  	/usr/libexec/no-python
+cifs-idmap-plugin   	auto  	/usr/lib64/cifs-utils/cifs_idmap_sss.so
+ifup                	auto  	/usr/libexec/nm-ifup
+ksh                 	auto  	/usr/bin/ksh93
+ld                  	auto  	/usr/bin/ld.bfd
+nmap                	auto  	/usr/bin/ncat
+cups_backend_smb    	auto  	/usr/bin/smbspool
+print               	auto  	/usr/bin/lpr.cups
+mta                 	auto  	/usr/sbin/sendmail.postfix
+pax                 	auto  	/usr/bin/spax
+python3             	auto  	/usr/bin/python3.6
+java                	auto  	/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64/jre/bin/java
+jre_openjdk         	auto  	/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64/jre
+jre_1.8.0           	auto  	/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64/jre
+jre_1.8.0_openjdk   	auto  	/usr/lib/jvm/jre-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64

@@ -1,0 +1,39 @@
+p:kprobes/s1_50007_security_file_open_enter security_file_open
+p:kprobes/s1_tcp_connect_enter tcp_connect daddr=+0(%di):u32 saddr=+4(%di):u32 dport=+12(%di):u16 sport=+14(%di):u16 addr_family=+16(%di):u16
+r24:kprobes/s1_tcp_connect_exit tcp_connect ret=%ax:s32
+r24:kprobes/s1_inet_csk_accept_exit inet_csk_accept ret=%ax:u64 daddr=+0(%ax):u32 saddr=+4(%ax):u32 dport=+12(%ax):u16 sport=+14(%ax):u16 addr_family=+16(%ax):u16
+p:kprobes/s1_inet_bind_enter inet_bind addr=+0x4(%si):u32 port=+0x2(%si):u16 addr_family=+0(%si):u16
+r24:kprobes/s1_inet_bind_exit inet_bind ret=%ax:s32
+p:kprobes/s1_50011_do_dup2_enter do_dup2
+p:kprobes/s1_20000_filename_parentat_isra_67_part_68_enter filename_parentat.isra.67.part.68
+p:kprobes/s1_20000_do_unlinkat_enter do_unlinkat
+p:kprobes/s1_20000_do_renameat2_enter do_renameat2
+p:kprobes/s1_50008_security_inode_unlink_enter security_inode_unlink
+p:kprobes/s1_50009_security_inode_rename_enter security_inode_rename
+p:kprobes/s1_50010_chmod_common_enter chmod_common
+p:kprobes/s1_50001___fput_enter __fput
+p:kprobes/s1_50001_do_truncate_enter do_truncate
+p:kprobes/s1_50001_security_mmap_file_enter security_mmap_file
+p:kprobes/s1_50001_security_file_permission_enter security_file_permission
+p:kprobes/s1_50001_open_with_fake_path_enter open_with_fake_path
+p:kprobes/s1_50002_do_add_mount_enter do_add_mount
+p:kprobes/s1_50002_security_sb_mount_enter security_sb_mount
+p:kprobes/s1_50003_umount_tree_enter umount_tree
+p:kprobes/s1_50003_security_sb_umount_enter security_sb_umount
+p:kprobes/s1_50004_is_path_reachable_enter is_path_reachable
+p:kprobes/s1_50004_security_sb_pivotroot_enter security_sb_pivotroot
+r:uprobes/s1_50033__readline_102_exit /usr/lib64/libreadline.so.7.0:0x0000000000019720
+r:uprobes/s1_50033__readline_100_exit /usr/bin/bash:0x00000000000b1980
+p:uprobes/s1_50034__bind_variable_103_enter /usr/bin/bash:0x000000000004ee50
+p:uprobes/s1_50037__unbind_variable_104_enter /usr/bin/bash:0x00000000000506a0
+p:uprobes/s1_50019__PyRun_StringFlags_107_enter /usr/lib64/libpython3.6m.so.1.0:0x000000000020b230
+p:kprobes/s1_50022_security_task_fix_setuid_enter security_task_fix_setuid
+p:kprobes/s1_50023_security_file_permission_enter security_file_permission
+p:kprobes/s1_50023_security_task_fix_setuid_enter security_task_fix_setuid
+p:uprobes/s1_50021__pam_open_session_120_enter /usr/lib64/libpam.so.0.84.2:0x0000000000008300
+r:uprobes/s1_50021__pam_authenticate_116_exit /usr/lib64/libpam.so.0.84.2:0x0000000000003050
+p:uprobes/s1_50021__pam_authenticate_115_enter /usr/lib64/libpam.so.0.84.2:0x0000000000003050
+p:kprobes/s1_50024_do_splice_to_enter do_splice_to
+p:kprobes/s1_50012_security_mmap_file_enter security_mmap_file
+p:kprobes/s1_50012_security_file_permission_enter security_file_permission
+p:kprobes/s1_50012_security_file_open_enter security_file_open

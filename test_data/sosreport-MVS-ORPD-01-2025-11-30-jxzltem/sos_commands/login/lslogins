@@ -1,0 +1,35 @@
+  UID USER              PROC PWD-LOCK PWD-DENY  LAST-LOGIN GECOS
+    0 root               484        0        0             root
+    1 bin                  0        0        0             bin
+    2 daemon               0        0        0             daemon
+    3 adm                  0        0        0             adm
+    4 lp                   0        0        0             lp
+    5 sync                 0        0        0             sync
+    6 shutdown             0        0        0 Nov22/17:56 shutdown
+    7 halt                 0        0        0             halt
+    8 mail                 0        0        0             mail
+   11 operator             0        0        0             operator
+   12 games                0        0        0             games
+   14 ftp                  0        0        0             FTP User
+   29 rpcuser              1        1        0             RPC Service User
+   32 rpc                  1        1        0             Rpcbind Daemon
+   59 tss                  0        1        0             Account used for TPM access
+   70 avahi                2        1        0             Avahi mDNS/DNS-SD Stack
+   72 tcpdump              0        1        0             
+   74 sshd                 0        1        0             Privilege-separated SSH
+   81 dbus                 1        1        0             System message bus
+   89 postfix              3        1        0             
+  193 systemd-resolve      0        1        0             systemd Resolver
+  990 unbound              0        1        0             Unbound DNS resolver
+  991 sentinelone          1        1        0             
+  992 saslauth             0        1        0             Saslauthd user
+  993 steeleye-lighttpd    0        1        0             steeleye-lighttpd web server
+  994 libstoragemgmt       1        1        0             daemon account for libstoragemgmt
+  995 lldpd                0        1        0             Used by the lldpd daemon
+  996 chrony               1        1        0             
+  997 sssd                 0        1        0             User for sssd
+  998 polkitd              1        1        0             User for polkitd
+  999 systemd-coredump     0        1        0             systemd Core Dumper
+54321 oracle             438        0        0       13:07 
+54322 sftp-f01-user        0        1        0             Used by SFTP server to access f01 file share
+65534 nobody               0        0        0             Kernel Overflow User

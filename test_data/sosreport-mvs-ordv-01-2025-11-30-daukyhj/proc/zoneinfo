@@ -1,0 +1,505 @@
+Node 0, zone      DMA
+  per-node stats
+      nr_inactive_anon 554580
+      nr_active_anon 1011441
+      nr_inactive_file 25827480
+      nr_active_file 56496842
+      nr_unevictable 11169
+      nr_slab_reclaimable 534931
+      nr_slab_unreclaimable 95703
+      nr_isolated_anon 0
+      nr_isolated_file 0
+      workingset_nodes 427702
+      workingset_refault 2010256436
+      workingset_activate 242381967
+      workingset_restore 113369431
+      workingset_nodereclaim 73733235
+      nr_anon_pages 1526530
+      nr_mapped    227651
+      nr_file_pages 82379527
+      nr_dirty     5879
+      nr_writeback 4
+      nr_writeback_temp 0
+      nr_shmem     33640
+      nr_shmem_hugepages 0
+      nr_shmem_pmdmapped 0
+      nr_file_hugepages 0
+      nr_file_pmdmapped 0
+      nr_anon_transparent_hugepages 0
+      nr_unstable  0
+      nr_vmscan_write 1066166
+      nr_vmscan_immediate_reclaim 1422870
+      nr_dirtied   2642289840
+      nr_written   2634076266
+      nr_kernel_misc_reclaimable 0
+      nr_reserved_for_future_kabi 0
+  pages free     3840
+        min      19
+        low      23
+        high     27
+        spanned  4095
+        present  3997
+        managed  3840
+        protection: (0, 2099, 385844, 385844, 385844)
+      nr_free_pages 3840
+      nr_zone_inactive_anon 0
+      nr_zone_active_anon 0
+      nr_zone_inactive_file 0
+      nr_zone_active_file 0
+      nr_zone_unevictable 0
+      nr_zone_write_pending 0
+      nr_mlock     0
+      nr_page_table_pages 0
+      nr_kernel_stack 0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      numa_hit     0
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 0
+      numa_local   0
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 1
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 2
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 3
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 4
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 5
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 6
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 7
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 8
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 9
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 10
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 11
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 12
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 13
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 14
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 15
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 16
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 17
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 18
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 19
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 20
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 21
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 22
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+    cpu: 23
+              count: 0
+              high:  0
+              batch: 1
+  vm stats threshold: 10
+  node_unreclaimable:  0
+  start_pfn:           1
+Node 0, zone    DMA32
+  pages free     388502
+        min      2812
+        low      3515
+        high     4218
+        spanned  1044480
+        present  694550
+        managed  562507
+        protection: (0, 0, 383745, 383745, 383745)
+      nr_free_pages 388502
+      nr_zone_inactive_anon 1342
+      nr_zone_active_anon 2
+      nr_zone_inactive_file 52500
+      nr_zone_active_file 101358
+      nr_zone_unevictable 0
+      nr_zone_write_pending 0
+      nr_mlock     0
+      nr_page_table_pages 14
+      nr_kernel_stack 0
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      numa_hit     29732599
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 0
+      numa_local   29732599
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 322
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 1
+              count: 73
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 2
+              count: 258
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 3
+              count: 317
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 4
+              count: 380
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 5
+              count: 184
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 6
+              count: 428
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 7
+              count: 383
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 8
+              count: 374
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 9
+              count: 413
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 10
+              count: 357
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 11
+              count: 261
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 12
+              count: 175
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 13
+              count: 430
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 14
+              count: 346
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 15
+              count: 229
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 16
+              count: 74
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 17
+              count: 185
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 18
+              count: 146
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 19
+              count: 155
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 20
+              count: 218
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 21
+              count: 341
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 22
+              count: 248
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+    cpu: 23
+              count: 136
+              high:  378
+              batch: 63
+  vm stats threshold: 60
+  node_unreclaimable:  0
+  start_pfn:           4096
+Node 0, zone   Normal
+  pages free     1020184
+        min      491224
+        low      614030
+        high     736836
+        spanned  99876863
+        present  99876863
+        managed  98241199
+        protection: (0, 0, 0, 0, 0)
+      nr_free_pages 1020184
+      nr_zone_inactive_anon 553238
+      nr_zone_active_anon 1011439
+      nr_zone_inactive_file 25774980
+      nr_zone_active_file 56395484
+      nr_zone_unevictable 11169
+      nr_zone_write_pending 5961
+      nr_mlock     11169
+      nr_page_table_pages 41740
+      nr_kernel_stack 27248
+      nr_bounce    0
+      nr_zspages   0
+      nr_free_cma  0
+      numa_hit     33311527456
+      numa_miss    0
+      numa_foreign 0
+      numa_interleave 22269
+      numa_local   33311527456
+      numa_other   0
+  pagesets
+    cpu: 0
+              count: 175
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 1
+              count: 17
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 2
+              count: 356
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 3
+              count: 199
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 4
+              count: 331
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 5
+              count: 55
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 6
+              count: 120
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 7
+              count: 226
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 8
+              count: 66
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 9
+              count: 126
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 10
+              count: 315
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 11
+              count: 53
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 12
+              count: 356
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 13
+              count: 282
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 14
+              count: 318
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 15
+              count: 367
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 16
+              count: 106
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 17
+              count: 261
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 18
+              count: 369
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 19
+              count: 297
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 20
+              count: 192
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 21
+              count: 271
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 22
+              count: 374
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+    cpu: 23
+              count: 326
+              high:  378
+              batch: 63
+  vm stats threshold: 125
+  node_unreclaimable:  0
+  start_pfn:           1048576
+Node 0, zone  Movable
+  pages free     0
+        min      0
+        low      0
+        high     0
+        spanned  0
+        present  0
+        managed  0
+        protection: (0, 0, 0, 0, 0)
+Node 0, zone   Device
+  pages free     0
+        min      0
+        low      0
+        high     0
+        spanned  0
+        present  0
+        managed  0
+        protection: (0, 0, 0, 0, 0)

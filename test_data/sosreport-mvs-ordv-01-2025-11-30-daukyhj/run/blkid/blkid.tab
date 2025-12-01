@@ -1,0 +1,20 @@
+<device DEVNO="0x0801" TIME="1764554007.756904" UUID="54DB-07FC" BLOCK_SIZE="512" TYPE="vfat" PARTLABEL="EFI System Partition" PARTUUID="a4a4245f-6425-46fe-a4b6-f5e1b6c5aacc">/dev/sda1</device>
+<device DEVNO="0x0802" TIME="1764554007.761588" UUID="ecfd71bd-58e9-41c0-b10b-971f97a37d6f" BLOCK_SIZE="4096" TYPE="xfs" PARTUUID="3d9961b3-5900-4f34-ab5a-366a1b289362">/dev/sda2</device>
+<device DEVNO="0x0803" TIME="1764554007.762451" UUID="uz2fDf-14Bb-EIOh-h4hk-5v04-SmjX-lCJ1DP" TYPE="LVM2_member" PARTUUID="86cb97a3-38ab-4625-bcab-10ae3df611b4">/dev/sda3</device>
+<device DEVNO="0xfc00" TIME="1764554007.767054" PRI="45" UUID="6483f66d-166d-470f-952d-98bcd640f479" BLOCK_SIZE="4096" TYPE="xfs">/dev/mapper/ol_mvs--orpd--02-root</device>
+<device DEVNO="0xfc01" TIME="1764554007.775501" PRI="45" UUID="d7a3eaae-ef3e-4240-84bb-2e2521163820" TYPE="swap">/dev/mapper/ol_mvs--orpd--02-swap</device>
+<device DEVNO="0xfc02" TIME="1764554007.780765" PRI="45" UUID="4ee7e2ab-0684-47b6-8cbb-14cc46525944" BLOCK_SIZE="4096" TYPE="xfs">/dev/mapper/ol_mvs--orpd--02-home</device>
+<device DEVNO="0x0870" TIME="1764554007.828635" UUID="6595ed8d-b370-4f23-b216-4864b92fdead" BLOCK_SIZE="512" TYPE="xfs">/dev/sdh</device>
+<device DEVNO="0x0860" TIME="1764554007.870616" UUID="33136b5f-b5b6-42bf-9f19-036f650996e4" BLOCK_SIZE="512" TYPE="xfs">/dev/sdg</device>
+<device DEVNO="0x0830" TIME="1764554007.924772" UUID="91f9c96f-cceb-4dd8-90dd-cd55463359d5" BLOCK_SIZE="512" TYPE="xfs">/dev/sdd</device>
+<device DEVNO="0x0840" TIME="1764554007.967635" UUID="d52ff41a-49d8-4679-bc48-86103edf4c32" BLOCK_SIZE="512" TYPE="xfs">/dev/sde</device>
+<device DEVNO="0x0880" TIME="1764554008.4080" UUID="33136b5f-b5b6-42bf-9f19-036f650996e4" BLOCK_SIZE="512" TYPE="xfs">/dev/sdi</device>
+<device DEVNO="0x0820" TIME="1764554008.33439" UUID="91f9c96f-cceb-4dd8-90dd-cd55463359d5" BLOCK_SIZE="512" TYPE="xfs">/dev/sdc</device>
+<device DEVNO="0x0850" TIME="1764554008.72910" UUID="d52ff41a-49d8-4679-bc48-86103edf4c32" BLOCK_SIZE="512" TYPE="xfs">/dev/sdf</device>
+<device DEVNO="0x0890" TIME="1764554008.152053" UUID="6595ed8d-b370-4f23-b216-4864b92fdead" BLOCK_SIZE="512" TYPE="xfs">/dev/sdj</device>
+<device DEVNO="0xfc03" TIME="1764554008.114052" PRI="45" UUID="d52ff41a-49d8-4679-bc48-86103edf4c32" BLOCK_SIZE="512" TYPE="xfs">/dev/mapper/mpatho</device>
+<device DEVNO="0xfc04" TIME="1764554008.191280" PRI="45" UUID="33136b5f-b5b6-42bf-9f19-036f650996e4" BLOCK_SIZE="512" TYPE="xfs">/dev/mapper/mpathn</device>
+<device DEVNO="0xfc05" TIME="1764554008.223908" PRI="45" UUID="91f9c96f-cceb-4dd8-90dd-cd55463359d5" BLOCK_SIZE="512" TYPE="xfs">/dev/mapper/mpathh</device>
+<device DEVNO="0xfc06" TIME="1764554008.225197" PRI="45" UUID="6595ed8d-b370-4f23-b216-4864b92fdead" BLOCK_SIZE="512" TYPE="xfs">/dev/mapper/mpathm</device>
+<device DEVNO="0x2b01" TIME="1764554008.226306" UUID="d52ff41a-49d8-4679-bc48-86103edf4c32" BLOCK_SIZE="512" TYPE="xfs">/dev/nbd1</device>
+<device DEVNO="0x0900" TIME="1764554008.227144" PRI="10" UUID="d52ff41a-49d8-4679-bc48-86103edf4c32" BLOCK_SIZE="512" TYPE="xfs">/dev/md0</device>

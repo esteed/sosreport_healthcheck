@@ -1,0 +1,10 @@
+Model: ATA VBOX HARDDISK (scsi)
+Disk /dev/sda: 104857600s
+Sector size (logical/physical): 512B/512B
+Partition Table: msdos
+Disk Flags: 
+
+Number  Start     End         Size        Type     File system  Flags
+ 1      2048s     2099199s    2097152s    primary  xfs          boot
+ 2      2099200s  104857599s  102758400s  primary               lvm
+

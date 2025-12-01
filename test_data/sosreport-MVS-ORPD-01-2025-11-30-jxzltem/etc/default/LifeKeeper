@@ -1,0 +1,291 @@
+# Copyright (c) 2000-2006,2010-2015,2019 SIOS Technology Corp.
+#
+#	Default Values for LifeKeeper Tunables
+#
+#############################################################################
+# LifeKeeper Linux CHANGE LOG:
+#
+# MR		date	user	description
+# ==		====	====	==========
+# lklin000017 02/04/00	nhy	Removed unneeded process priority default
+#				values, added RSTSPRI, redefined values
+# lklin000057 02/22/00  gp	Add /usr/jdk1.2.2/bin to PATH
+# lklin000059,76 03/23/00 PRC	add entries for lkscsid, lkcheck
+# lklin000155 03/23/00	PRC	remove unused entries from file
+# lklin000121 03/30/00	nhy	Removed fsaudit related RESRVAUDTIMEOUT
+# lklin000209 04/11/00	gp	Moved /usr/jdk1.2.2/bin in PATH
+# lklin000696 06/12/00  PRC add 2 more tunables for lkscsid: SCSIERROR/EVENT
+# lklin00000440 09/21/00	prm	add jre to PATH
+# lklin00000397 22Sep00 PRC add filesys health monitoring tunables
+# lklin00000475 04Oct00 PRC change LKCHECKINTERVAL to 120
+# lklin00000526 04Oct00 PRC filesys ISU behavior changed, removed some comments
+# lklin00001196 08Feb01 lcg added new LOGFILE, SNMP, for logging traps
+# lklin00000574 08Feb01 lcg add LK_TRAP_MGR to specify where to send traps
+# lklin00001173 13Feb01 jef Add 2001 to Copyright
+# lklin00001239 19Feb01 PRC put /usr/java/bin in path for Caldera 2.3.1
+# lklin00001633 11May01 jef Add NAS RK nfs timeout value
+# lklin00001756 13Aug01 jcc Use java 1.3.1 directories in PATH
+# lklin00002009 25Oct01 PRC change FAILFASTTIMER to 5 seconds
+# lklin00003168 02Apr04 prm update PATH with java 1.4.2_04
+# lklin00003303 04Aug04 jef Add NAS RK LKNASERROR
+# lklin00003753 18Nov05 jef Add event notification defaults
+# lklin00003769 12Dec05 jef Add quotacheck default
+# lklin00003929 13Jul06 PRC update PATH for java 1.5
+# bug1081       25Mar10 jef update PATH for java 1.6
+# bug1553	02Feb11 cew increase REMOTETIMEOUT to 900
+# bug1707	26Apr11 cew add INVALIDFS, list of mount points to skip
+# bug1811   03Aug11 stt Add rules location path
+# bug2187   22Sep11 jef Warn against change LKROOT
+# bug3027       12Jul12 stt Bumped jre version to 1.6.0_33
+# bug3821	04Jun14 ysh keep default umask to fix permission issue if umask was changed to 077
+# bug7055	03Sep14 masa Update packaged JRE to java 1.7.0_67
+# bug7051	03Dec14 ryo change umask from 0022 to 022
+# bug7116	17Jul15 ysa Bumped jre version to 1.8.0_51
+# bug3737       08Jul15 ryo Change default RESRVRECTIMEOUT to 150
+# bug7778       30Aug19 kei Support OpenJDK
+########################## end CHANGE LOG ###################################  
+
+################# NOTE ############ NOTE ########### NOTE #############
+##
+# All environment variables in this file MUST be fully expanded
+##
+#######################################################################
+
+# Location of the top of the LifeKeeper tree.
+# DO NOT change this value or LifeKeeper will not function properly.
+LKROOT=/opt/LifeKeeper
+
+# Default PATH for LifeKeeper command execution.
+PATH=/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.312.b07-2.el8_5.x86_64/jre/bin:/opt/LifeKeeper/bin:/bin:/usr/bin:/usr/sbin:/sbin
+
+HEMSUPPORT=1	# Hierarchy Extend Manager default is "on"
+
+umask 022 # This setting prevents that access permission is changed
+
+EVENTIGNPERIOD=60 #Default number of seconds that a repeat of a failure event
+		# found by "mo" or "envmatcher" process will be igored after the
+		# first event is triggered.  An individual event can override
+		# this value or trigger on all events by options specified in
+		# the "pattern actions" files (see mo.5 and envmatcher.5 "man"
+		# pages.
+FLAGTIMEOUT=900	#Number of seconds before a shell-created wait flag will be
+		# removed automatically if not removed explictly.
+INITTIMEOUT=300	#Number of seconds all LifeKeeper processes will wait for the
+		# LCM deamon to start up and produce an "lcm_avail" event
+		# before starting up.
+
+# lklin000017
+# Removed unneeded process priority values, added RSTSPRI, redefined values
+# to work with Linux setpriority(2) and nice(1), which support a priority
+# range from -20 (highest) to 19 (lowest)
+LCDTSPRI=-10	#Process priority for LCD
+LCMTSPRI=-20	#Process priority for LCM
+RSTSPRI=0	#Process priority for recovery scripts
+OTHTSPRI=0	#Process priority for other LK processes
+
+# List of log files managed by the LifeKeeper Log Manager. Any log in this
+# list will be implemented as a circular queue of size (N), where N is the
+# number of 512-byte blocks. The data in these logs may be displayed using 
+# the lk_log command.
+
+LOGFILE=log:2048
+LOGFILE=TTYLCM:256
+LOGFILE=LCM:1024
+LOGFILE=LCD:512
+LOGFILE=remote_execute:512
+LOGFILE=SNMP:512
+LOGFILE=NOTIFY:512
+
+REMOTETIMEOUT=900 #Number of seconds between when a process sends a request
+		# through the "lcdsendremote" function to another machine
+		# before it expects a response.  If no response is heard from
+		# in this time interval, the function will try an alternate
+		# path if available.
+RESRVRECTIMEOUT=150 #Number of seconds that a LifeKeeper process will sleep
+		# waiting to reserve a resource for "recovery" while another
+		# process already has the resource reserved.  When time has
+		# expired, the process removes the reservation and retries to
+		# reserve the resource.
+RESRVTIMEOUT=600  #Number of seconds that a LifeKeeper process will sleep
+		# waiting to reserve a resource for a "remove" or "restore"
+		# while another process already has the resource reserved.
+		# When time has expired, the process removes the reservation
+		# and retries to reserve the resource.
+SENDOVRHEAD=10	#Number of seconds of overhead included in the algorithm for
+		# figuring out how long to wait for a confirmation response to
+		# a send request to start up and produce an "lcm_avail" event.
+#SHMMAXSIZ=262144 #Size of shared memory segment in bytes
+WAITFORLCM=30	#Number of seconds LifeKeeper will wait during initialization to
+		# assume that all other machines had time to initialize
+		# communications (if they were already up) before
+		# resource initialization will commence.
+WAITLOCALLCM=10	#Number of seconds LifeKeeper will wait during initialization
+		# for LCM daemon to be available for local mailboxes.
+CONFIRMSODEF=1	#Default action if administrator instruction can't be obtained
+		# when manual intervention is configured, due to timeout or
+		# other failure.
+		# 0=proceed with failover, 1=block the failover
+CONFIRMSOTO=0	#Timeout period, in seconds, for waiting for administrator
+		# instruction prior to starting failover, if manual
+		# intervention is configured.
+
+# tunables for SCSI Reservation Daemon - lkscsid:
+FAILFASTTIMER=5 #Number of seconds between verifying that a reserved device
+		# is still reserved by the local system.  If the device is not 
+		# reserved then the system will halt and reboot. lklin000059
+SCSIHALT=true #Whether or not to halt the system and reboot if a SCSI
+		# reservation is lost for a device that should be reserved
+SCSIEVENT=true #Whether or not to send an event to LifeKeeper's core
+		# when a SCSI device fails or other SCSI error occurs
+SCSIERROR=event #Valid values for this tunable are 'event' and 'halt'
+		# When a SCSI device cannot be opened, accessed, or another SCSI
+  		# error occurs (e.g., timeout) this flag determines the action to take:
+		# 'event' (default value):
+		#	LifeKeeper's core should be informed that a device needs to be
+		#	switched over to a backup system
+		# 'halt':
+		#	The system should immediately be halted and rebooted to avoid
+		#	data corruption
+		#
+		# Note: SCSIERROR does not override the action taken in the case
+		# of a lost SCSI reservation - a halt is always performed in that case
+		#
+		# Note: the SCSIEVENT and SCSIHALT flags always determine whether 
+		# an action (event or halt) is actually carried out 
+
+LKCHECKINTERVAL=120  # Application health monitoring wait time (in seconds)
+		# between checks. Set to zero to disable health monitoring.
+
+# Filesystem Health Monitoring options (these percentages represent thresholds)
+# Setting these to 0 will disable them altogether
+FILESYSFULLWARN=90  # filesystem full % at which warnings first appear in log
+FILESYSFULLERROR=95 # filesystem full % at which warnings start to appear in
+                    # the system log - the LKROOT/events/filesys/diskfull/notify
+                    # script will be called when this threshold is reached
+
+LK_TRAP_MGR=        # Network manager to receive SNMP traps
+                    # No traps are sent if this variable is not set 
+
+LKNFSTIMEOUT=120    # Timeout in seconds the NAS RK will use when attempting 
+                    # to determine the status of a NFS mounted file system
+                    # during quickCheck.
+LKNFSSYSCALLTO=5    # Timeout in seconds the NAS RK will use for alarms to
+                    # interrupt system calls when attempting to determine
+                    # the status of a mount point.  This should be set such
+                    # that 3 times the value plus 5 is less than LKNFSTIMEOUT.
+LKNASERROR=switch   # Action to take by the NAS RK local recovery script when  
+                    # access to the exported file systems fails.  Valid values
+                    # are switch (the default) or halt.  Setting the value to
+                    # switch will initiate an attempted switchover of the
+                    # resource hierarchy.  Setting the value to halt will
+                    # force an immediately halt and reboot of the server to
+                    # avoid any hangs or data corruption while attempting to
+                    # access the exported file system.
+
+LK_NOTIFY_ALIAS=linux.admins@mecinc.com
+                    # Email address or address list used to receive notification
+                    # messages when certain events occur in a LifeKeeper 
+                    # cluster.  A null value indicates no notification will
+                    # occur.  The expected format is:
+                    #
+                    # LK_NOTIFY_ALIAS=
+                    #   - no notification is sent
+                    # LK_NOTIFY_ALIAS=user1@domain1
+                    #   - mail sent to user1 at domain1
+                    # LK_NOTIFY_ALIAS=user1@domain1,user2@domain1
+                    #   - mail sent to user1 and user2 at domain1
+
+CHECK_FS_QUOTAS=true  # Action for running quotacheck when quota files are
+                      # detected when mounting a file system.  Valid values 
+                      # are:
+                      #
+                      # true - run quotacheck when mounting file systems
+                      # false - do not run quotacheck when mounting file systems
+
+INVALIDFS=:/:/boot:/dev:/proc:/usr:/usr/sbin:/var:/var/sbin:/etc:/opt:/sbin:/bin:/lib:/tmp:/mnt/cdrom:/mnt/floppy:
+		# INVALIDFS is a colon separated list of file systems that are
+		# not allowed as a resource
+
+# disable VMware HA integration
+HA_DISABLE=1
+LANG=en_US.UTF-8 
+LC_MESSAGES=C; export LC_MESSAGES
+GUI_RMI_PORT=82
+GUI_WEB_PORT=81
+NOBCASTPING=0     # Can be used to disable the broadcast ping mechanism
+                  # for checking the health of IP resources.
+                  # 0 = Keep the broadcast ping test enabled (Default)
+                  # 1 = Disable the broadcast ping test
+NOIPUNIQUE=0      # Can be used to disable the check that an IP address is
+                  # not already active somewhere on the network before
+                  # it is brought in-service.
+                  # 0 = Keep the IP uniqueness check enabled (Default)
+                  # 1 = Disable the IP uniqueness check
+IP_PINGTIME=1     # Time in seconds that LifeKeeper will wait for a ping
+                  # reply during IP health checks.  Default = 1.
+IP_PINGTRIES=3    # The number of ping retries that will be performed
+                  # during an IP health check.  Default = 3.
+IP_NOLINKCHECK=0  # Can be used to disable the link status check portion
+                  # of the IP health check.
+                  # 0 = Keep the link status check enabled (Default)
+                  # 1 = Disable the link status check
+IP_UNIQUE_SLEEP=0 # Time in seconds that LifeKeeper will wait after
+                  # an is_ip_unique check and before an arp -d
+IPV6_NEIGH_DELAY=5 # Number of seconds to delay to allow the neighbor
+		# table to be repopulated after a flush
+LKDR_MAX_PING_FAIL=1 # Number of consecutive ping failures (along the
+                     # LKDR resynchronization path) that will be allowed
+                     # before the backup device is considered failed.
+                     # The pings occur once every LKCHECKINTERVAL seconds.
+LKDR_SPEED_LIMIT=500000 # Maximum resynchronization speed limit (in KB/s)
+                         # for DataKeeper. This value determines the maximum amount
+                         # of network bandwidth that a DataKeeper resync
+                         # will use (if the disk is idle). The default value should work in most
+                         # cases, but can be decreased if the systems are
+                         # sluggish during DataKeeper resyncs, or can be increased
+                         # in the unlikely event that the network is capable of higher speeds.
+LKDR_SPEED_LIMIT_MIN=50000 # Minimum resynchronization speed limit (in KB/s)
+                         # for DataKeeper. This value determines the minimum amount
+                         # of network bandwidth that a DataKeeper resync
+                         # will use (if the disk is busy). The default value should work in most
+                         # cases, but can be decreased if the systems are
+                         # sluggish during DataKeeper resyncs, or can be increased
+                         # if the resync is not fully utilizing the available network bandwidth.
+LKDR_WAIT_FOR_PREVIOUS_SOURCE_TIMEOUT=-1 # How long to wait for previous source
+                         # In a multi-target configuration in order to avoid a full resync the
+                         # bitmap from the previous source must merge before other targets can
+                         # be partially resynchronized.  The default value (-1) will wait
+                         # indefinitely for the previous source to return.  A value of 0 will
+                         # immediately add targets resulting in a full resync if the previous
+                         # source is not available.  A value greater than 0 is number of
+                         # seconds to wait.
+LKDR_CONNECT_NBD_DURING_RESTORE=true # Connect NBD during restore operation (in-service)
+                         # When a mirror is configured an NBD connection is made to each target
+                         # for the data to be replicated.  To maintain data consistency on all
+                         # nodes the NBD connection is established by default when the mirror
+                         # is initially configured.  For configurations with multiple mirrors
+                         # and multiple targets, adding these connections can add considerable
+                         # delay to in-service times for both switchovers and failovers.  To
+                         # improve in-service performance the NBD connections can be established
+                         # during the first quickCheck interval (defined by LKCHECKINTERVAL, 120
+                         # seconds by default).  While this will increase in-service performance
+                         # this will create an interval where data is not replicating to the
+                         # targets.
+                         # Valid values are:
+                         #         false - connect NBD during quickCheck
+                         #         true - connect NBD during restore  (default)
+LKDR_WAIT_TO_RESYNC=filesys # Wait to replicate data until resources are in-service to verify data
+                         # Replication will not begin until all appropriate parent resources of
+                         # the DataKeeper resource are in-service.  This avoids replicating bad
+                         # data in the event that data is corrupted or inconsistent.
+                         # Valid values to determine when to begin replicating data:
+                         #         false - do not check state of resources
+                         #         filesys - when all parent resource of type filesys are in-service (default)
+                         #         <type> - when all parent resources of the given type are in-service
+                         #         hierarchy - when all parent resources are in-service
+
+# Do NOT edit LK_DISTRIBUTION values - this may cause LifeKeeper to malfunction
+LK_DISTRIBUTION=oracle
+LK_DISTRIBUTION_VERSION=8.10-1.0.7.el8
+LKSYSLOGTAG=LifeKeeper # see lklogconfig tool
+LKSYSLOGSELECTOR=local6 # see lklogconfig tool

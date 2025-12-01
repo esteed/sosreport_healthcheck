@@ -1,0 +1,9 @@
+10.120.220.21 dev eno5 lladdr 00:e0:ed:db:18:63  ref 1 used 3109568/0/3109568probes 1 REACHABLE 
+10.120.8.1 dev LAN-bond lladdr f8:60:f0:e0:eb:00  ref 1 used 3894741/0/3894741probes 4 REACHABLE 
+10.120.8.52 dev LAN-bond lladdr b4:7a:f1:47:34:8c  used 58713/58713/58678probes 1 STALE 
+10.120.8.41 dev LAN-bond lladdr d0:94:66:60:0b:83  used 362/362/331probes 1 STALE 
+10.120.8.253 dev LAN-bond lladdr 20:67:7c:ef:6d:bc  used 2058/2058/2014probes 1 STALE 
+10.120.220.11 dev eno5 lladdr 00:e0:ed:db:18:63  used 3797681/3109634/3109574probes 0 STALE 
+10.120.8.254 dev LAN-bond lladdr 70:ea:1a:91:cc:41  used 3878224/3878284/3878224probes 0 STALE 
+10.120.221.21 dev ens1f1 lladdr 00:e0:ed:db:18:64  ref 1 used 3109567/0/3109567probes 1 REACHABLE 
+10.120.8.141 dev LAN-bond lladdr a4:bf:01:64:44:bc  used 3894730/3109634/3109574probes 4 STALE 

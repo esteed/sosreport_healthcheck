@@ -1,0 +1,8 @@
+# The directory where oswatcher logs should be kept
+DATADIR=/var/log/oswatcher
+# The interval (in seconds) between runs runs of statistics collections
+INTERVAL=30
+# The maximum age (in hours) of the various log files
+MAXAGE=48
+# An optional program used to compress the log files
+ZIP=gzip

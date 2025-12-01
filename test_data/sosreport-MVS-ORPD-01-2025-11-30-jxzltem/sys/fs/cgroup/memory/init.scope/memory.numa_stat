@@ -1,0 +1,8 @@
+total=6741 N0=6795
+file=2794 N0=2882
+anon=1769 N0=1718
+unevictable=2178 N0=2195
+hierarchical_total=6741 N0=6741
+hierarchical_file=2794 N0=2794
+hierarchical_anon=1769 N0=1769
+hierarchical_unevictable=2178 N0=2178

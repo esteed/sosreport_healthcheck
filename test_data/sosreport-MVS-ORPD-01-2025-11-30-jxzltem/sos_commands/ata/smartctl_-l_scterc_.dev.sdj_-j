@@ -1,0 +1,29 @@
+{
+  "json_format_version": [
+    1,
+    0
+  ],
+  "smartctl": {
+    "version": [
+      7,
+      1
+    ],
+    "svn_revision": "5022",
+    "platform_info": "x86_64-linux-5.4.17-2136.349.3.1.el8uek.x86_64",
+    "build_info": "(local build)",
+    "argv": [
+      "smartctl",
+      "-l",
+      "scterc",
+      "/dev/sdj",
+      "-j"
+    ],
+    "exit_status": 0
+  },
+  "device": {
+    "name": "/dev/sdj",
+    "info_name": "/dev/sdj",
+    "type": "scsi",
+    "protocol": "SCSI"
+  }
+}

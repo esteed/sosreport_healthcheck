@@ -1,0 +1,10 @@
+GENERAL.DEVICE:                         ens2f1
+GENERAL.TYPE:                           ethernet
+GENERAL.HWADDR:                         D4:F5:EF:5C:45:E1
+GENERAL.MTU:                            1500
+GENERAL.STATE:                          30 (disconnected)
+GENERAL.CONNECTION:                     --
+GENERAL.CON-PATH:                       --
+WIRED-PROPERTIES.CARRIER:               on
+IP4.GATEWAY:                            --
+IP6.GATEWAY:                            --

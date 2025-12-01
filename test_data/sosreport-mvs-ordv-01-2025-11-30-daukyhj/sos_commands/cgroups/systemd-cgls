@@ -1,0 +1,431 @@
+Control group /:
+-.slice
+├─cohesity.slice
+│ └─cohesity-agent.service
+│   ├─2158 /opt/cohesity/agent/software/crux/bin/linux_agent_exec --log_dir=/...
+│   └─2190 /opt/cohesity/agent/software/crux/bin/linux_agent_exec --log_dir=/...
+├─user.slice
+│ ├─user-54321.slice
+│ │ ├─session-c1.scope
+│ │ │ ├─  4656 /u01/app/oracle/product/19.0.0/dbhome_1/bin/tnslsnr LISTENER -...
+│ │ │ ├─820501 oracleTOR (LOCAL=NO)
+│ │ │ ├─866878 oracleDPA (LOCAL=NO)
+│ │ │ ├─866880 oracleDPA (LOCAL=NO)
+│ │ │ ├─866882 oracleDPA (LOCAL=NO)
+│ │ │ ├─911241 oracleDPA (LOCAL=NO)
+│ │ │ ├─911243 oracleDPA (LOCAL=NO)
+│ │ │ ├─911245 oracleDPA (LOCAL=NO)
+│ │ │ ├─911247 oracleDPA (LOCAL=NO)
+│ │ │ ├─955183 oracleDPA (LOCAL=NO)
+│ │ │ ├─955185 oracleDPA (LOCAL=NO)
+│ │ │ ├─955187 oracleDPA (LOCAL=NO)
+│ │ │ ├─960715 oracleTOR (LOCAL=NO)
+│ │ │ ├─975589 oracleTOR (LOCAL=NO)
+│ │ │ ├─990591 oracleTOR (LOCAL=NO)
+│ │ │ └─992575 oracleTOR (LOCAL=NO)
+│ │ ├─session-c2.scope
+│ │ │ ├─   9963 ora_pmon_DPA
+│ │ │ ├─   9983 ora_clmn_DPA
+│ │ │ ├─   9999 ora_psp0_DPA
+│ │ │ ├─  10557 ora_vktm_DPA
+│ │ │ ├─  10564 ora_gen0_DPA
+│ │ │ ├─  10568 ora_mman_DPA
+│ │ │ ├─  10574 ora_gen1_DPA
+│ │ │ ├─  10578 ora_diag_DPA
+│ │ │ ├─  10580 ora_ofsd_DPA
+│ │ │ ├─  10583 ora_dbrm_DPA
+│ │ │ ├─  10591 ora_vkrm_DPA
+│ │ │ ├─  10604 ora_svcb_DPA
+│ │ │ ├─  10613 ora_pman_DPA
+│ │ │ ├─  10617 ora_dia0_DPA
+│ │ │ ├─  10619 ora_dbw0_DPA
+│ │ │ ├─  10623 ora_dbw1_DPA
+│ │ │ ├─  10627 ora_dbw2_DPA
+│ │ │ ├─  10631 ora_lgwr_DPA
+│ │ │ ├─  10635 ora_ckpt_DPA
+│ │ │ ├─  10639 ora_lg00_DPA
+│ │ │ ├─  10641 ora_smon_DPA
+│ │ │ ├─  10645 ora_lg01_DPA
+│ │ │ ├─  10648 ora_smco_DPA
+│ │ │ ├─  10652 ora_reco_DPA
+│ │ │ ├─  10658 ora_lreg_DPA
+│ │ │ ├─  10664 ora_pxmn_DPA
+│ │ │ ├─  10670 ora_mmon_DPA
+│ │ │ ├─  10672 ora_mmnl_DPA
+│ │ │ ├─  10674 ora_d000_DPA
+│ │ │ ├─  10677 ora_s000_DPA
+│ │ │ ├─  10679 ora_tmon_DPA
+│ │ │ ├─  11031 ora_tt00_DPA
+│ │ │ ├─  11033 ora_arc0_DPA
+│ │ │ ├─  11035 ora_tt01_DPA
+│ │ │ ├─  11166 ora_arc1_DPA
+│ │ │ ├─  11168 ora_arc2_DPA
+│ │ │ ├─  11170 ora_arc3_DPA
+│ │ │ ├─  11172 ora_tt02_DPA
+│ │ │ ├─  11191 ora_aqpc_DPA
+│ │ │ ├─  11195 ora_cjq0_DPA
+│ │ │ ├─  11286 ora_w017_DPA
+│ │ │ ├─  13066 ora_qm02_DPA
+│ │ │ ├─  13072 ora_q003_DPA
+│ │ │ ├─  13799 ora_q009_DPA
+│ │ │ ├─  15366 ora_cl00_DPA
+│ │ │ ├─  55301 ora_w001_DPA
+│ │ │ ├─ 145495 ora_w00i_DPA
+│ │ │ ├─ 190594 ora_w00b_DPA
+│ │ │ ├─ 280061 ora_w00h_DPA
+│ │ │ ├─ 372658 ora_w00u_DPA
+│ │ │ ├─ 452888 ora_w00o_DPA
+│ │ │ ├─ 452892 ora_w003_DPA
+│ │ │ ├─ 585617 ora_w00q_DPA
+│ │ │ ├─ 629764 ora_w008_DPA
+│ │ │ ├─ 629768 ora_w00z_DPA
+│ │ │ ├─ 629775 ora_w015_DPA
+│ │ │ ├─ 631663 ora_w007_DPA
+│ │ │ ├─ 673654 ora_w00e_DPA
+│ │ │ ├─ 673656 ora_w010_DPA
+│ │ │ ├─ 673774 ora_w011_DPA
+│ │ │ ├─ 677283 ora_w019_DPA
+│ │ │ ├─ 677655 ora_w004_DPA
+│ │ │ ├─ 720130 ora_w013_DPA
+│ │ │ ├─ 761621 ora_w00y_DPA
+│ │ │ ├─ 761688 ora_w016_DPA
+│ │ │ ├─ 761725 ora_w00k_DPA
+│ │ │ ├─ 761742 ora_w00v_DPA
+│ │ │ ├─ 761895 ora_w00c_DPA
+│ │ │ ├─ 805971 ora_w00w_DPA
+│ │ │ ├─ 806037 ora_w018_DPA
+│ │ │ ├─ 806077 ora_w00d_DPA
+│ │ │ ├─ 806091 ora_w012_DPA
+│ │ │ ├─ 806210 ora_w006_DPA
+│ │ │ ├─ 849976 ora_w00l_DPA
+│ │ │ ├─ 850008 ora_w002_DPA
+│ │ │ ├─ 850014 ora_w005_DPA
+│ │ │ ├─ 894168 ora_w01b_DPA
+│ │ │ ├─ 894185 ora_w009_DPA
+│ │ │ ├─ 896908 ora_w00f_DPA
+│ │ │ ├─ 938454 ora_w01a_DPA
+│ │ │ ├─ 983084 ora_w000_DPA
+│ │ │ ├─ 983209 ora_w00p_DPA
+│ │ │ ├─ 983218 ora_w00g_DPA
+│ │ │ ├─ 983229 ora_w014_DPA
+│ │ │ ├─1023876 ora_m001_DPA
+│ │ │ ├─2754440 ora_w00m_DPA
+│ │ │ ├─2975229 ora_w00a_DPA
+│ │ │ ├─3022779 ora_m000_DPA
+│ │ │ ├─3255423 ora_w00n_DPA
+│ │ │ ├─3520683 ora_w00x_DPA
+│ │ │ ├─3786302 ora_w00s_DPA
+│ │ │ ├─3924078 ora_w00j_DPA
+│ │ │ ├─3967558 ora_w00r_DPA
+│ │ │ ├─3968449 ora_w00t_DPA
+│ │ │ ├─4044643 ora_m003_DPA
+│ │ │ ├─4056849 ora_m004_DPA
+│ │ │ └─4117738 ora_m002_DPA
+│ │ ├─user@54321.service
+│ │ │ └─init.scope
+│ │ │   ├─4124 /usr/lib/systemd/systemd --user
+│ │ │   └─4155 (sd-pam)
+│ │ └─session-4282.scope
+│ │   ├─463584 ora_pmon_TOR
+│ │   ├─463590 ora_clmn_TOR
+│ │   ├─463594 ora_psp0_TOR
+│ │   ├─463727 ora_vktm_TOR
+│ │   ├─463733 ora_gen0_TOR
+│ │   ├─463737 ora_mman_TOR
+│ │   ├─463743 ora_gen1_TOR
+│ │   ├─463747 ora_diag_TOR
+│ │   ├─463749 ora_ofsd_TOR
+│ │   ├─463752 ora_dbrm_TOR
+│ │   ├─463756 ora_vkrm_TOR
+│ │   ├─463758 ora_svcb_TOR
+│ │   ├─463760 ora_pman_TOR
+│ │   ├─463764 ora_dia0_TOR
+│ │   ├─463766 ora_dbw0_TOR
+│ │   ├─463770 ora_dbw1_TOR
+│ │   ├─463774 ora_dbw2_TOR
+│ │   ├─463778 ora_lgwr_TOR
+│ │   ├─463782 ora_ckpt_TOR
+│ │   ├─463786 ora_lg00_TOR
+│ │   ├─463788 ora_smon_TOR
+│ │   ├─463792 ora_lg01_TOR
+│ │   ├─463794 ora_smco_TOR
+│ │   ├─463796 ora_reco_TOR
+│ │   ├─463800 ora_lreg_TOR
+│ │   ├─463804 ora_w001_TOR
+│ │   ├─463806 ora_pxmn_TOR
+│ │   ├─463815 ora_mmon_TOR
+│ │   ├─463820 ora_mmnl_TOR
+│ │   ├─463822 ora_d000_TOR
+│ │   ├─463824 ora_s000_TOR
+│ │   ├─463826 ora_tmon_TOR
+│ │   ├─463940 ora_m000_TOR
+│ │   ├─463942 ora_m001_TOR
+│ │   ├─464009 ora_tt00_TOR
+│ │   ├─464011 ora_arc0_TOR
+│ │   ├─464013 ora_tt01_TOR
+│ │   ├─464021 ora_arc1_TOR
+│ │   ├─464023 ora_arc2_TOR
+│ │   ├─464025 ora_arc3_TOR
+│ │   ├─464027 ora_tt02_TOR
+│ │   ├─464031 ora_aqpc_TOR
+│ │   ├─464033 ora_cjq0_TOR
+│ │   ├─464486 ora_qm02_TOR
+│ │   ├─464492 ora_q003_TOR
+│ │   ├─464500 ora_m002_TOR
+│ │   ├─464525 ora_w005_TOR
+│ │   ├─464555 ora_w007_TOR
+│ │   ├─464770 ora_w009_TOR
+│ │   ├─464903 ora_w00a_TOR
+│ │   ├─465333 ora_cl00_TOR
+│ │   ├─465337 ora_cl01_TOR
+│ │   ├─465339 ora_cl02_TOR
+│ │   ├─465341 ora_cl03_TOR
+│ │   ├─465568 /usr/local/bin/nbd-client 10.1.1.45 10258 /dev/nbd1
+│ │   ├─472151 ora_w00d_TOR
+│ │   ├─472192 ora_w00e_TOR
+│ │   ├─472200 ora_w00g_TOR
+│ │   ├─472364 ora_w00l_TOR
+│ │   ├─472367 ora_w00m_TOR
+│ │   ├─472405 ora_w00o_TOR
+│ │   ├─472418 ora_w00r_TOR
+│ │   ├─472425 ora_w00t_TOR
+│ │   ├─472575 ora_w00v_TOR
+│ │   ├─472673 ora_w00x_TOR
+│ │   ├─472720 ora_w00y_TOR
+│ │   ├─472725 ora_w00z_TOR
+│ │   ├─472836 ora_w010_TOR
+│ │   ├─472850 ora_w013_TOR
+│ │   ├─472945 ora_w014_TOR
+│ │   ├─473047 ora_w017_TOR
+│ │   ├─473058 ora_w019_TOR
+│ │   ├─473145 ora_w01b_TOR
+│ │   ├─513082 ora_w012_TOR
+│ │   ├─569486 ora_m003_TOR
+│ │   ├─604015 ora_w018_TOR
+│ │   ├─604018 ora_w00w_TOR
+│ │   ├─645520 ora_q002_TOR
+│ │   ├─735891 ora_w00c_TOR
+│ │   ├─735893 ora_w01a_TOR
+│ │   ├─735896 ora_w00j_TOR
+│ │   ├─735936 ora_w00h_TOR
+│ │   ├─735977 ora_w00p_TOR
+│ │   ├─736015 ora_w006_TOR
+│ │   ├─787994 ora_w00s_TOR
+│ │   ├─832032 ora_w00b_TOR
+│ │   ├─832077 ora_w011_TOR
+│ │   ├─832080 ora_w00n_TOR
+│ │   ├─832111 ora_w002_TOR
+│ │   ├─876224 ora_w00f_TOR
+│ │   ├─876227 ora_w00u_TOR
+│ │   ├─876262 ora_w00i_TOR
+│ │   ├─876342 ora_w00q_TOR
+│ │   ├─920583 ora_w016_TOR
+│ │   ├─920595 ora_w000_TOR
+│ │   ├─921206 ora_w004_TOR
+│ │   ├─964645 ora_w015_TOR
+│ │   └─964655 ora_w003_TOR
+│ └─user-932044302.slice
+│   ├─user@932044302.service
+│   │ └─init.scope
+│   │   ├─993346 /usr/lib/systemd/systemd --user
+│   │   └─993348 (sd-pam)
+│   └─session-4354.scope
+│     ├─ 993341 sshd: vaske.esteed [priv]
+│     ├─ 993355 sshd: vaske.esteed@pts/0
+│     ├─ 993356 -bash
+│     ├─ 993385 sudo su -
+│     ├─ 993386 su -
+│     ├─ 993387 -bash
+│     ├─1014557 /usr/libexec/platform-python -s /usr/sbin/sos report
+│     ├─1015889 timeout 300s dnf module list
+│     ├─1015891 /usr/libexec/platform-python /usr/bin/dnf module list
+│     ├─1016141 timeout 300s dracut --print-cmdline
+│     ├─1016144 /bin/bash -p /usr/bin/dracut --print-cmdline
+│     ├─1016440 /bin/bash -p /usr/bin/dracut --print-cmdline
+│     ├─1016441 lvm vgs --noheadings -o pv_name ol_mvs-orpd-02
+│     ├─1016442 timeout 300s systemd-cgls
+│     └─1016445 systemd-cgls
+├─init.scope
+│ └─1 /usr/lib/systemd/systemd --switched-root --system --deserialize 17
+└─system.slice
+  ├─irqbalance.service
+  │ └─1403 /usr/sbin/irqbalance --foreground
+  ├─libstoragemgmt.service
+  │ └─1405 /usr/bin/lsmd -d
+  ├─sssd-ifp.service
+  │ └─1014891 /usr/libexec/sssd/sssd_ifp --uid 0 --gid 0 --dbus-activated --l...
+  ├─ElasticEndpoint.service
+  │ └─1412 /opt/Elastic/Endpoint/elastic-endpoint run
+  ├─NetworkManager-dispatcher.service
+  │ └─1620 /usr/libexec/nm-dispatcher --persist
+  ├─rubrikagents-backup.service
+  │ └─4414 /usr/bin/rubrik/backup_agent_main --conf_dir=/etc/rubrik/conf --da...
+  ├─systemd-udevd.service
+  │ └─950 /usr/lib/systemd/systemd-udevd
+  ├─oddjobd.service
+  │ └─1490 /usr/sbin/oddjobd -n -p /run/oddjobd.pid -t 300
+  ├─nfs-mountd.service
+  │ └─2915 /usr/sbin/rpc.mountd
+  ├─polkit.service
+  │ └─1724 /usr/lib/polkit-1/polkitd --no-debug
+  ├─dtprobed.service
+  │ ├─1390 /usr/sbin/dtprobed -F
+  │ └─1397 /usr/sbin/dtprobed -F
+  ├─chronyd.service
+  │ └─2897 /usr/sbin/chronyd
+  ├─multipathd.service
+  │ └─1293 /sbin/multipathd -d -s
+  ├─tuned.service
+  │ └─1493 /usr/libexec/platform-python -Es /usr/sbin/tuned -l -P
+  ├─nfsdcld.service
+  │ └─1389 /usr/sbin/nfsdcld
+  ├─rubrikagents-bootstrap.service
+  │ └─8491 /usr/bin/rubrik/bootstrap_agent_main --bin_dir=/usr/bin/rubrik --c...
+  ├─systemd-journald.service
+  │ └─875 /usr/lib/systemd/systemd-journald
+  ├─oracle-tfa.service
+  │ ├─   3928 /bin/sh /etc/init.d/init.tfa run >/dev/null 2>&1 </dev/null
+  │ ├─   5428 /opt/oracle.ahf/jre/bin/java -server -Xms512m -Xmx1024m -Djava....
+  │ └─1014767 /bin/sleep 30
+  ├─atd.service
+  │ └─3964 /usr/sbin/atd -f
+  ├─winbind.service
+  │ ├─  1491 /usr/sbin/winbindd --foreground --no-process-group
+  │ ├─  2150 /usr/sbin/winbindd --foreground --no-process-group
+  │ ├─  2160 /usr/sbin/winbindd --foreground --no-process-group
+  │ ├─  2976 /usr/sbin/winbindd --foreground --no-process-group
+  │ ├─ 19620 /usr/sbin/winbindd --foreground --no-process-group
+  │ ├─993277 /usr/libexec/samba/samba-dcerpcd --libexec-rpcds --ready-signal-...
+  │ ├─993286 /usr/libexec/samba/rpcd_lsad --configfile=/etc/samba/smb.conf --...
+  │ └─993288 /usr/libexec/samba/rpcd_lsad --configfile=/etc/samba/smb.conf --...
+  ├─sshd.service
+  │ └─1492 /usr/sbin/sshd -D -oCiphers=aes256-gcm@openssh.com,chacha20-poly13...
+  ├─crond.service
+  │ └─3957 /usr/sbin/crond -n
+  ├─NetworkManager.service
+  │ └─1417 /usr/sbin/NetworkManager --no-daemon
+  ├─oswatcher.service
+  │ ├─ 266413 /bin/sh /usr/sbin/OSWatcher 30 48 gzip /var/log/oswatcher
+  │ └─1014632 sleep 30
+  ├─rpc-statd.service
+  │ └─2884 /usr/sbin/rpc.statd
+  ├─nlt.service
+  │ └─918 /opt/NimbleStorage//jre/bin/java -Djava.library.path=/opt/NimbleSto...
+  ├─gssproxy.service
+  │ └─1499 /usr/sbin/gssproxy -D
+  ├─rpc-gssd.service
+  │ └─1516 /usr/sbin/rpc.gssd
+  ├─rsyslog.service
+  │ └─2860 /usr/sbin/rsyslogd -n
+  ├─rpcbind.service
+  │ └─1381 /usr/bin/rpcbind -w -f
+  ├─sssd.service
+  │ ├─1415 /usr/sbin/sssd -i --logger=files
+  │ ├─1500 /usr/libexec/sssd/sssd_be --domain mayvl.local --uid 0 --gid 0 --l...
+  │ ├─1647 /usr/libexec/sssd/sssd_nss --uid 0 --gid 0 --logger=files
+  │ ├─1648 /usr/libexec/sssd/sssd_pam --uid 0 --gid 0 --logger=files
+  │ └─1649 /usr/libexec/sssd/sssd_pac --uid 0 --gid 0 --logger=files
+  ├─nfs-idmapd.service
+  │ └─1388 /usr/sbin/rpc.idmapd
+  ├─autofs.service
+  │ └─3927 /usr/sbin/automount --systemd-service --dont-check-daemon
+  ├─postfix.service
+  │ ├─  2293 /usr/libexec/postfix/master -w
+  │ ├─  2296 qmgr -l -t unix -u
+  │ ├─550122 tlsmgr -l -t unix -u
+  │ └─961584 pickup -l -t unix -u
+  ├─cups.service
+  │ └─1718 /usr/sbin/cupsd -l
+  ├─smb.service
+  │ ├─   2866 /usr/sbin/smbd --foreground --no-process-group
+  │ ├─   2928 /usr/sbin/smbd --foreground --no-process-group
+  │ ├─   2929 /usr/sbin/smbd --foreground --no-process-group
+  │ ├─1401192 /usr/sbin/smbd --foreground --no-process-group
+  │ └─3912808 /usr/sbin/smbd --foreground --no-process-group
+  ├─elastic-agent.service
+  │ ├─ 2862 /usr/share/elastic-agent/bin/elastic-agent --path.home /var/lib/e...
+  │ ├─ 3529 /var/lib/elastic-agent/data/elastic-agent-8.15.4-0ab98c/component...
+  │ ├─ 3547 /var/lib/elastic-agent/data/elastic-agent-8.15.4-0ab98c/component...
+  │ ├─ 3595 /var/lib/elastic-agent/data/elastic-agent-8.15.4-0ab98c/component...
+  │ ├─ 3640 /var/lib/elastic-agent/data/elastic-agent-8.15.4-0ab98c/component...
+  │ ├─ 3862 /var/lib/elastic-agent/data/elastic-agent-8.15.4-0ab98c/component...
+  │ ├─ 3916 /var/lib/elastic-agent/data/elastic-agent-8.15.4-0ab98c/component...
+  │ ├─ 4302 /var/lib/elastic-agent/data/elastic-agent-8.15.4-0ab98c/component...
+  │ ├─ 4853 /var/lib/elastic-agent/data/elastic-agent-8.15.4-0ab98c/component...
+  │ ├─ 4875 /var/lib/elastic-agent/data/elastic-agent-8.15.4-0ab98c/component...
+  │ └─13108 /var/lib/elastic-agent/data/elastic-agent-8.15.4-0ab98c/component...
+  ├─iscsid.service
+  │ └─2863 /usr/sbin/iscsid -f -d2
+  ├─steeleye-runit.service
+  │ ├─   1414 /opt/LifeKeeper/sbin/runsvdir -P /opt/LifeKeeper/etc/service
+  │ ├─   1418 /opt/LifeKeeper/sbin/runsv lcd
+  │ ├─   1419 /opt/LifeKeeper/sbin/runsv lcm
+  │ ├─   1420 /opt/LifeKeeper/sbin/runsv lk_logmgr
+  │ ├─   1421 /opt/LifeKeeper/sbin/runsv lkcheck
+  │ ├─   1422 /opt/LifeKeeper/sbin/runsv lkscsid
+  │ ├─   1423 /opt/LifeKeeper/sbin/runsv lkvmhad
+  │ ├─   1425 /opt/LifeKeeper/sbin/runsv steeleye-lighttpd
+  │ ├─   1426 /opt/LifeKeeper/sbin/runsv ttymonlcm
+  │ ├─   1427 /opt/LifeKeeper/sbin/runsv lkguiserver
+  │ ├─   1431 /opt/LifeKeeper/bin/lk_logmgr -l/opt/LifeKeeper/out -d/etc/defa...
+  │ ├─  11923 /opt/LifeKeeper/bin/lcm
+  │ ├─  11925 /opt/LifeKeeper/bin/lklogmsg -p lcm -l LK_ERROR -s runit -t -a...
+  │ ├─  11931 /opt/LifeKeeper/bin/ttymonlcm
+  │ ├─  11933 /opt/LifeKeeper/bin/lklogmsg -p ttymonlcm -l LK_INFO -s runit -...
+  │ ├─  11964 /opt/LifeKeeper/bin/lcd
+  │ ├─  11966 /opt/LifeKeeper/bin/lklogmsg -p lcd -l LK_ERROR -s runit -t -a...
+  │ ├─  13336 /opt/LifeKeeper/bin/lkcheck
+  │ ├─  13338 /opt/LifeKeeper/bin/lklogmsg -p lkcheck -l LK_ERROR -s runit -t...
+  │ ├─  13340 /opt/LifeKeeper/bin/lkscsid
+  │ ├─  13342 /opt/LifeKeeper/bin/lklogmsg -p lkscsid -l LK_ERROR -s runit -t...
+  │ ├─  13366 /opt/LifeKeeper/bin/lkvmhad
+  │ ├─  13370 /opt/LifeKeeper/bin/lklogmsg -p lkvmhad -l LK_INFO -s lkvmhad -...
+  │ ├─  13374 /opt/LifeKeeper/sbin/steeleye-lighttpd -D -f /opt/LifeKeeper/et...
+  │ ├─  13380 /opt/LifeKeeper/bin/lklogmsg -p steeleye-lighttpd -l LK_ERROR -...
+  │ ├─  13384 /opt/LifeKeeper/bin/perl /opt/LifeKeeper/htdoc/cgi-bin/DoReques...
+  │ ├─  13386 /bin/sh /opt/LifeKeeper/bin/runGuiServer
+  │ ├─  13387 /opt/LifeKeeper/bin/lklogmsg -p java -l LK_INFO -s GUI_Server -...
+  │ ├─  13523 java -Xint -Xss3M -DS_LK=true -Djava.rmi.server.hostname=mvs-or...
+  │ ├─  13525 lklogmsg -p java -l LK_INFO -s GUI -a -t -i 930 -c java -- -Xin...
+  │ ├─  14531 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─  49867 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─ 131282 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─ 203366 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─ 296751 /usr/local/bin/nbd-server 10017 /dev/dm-4 -t1
+  │ ├─ 365662 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─ 763073 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─ 794033 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─ 799194 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─1013360 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─1244865 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─1688787 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─1978780 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─2066976 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─2293178 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─2488574 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─2711005 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─3364994 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─3368559 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─3677880 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─3870011 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ └─3995712 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  ├─dbus.service
+  │ └─1416 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidf...
+  ├─system-getty.slice
+  │ └─getty@tty1.service
+  │   └─3967 /sbin/agetty -o -p -- \u --noclear tty1 linux
+  ├─sentinelone.service
+  │ ├─2231 s1-orchestrator
+  │ ├─2232 s1-network
+  │ ├─2234 s1-scanner
+  │ ├─2236 s1-agent
+  │ ├─2239 s1-firewall
+  │ ├─2242 s1-fanotify
+  │ └─2244 s1-perf
+  ├─avahi-daemon.service
+  │ ├─1408 avahi-daemon: running [mvs-ordv-01.local]
+  │ └─1473 avahi-daemon: chroot helper
+  ├─smartd.service
+  │ └─1401 /usr/sbin/smartd -n -q never
+  └─systemd-logind.service
+    └─1720 /usr/lib/systemd/systemd-logind

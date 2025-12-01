@@ -1,0 +1,4 @@
+Domain Name     DNS Domain                                                       Trust Type  Transitive  In   Out  
+BUILTIN                                                                          Local
+MVS-ORPD-01                                                                      Local
+MEC-1           MAYVL.LOCAL                                                      Workstation Yes         No   Yes  

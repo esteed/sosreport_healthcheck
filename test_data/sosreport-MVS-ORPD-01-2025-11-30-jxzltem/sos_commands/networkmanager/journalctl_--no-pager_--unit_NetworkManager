@@ -1,0 +1,107 @@
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local systemd[1]: Starting Network Manager...
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.5301] NetworkManager (version 1.40.16-20.0.1.el8_10) is starting... (boot:2a146123-ca19-44c9-a5f8-94a6650bffe7)
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.5302] Read config: /etc/NetworkManager/NetworkManager.conf (lib: 10-disable-mptcp.conf) (run: 15-carrier-timeout.conf)
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local systemd[1]: Started Network Manager.
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.5325] bus-manager: acquired D-Bus service "org.freedesktop.NetworkManager"
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.5383] manager[0x55b7e5ef0020]: monitoring kernel firmware directory '/lib/firmware'.
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.6353] hostname: hostname: using hostnamed
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.6353] hostname: static hostname changed from (none) to "MVS-ORPD-01.mayvl.local"
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.6357] dns-mgr: init: dns=default,systemd-resolved rc-manager=symlink
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.6404] manager[0x55b7e5ef0020]: rfkill: Wi-Fi hardware radio set enabled
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.6404] manager[0x55b7e5ef0020]: rfkill: WWAN hardware radio set enabled
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.6449] Loaded device plugin: NMTeamFactory (/usr/lib64/NetworkManager/1.40.16-20.0.1.el8_10/libnm-device-plugin-team.so)
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.6450] manager: rfkill: Wi-Fi enabled by radio killswitch; enabled by state file
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.6450] manager: rfkill: WWAN enabled by radio killswitch; enabled by state file
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.6450] manager: Networking is enabled by state file
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.6467] settings: Loaded settings plugin: ifcfg-rh ("/usr/lib64/NetworkManager/1.40.16-20.0.1.el8_10/libnm-settings-plugin-ifcfg-rh.so")
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.6467] settings: Loaded settings plugin: keyfile (internal)
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.6520] dhcp: init: Using DHCP client 'internal'
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.6520] device (lo): carrier: link connected
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.6522] manager: (lo): new Generic device (/org/freedesktop/NetworkManager/Devices/1)
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.6528] manager: (eno5): new Ethernet device (/org/freedesktop/NetworkManager/Devices/2)
+Nov 22 18:00:12 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856012.6530] device (eno5): state change: unmanaged -> unavailable (reason 'managed', sys-iface-state: 'external')
+Nov 22 18:00:13 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856013.4157] manager: (eno6): new Ethernet device (/org/freedesktop/NetworkManager/Devices/3)
+Nov 22 18:00:13 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856013.4159] device (eno6): state change: unmanaged -> unavailable (reason 'managed', sys-iface-state: 'external')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.1830] manager: (ens1f0): new Ethernet device (/org/freedesktop/NetworkManager/Devices/4)
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.1833] device (ens1f0): state change: unmanaged -> unavailable (reason 'managed', sys-iface-state: 'external')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.2280] manager: (ens1f1): new Ethernet device (/org/freedesktop/NetworkManager/Devices/5)
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.2282] device (ens1f1): state change: unmanaged -> unavailable (reason 'managed', sys-iface-state: 'external')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.2409] manager: (ens2f0): new Ethernet device (/org/freedesktop/NetworkManager/Devices/6)
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.2411] device (ens2f0): state change: unmanaged -> unavailable (reason 'managed', sys-iface-state: 'external')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.2930] manager: (ens2f1): new Ethernet device (/org/freedesktop/NetworkManager/Devices/7)
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.2932] device (ens2f1): state change: unmanaged -> unavailable (reason 'managed', sys-iface-state: 'external')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.3454] manager: (ens2f2): new Ethernet device (/org/freedesktop/NetworkManager/Devices/8)
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.3457] device (ens2f2): state change: unmanaged -> unavailable (reason 'managed', sys-iface-state: 'external')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.3984] manager: (ens2f3): new Ethernet device (/org/freedesktop/NetworkManager/Devices/9)
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.3986] device (ens2f3): state change: unmanaged -> unavailable (reason 'managed', sys-iface-state: 'external')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4500] manager: (LAN-bond): new Bond device (/org/freedesktop/NetworkManager/Devices/10)
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4638] device (LAN-bond): state change: unmanaged -> unavailable (reason 'managed', sys-iface-state: 'external')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4668] device (eno5): carrier: link connected
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4669] device (eno6): carrier: link connected
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4670] device (ens1f0): carrier: link connected
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4671] device (ens1f1): carrier: link connected
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4678] device (eno5): state change: unavailable -> disconnected (reason 'carrier-changed', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4680] device (eno6): state change: unavailable -> disconnected (reason 'carrier-changed', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4682] device (ens1f0): state change: unavailable -> disconnected (reason 'carrier-changed', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4684] device (ens1f1): state change: unavailable -> disconnected (reason 'carrier-changed', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4685] device (LAN-bond): state change: unavailable -> disconnected (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4688] policy: auto-activating connection 'eno5' (49552cd3-6f98-3f2a-9725-99e8a0d3a7a7)
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4691] policy: auto-activating connection 'LAN-bond-eno6' (26d192dc-3d8b-47af-83c0-386ac9ef1295)
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4692] policy: auto-activating connection 'LAN-bond-ens1f0' (e0c162bd-1aef-418f-b2c6-223cfaaa8a48)
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4693] policy: auto-activating connection 'ens1f1' (8ac7f6cf-5af8-3f2c-9eb3-9d7d95e9bd38)
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4694] policy: auto-activating connection 'LAN-bond' (63608a2a-d1fb-4c29-9f85-184ecbdedf60)
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4711] device (eno5): Activation: starting connection 'eno5' (49552cd3-6f98-3f2a-9725-99e8a0d3a7a7)
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4712] device (eno6): Activation: starting connection 'LAN-bond-eno6' (26d192dc-3d8b-47af-83c0-386ac9ef1295)
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4713] device (ens1f0): Activation: starting connection 'LAN-bond-ens1f0' (e0c162bd-1aef-418f-b2c6-223cfaaa8a48)
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4714] device (ens1f1): Activation: starting connection 'ens1f1' (8ac7f6cf-5af8-3f2c-9eb3-9d7d95e9bd38)
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4715] device (LAN-bond): Activation: starting connection 'LAN-bond' (63608a2a-d1fb-4c29-9f85-184ecbdedf60)
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4715] device (eno5): state change: disconnected -> prepare (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4717] manager: NetworkManager state is now CONNECTING
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4718] device (eno5): state change: prepare -> config (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4723] device (eno6): state change: disconnected -> prepare (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4725] device (ens1f0): state change: disconnected -> prepare (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4726] device (ens1f1): state change: disconnected -> prepare (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4727] device (ens1f1): state change: prepare -> config (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4730] device (LAN-bond): state change: disconnected -> prepare (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4837] device (LAN-bond): state change: prepare -> config (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4839] device (eno5): state change: config -> ip-config (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4842] device (ens1f1): state change: config -> ip-config (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4844] device (eno6): state change: prepare -> config (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4845] device (ens1f0): state change: prepare -> config (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4848] device (LAN-bond): state change: config -> ip-config (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4852] device (eno5): state change: ip-config -> ip-check (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4856] device (ens1f1): state change: ip-config -> ip-check (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:14 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856014.4860] device (eno6): state change: config -> ip-config (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.7919] device (LAN-bond): attached bond port eno6
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.7919] device (eno6): Activation: connection 'LAN-bond-eno6' enslaved, continuing activation
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.7921] device (ens1f0): state change: config -> ip-config (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.8834] device (LAN-bond): attached bond port ens1f0
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.8835] device (ens1f0): Activation: connection 'LAN-bond-ens1f0' enslaved, continuing activation
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.8836] policy: set 'LAN-bond' (LAN-bond) as default for IPv4 routing and DNS
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.8908] device (LAN-bond): state change: ip-config -> ip-check (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9470] device (LAN-bond): carrier: link connected
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9482] device (eno6): state change: ip-config -> ip-check (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9494] device (ens1f0): state change: ip-config -> ip-check (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9496] device (eno5): state change: ip-check -> secondaries (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9497] device (ens1f1): state change: ip-check -> secondaries (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9503] device (eno5): state change: secondaries -> activated (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9506] device (eno5): Activation: successful, device activated.
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9512] device (ens1f1): state change: secondaries -> activated (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9515] device (ens1f1): Activation: successful, device activated.
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9517] device (LAN-bond): state change: ip-check -> secondaries (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9518] device (eno6): state change: ip-check -> secondaries (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9520] device (LAN-bond): state change: secondaries -> activated (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9522] manager: NetworkManager state is now CONNECTED_SITE
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9523] device (LAN-bond): Activation: successful, device activated.
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9526] manager: NetworkManager state is now CONNECTED_GLOBAL
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9527] device (eno6): state change: secondaries -> activated (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9529] device (eno6): Activation: successful, device activated.
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9531] device (ens1f0): state change: ip-check -> secondaries (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9533] device (ens1f0): state change: secondaries -> activated (reason 'none', sys-iface-state: 'managed')
+Nov 22 18:00:15 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856015.9535] device (ens1f0): Activation: successful, device activated.
+Nov 22 18:00:17 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856017.2931] device (ens2f1): carrier: link connected
+Nov 22 18:00:17 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856017.2933] device (ens2f1): state change: unavailable -> disconnected (reason 'carrier-changed', sys-iface-state: 'managed')
+Nov 22 18:00:17 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856017.8555] device (ens2f0): carrier: link connected
+Nov 22 18:00:17 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856017.8556] device (ens2f0): state change: unavailable -> disconnected (reason 'carrier-changed', sys-iface-state: 'managed')
+Nov 22 18:00:20 MVS-ORPD-01.mayvl.local NetworkManager[1409]: <info>  [1763856020.4497] manager: startup complete
+-- Logs begin at Sat 2025-11-22 18:00:03 CST, end at Sun 2025-11-30 19:51:03 CST. --

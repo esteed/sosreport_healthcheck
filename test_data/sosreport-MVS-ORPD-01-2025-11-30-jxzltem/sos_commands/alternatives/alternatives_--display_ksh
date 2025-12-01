@@ -1,0 +1,5 @@
+ksh - status is auto.
+ link currently points to /usr/bin/ksh93
+/usr/bin/ksh93 - priority 50
+ slave ksh-man: /usr/share/man/man1/ksh93.1.gz
+Current `best' version is /usr/bin/ksh93.

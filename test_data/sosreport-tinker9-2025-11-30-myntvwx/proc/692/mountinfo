@@ -1,0 +1,28 @@
+113 88 252:0 / / rw,relatime shared:46 master:1 - xfs /dev/mapper/ol_vbox-root rw,attr2,inode64,logbufs=8,logbsize=32k,noquota
+114 113 0:20 / /sys rw,nosuid,nodev,noexec,relatime shared:47 master:2 - sysfs sysfs rw
+115 114 0:6 / /sys/kernel/security rw,nosuid,nodev,noexec,relatime shared:48 master:3 - securityfs securityfs rw
+116 114 0:24 / /sys/fs/cgroup rw,nosuid,nodev,noexec,relatime shared:49 master:4 - cgroup2 cgroup2 rw,nsdelegate,memory_recursiveprot
+117 114 0:25 / /sys/fs/pstore rw,nosuid,nodev,noexec,relatime shared:50 master:5 - pstore pstore rw
+118 114 0:26 / /sys/fs/bpf rw,nosuid,nodev,noexec,relatime shared:51 master:6 - bpf bpf rw,mode=700
+119 114 0:31 / /sys/kernel/config rw,nosuid,nodev,noexec,relatime shared:52 master:7 - configfs configfs rw
+120 114 0:12 / /sys/kernel/tracing rw,nosuid,nodev,noexec,relatime shared:53 master:16 - tracefs tracefs rw
+121 114 0:7 / /sys/kernel/debug rw,nosuid,nodev,noexec,relatime shared:54 master:17 - debugfs debugfs rw
+122 114 0:30 / /sys/fs/fuse/connections rw,nosuid,nodev,noexec,relatime shared:55 master:19 - fusectl fusectl rw
+128 113 0:23 / /run rw,nosuid,nodev shared:56 master:11 - tmpfs tmpfs rw,size=3181720k,nr_inodes=819200,mode=755,inode64
+132 113 0:19 / /proc rw,nosuid,nodev,noexec,relatime shared:59 master:12 - proc proc rw
+133 132 0:27 / /proc/sys/fs/binfmt_misc rw,relatime shared:60 master:13 - autofs systemd-1 rw,fd=29,pgrp=1,timeout=0,minproto=5,maxproto=5,direct,pipe_ino=18603
+134 113 8:1 / /boot ro,relatime shared:61 master:38 - xfs /dev/sda1 rw,attr2,inode64,logbufs=8,logbsize=32k,noquota
+135 113 0:35 / /dev ro,nosuid,noexec shared:62 - tmpfs tmpfs rw,size=4096k,nr_inodes=65536,mode=755,inode64
+136 135 0:22 / /dev/pts rw,nosuid,noexec,relatime shared:63 master:10 - devpts devpts rw,gid=5,mode=620,ptmxmode=000
+137 135 0:21 / /dev/shm rw,nosuid,nodev shared:64 master:9 - tmpfs tmpfs rw,inode64
+138 135 0:18 / /dev/mqueue rw,nosuid,nodev,noexec,relatime shared:65 master:15 - mqueue mqueue rw
+139 135 0:28 / /dev/hugepages rw,relatime shared:66 master:14 - hugetlbfs hugetlbfs rw,pagesize=2M
+123 113 252:0 /etc /etc ro,relatime shared:67 master:1 - xfs /dev/mapper/ol_vbox-root rw,attr2,inode64,logbufs=8,logbsize=32k,noquota
+124 128 0:23 /systemd/inaccessible/dir /run/credentials ro,nosuid,nodev,noexec shared:57 master:11 - tmpfs tmpfs rw,size=3181720k,nr_inodes=819200,mode=755,inode64
+125 128 0:23 /systemd/propagate/dbus-broker.service /run/systemd/incoming ro,nosuid,nodev master:11 - tmpfs tmpfs rw,size=3181720k,nr_inodes=819200,mode=755,inode64
+126 113 252:0 /tmp/systemd-private-dff7a598b5224847a4f617897dd7ac50-dbus-broker.service-AOOWTS/tmp /tmp rw,relatime shared:68 master:1 - xfs /dev/mapper/ol_vbox-root rw,attr2,inode64,logbufs=8,logbsize=32k,noquota
+127 113 252:0 /usr /usr ro,relatime shared:69 master:1 - xfs /dev/mapper/ol_vbox-root rw,attr2,inode64,logbufs=8,logbsize=32k,noquota
+129 113 252:0 /var/tmp/systemd-private-dff7a598b5224847a4f617897dd7ac50-dbus-broker.service-rH4bRT/tmp /var/tmp rw,relatime shared:70 master:1 - xfs /dev/mapper/ol_vbox-root rw,attr2,inode64,logbufs=8,logbsize=32k,noquota
+304 121 0:12 / /sys/kernel/debug/tracing rw,nosuid,nodev,noexec,relatime shared:158 master:134 - tracefs tracefs rw
+355 133 0:37 / /proc/sys/fs/binfmt_misc rw,nosuid,nodev,noexec,relatime shared:163 master:160 - binfmt_misc binfmt_misc rw
+372 128 0:40 / /run/user/1000 rw,nosuid,nodev,relatime shared:173 master:165 - tmpfs tmpfs rw,size=1590856k,nr_inodes=397714,mode=700,uid=1000,gid=1000,inode64

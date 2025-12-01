@@ -1,0 +1,14 @@
+# logrotate config for lifekeeper
+ 
+/var/log/lifekeeper.log {
+	missingok
+	compress
+	notifempty
+	daily
+	size 100M
+	rotate 5
+	create 0600 root root
+	postrotate
+		pkill -HUP rsyslogd 2> /dev/null || true
+	endscript
+}

@@ -1,0 +1,2 @@
+[gssd]
+ use-gss-proxy = 1

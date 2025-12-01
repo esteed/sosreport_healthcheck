@@ -1,0 +1,72 @@
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00 promiscuity 0 minmtu 0 maxmtu 0 addrgenmode eui64 numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 
+    RX:  bytes  packets errors dropped  missed   mcast           
+    2389568462 21117868      0       0       0       0 
+    TX:  bytes  packets errors dropped carrier collsns           
+    2389568462 21117868      0       0       0       0 
+2: ens2f0: <BROADCAST,MULTICAST,SLAVE,UP,LOWER_UP> mtu 1500 qdisc mq master private-bond state UP mode DEFAULT group default qlen 1000
+    link/ether d4:f5:ef:54:1b:3c brd ff:ff:ff:ff:ff:ff promiscuity 0 minmtu 68 maxmtu 9216 
+    bond_slave state ACTIVE mii_status UP link_failure_count 0 perm_hwaddr d4:f5:ef:54:1b:3c queue_id 0 addrgenmode none numtxqueues 8 numrxqueues 8 gso_max_size 65536 gso_max_segs 65535 
+    RX:  bytes packets errors dropped  missed   mcast           
+          1613       6      0       0       0       6 
+    TX:  bytes packets errors dropped carrier collsns           
+         40248     547      0       0       0       0 
+3: ens2f1: <BROADCAST,MULTICAST,SLAVE,UP,LOWER_UP> mtu 1500 qdisc mq master private-bond state UP mode DEFAULT group default qlen 1000
+    link/ether d4:f5:ef:54:1b:3c brd ff:ff:ff:ff:ff:ff promiscuity 0 minmtu 68 maxmtu 9216 
+    bond_slave state ACTIVE mii_status UP link_failure_count 0 perm_hwaddr d4:f5:ef:54:1b:3d queue_id 0 addrgenmode none numtxqueues 8 numrxqueues 8 gso_max_size 65536 gso_max_segs 65535 
+    RX:  bytes packets errors dropped  missed   mcast           
+           955       5      0       0       0       5 
+    TX:  bytes packets errors dropped carrier collsns           
+         39766     542      0       0       0       0 
+4: ens2f2: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc mq state DOWN mode DEFAULT group default qlen 1000
+    link/ether d4:f5:ef:54:1b:3e brd ff:ff:ff:ff:ff:ff promiscuity 0 minmtu 68 maxmtu 9216 addrgenmode none numtxqueues 8 numrxqueues 8 gso_max_size 65536 gso_max_segs 65535 
+    RX:  bytes packets errors dropped  missed   mcast           
+             0       0      0       0       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+             0       0      0       0       0       0 
+5: eno5: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP mode DEFAULT group default qlen 1000
+    link/ether b4:7a:f1:5f:2b:a8 brd ff:ff:ff:ff:ff:ff promiscuity 0 minmtu 46 maxmtu 9600 addrgenmode eui64 numtxqueues 91 numrxqueues 31 gso_max_size 65536 gso_max_segs 65535 portid b47af15f2ba8 
+    RX:      bytes     packets errors dropped  missed   mcast           
+    17227513566220 11861353737      0      72       0     256 
+    TX:      bytes     packets errors dropped carrier collsns           
+     3268550286917  2911503786      0       0       0       0 
+6: ens2f3: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc mq state DOWN mode DEFAULT group default qlen 1000
+    link/ether d4:f5:ef:54:1b:3f brd ff:ff:ff:ff:ff:ff promiscuity 0 minmtu 68 maxmtu 9216 addrgenmode none numtxqueues 8 numrxqueues 8 gso_max_size 65536 gso_max_segs 65535 
+    RX:  bytes packets errors dropped  missed   mcast           
+             0       0      0       0       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+             0       0      0       0       0       0 
+7: eno6: <BROADCAST,MULTICAST,SLAVE,UP,LOWER_UP> mtu 1500 qdisc mq master LAN-bond state UP mode DEFAULT group default qlen 1000
+    link/ether b4:7a:f1:5f:2b:ac brd ff:ff:ff:ff:ff:ff promiscuity 0 minmtu 46 maxmtu 9600 
+    bond_slave state ACTIVE mii_status UP link_failure_count 0 perm_hwaddr b4:7a:f1:5f:2b:ac queue_id 0 addrgenmode none numtxqueues 91 numrxqueues 31 gso_max_size 65536 gso_max_segs 65535 portid b47af15f2bac 
+    RX:     bytes    packets errors dropped  missed    mcast           
+    5857780054917 4524988158      0       0       0 14005274 
+    TX:     bytes    packets errors dropped carrier  collsns           
+    9640213055520 6845651041      0       0       0        0 
+8: ens1f0: <BROADCAST,MULTICAST,SLAVE,UP,LOWER_UP> mtu 1500 qdisc mq master LAN-bond state UP mode DEFAULT group default qlen 1000
+    link/ether b4:7a:f1:5f:2b:ac brd ff:ff:ff:ff:ff:ff promiscuity 0 minmtu 68 maxmtu 9702 
+    bond_slave state BACKUP mii_status UP link_failure_count 0 perm_hwaddr d4:f5:ef:33:7c:80 queue_id 0 addrgenmode none numtxqueues 32 numrxqueues 32 gso_max_size 65536 gso_max_segs 65535 portid d4f5ef337c80 
+    RX:  bytes  packets errors dropped  missed   mcast           
+    1278177542 18056270      0       0       0   30907 
+    TX:  bytes  packets errors dropped carrier collsns           
+             0        0      0       0       0       0 
+9: ens1f1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP mode DEFAULT group default qlen 1000
+    link/ether d4:f5:ef:33:7c:88 brd ff:ff:ff:ff:ff:ff promiscuity 0 minmtu 68 maxmtu 9702 addrgenmode eui64 numtxqueues 32 numrxqueues 32 gso_max_size 65536 gso_max_segs 65535 portid d4f5ef337c88 
+    RX:      bytes     packets errors dropped  missed   mcast           
+    16984623373108 11559532019      0      72       0     257 
+    TX:      bytes     packets errors dropped carrier collsns           
+     3272641722804  2919022659      0       0       0       0 
+10: LAN-bond: <BROADCAST,MULTICAST,MASTER,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+    link/ether b4:7a:f1:5f:2b:ac brd ff:ff:ff:ff:ff:ff promiscuity 0 minmtu 68 maxmtu 65535 
+    bond mode active-backup active_slave eno6 miimon 100 updelay 0 downdelay 0 peer_notify_delay 0 use_carrier 1 arp_interval 0 arp_validate none arp_all_targets any primary_reselect always fail_over_mac none xmit_hash_policy layer2 resend_igmp 1 num_grat_arp 1 all_slaves_active 0 min_links 0 lp_interval 1 packets_per_slave 1 lacp_active off lacp_rate slow ad_select stable tlb_dynamic_lb 1 addrgenmode eui64 numtxqueues 16 numrxqueues 16 gso_max_size 65536 gso_max_segs 65535 
+    RX:     bytes    packets errors dropped  missed    mcast           
+    5859058232459 4543044428      0     712       0 14036181 
+    TX:     bytes    packets errors dropped carrier  collsns           
+    9640213055520 6845651041      0       0       0        0 
+11: private-bond: <BROADCAST,MULTICAST,MASTER,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP mode DEFAULT group default qlen 1000
+    link/ether d4:f5:ef:54:1b:3c brd ff:ff:ff:ff:ff:ff promiscuity 0 minmtu 68 maxmtu 65535 
+    bond mode balance-rr miimon 100 updelay 0 downdelay 0 peer_notify_delay 0 use_carrier 1 arp_interval 0 arp_validate none arp_all_targets any primary_reselect always fail_over_mac none xmit_hash_policy layer2 resend_igmp 1 num_grat_arp 1 all_slaves_active 0 min_links 0 lp_interval 1 packets_per_slave 1 lacp_active off lacp_rate slow ad_select stable tlb_dynamic_lb 1 addrgenmode eui64 numtxqueues 16 numrxqueues 16 gso_max_size 65536 gso_max_segs 65535 
+    RX:  bytes packets errors dropped  missed   mcast           
+          2568      11      0       0       0      11 
+    TX:  bytes packets errors dropped carrier collsns           
+         80014    1089      0       0       0       0 

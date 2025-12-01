@@ -1,0 +1,6 @@
+Error: /dev/sdd: unrecognised disk label
+Model: Nimble Server (scsi)
+Disk /dev/sdd: 209715200s
+Sector size (logical/physical): 512B/512B
+Partition Table: unknown
+Disk Flags: 

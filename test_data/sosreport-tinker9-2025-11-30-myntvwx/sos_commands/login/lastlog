@@ -1,0 +1,22 @@
+Username         Port     From                                       Latest
+root             pts/0                                              Fri Nov 28 13:47:40 -0600 2025
+bin                                                                 **Never logged in**
+daemon                                                              **Never logged in**
+adm                                                                 **Never logged in**
+lp                                                                  **Never logged in**
+sync                                                                **Never logged in**
+shutdown                                                            **Never logged in**
+halt                                                                **Never logged in**
+mail                                                                **Never logged in**
+operator                                                            **Never logged in**
+games                                                               **Never logged in**
+ftp                                                                 **Never logged in**
+nobody                                                              **Never logged in**
+systemd-coredump                                                    **Never logged in**
+dbus                                                                **Never logged in**
+tss                                                                 **Never logged in**
+sssd                                                                **Never logged in**
+sshd                                                                **Never logged in**
+chrony                                                              **Never logged in**
+esteed           pts/2    192.168.1.12                              Sun Nov 30 19:01:29 -0600 2025
+mysql                                                               **Never logged in**

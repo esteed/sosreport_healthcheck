@@ -1,0 +1,82 @@
+
+Udevadm info starts with the device specified by the devpath and then
+walks up the chain of parent devices. It prints for every device
+found, all possible attributes in the udev rules key format.
+A rule to match, can be composed by the attributes of the device
+and the attributes from one single parent device.
+
+  looking at device '/devices/platform/host3/session2/target3:0:0/3:0:0:1/block/sdd':
+    KERNEL=="sdd"
+    SUBSYSTEM=="block"
+    DRIVER==""
+    ATTR{alignment_offset}=="0"
+    ATTR{capability}=="50"
+    ATTR{discard_alignment}=="0"
+    ATTR{events}==""
+    ATTR{events_async}==""
+    ATTR{events_poll_msecs}=="-1"
+    ATTR{ext_range}=="256"
+    ATTR{hidden}=="0"
+    ATTR{inflight}=="       0        0"
+    ATTR{range}=="16"
+    ATTR{removable}=="0"
+    ATTR{ro}=="0"
+    ATTR{size}=="209715200"
+    ATTR{stat}=="  188422        0 43889744   553369   380191        0 40810218   370376        0   730169   924702     3177        0 21118816      957"
+
+  looking at parent device '/devices/platform/host3/session2/target3:0:0/3:0:0:1':
+    KERNELS=="3:0:0:1"
+    SUBSYSTEMS=="scsi"
+    DRIVERS=="sd"
+    ATTRS{access_state}=="active/optimized"
+    ATTRS{blacklist}==""
+    ATTRS{device_blocked}=="0"
+    ATTRS{device_busy}=="0"
+    ATTRS{dh_state}=="alua"
+    ATTRS{eh_timeout}=="10"
+    ATTRS{evt_capacity_change_reported}=="0"
+    ATTRS{evt_inquiry_change_reported}=="0"
+    ATTRS{evt_lun_change_reported}=="0"
+    ATTRS{evt_media_change}=="0"
+    ATTRS{evt_mode_parameter_change_reported}=="0"
+    ATTRS{evt_soft_threshold_reached}=="0"
+    ATTRS{inquiry}==""
+    ATTRS{iocounterbits}=="32"
+    ATTRS{iodone_cnt}=="0xd7f18"
+    ATTRS{ioerr_cnt}=="0x15"
+    ATTRS{iorequest_cnt}=="0xd7f18"
+    ATTRS{model}=="Server          "
+    ATTRS{preferred_path}=="0"
+    ATTRS{queue_depth}=="127"
+    ATTRS{queue_ramp_up_period}=="120000"
+    ATTRS{queue_type}=="simple"
+    ATTRS{rev}=="1.0 "
+    ATTRS{scsi_level}=="6"
+    ATTRS{state}=="running"
+    ATTRS{timeout}=="30"
+    ATTRS{type}=="0"
+    ATTRS{vendor}=="Nimble  "
+    ATTRS{vpd_pg80}==""
+    ATTRS{vpd_pg83}==""
+    ATTRS{wwid}=="eui.561fcb46c3315e106c9ce900a0acdc80"
+
+  looking at parent device '/devices/platform/host3/session2/target3:0:0':
+    KERNELS=="target3:0:0"
+    SUBSYSTEMS=="scsi"
+    DRIVERS==""
+
+  looking at parent device '/devices/platform/host3/session2':
+    KERNELS=="session2"
+    SUBSYSTEMS==""
+    DRIVERS==""
+
+  looking at parent device '/devices/platform/host3':
+    KERNELS=="host3"
+    SUBSYSTEMS=="scsi"
+    DRIVERS==""
+
+  looking at parent device '/devices/platform':
+    KERNELS=="platform"
+    SUBSYSTEMS==""
+    DRIVERS==""
+

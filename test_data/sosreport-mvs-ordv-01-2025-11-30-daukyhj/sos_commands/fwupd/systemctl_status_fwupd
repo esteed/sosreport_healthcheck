@@ -1,0 +1,4 @@
+● fwupd.service - Firmware update daemon
+   Loaded: loaded (/usr/lib/systemd/system/fwupd.service; static; vendor preset: disabled)
+   Active: inactive (dead)
+     Docs: https://fwupd.org/

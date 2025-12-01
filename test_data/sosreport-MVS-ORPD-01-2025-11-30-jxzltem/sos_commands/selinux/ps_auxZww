@@ -1,0 +1,946 @@
+LABEL                           USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+-                               root           1  0.0  0.0 239384 11668 ?        Ss   Nov22   7:46 /usr/lib/systemd/systemd --switched-root --system --deserialize 16
+-                               root           2  0.0  0.0      0     0 ?        S    Nov22   0:01 [kthreadd]
+-                               root           3  0.0  0.0      0     0 ?        I<   Nov22   0:00 [rcu_gp]
+-                               root           4  0.0  0.0      0     0 ?        I<   Nov22   0:00 [rcu_par_gp]
+-                               root           8  0.0  0.0      0     0 ?        I<   Nov22   0:03 [kworker/0:1H-events_highpri]
+-                               root           9  0.0  0.0      0     0 ?        I<   Nov22   0:00 [mm_percpu_wq]
+-                               root          10  0.0  0.0      0     0 ?        S    Nov22   0:20 [ksoftirqd/0]
+-                               root          11  0.0  0.0      0     0 ?        I    Nov22   8:44 [rcu_sched]
+-                               root          12  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/0]
+-                               root          14  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/0]
+-                               root          15  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/1]
+-                               root          16  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/1]
+-                               root          17  0.0  0.0      0     0 ?        S    Nov22   0:18 [ksoftirqd/1]
+-                               root          20  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/2]
+-                               root          21  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/2]
+-                               root          22  0.0  0.0      0     0 ?        S    Nov22   0:15 [ksoftirqd/2]
+-                               root          25  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/3]
+-                               root          26  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/3]
+-                               root          27  0.0  0.0      0     0 ?        S    Nov22   0:12 [ksoftirqd/3]
+-                               root          30  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/4]
+-                               root          31  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/4]
+-                               root          32  0.0  0.0      0     0 ?        S    Nov22   0:11 [ksoftirqd/4]
+-                               root          35  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/5]
+-                               root          36  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/5]
+-                               root          37  0.0  0.0      0     0 ?        S    Nov22   0:11 [ksoftirqd/5]
+-                               root          40  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/6]
+-                               root          41  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/6]
+-                               root          42  0.0  0.0      0     0 ?        S    Nov22   0:12 [ksoftirqd/6]
+-                               root          45  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/7]
+-                               root          46  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/7]
+-                               root          47  0.0  0.0      0     0 ?        S    Nov22   0:14 [ksoftirqd/7]
+-                               root          50  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/8]
+-                               root          51  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/8]
+-                               root          52  0.0  0.0      0     0 ?        S    Nov22   0:12 [ksoftirqd/8]
+-                               root          54  0.0  0.0      0     0 ?        I<   Nov22   0:02 [kworker/8:0H-kblockd]
+-                               root          55  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/9]
+-                               root          56  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/9]
+-                               root          57  0.0  0.0      0     0 ?        S    Nov22   0:14 [ksoftirqd/9]
+-                               root          59  0.0  0.0      0     0 ?        I<   Nov22   0:04 [kworker/9:0H-xfs-log/dm-0]
+-                               root          60  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/10]
+-                               root          61  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/10]
+-                               root          62  0.0  0.0      0     0 ?        S    Nov22   0:19 [ksoftirqd/10]
+-                               root          65  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/11]
+-                               root          66  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/11]
+-                               root          67  0.0  0.0      0     0 ?        S    Nov22   0:14 [ksoftirqd/11]
+-                               root          70  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/12]
+-                               root          71  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/12]
+-                               root          72  0.0  0.0      0     0 ?        S    Nov22   0:13 [ksoftirqd/12]
+-                               root          75  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/13]
+-                               root          76  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/13]
+-                               root          77  0.0  0.0      0     0 ?        S    Nov22   0:12 [ksoftirqd/13]
+-                               root          80  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/14]
+-                               root          81  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/14]
+-                               root          82  0.0  0.0      0     0 ?        S    Nov22   0:16 [ksoftirqd/14]
+-                               root          85  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/15]
+-                               root          86  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/15]
+-                               root          87  0.0  0.0      0     0 ?        S    Nov22   0:11 [ksoftirqd/15]
+-                               root          90  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/16]
+-                               root          91  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/16]
+-                               root          92  0.0  0.0      0     0 ?        S    Nov22   0:11 [ksoftirqd/16]
+-                               root          95  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/17]
+-                               root          96  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/17]
+-                               root          97  0.0  0.0      0     0 ?        S    Nov22   0:11 [ksoftirqd/17]
+-                               root         100  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/18]
+-                               root         101  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/18]
+-                               root         102  0.0  0.0      0     0 ?        S    Nov22   0:11 [ksoftirqd/18]
+-                               root         105  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/19]
+-                               root         106  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/19]
+-                               root         107  0.0  0.0      0     0 ?        S    Nov22   0:12 [ksoftirqd/19]
+-                               root         110  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/20]
+-                               root         111  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/20]
+-                               root         112  0.0  0.0      0     0 ?        S    Nov22   0:10 [ksoftirqd/20]
+-                               root         115  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/21]
+-                               root         116  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/21]
+-                               root         117  0.0  0.0      0     0 ?        S    Nov22   0:10 [ksoftirqd/21]
+-                               root         120  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/22]
+-                               root         121  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/22]
+-                               root         122  0.0  0.0      0     0 ?        S    Nov22   0:11 [ksoftirqd/22]
+-                               root         124  0.0  0.0      0     0 ?        I<   Nov22   0:03 [kworker/22:0H-events_highpri]
+-                               root         125  0.0  0.0      0     0 ?        S    Nov22   0:00 [cpuhp/23]
+-                               root         126  0.0  0.0      0     0 ?        S    Nov22   0:00 [migration/23]
+-                               root         127  0.0  0.0      0     0 ?        S    Nov22   0:11 [ksoftirqd/23]
+-                               root         154  0.0  0.0      0     0 ?        S    Nov22   0:00 [kdevtmpfs]
+-                               root         155  0.0  0.0      0     0 ?        I<   Nov22   0:00 [netns]
+-                               root         156  0.0  0.0      0     0 ?        S    Nov22   0:00 [kauditd]
+-                               root         160  0.0  0.0      0     0 ?        S    Nov22   0:01 [khungtaskd]
+-                               root         161  0.0  0.0      0     0 ?        S    Nov22   0:00 [oom_reaper]
+-                               root         162  0.0  0.0      0     0 ?        I<   Nov22   0:00 [writeback]
+-                               root         163  0.0  0.0      0     0 ?        S    Nov22   0:05 [kcompactd0]
+-                               root         164  0.0  0.0      0     0 ?        SN   Nov22   0:00 [ksmd]
+-                               root         225  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kintegrityd]
+-                               root         226  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kblockd]
+-                               root         227  0.0  0.0      0     0 ?        I<   Nov22   0:00 [blkcg_punt_bio]
+-                               root         228  0.0  0.0      0     0 ?        I<   Nov22   0:00 [tpm_dev_wq]
+-                               root         229  0.0  0.0      0     0 ?        I<   Nov22   0:00 [md]
+-                               root         230  0.0  0.0      0     0 ?        I<   Nov22   0:00 [edac-poller]
+-                               root         231  0.0  0.0      0     0 ?        I<   Nov22   0:00 [devfreq_wq]
+-                               root         232  0.0  0.0      0     0 ?        S    Nov22   0:00 [watchdogd]
+-                               root         234  0.3  0.0      0     0 ?        S    Nov22  36:44 [kswapd0:0]
+-                               root         236  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kthrotld]
+-                               root         237  0.0  0.0      0     0 ?        I<   Nov22   0:00 [acpi_thermal_pm]
+-                               root         238  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kmpath_rdacd]
+-                               root         239  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kaluad]
+-                               root         240  0.0  0.0      0     0 ?        I<   Nov22   0:02 [kworker/10:1H-events_highpri]
+-                               root         257  0.0  0.0      0     0 ?        I<   Nov22   0:05 [kworker/11:1H-events_highpri]
+-                               root         258  0.0  0.0      0     0 ?        I<   Nov22   0:00 [bch_btree_io]
+-                               root         259  0.0  0.0      0     0 ?        I<   Nov22   0:00 [bcache]
+-                               root         260  0.0  0.0      0     0 ?        I<   Nov22   0:00 [bch_journal]
+-                               root         261  0.0  0.0      0     0 ?        I<   Nov22   0:00 [ipv6_addrconf]
+-                               root         262  0.0  0.0      0     0 ?        I<   Nov22   0:00 [dsa_ordered]
+-                               root         263  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kstrp]
+-                               root         264  0.0  0.0      0     0 ?        S    Nov22   0:00 [kprintkd]
+-                               root         278  0.0  0.0      0     0 ?        I<   Nov22   0:00 [charger_manager]
+-                               root         522  0.0  0.0      0     0 ?        S    Nov22   0:00 [scsi_eh_0]
+-                               root         523  0.0  0.0      0     0 ?        I<   Nov22   0:00 [scsi_tmf_0]
+-                               root         524  0.0  0.0      0     0 ?        S    Nov22   0:19 [usb-storage]
+-                               root         535  0.0  0.0      0     0 ?        I<   Nov22   0:00 [cryptd]
+-                               root         538  0.0  0.0      0     0 ?        I<   Nov22   0:00 [uas]
+-                               root         541  0.0  0.0      0     0 ?        I<   Nov22   0:00 [bnx2x]
+-                               root         542  0.0  0.0      0     0 ?        I<   Nov22   0:00 [bnx2x_iov]
+-                               root         545  0.0  0.0      0     0 ?        S    Nov22   0:00 [scsi_eh_1]
+-                               root         546  0.0  0.0      0     0 ?        I<   Nov22   0:00 [scsi_tmf_1]
+-                               root         604  0.0  0.0      0     0 ?        I<   Nov22   0:04 [kworker/16:1H-events_highpri]
+-                               root         633  0.0  0.0      0     0 ?        I<   Nov22   0:05 [kworker/19:1H-events_highpri]
+-                               root         639  0.0  0.0      0     0 ?        I<   Nov22   0:03 [kworker/12:1H-events_highpri]
+-                               root         714  0.0  0.0      0     0 ?        I<   Nov22   0:03 [kworker/13:1H-events_highpri]
+-                               root         715  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kdmflush]
+-                               root         723  0.0  0.0      0     0 ?        I<   Nov22   0:06 [kworker/15:1H-kblockd]
+-                               root         729  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kdmflush]
+-                               root         738  0.0  0.0      0     0 ?        I<   Nov22   0:05 [kworker/20:1H-events_highpri]
+-                               root         743  0.0  0.0      0     0 ?        I<   Nov22   0:04 [kworker/6:1H-xfs-log/dm-0]
+-                               root         758  0.0  0.0      0     0 ?        I<   Nov22   0:04 [kworker/7:1H-events_highpri]
+-                               root         763  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfsalloc]
+-                               root         764  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs_mru_cache]
+-                               root         766  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-buf/dm-0]
+-                               root         767  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-conv/dm-0]
+-                               root         768  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-cil/dm-0]
+-                               root         769  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-reclaim/dm-]
+-                               root         770  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-eofblocks/d]
+-                               root         771  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-log/dm-0]
+-                               root         772  0.0  0.0      0     0 ?        S    Nov22   0:54 [xfsaild/dm-0]
+-                               root         844  0.0  0.0      0     0 ?        I<   Nov22   0:05 [kworker/17:1H-events_highpri]
+-                               root         867  0.0  0.0      0     0 ?        I<   Nov22   0:04 [kworker/4:1H-events_highpri]
+-                               root         870  0.0  0.0      0     0 ?        I<   Nov22   0:05 [kworker/3:1H-kblockd]
+-                               root         872  0.0  0.0 307452 152088 ?       Ss   Nov22   1:31 /usr/lib/systemd/systemd-journald
+-                               root         885  0.0  0.0      0     0 ?        I<   Nov22   0:00 [rpciod]
+-                               root         886  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xprtiod]
+-                               root         920  0.0  0.0 37535868 146464 ?     Sl   Nov22   9:02 /opt/NimbleStorage//jre/bin/java -Djava.library.path=/opt/NimbleStorage//lib/ com.nimblestorage.nlt.NltDaemon /tmp
+-                               root         950  0.0  0.0  97704  9008 ?        Ss   Nov22   0:22 /usr/lib/systemd/systemd-udevd
+-                               root        1042  0.0  0.0      0     0 ?        I<   Nov22   0:00 [ipmi-msghandler]
+-                               root        1083  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kdmflush]
+-                               root        1174  0.0  0.0      0     0 ?        I<   Nov22   0:00 [ib-comp-wq]
+-                               root        1175  0.0  0.0      0     0 ?        I<   Nov22   0:00 [ib-comp-unb-wq]
+-                               root        1176  0.0  0.0      0     0 ?        I<   Nov22   0:00 [ib_mcast]
+-                               root        1177  0.0  0.0      0     0 ?        I<   Nov22   0:00 [ib_nl_sa_wq]
+-                               root        1180  0.0  0.0      0     0 ?        SN   Nov22   0:00 [kipmi0]
+-                               root        1217  0.0  0.0      0     0 ?        I<   Nov22   0:00 [ttm_swap]
+-                               root        1219  0.0  0.0      0     0 ?        I<   Nov22   0:00 [nfit]
+-                               root        1286  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kmpathd]
+-                               root        1287  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kmpath_handlerd]
+-                               root        1294  0.0  0.0 479712 22196 ?        SLsl Nov22   3:37 /sbin/multipathd -d -s
+-                               root        1307  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-buf/dm-2]
+-                               root        1308  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-conv/dm-2]
+-                               root        1309  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-cil/dm-2]
+-                               root        1310  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-reclaim/dm-]
+-                               root        1311  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-eofblocks/d]
+-                               root        1312  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-buf/sda2]
+-                               root        1313  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-conv/sda2]
+-                               root        1314  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-cil/sda2]
+-                               root        1315  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-reclaim/sda]
+-                               root        1316  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-eofblocks/s]
+-                               root        1317  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-log/dm-2]
+-                               root        1318  0.0  0.0      0     0 ?        S    Nov22   0:00 [xfsaild/dm-2]
+-                               root        1320  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-log/sda2]
+-                               root        1321  0.0  0.0      0     0 ?        S    Nov22   0:00 [xfsaild/sda2]
+-                               rpc         1386  0.0  0.0  67336  5556 ?        Ss   Nov22   0:00 /usr/bin/rpcbind -w -f
+-                               root        1391  0.0  0.0  63420  4244 ?        Ss   Nov22   0:00 /usr/sbin/rpc.idmapd
+-                               root        1392  0.0  0.0  50156  2904 ?        Ss   Nov22   0:00 /usr/sbin/nfsdcld
+-                               root        1393  0.0  0.0  23484  1444 ?        Ss   Nov22   0:00 /usr/sbin/dtprobed -F
+-                               root        1399  0.0  0.0 1071028  216 ?        S    Nov22   0:00 /usr/sbin/dtprobed -F
+-                               root        1403  0.0  0.0 125176  5436 ?        Ssl  Nov22   1:36 /usr/sbin/irqbalance --foreground
+-                               dbus        1406  0.0  0.0  79604  6424 ?        Ss   Nov22   4:21 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+-                               root        1409  0.0  0.0 591416 20048 ?        Ssl  Nov22   2:54 /usr/sbin/NetworkManager --no-daemon
+-                               root        1412  0.0  0.0 417512  8948 ?        Ss   Nov22   0:00 /usr/sbin/sssd -i --logger=files
+-                               avahi       1413  0.0  0.0  71924  5256 ?        Ss   Nov22   2:17 avahi-daemon: running [MVS-ORPD-01.local]
+-                               libstor+    1414  0.0  0.0   8688  1968 ?        Ss   Nov22   0:01 /usr/bin/lsmd -d
+-                               root        1415  0.0  0.0   4476   816 ?        Ss   Nov22   0:03 /opt/LifeKeeper/sbin/runsvdir -P /opt/LifeKeeper/etc/service
+-                               root        1416  0.0  0.0  50548  5556 ?        Ss   Nov22   0:00 /usr/sbin/smartd -n -q never
+-                               root        1421  0.0  0.0   4324   828 ?        Ss   Nov22   0:00 /opt/LifeKeeper/sbin/runsv lcd
+-                               root        1423  0.0  0.0   4324   824 ?        Ss   Nov22   0:00 /opt/LifeKeeper/sbin/runsv lcm
+-                               root        1424  0.0  0.0   4324   836 ?        Ss   Nov22   0:00 /opt/LifeKeeper/sbin/runsv lk_logmgr
+-                               root        1425  0.0  0.0   4324   840 ?        Ss   Nov22   0:00 /opt/LifeKeeper/sbin/runsv lkcheck
+-                               root        1426  0.0  0.0   4324   856 ?        Ss   Nov22   0:00 /opt/LifeKeeper/sbin/runsv lkscsid
+-                               root        1427  0.0  0.0   4324   948 ?        Ss   Nov22   0:00 /opt/LifeKeeper/sbin/runsv lkvmhad
+-                               root        1429  0.0  0.0   4324   864 ?        Ss   Nov22   0:00 /opt/LifeKeeper/sbin/runsv steeleye-lighttpd
+-                               root        1430  0.0  0.0   4324   824 ?        Ss   Nov22   0:00 /opt/LifeKeeper/sbin/runsv ttymonlcm
+-                               root        1431  0.0  0.0   4324   804 ?        Ss   Nov22   0:00 /opt/LifeKeeper/sbin/runsv lkguiserver
+-                               root        1432  0.0  0.0  26064  2028 ?        S    Nov22   0:00 /opt/LifeKeeper/bin/lk_logmgr -l/opt/LifeKeeper/out -d/etc/default/LifeKeeper
+-                               avahi       1455  0.0  0.0  71656   488 ?        S    Nov22   0:00 avahi-daemon: chroot helper
+-                               root        1476  0.0  0.0  51488  4588 ?        Ss   Nov22   0:00 /usr/sbin/oddjobd -n -p /run/oddjobd.pid -t 300
+-                               root        1483  0.0  0.0 614104 58304 ?        Ss   Nov22  10:39 /usr/sbin/winbindd --foreground --no-process-group
+-                               root        1489  0.0  0.0  76736  7656 ?        Ss   Nov22   0:01 /usr/sbin/sshd -D -oCiphers=aes256-gcm@openssh.com,chacha20-poly1305@openssh.com,aes256-ctr,aes256-cbc,aes128-gcm@openssh.com,aes128-ctr,aes128-cbc -oMACs=hmac-sha2-256-etm@openssh.com,hmac-sha1-etm@openssh.com,umac-128-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha2-256,hmac-sha1,umac-128@openssh.com,hmac-sha2-512 -oGSSAPIKexAlgorithms=gss-curve25519-sha256-,gss-nistp256-sha256-,gss-group14-sha256-,gss-group16-sha512-,gss-gex-sha1-,gss-group14-sha1- -oKexAlgorithms=curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group14-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group-exchange-sha1,diffie-hellman-group14-sha1 -oHostKeyAlgorithms=ecdsa-sha2-nistp256,ecdsa-sha2-nistp256-cert-v01@openssh.com,ecdsa-sha2-nistp384,ecdsa-sha2-nistp384-cert-v01@openssh.com,ecdsa-sha2-nistp521,ecdsa-sha2-nistp521-cert-v01@openssh.com,ssh-ed25519,ssh-ed25519-cert-v01@openssh.com,rsa-sha2-256,rsa-sha2-256-cert-v01@openssh.com,rsa-sha2-512,rsa-sha2-512-cert-v01@openssh.com,ssh-rsa,ssh-rsa-cert-v01@openssh.com -oPubkeyAcceptedKeyTypes=ecdsa-sha2-nistp256,ecdsa-sha2-nistp256-cert-v01@openssh.com,ecdsa-sha2-nistp384,ecdsa-sha2-nistp384-cert-v01@openssh.com,ecdsa-sha2-nistp521,ecdsa-sha2-nistp521-cert-v01@openssh.com,ssh-ed25519,ssh-ed25519-cert-v01@openssh.com,rsa-sha2-256,rsa-sha2-256-cert-v01@openssh.com,rsa-sha2-512,rsa-sha2-512-cert-v01@openssh.com,ssh-rsa,ssh-rsa-cert-v01@openssh.com -oCASignatureAlgorithms=ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,ssh-ed25519,rsa-sha2-256,rsa-sha2-512,ssh-rsa
+-                               root        1491  0.1  0.0 620768 30176 ?        Ssl  Nov22  13:36 /usr/libexec/platform-python -Es /usr/sbin/tuned -l -P
+-                               root        1507  0.0  0.0 379380  4636 ?        Ssl  Nov22   0:00 /usr/sbin/gssproxy -D
+-                               root        1513  0.0  0.0 613860 24784 ?        S    Nov22   0:36 /usr/libexec/sssd/sssd_be --domain mayvl.local --uid 0 --gid 0 --logger=files
+-                               root        1515  0.0  0.0  55912  3744 ?        Ssl  Nov22   0:00 /usr/sbin/rpc.gssd
+-                               root        1599  0.0  0.0 294956  7928 ?        Ssl  Nov22   0:00 /usr/libexec/nm-dispatcher --persist
+-                               root        1609  0.0  0.0 434120 21632 ?        S    Nov22   0:51 /usr/libexec/sssd/sssd_nss --uid 0 --gid 0 --logger=files
+-                               root        1610  0.0  0.0 403296 11604 ?        S    Nov22   0:41 /usr/libexec/sssd/sssd_pam --uid 0 --gid 0 --logger=files
+-                               root        1611  0.0  0.0 498428 17056 ?        S    Nov22   0:03 /usr/libexec/sssd/sssd_pac --uid 0 --gid 0 --logger=files
+-                               root        1712  0.0  0.0 333708 10716 ?        Ss   Nov22   0:00 /usr/sbin/cupsd -l
+-                               root        1713  0.0  0.0  92816  7536 ?        Ss   Nov22   1:53 /usr/lib/systemd/systemd-logind
+-                               polkitd     1743  0.0  0.0 2029092 21948 ?       Ssl  Nov22   1:36 /usr/lib/polkit-1/polkitd --no-debug
+-                               root        2111  0.0  0.0 578664 15192 ?        S    Nov22   0:35 /usr/sbin/winbindd --foreground --no-process-group
+-                               root        2132  0.0  0.0 640588 18976 ?        S    Nov22   5:58 /usr/sbin/winbindd --foreground --no-process-group
+-                               root        2140  0.0  0.0 239064  9020 ?        SL   Nov22   0:22 /opt/cohesity/agent/software/crux/bin/linux_agent_exec --log_dir=/var/log/cohesity --max_log_size=30 --stop_logging_if_full_disk=true --logbuflevel=-1 --linux_agent_tmp_dir=/opt/cohesity/agent/data/agent//tmp --linux_agent_nfs_mountpoint_base_dir=/opt/cohesity/mount_paths/nfs_mounts --linux_agent_oracle_nfs_mountpoint_base_dir=/opt/cohesity/mount_paths/nfs_oracle_mounts --linux_agent_uda_nfs_mountpoint_base_dir=/opt/cohesity/mount_paths/nfs_uda_mounts --linux_agent_fuse_mountpoint_base_dir=/opt/cohesity/cohesity_agent_mount_paths/rwsfs-mount --linux_agent_user_script_dir_path=/opt/cohesity/agent/software/crux/bin/user_scripts/ --linux_agent_user_script_log_dir_path=/var/log/cohesity/user_script_logs/ --linux_agent_uda_jq_bin_path=/opt/cohesity/agent/software/crux/bin/jq-linux64 --linux_agent_volume_mountpoint_base_dir=/opt/cohesity/mount_paths/vol_mounts --linux_agent_config_file_path=/etc/cohesity-agent/agent.cfg --linux_agent_cert_file_path=/etc/cohesity-agent/server_cert --linux_agent_oracle_sql_script_dir_path=/opt/cohesity/agent/software/crux/bin/oracle_scripts/ --agent_oracle_sbt_library_path=/opt/cohesity/agent/software/crux/bin/oracle_scripts//libsbt_linux-x86_64.so --linux_agent_dlls_path=/opt/cohesity/agent/software/crux/bin/dlls_for_linking --linux_agent_oracle_view_user_owner=root --linux_agent_oracle_view_group_owner=root --linux_agent_oracle_host_command=/usr/bin/host --linux_cat_location=/usr/bin/cat --linux_grep_location=/usr/bin/grep --linux_kill_command_location=/usr/bin/kill --linux_agent_sql_vdi_util_exec_7_filepath=/opt/cohesity/agent/software/crux/bin/vdi_util_exec_7 --linux_agent_sql_vdi_util_exec_8_filepath=/opt/cohesity/agent/software/crux/bin/vdi_util_exec_8 --linux_agent_oracle_active_passive_lltconfig_command= --linux_agent_oracle_active_passive_hagrp_command= --linux_agent_oracle_active_passive_hares_command= --linux_agent_oracle_active_passive_hatype_command= --linux_agent_ubax_cmd= --linux_agent_ubax_monitor_cmd= --linux_agent_oracle_active_passive_haclus_command= --linux_oracle_rman_log_copy_path=/var/log/cohesity/oracle_rman_logs/ --linux_agent_oracle_status_file_path=/var/log/cohesity/oracle_rman_logs/ --storage_proxy_nfs_mount_dir=cohesity_linux_agent --util_misc_mount_command=/usr/bin/mount --util_misc_umount_command=/usr/bin/umount --util_misc_use_findmnt_command=false --util_misc_findmnt_command=/usr/bin/findmnt --util_misc_readlink_command=/usr/bin/readlink --util_misc_sudo_command= --util_misc_chmod_command=/usr/bin/chmod --util_misc_chown_command=/usr/bin/chown --util_misc_nproc_command=/usr/bin/nproc --util_misc_lvchange_command=/usr/sbin/lvchange --util_misc_blkid_command=/usr/sbin/blkid --util_misc_xfs_admin_command=/usr/sbin/xfs_admin --util_misc_timeout_command=/usr/bin/timeout --yoda_util_vmware_mount_command=/opt/cohesity/agent/software/crux/bin/vm_mounter.sh --yoda_mount_command=/usr/bin/mount --yoda_umount_command=/usr/bin/umount --yoda_findmnt_command=/usr/bin/findmnt --yoda_sudo_command= --timeout_command=/usr/bin/timeout --linux_agent_no_lvm=false --linux_lvs_command=/usr/sbin/lvs --linux_vgs_command=/usr/sbin/vgs --linux_lvcreate_command=/usr/sbin/lvcreate --linux_lvremove_command=/usr/sbin/lvremove --yoda_blkid_command=/usr/sbin/blkid --yoda_lsof_command=/usr/bin/lsof --yoda_ls_command=/usr/bin/ls --linux_sudo_command= --linux_chmod_command=/usr/bin/chmod --linux_timeout_command=/usr/bin/timeout --linux_agent_rsync_cmd=/usr/bin/rsync --linux_agent_wget_command=/usr/bin/wget --yoda_losetup_command=/usr/sbin/losetup --yoda_dmsetup_command=/usr/sbin/dmsetup --linux_dump_memory_usage=false --yoda_bindfs_mount=false --libssl_non_fips_path= --libssl_path= -v=0 --linux_agent_pkg_type=1 --linux_agent_hostname_command=/usr/bin/hostname --linux_setfacl_command=/usr/bin/setfacl --linux_getfacl_command=/usr/bin/getfacl --linux_agent_which_cmd=/usr/bin/which --linux_agent_licmgr_cmd= --linux_date_command=/usr/bin/date --linux_should_stat_check=true --linux_agent_http_server_port=59999 --max_rpc_context_count=16
+-                               root        2174  0.1  0.0 527704 15972 ?        Sl   Nov22  15:46 /opt/cohesity/agent/software/crux/bin/linux_agent_exec --log_dir=/var/log/cohesity --max_log_size=30 --stop_logging_if_full_disk=true --logbuflevel=-1 --linux_agent_tmp_dir=/opt/cohesity/agent/data/agent//tmp --linux_agent_nfs_mountpoint_base_dir=/opt/cohesity/mount_paths/nfs_mounts --linux_agent_oracle_nfs_mountpoint_base_dir=/opt/cohesity/mount_paths/nfs_oracle_mounts --linux_agent_uda_nfs_mountpoint_base_dir=/opt/cohesity/mount_paths/nfs_uda_mounts --linux_agent_fuse_mountpoint_base_dir=/opt/cohesity/cohesity_agent_mount_paths/rwsfs-mount --linux_agent_user_script_dir_path=/opt/cohesity/agent/software/crux/bin/user_scripts/ --linux_agent_user_script_log_dir_path=/var/log/cohesity/user_script_logs/ --linux_agent_uda_jq_bin_path=/opt/cohesity/agent/software/crux/bin/jq-linux64 --linux_agent_volume_mountpoint_base_dir=/opt/cohesity/mount_paths/vol_mounts --linux_agent_config_file_path=/etc/cohesity-agent/agent.cfg --linux_agent_cert_file_path=/etc/cohesity-agent/server_cert --linux_agent_oracle_sql_script_dir_path=/opt/cohesity/agent/software/crux/bin/oracle_scripts/ --agent_oracle_sbt_library_path=/opt/cohesity/agent/software/crux/bin/oracle_scripts//libsbt_linux-x86_64.so --linux_agent_dlls_path=/opt/cohesity/agent/software/crux/bin/dlls_for_linking --linux_agent_oracle_view_user_owner=root --linux_agent_oracle_view_group_owner=root --linux_agent_oracle_host_command=/usr/bin/host --linux_cat_location=/usr/bin/cat --linux_grep_location=/usr/bin/grep --linux_kill_command_location=/usr/bin/kill --linux_agent_sql_vdi_util_exec_7_filepath=/opt/cohesity/agent/software/crux/bin/vdi_util_exec_7 --linux_agent_sql_vdi_util_exec_8_filepath=/opt/cohesity/agent/software/crux/bin/vdi_util_exec_8 --linux_agent_oracle_active_passive_lltconfig_command= --linux_agent_oracle_active_passive_hagrp_command= --linux_agent_oracle_active_passive_hares_command= --linux_agent_oracle_active_passive_hatype_command= --linux_agent_ubax_cmd= --linux_agent_ubax_monitor_cmd= --linux_agent_oracle_active_passive_haclus_command= --linux_oracle_rman_log_copy_path=/var/log/cohesity/oracle_rman_logs/ --linux_agent_oracle_status_file_path=/var/log/cohesity/oracle_rman_logs/ --storage_proxy_nfs_mount_dir=cohesity_linux_agent --util_misc_mount_command=/usr/bin/mount --util_misc_umount_command=/usr/bin/umount --util_misc_use_findmnt_command=false --util_misc_findmnt_command=/usr/bin/findmnt --util_misc_readlink_command=/usr/bin/readlink --util_misc_sudo_command= --util_misc_chmod_command=/usr/bin/chmod --util_misc_chown_command=/usr/bin/chown --util_misc_nproc_command=/usr/bin/nproc --util_misc_lvchange_command=/usr/sbin/lvchange --util_misc_blkid_command=/usr/sbin/blkid --util_misc_xfs_admin_command=/usr/sbin/xfs_admin --util_misc_timeout_command=/usr/bin/timeout --yoda_util_vmware_mount_command=/opt/cohesity/agent/software/crux/bin/vm_mounter.sh --yoda_mount_command=/usr/bin/mount --yoda_umount_command=/usr/bin/umount --yoda_findmnt_command=/usr/bin/findmnt --yoda_sudo_command= --timeout_command=/usr/bin/timeout --linux_agent_no_lvm=false --linux_lvs_command=/usr/sbin/lvs --linux_vgs_command=/usr/sbin/vgs --linux_lvcreate_command=/usr/sbin/lvcreate --linux_lvremove_command=/usr/sbin/lvremove --yoda_blkid_command=/usr/sbin/blkid --yoda_lsof_command=/usr/bin/lsof --yoda_ls_command=/usr/bin/ls --linux_sudo_command= --linux_chmod_command=/usr/bin/chmod --linux_timeout_command=/usr/bin/timeout --linux_agent_rsync_cmd=/usr/bin/rsync --linux_agent_wget_command=/usr/bin/wget --yoda_losetup_command=/usr/sbin/losetup --yoda_dmsetup_command=/usr/sbin/dmsetup --linux_dump_memory_usage=false --yoda_bindfs_mount=false --libssl_non_fips_path= --libssl_path= -v=0 --linux_agent_pkg_type=1 --linux_agent_hostname_command=/usr/bin/hostname --linux_setfacl_command=/usr/bin/setfacl --linux_getfacl_command=/usr/bin/getfacl --linux_agent_which_cmd=/usr/bin/which --linux_agent_licmgr_cmd= --linux_date_command=/usr/bin/date --linux_should_stat_check=true --linux_agent_http_server_port=59999 --max_rpc_context_count=16
+-                               root        2553  0.1  0.0  87424  8264 ?        S    Nov22  12:15 s1-orchestrator
+-                               sentine+    2554  0.0  0.0 2324300 30404 ?       Sl   Nov22   1:44 s1-network
+-                               root        2556  0.1  0.0 435768 60840 ?        Sl   Nov22  18:30 s1-scanner
+-                               root        2557  2.6  0.1 2681804 675604 ?      Sl   Nov22 305:33 s1-agent
+-                               root        2560  0.0  0.0 167268  5656 ?        Sl   Nov22   0:43 s1-firewall
+-                               root        2563  0.0  0.0  82156  2764 ?        S    Nov22   0:02 s1-fanotify
+-                               root        2564  0.6  0.1 955600 430176 ?       Sl   Nov22  76:34 s1-perf
+-                               root        2606  0.0  0.0 107424  6072 ?        Ss   Nov22   0:01 /usr/libexec/postfix/master -w
+-                               root        2610  0.0  0.0      0     0 ?        I<   Nov22   0:00 [LAN-bond]
+-                               postfix     2647  0.0  0.0 137044 10692 ?        S    Nov22   0:00 qmgr -l -t unix -u
+-                               root        2770  0.0  0.0 458188 10372 ?        Ssl  Nov22   1:25 /usr/sbin/rsyslogd -n
+-                               root        2777  0.0  0.0 589496 23756 ?        Ss   Nov22   0:22 /usr/sbin/smbd --foreground --no-process-group
+-                               root        2778  0.0  0.0  68176 21132 ?        S<Ls Nov22   0:00 /usr/sbin/iscsid -f -d2
+-                               rpcuser     2779  0.0  0.0  45244  2476 ?        Ss   Nov22   0:00 /usr/sbin/rpc.statd
+-                               chrony      2781  0.0  0.0 121556  3796 ?        S    Nov22   0:00 /usr/sbin/chronyd
+-                               root        2785  0.0  0.0      0     0 ?        I<   Nov22   0:00 [iscsi_eh]
+-                               root        2794  0.0  0.0  57084   684 ?        Ss   Nov22   0:00 /usr/sbin/rpc.mountd
+-                               root        2799  0.0  0.0 564932  4260 ?        S    Nov22   0:00 /usr/sbin/smbd --foreground --no-process-group
+-                               root        2800  0.0  0.0 564948  5964 ?        S    Nov22   0:00 /usr/sbin/smbd --foreground --no-process-group
+-                               root        2802  0.0  0.0      0     0 ?        S    Nov22   0:00 [lockd]
+-                               root        2808  0.0  0.0 578464 13104 ?        S    Nov22   0:00 /usr/sbin/winbindd --foreground --no-process-group
+-                               root        2809  0.0  0.0      0     0 ?        S    Nov22   0:00 [scsi_eh_2]
+-                               root        2810  0.0  0.0      0     0 ?        I<   Nov22   0:00 [scsi_tmf_2]
+-                               root        2811  0.0  0.0      0     0 ?        I<   Nov22   0:00 [iscsi_q_2]
+-                               root        2813  0.0  0.0      0     0 ?        I<   Nov22   0:00 [scsi_wq_2]
+-                               root        2817  0.0  0.0      0     0 ?        S    Nov22   0:00 [scsi_eh_3]
+-                               root        2818  0.0  0.0      0     0 ?        I<   Nov22   0:00 [scsi_tmf_3]
+-                               root        2819  0.0  0.0      0     0 ?        I<   Nov22   0:00 [iscsi_q_3]
+-                               root        2821  0.0  0.0      0     0 ?        I<   Nov22   0:00 [scsi_wq_3]
+-                               root        2852  0.0  0.0      0     0 ?        S    Nov22   0:00 [nfsd]
+-                               root        2853  0.0  0.0      0     0 ?        S    Nov22   0:00 [nfsd]
+-                               root        2854  0.0  0.0      0     0 ?        S    Nov22   0:00 [nfsd]
+-                               root        2855  0.0  0.0      0     0 ?        S    Nov22   0:00 [nfsd]
+-                               root        2856  0.0  0.0      0     0 ?        S    Nov22   0:00 [nfsd]
+-                               root        2857  0.0  0.0      0     0 ?        S    Nov22   0:00 [nfsd]
+-                               root        2858  0.0  0.0      0     0 ?        S    Nov22   0:00 [nfsd]
+-                               root        2859  0.0  0.0      0     0 ?        S    Nov22   0:00 [nfsd]
+-                               root        2950  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kdmflush]
+-                               root        3440  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kdmflush]
+-                               root        3599  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kdmflush]
+-                               root        3653  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-buf/dm-5]
+-                               root        3654  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-conv/dm-5]
+-                               root        3655  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-cil/dm-5]
+-                               root        3656  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-reclaim/dm-]
+-                               root        3657  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-eofblocks/d]
+-                               root        3658  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-log/dm-5]
+-                               root        3659  0.0  0.0      0     0 ?        S    Nov22   0:46 [xfsaild/dm-5]
+-                               root        3684  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kdmflush]
+-                               root        3734  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kdmflush]
+-                               root        3775  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kdmflush]
+-                               root        3816  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kdmflush]
+-                               root        3856  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kdmflush]
+-                               root        4178  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-buf/dm-8]
+-                               root        4179  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-conv/dm-8]
+-                               root        4180  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-cil/dm-8]
+-                               root        4181  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-reclaim/dm-]
+-                               root        4182  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-eofblocks/d]
+-                               root        4183  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-log/dm-8]
+-                               root        4184  0.0  0.0      0     0 ?        S    Nov22   0:00 [xfsaild/dm-8]
+-                               root        4301  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-buf/dm-9]
+-                               root        4302  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-conv/dm-9]
+-                               root        4303  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-cil/dm-9]
+-                               root        4304  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-reclaim/dm-]
+-                               root        4305  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-eofblocks/d]
+-                               root        4306  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-log/dm-9]
+-                               root        4307  0.0  0.0      0     0 ?        S    Nov22   0:10 [xfsaild/dm-9]
+-                               root        4310  0.0  0.0 239788  7308 ?        Ssl  Nov22   0:00 /usr/sbin/automount --systemd-service --dont-check-daemon
+-                               root        4312  0.0  0.0 224992  3336 ?        Ss   Nov22   0:53 /bin/sh /etc/init.d/init.tfa run >/dev/null 2>&1 </dev/null
+-                               root        4330  0.0  0.0  26204  2316 ?        Ss   Nov22   0:00 /usr/sbin/atd -f
+-                               root        4336  0.0  0.0 246832  3784 ?        Ss   Nov22   0:01 /usr/sbin/crond -n
+-                               root        4338  0.0  0.0 219688  1776 tty1     Ss+  Nov22   0:00 /sbin/agetty -o -p -- \u --noclear tty1 linux
+-                               oracle      4534  0.0  0.0  89880 10096 ?        Ss   Nov22   0:36 /usr/lib/systemd/systemd --user
+-                               oracle      4578  0.0  0.0 176756  3728 ?        S    Nov22   0:00 (sd-pam)
+-                               root        4740  2.0  0.3 5083732 1346628 ?     Ssl  Nov22 233:37 /usr/bin/rubrik/backup_agent_main --conf_dir=/etc/rubrik/conf --daemon_stderr=/var/log/rubrik/agent.log --daemonize=true --logtostderr=true --port=12801 --ssl_priv_key=/etc/rubrik/keys/agent.pem --ssl_pub_key=/etc/rubrik/keys/agent.crt --ssl_trusted_cert=/etc/rubrik/keys/rubrik.crt
+-                               root        5852  0.5  0.1 7463592 577584 ?      Sl   Nov22  59:01 /opt/oracle.ahf/jre/bin/java -server -Xms512m -Xmx1024m -Djava.awt.headless=true -Ddisable.checkForUpdate=true -XX:HeapDumpPath=/opt/oracle.ahf/data/mvs-orpd-01/diag/tfa -XX:ParallelGCThreads=5 oracle.rat.tfa.TFAMain /opt/oracle.ahf/tfa
+-                               oracle      6382  0.0  0.0 228700 24864 ?        Ssl  Nov22   2:15 /u01/app/oracle/product/19.0.0/dbhome_1/bin/tnslsnr LISTENER -inherit
+-                               root        8568  0.0  0.0 240100  5380 ?        Ssl  Nov22   3:36 /usr/bin/rubrik/bootstrap_agent_main --bin_dir=/usr/bin/rubrik --conf_dir=/etc/rubrik/conf --daemon_stderr=/var/log/rubrik/bootstrap.log --daemonize=true --logtostderr=true --port=12800 --ssl_priv_key=/etc/rubrik/keys/agent.pem --ssl_pub_key=/etc/rubrik/keys/agent.crt --ssl_trusted_cert=/etc/rubrik/keys/rubrik.crt
+-                               oracle     11186  0.0  0.0  10144  3036 ?        S    Nov22   2:30 /bin/sh ./OSWatcher.sh 30 48 /bin/gzip /opt/oracle.ahf/data/repository/suptools/mvs-orpd-01/oswbb/oracle/archive
+-                               oracle     12229  0.0  0.0   9880  2892 ?        S    Nov22   0:49 /bin/sh ./OSWatcherFM.sh 48 /opt/oracle.ahf/data/repository/suptools/mvs-orpd-01/oswbb/oracle/archive
+-                               root       12547  0.0  0.0  30560  8064 ?        S<L  Nov22   3:58 /opt/LifeKeeper/bin/lcm
+-                               root       12549  0.0  0.0  26056     4 ?        S    Nov22   0:00 /opt/LifeKeeper/bin/lklogmsg -p lcm -l LK_ERROR -s runit -t  -a uncaught_error -i 0 -c /opt/LifeKeeper/bin/lcm
+-                               root       12555  0.0  0.0 239896  4108 ?        S<   Nov22   1:42 /opt/LifeKeeper/bin/ttymonlcm
+-                               root       12557  0.0  0.0  26056     0 ?        S    Nov22   0:00 /opt/LifeKeeper/bin/lklogmsg -p ttymonlcm -l LK_INFO -s runit -t  -a  -i 14000 -c /opt/LifeKeeper/bin/ttymonlcm
+-                               root       12580  0.0  0.0  44748  5300 ?        S<   Nov22   1:34 /opt/LifeKeeper/bin/lcd
+-                               root       12582  0.0  0.0  26056     4 ?        S    Nov22   0:00 /opt/LifeKeeper/bin/lklogmsg -p lcd -l LK_ERROR -s runit -t  -a uncaught_error -i 0 -c /opt/LifeKeeper/bin/lcd
+-                               root       12689  0.0  0.0      0     0 ?        I<   Nov22   0:00 [nfsiod]
+-                               postfix    13238  0.0  0.0 141180 10688 ?        S    Nov22   0:00 tlsmgr -l -t unix -u
+-                               root       13288  0.0  0.0  22620  3532 ?        S    Nov22   0:12 /opt/LifeKeeper/bin/lkcheck
+-                               root       13290  0.0  0.0  26056    64 ?        S    Nov22   0:00 /opt/LifeKeeper/bin/lklogmsg -p lkcheck -l LK_ERROR -s runit -t  -a uncaught_error -i 0 -c /opt/LifeKeeper/bin/lkcheck
+-                               root       13299  0.0  0.0  28556  8036 ?        S<L  Nov22   0:05 /opt/LifeKeeper/bin/lkscsid
+-                               root       13301  0.0  0.0  26056     4 ?        S    Nov22   0:00 /opt/LifeKeeper/bin/lklogmsg -p lkscsid -l LK_ERROR -s runit -t  -a uncaught_error -i 0 -c /opt/LifeKeeper/bin/lkscsid
+-                               root       13327  0.0  0.0   6540  2336 ?        S<L  Nov22   0:00 /opt/LifeKeeper/bin/lkvmhad
+-                               root       13329  0.0  0.0  26056     0 ?        S    Nov22   0:00 /opt/LifeKeeper/bin/lklogmsg -p lkvmhad -l LK_INFO -s lkvmhad -t  -a  -i 12000 -c /opt/LifeKeeper/bin/lkvmhad.wrapper
+-                               root       13333  0.0  0.0  40288  4768 ?        S    Nov22   0:13 /opt/LifeKeeper/sbin/steeleye-lighttpd -D -f /opt/LifeKeeper/etc/lighttpd/lighttpd.conf
+-                               root       13339  0.0  0.0  26056     4 ?        S    Nov22   0:00 /opt/LifeKeeper/bin/lklogmsg -p steeleye-lighttpd -l LK_ERROR -s runit -t  -a uncaught_error -i 15000 -c /opt/LifeKeeper/sbin/chpst -- -u root:root /opt/LifeKeeper/sbin/steeleye-lighttpd -D -f /opt/LifeKeeper/etc/lighttpd/lighttpd.conf
+-                               root       13343  0.0  0.0 297028  5336 ?        S    Nov22   0:00 /opt/LifeKeeper/bin/perl /opt/LifeKeeper/htdoc/cgi-bin/DoRequest.fcgi
+-                               root       13402  0.0  0.0 224728  3084 ?        S    Nov22   0:00 /bin/sh /opt/LifeKeeper/bin/runGuiServer
+-                               root       13403  0.0  0.0  26056     4 ?        S    Nov22   0:00 /opt/LifeKeeper/bin/lklogmsg -p java -l LK_INFO -s GUI_Server -t  -a  -i 999 -c /opt/LifeKeeper/bin/runGuiServer
+-                               root       13517  0.0  0.0 39248172 43600 ?      Sl   Nov22   4:53 java -Xint -Xss3M -DS_LK=true -Djava.rmi.server.hostname=MVS-ORPD-01.mayvl.local -Dcom.steeleye.LifeKeeper.rmiPort=82 -Dcom.steeleye.LifeKeeper.LKROOT=/opt/LifeKeeper -Dcom.steeleye.LifeKeeper.singlenode= -DGUI_RMI_REGISTRY=internal -DGUI_WEB_PORT=81 com.steeleye.LifeKeeper.beans.S_LK
+-                               root       13519  0.0  0.0  26056    16 ?        S    Nov22   0:00 lklogmsg -p java -l LK_INFO -s GUI -a  -t  -i 930 -c java -- -Xint -Xss3M -DS_LK=true -Djava.rmi.server.hostname=MVS-ORPD-01.mayvl.local -Dcom.steeleye.LifeKeeper.rmiPort=82 -Dcom.steeleye.LifeKeeper.LKROOT=/opt/LifeKeeper -Dcom.steeleye.LifeKeeper.singlenode= -DGUI_RMI_REGISTRY=internal -DGUI_WEB_PORT=81 com.steeleye.LifeKeeper.beans.S_LK
+-                               root       18181  0.0  0.0   5136  1904 ?        Ss   Nov22   0:19 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/bin/md_event -d 5 -f
+-                               root       18191  0.0  0.0      0     0 ?        I<   Nov22   0:04 [kworker/23:2H-events_highpri]
+-                               root       18229  0.0  0.0      0     0 ?        I<   Nov22   0:00 [kworker/10:2H]
+-                               root       18247  0.0  0.0      0     0 ?        I<   Nov22   0:04 [kworker/2:2H-events_highpri]
+-                               root       18272  0.0  0.0      0     0 ?        I<   Nov22   0:03 [kworker/1:2H-kblockd]
+-                               root       18287  0.0  0.0      0     0 ?        I<   Nov22   0:04 [kworker/21:2H-events_highpri]
+-                               root       18322  0.0  0.0      0     0 ?        I<   Nov22   0:04 [kworker/5:2H-kblockd]
+-                               root       18332  0.1  0.0      0     0 ?        S    Nov22  13:40 [md0_raid1]
+-                               root       19418  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-buf/md0]
+-                               root       19419  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-conv/md0]
+-                               root       19420  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-cil/md0]
+-                               root       19421  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-reclaim/md0]
+-                               root       19422  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-eofblocks/m]
+-                               root       19444  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-log/md0]
+-                               root       19445  0.0  0.0      0     0 ?        S    Nov22   0:45 [xfsaild/md0]
+-                               oracle     20830  0.0  0.0 21449632 58020 ?      Ss   Nov22   0:59 ora_pmon_ORD
+-                               oracle     20834  0.0  0.0 21449636 56672 ?      Ss   Nov22   0:11 ora_clmn_ORD
+-                               oracle     20838  0.0  0.0 21450420 58264 ?      Ss   Nov22   0:49 ora_psp0_ORD
+-                               oracle     20917  0.2  0.0 21449632 56724 ?      Ss   Nov22  25:56 ora_vktm_ORD
+-                               oracle     20923  0.0  0.0 21464956 56708 ?      Ss   Nov22   0:18 ora_gen0_ORD
+-                               oracle     20927  0.0  0.0 21464956 58808 ?      Ss   Nov22   0:10 ora_mman_ORD
+-                               oracle     20933  0.0  0.0 21573924 75380 ?      Ssl  Nov22   2:39 ora_gen1_ORD
+-                               oracle     20936  0.0  0.0 21449628 56968 ?      Ss   Nov22   0:18 ora_diag_ORD
+-                               oracle     20938  0.0  0.0 21572836 72408 ?      Ssl  Nov22   0:12 ora_ofsd_ORD
+-                               oracle     20941  0.0  0.0 21452996 69320 ?      Ss   Nov22   8:49 ora_dbrm_ORD
+-                               oracle     20945  0.2  0.0 21449628 57632 ?      Ss   Nov22  24:37 ora_vkrm_ORD
+-                               oracle     20947  0.0  0.0 21450656 57148 ?      Ss   Nov22   0:20 ora_svcb_ORD
+-                               oracle     20949  0.0  0.0 21449632 56300 ?      Ss   Nov22   0:58 ora_pman_ORD
+-                               oracle     20953  0.1  0.0 21460128 63844 ?      Ss   Nov22  16:44 ora_dia0_ORD
+-                               oracle     20955  0.0  0.0 21479908 81488 ?      Ss   Nov22   3:52 ora_dbw0_ORD
+-                               oracle     20959  0.0  0.0 21479844 82176 ?      Ss   Nov22   3:50 ora_dbw1_ORD
+-                               oracle     20963  0.0  0.0 21471652 79096 ?      Ss   Nov22   3:48 ora_dbw2_ORD
+-                               oracle     20967  0.1  0.0 21450668 62100 ?      Ss   Nov22  13:44 ora_lgwr_ORD
+-                               oracle     20971  0.0  0.0 21449644 58804 ?      Ss   Nov22   2:23 ora_ckpt_ORD
+-                               oracle     20975  0.0  0.0 21449384 57852 ?      Ss   Nov22   1:34 ora_lg00_ORD
+-                               oracle     20977  0.0  0.0 21451976 80508 ?      Ss   Nov22   0:09 ora_smon_ORD
+-                               oracle     20981  0.0  0.0 21449388 58320 ?      Ss   Nov22   0:26 ora_lg01_ORD
+-                               oracle     20983  0.0  0.0 21449632 55532 ?      Ss   Nov22   1:09 ora_smco_ORD
+-                               oracle     20985  0.0  0.0 21450812 71840 ?      Ss   Nov22   0:04 ora_reco_ORD
+-                               oracle     20989  0.0  0.0 21457812 74072 ?      Ss   Nov22   0:12 ora_lreg_ORD
+-                               oracle     20995  0.0  0.0 21449628 54432 ?      Ss   Nov22   0:08 ora_pxmn_ORD
+-                               oracle     21001  0.0  0.0 21585168 195920 ?     Ss   Nov22   5:27 ora_mmon_ORD
+-                               oracle     21003  0.0  0.0 21450772 70176 ?      Ss   Nov22   0:09 ora_mmnl_ORD
+-                               oracle     21005  0.0  0.0 21470628 57688 ?      Ss   Nov22   0:06 ora_d000_ORD
+-                               oracle     21007  0.0  0.0 21450924 52244 ?      Ss   Nov22   0:05 ora_s000_ORD
+-                               oracle     21009  0.0  0.0 21449632 55516 ?      Ss   Nov22   0:07 ora_tmon_ORD
+-                               oracle     21220  0.0  0.0 21456096 94676 ?      Ss   Nov22   6:01 ora_m000_ORD
+-                               oracle     21401  0.0  0.0 21471972 58104 ?      Ss   Nov22   0:05 ora_tt00_ORD
+-                               oracle     21403  0.0  0.0 21512196 86084 ?      Ss   Nov22   0:37 ora_arc0_ORD
+-                               oracle     21405  0.0  0.0 21449368 54660 ?      Ss   Nov22   0:05 ora_tt01_ORD
+-                               oracle     21558  0.0  0.0 21512204 84972 ?      Ss   Nov22   0:35 ora_arc1_ORD
+-                               oracle     21560  0.0  0.0 21512196 85052 ?      Ss   Nov22   0:38 ora_arc2_ORD
+-                               oracle     21562  0.0  0.0 21512200 86972 ?      Ss   Nov22   0:37 ora_arc3_ORD
+-                               oracle     21564  0.0  0.0 21449372 57292 ?      Ss   Nov22   0:15 ora_tt02_ORD
+-                               oracle     22030  0.0  0.0 21449784 67264 ?      Ss   Nov22   0:04 ora_aqpc_ORD
+-                               oracle     22044  0.1  0.0 21471416 86724 ?      Ss   Nov22  12:37 ora_cjq0_ORD
+-                               oracle     22752  0.0  0.0 21449512 66848 ?      Ss   Nov22   0:05 ora_qm02_ORD
+-                               oracle     22758  0.0  0.0 21450544 72220 ?      Ss   Nov22   0:04 ora_q003_ORD
+-                               oracle     22762  0.0  0.0 21460328 105916 ?     Ss   Nov22   6:04 ora_m001_ORD
+-                               oracle     22764  0.0  0.0 21460184 99768 ?      Ss   Nov22   6:02 ora_m002_ORD
+-                               oracle     23499  0.0  0.0 21449372 57336 ?      Ss   Nov22   0:10 ora_cl00_ORD
+-                               oracle     23508  0.0  0.0 21449376 57248 ?      Ss   Nov22   0:10 ora_cl01_ORD
+-                               oracle     23510  0.0  0.0 21449368 58232 ?      Ss   Nov22   0:10 ora_cl02_ORD
+-                               oracle     23512  0.0  0.0 21449372 57464 ?      Ss   Nov22   0:10 ora_cl03_ORD
+-                               root       23817  0.0  0.0   5136  1900 ?        Ss   Nov22   0:19 mdadm -F /dev/md1 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/bin/md_event -d 5 -f
+-                               root       23866  0.0  0.0      0     0 ?        I<   Nov22   0:05 [kworker/18:2H-events_highpri]
+-                               root       23924  0.0  0.0      0     0 ?        I<   Nov22   0:02 [kworker/14:2H-kblockd]
+-                               root       23950  0.0  0.0      0     0 ?        S    Nov22   0:42 [md1_raid1]
+-                               root       24459  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-buf/md1]
+-                               root       24460  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-conv/md1]
+-                               root       24461  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-cil/md1]
+-                               root       24462  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-reclaim/md1]
+-                               root       24463  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-eofblocks/m]
+-                               root       24464  0.0  0.0      0     0 ?        I<   Nov22   0:00 [xfs-log/md1]
+-                               root       24465  0.0  0.0      0     0 ?        S    Nov22   0:44 [xfsaild/md1]
+-                               oracle     25426  0.0  0.0 4410268 56744 ?       Ss   Nov22   0:35 ora_pmon_PPDM
+-                               oracle     25430  0.0  0.0 4410276 56880 ?       Ss   Nov22   0:10 ora_clmn_PPDM
+-                               oracle     25434  0.0  0.0 4410536 57496 ?       Ss   Nov22   0:44 ora_psp0_PPDM
+-                               oracle     25528  0.2  0.0 4410268 56704 ?       Ss   Nov22  24:27 ora_vktm_PPDM
+-                               oracle     25534  0.0  0.0 4425592 57796 ?       Ss   Nov22   0:18 ora_gen0_PPDM
+-                               oracle     25543  0.0  0.0 4410272 56884 ?       Ss   Nov22   0:09 ora_mman_PPDM
+-                               oracle     25549  0.0  0.0 4533464 76872 ?       Ssl  Nov22   1:29 ora_gen1_PPDM
+-                               oracle     25555  0.0  0.0 4410276 57100 ?       Ss   Nov22   0:18 ora_diag_PPDM
+-                               oracle     25557  0.0  0.0 4533476 74496 ?       Ssl  Nov22   0:12 ora_ofsd_PPDM
+-                               oracle     25563  0.0  0.0 4413632 71336 ?       Ss   Nov22   3:09 ora_dbrm_PPDM
+-                               oracle     25567  0.1  0.0 4410272 57120 ?       Ss   Nov22  13:20 ora_vkrm_PPDM
+-                               oracle     25569  0.0  0.0 4411292 61100 ?       Ss   Nov22   0:21 ora_svcb_PPDM
+-                               oracle     25572  0.0  0.0 4410268 59008 ?       Ss   Nov22   0:56 ora_pman_PPDM
+-                               oracle     25576  0.0  0.0 4412572 62960 ?       Ss   Nov22   5:33 ora_dia0_PPDM
+-                               oracle     25578  0.0  0.0 4422376 70588 ?       Ss   Nov22   0:17 ora_dbw0_PPDM
+-                               oracle     25582  0.0  0.0 4420384 69320 ?       Ss   Nov22   0:16 ora_dbw1_PPDM
+-                               oracle     25586  0.0  0.0 4420388 69160 ?       Ss   Nov22   0:16 ora_dbw2_PPDM
+-                               oracle     25590  0.0  0.0 4411308 62688 ?       Ss   Nov22   0:17 ora_lgwr_PPDM
+-                               oracle     25594  0.0  0.0 4410280 60784 ?       Ss   Nov22   1:57 ora_ckpt_PPDM
+-                               oracle     25598  0.0  0.0 4410028 57256 ?       Ss   Nov22   0:19 ora_lg00_PPDM
+-                               oracle     25600  0.0  0.0 4412592 82048 ?       Ss   Nov22   0:07 ora_smon_PPDM
+-                               oracle     25604  0.0  0.0 4410028 57324 ?       Ss   Nov22   0:08 ora_lg01_PPDM
+-                               oracle     25606  0.0  0.0 4410268 56972 ?       Ss   Nov22   1:02 ora_smco_PPDM
+-                               oracle     25608  0.0  0.0 4411452 71440 ?       Ss   Nov22   0:04 ora_reco_PPDM
+-                               oracle     25612  0.0  0.0 4419472 76976 ?       Ss   Nov22   0:12 ora_lreg_PPDM
+-                               oracle     25618  0.0  0.0 4410272 58020 ?       Ss   Nov22   0:09 ora_pxmn_PPDM
+-                               oracle     25624  0.0  0.0 4545808 200296 ?      Ss   Nov22   1:52 ora_mmon_PPDM
+-                               oracle     25626  0.0  0.0 4410396 72284 ?       Ss   Nov22   0:09 ora_mmnl_PPDM
+-                               oracle     25628  0.0  0.0 4431272 60760 ?       Ss   Nov22   0:06 ora_d000_PPDM
+-                               oracle     25630  0.0  0.0 4411560 54552 ?       Ss   Nov22   0:05 ora_s000_PPDM
+-                               oracle     25632  0.0  0.0 4410268 56988 ?       Ss   Nov22   0:07 ora_tmon_PPDM
+-                               oracle     25899  0.0  0.0 4416704 102604 ?      Ss   Nov22   5:31 ora_m000_PPDM
+-                               oracle     25985  0.0  0.0 4432612 61108 ?       Ss   Nov22   0:05 ora_tt00_PPDM
+-                               oracle     25987  0.0  0.0 4432936 62104 ?       Ss   Nov22   0:05 ora_arc0_PPDM
+-                               oracle     25989  0.0  0.0 4410012 58044 ?       Ss   Nov22   0:05 ora_tt01_PPDM
+-                               oracle     26012  0.0  0.0 4456456 87468 ?       Ss   Nov22   0:04 ora_arc1_PPDM
+-                               oracle     26014  0.0  0.0 4456452 87612 ?       Ss   Nov22   0:04 ora_arc2_PPDM
+-                               oracle     26016  0.0  0.0 4456452 87480 ?       Ss   Nov22   0:04 ora_arc3_PPDM
+-                               oracle     26024  0.0  0.0 4410012 57228 ?       Ss   Nov22   0:15 ora_tt02_PPDM
+-                               oracle     26078  0.0  0.0 4410420 67392 ?       Ss   Nov22   0:04 ora_aqpc_PPDM
+-                               oracle     26109  0.0  0.0 4432052 86636 ?       Rs   Nov22   5:08 ora_cjq0_PPDM
+-                               oracle     26724  0.0  0.0 4416708 100552 ?      Ss   Nov22   5:34 ora_m001_PPDM
+-                               oracle     26761  0.0  0.0 4410012 60836 ?       Ss   Nov22   0:05 ora_qm02_PPDM
+-                               oracle     26767  0.0  0.0 4420716 86268 ?       Ss   Nov22   0:04 ora_q003_PPDM
+-                               oracle     27671  0.0  0.0 4416704 104680 ?      Ss   Nov22   5:31 ora_m003_PPDM
+-                               oracle     27708  0.0  0.0 4410012 57436 ?       Ss   Nov22   0:10 ora_cl00_PPDM
+-                               oracle    110505  0.0  0.0 4411108 70912 ?       Ss   Nov29   0:01 ora_w016_PPDM
+-                               root      131782  0.0  0.0   5136  1796 ?        Ss   Nov29   0:03 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/bin/md_event -d 5 -f
+-                               oracle    144812  0.0  0.0 21471112 98460 ?      Ss   Nov29   0:00 oracleORD (LOCAL=NO)
+-                               oracle    147420  0.0  0.0 21453892 93788 ?      Ss   Nov26   0:14 oracleORD (LOCAL=NO)
+-                               oracle    181123  0.0  0.0 4416708 102284 ?      Ss   Nov22   5:31 ora_m004_PPDM
+-                               oracle    206724  0.0  0.0 21453608 81520 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    217236  0.0  0.0 21453612 81552 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    229294  0.0  0.0 21453612 81308 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    234654  0.0  0.0 21453608 81680 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    235896  0.0  0.0 21452612 80352 ?      Ss   Nov29   0:01 ora_w00i_ORD
+-                               oracle    266789  0.0  0.0 21452556 77680 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    291727  0.0  0.0 21453608 81304 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    301256  0.0  0.0 21453608 81192 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    315390  0.0  0.0 21453608 81472 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    325894  0.0  0.0 21453604 80784 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    329922  0.0  0.0 21457848 94852 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    337601  0.0  0.0 21450592 71868 ?      Ss   Nov29   0:01 ora_w008_ORD
+-                               oracle    355527  0.0  0.0 21460180 103180 ?     Ss   Nov23   5:51 ora_m003_ORD
+-                               oracle    365771  0.0  0.0 21466052 95140 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    365774  0.0  0.0 21454664 90184 ?      Ss   Nov26   0:05 oracleORD (LOCAL=NO)
+-                               oracle    369712  0.0  0.0 21460916 94148 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    374439  0.0  0.0 21480332 99280 ?      Ss   Nov26   0:36 oracleORD (LOCAL=NO)
+-                               oracle    379715  0.0  0.0 21453608 81336 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    394949  0.0  0.0 21455688 94952 ?      Ss   Nov26   0:15 oracleORD (LOCAL=NO)
+-                               oracle    415789  0.0  0.0 21457768 99788 ?      Ss   Nov26   0:08 oracleORD (LOCAL=NO)
+-                               oracle    417240  0.0  0.0 21453608 81564 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    418736  0.0  0.0 4411108 69956 ?       Ss   Nov29   0:00 ora_w015_PPDM
+-                               oracle    423141  0.0  0.0 21453604 81256 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    433773  0.0  0.0 21453608 81200 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               root      446377  0.0  0.0      0     0 ?        I<   Nov26   0:00 [kworker/22:2H]
+-                               oracle    459925  0.0  0.0 21453604 80608 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    470028  0.0  0.0 4410056 69632 ?       Ss   Nov29   0:00 ora_w007_PPDM
+-                               oracle    471289  0.0  0.0 21453600 80936 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    493633  0.0  0.0 21450440 70660 ?      Ss   Nov29   0:00 ora_w006_ORD
+-                               oracle    504473  0.0  0.0 21453604 80748 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    550456  0.0  0.0 21452556 77724 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    576040  0.0  0.0 21453612 81276 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    581321  0.0  0.0 21453612 81292 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    584004  0.0  0.0 21454668 87312 ?      Ss   Nov23   0:12 oracleORD (LOCAL=NO)
+-                               oracle    598281  0.0  0.0 21453608 81448 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    606093  0.0  0.0 1524676 60860 ?       Ss   Nov29   0:03 ora_pmon_ORDPILOT
+-                               oracle    606097  0.0  0.0 1524680 60968 ?       Ss   Nov29   0:01 ora_clmn_ORDPILOT
+-                               oracle    606101  0.0  0.0 1524680 61532 ?       Ss   Nov29   0:04 ora_psp0_ORDPILOT
+-                               oracle    606106  0.2  0.0 1524676 60864 ?       Ss   Nov29   2:48 ora_vktm_ORDPILOT
+-                               oracle    606112  0.0  0.0 1524676 60848 ?       Ss   Nov29   0:02 ora_gen0_ORDPILOT
+-                               oracle    606116  0.0  0.0 1524676 61404 ?       Ss   Nov29   0:01 ora_mman_ORDPILOT
+-                               oracle    606122  0.0  0.0 1646844 62412 ?       Ssl  Nov29   0:03 ora_gen1_ORDPILOT
+-                               oracle    606125  0.0  0.0 1524676 58576 ?       Ss   Nov29   0:02 ora_diag_ORDPILOT
+-                               oracle    606127  0.0  0.0 1646848 62336 ?       Ssl  Nov29   0:01 ora_ofsd_ORDPILOT
+-                               oracle    606130  0.0  0.0 1524680 61736 ?       Ss   Nov29   0:16 ora_dbrm_ORDPILOT
+-                               oracle    606134  0.0  0.0 1524672 58480 ?       Ss   Nov29   0:00 ora_vkrm_ORDPILOT
+-                               oracle    606136  0.0  0.0 1525704 62416 ?       Ss   Nov29   0:02 ora_svcb_ORDPILOT
+-                               oracle    606138  0.0  0.0 1524676 61236 ?       Ss   Nov29   0:06 ora_pman_ORDPILOT
+-                               oracle    606142  0.1  0.0 1535168 69864 ?       Ss   Nov29   1:25 ora_dia0_ORDPILOT
+-                               oracle    606144  0.0  0.0 1532104 67596 ?       Ss   Nov29   0:01 ora_dbw0_ORDPILOT
+-                               oracle    606148  0.0  0.0 1532096 67576 ?       Ss   Nov29   0:01 ora_dbw1_ORDPILOT
+-                               oracle    606152  0.0  0.0 1531588 67648 ?       Ss   Nov29   0:01 ora_dbw2_ORDPILOT
+-                               oracle    606156  0.0  0.0 1524680 60780 ?       Ss   Nov29   0:01 ora_lgwr_ORDPILOT
+-                               oracle    606160  0.0  0.0 1524676 60780 ?       Ss   Nov29   0:03 ora_ckpt_ORDPILOT
+-                               oracle    606164  0.0  0.0 1524420 58660 ?       Ss   Nov29   0:00 ora_lg00_ORDPILOT
+-                               oracle    606166  0.0  0.0 1524676 60780 ?       Ss   Nov29   0:00 ora_smon_ORDPILOT
+-                               oracle    606170  0.0  0.0 1524420 58960 ?       Ss   Nov29   0:00 ora_lg01_ORDPILOT
+-                               oracle    606174  0.0  0.0 1524680 58476 ?       Ss   Nov29   0:00 ora_reco_ORDPILOT
+-                               oracle    606178  0.0  0.0 1531632 66280 ?       Ss   Nov29   0:01 ora_lreg_ORDPILOT
+-                               oracle    606184  0.0  0.0 1524676 58564 ?       Ss   Nov29   0:00 ora_pxmn_ORDPILOT
+-                               oracle    606190  0.0  0.0 1540000 62596 ?       Ss   Nov29   0:03 ora_mmon_ORDPILOT
+-                               oracle    606192  0.0  0.0 1524680 58488 ?       Ss   Nov29   0:01 ora_mmnl_ORDPILOT
+-                               oracle    606194  0.0  0.0 1524680 58712 ?       Ss   Nov29   0:00 ora_tmon_ORDPILOT
+-                               oracle    621154  0.0  0.0 21453604 81052 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    624121  0.0  0.0 4411108 69496 ?       Ss   Nov29   0:00 ora_w012_PPDM
+-                               oracle    647634  0.0  0.0 21449432 68772 ?      Ss   Nov29   0:00 ora_w015_ORD
+-                               oracle    647643  0.0  0.0 21450460 71008 ?      Ss   Nov29   0:00 ora_w00a_ORD
+-                               oracle    669104  0.0  0.0 21453608 80200 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    675073  0.0  0.0 4410056 66724 ?       Ss   Nov29   0:00 ora_w00o_PPDM
+-                               oracle    680580  0.0  0.0 21453612 81632 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    683864  0.0  0.0 21455692 96628 ?      Ss   Nov26   0:01 oracleORD (LOCAL=NO)
+-                               oracle    684517  0.0  0.0 21453608 81268 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    695014  0.0  0.0 21453600 81232 ?      Ss   Nov26   0:00 oracleORD (LOCAL=NO)
+-                               oracle    698689  0.0  0.0 21449416 68260 ?      Ss   Nov29   0:00 ora_w00l_ORD
+-                               oracle    698694  0.0  0.0 21450472 71732 ?      Ss   Nov29   0:00 ora_w00t_ORD
+-                               root      715346  0.0  0.0   5136  1812 ?        Ss   Nov23   0:19 mdadm -F /dev/md1 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/bin/md_event -d 5 -f
+-                               oracle    726229  0.0  0.0 4410052 68504 ?       Ss   00:29   0:00 ora_w00r_PPDM
+-                               root      743771  0.0  0.0 610476 22376 ?        S    00:49   0:00 /usr/sbin/smbd --foreground --no-process-group
+-                               oracle    744929  0.0  0.0 21454668 84084 ?      Ss   Nov23   0:00 oracleORD (LOCAL=NO)
+-                               root      758861  0.0  0.0      0     0 ?        I<   01:06   0:00 [kworker/12:2H-kblockd]
+-                               oracle    776967  0.0  0.0 4410052 69536 ?       Ss   01:29   0:00 ora_w018_PPDM
+-                               root      800375  0.0  0.0      0     0 ?        I<   01:57   0:00 [kworker/18:1H-kblockd]
+-                               oracle    827802  0.0  0.0 4410056 68300 ?       Ss   02:29   0:00 ora_w00k_PPDM
+-                               oracle    851458  0.0  0.0 21450468 70464 ?      Ss   02:57   0:00 ora_w00j_ORD
+-                               oracle    880323  0.0  0.0 4410024 66536 ?       Ss   03:29   0:00 ora_w00a_PPDM
+-                               root      884627  0.0  0.0   5136  1972 ?        Ss   03:34   0:01 mdadm -F /dev/md1 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/bin/md_event -d 5 -f
+-                               oracle    899360  0.0  0.0 21452564 77388 ?      Ss   03:51   0:02 oracleORD (LOCAL=NO)
+-                               oracle    899368  0.0  0.0 21453636 90484 ?      Ss   03:51   0:01 oracleORD (LOCAL=NO)
+-                               oracle    931585  0.0  0.0 4411080 67216 ?       Ss   04:29   0:00 ora_w00t_PPDM
+-                               root      937181  0.0  0.0      0     0 ?        I<   04:35   0:00 [kworker/17:2H-kblockd]
+-                               oracle    955596  0.0  0.0 21449384 66392 ?      Ss   04:57   0:00 ora_w00y_ORD
+-                               oracle    955600  0.0  0.0 21449440 70856 ?      Ss   04:57   0:00 ora_w003_ORD
+-                               root      977609  0.0  0.0      0     0 ?        I<   05:22   0:00 [kworker/19:0H-kblockd]
+-                               oracle    983063  0.0  0.0 4411080 69528 ?       Ss   05:29   0:00 ora_w00b_PPDM
+-                               oracle    985298  0.0  0.0 4410056 68148 ?       Ss   05:32   0:00 ora_w002_PPDM
+-                               oracle   1006486  0.0  0.0 21450472 71276 ?      Ss   05:57   0:00 ora_w004_ORD
+-                               root     1030328  0.0  0.0      0     0 ?        I<   06:23   0:00 [kworker/14:0H-kblockd]
+-                               oracle   1035072  0.0  0.0 4410024 64780 ?       Ss   06:29   0:00 ora_w008_PPDM
+-                               oracle   1035120  0.0  0.0 4410052 66224 ?       Ss   06:29   0:00 ora_w013_PPDM
+-                               root     1037880  0.1  0.0      0     0 ?        I<   06:32   0:52 [kworker/u49:2-xprtiod]
+-                               oracle   1049749  0.0  0.0 1524672 60892 ?       Ss   06:45   0:02 ora_pmon_ORDQ
+-                               oracle   1049753  0.0  0.0 1524676 61084 ?       Ss   06:45   0:00 ora_clmn_ORDQ
+-                               oracle   1049757  0.0  0.0 1524676 61684 ?       Ss   06:45   0:03 ora_psp0_ORDQ
+-                               oracle   1049763  0.2  0.0 1524680 61204 ?       Ss   06:45   1:43 ora_vktm_ORDQ
+-                               oracle   1049769  0.0  0.0 1524676 61096 ?       Ss   06:45   0:01 ora_gen0_ORDQ
+-                               oracle   1049773  0.0  0.0 1524680 61948 ?       Ss   06:45   0:00 ora_mman_ORDQ
+-                               oracle   1049779  0.0  0.0 1646844 63444 ?       Ssl  06:45   0:07 ora_gen1_ORDQ
+-                               oracle   1049782  0.0  0.0 1524672 61680 ?       Ss   06:45   0:01 ora_diag_ORDQ
+-                               oracle   1049784  0.0  0.0 1647884 77996 ?       Ssl  06:45   0:00 ora_ofsd_ORDQ
+-                               oracle   1049787  0.0  0.0 1524940 75600 ?       Ss   06:45   0:10 ora_dbrm_ORDQ
+-                               oracle   1049791  0.1  0.0 1524680 61500 ?       Ss   06:45   1:31 ora_vkrm_ORDQ
+-                               oracle   1049793  0.0  0.0 1525700 62452 ?       Ss   06:45   0:01 ora_svcb_ORDQ
+-                               oracle   1049795  0.0  0.0 1524672 60948 ?       Ss   06:45   0:03 ora_pman_ORDQ
+-                               oracle   1049799  0.1  0.0 1535176 70456 ?       Ss   06:45   0:58 ora_dia0_ORDQ
+-                               oracle   1049801  0.0  0.0 1560312 81296 ?       Ss   06:45   0:02 ora_dbw0_ORDQ
+-                               oracle   1049805  0.0  0.0 1536840 75028 ?       Ss   06:45   0:02 ora_dbw1_ORDQ
+-                               oracle   1049809  0.0  0.0 1536840 75204 ?       Ss   06:45   0:02 ora_dbw2_ORDQ
+-                               oracle   1049813  0.0  0.0 1525716 63908 ?       Ss   06:45   0:00 ora_lgwr_ORDQ
+-                               oracle   1049817  0.0  0.0 1524692 64056 ?       Ss   06:45   0:06 ora_ckpt_ORDQ
+-                               oracle   1049821  0.0  0.0 1524428 60868 ?       Ss   06:45   0:00 ora_lg00_ORDQ
+-                               oracle   1049823  0.0  0.0 1526976 84396 ?       Ss   06:45   0:00 ora_smon_ORDQ
+-                               oracle   1049827  0.0  0.0 1524432 61060 ?       Ss   06:45   0:00 ora_lg01_ORDQ
+-                               oracle   1049829  0.0  0.0 1524672 61732 ?       Ss   06:45   0:03 ora_smco_ORDQ
+-                               oracle   1049831  0.0  0.0 1525860 77256 ?       Ss   06:45   0:00 ora_reco_ORDQ
+-                               oracle   1049835  0.0  0.0 1532844 82796 ?       Ss   06:45   0:00 ora_lreg_ORDQ
+-                               oracle   1049841  0.0  0.0 1524680 61592 ?       Ss   06:45   0:00 ora_pxmn_ORDQ
+-                               oracle   1049847  0.0  0.0 1548888 114616 ?      Ss   06:45   0:05 ora_mmon_ORDQ
+-                               oracle   1049849  0.0  0.0 1524796 74684 ?       Ss   06:45   0:00 ora_mmnl_ORDQ
+-                               oracle   1049851  0.0  0.0 1524676 61664 ?       Ss   06:45   0:00 ora_tmon_ORDQ
+-                               oracle   1049871  0.0  0.0 1528948 92172 ?       Ss   06:45   0:21 ora_m000_ORDQ
+-                               oracle   1049895  0.0  0.0 1547020 62560 ?       Ss   06:45   0:00 ora_tt00_ORDQ
+-                               oracle   1049897  0.0  0.0 1547344 62540 ?       Ss   06:45   0:00 ora_arc0_ORDQ
+-                               oracle   1049899  0.0  0.0 1524412 58444 ?       Ss   06:45   0:00 ora_tt01_ORDQ
+-                               oracle   1049901  0.0  0.0 1547344 62380 ?       Ss   06:45   0:00 ora_arc1_ORDQ
+-                               oracle   1049903  0.0  0.0 1547332 61604 ?       Ss   06:45   0:00 ora_arc2_ORDQ
+-                               oracle   1049905  0.0  0.0 1547332 61604 ?       Ss   06:45   0:00 ora_arc3_ORDQ
+-                               oracle   1049907  0.0  0.0 1524420 58664 ?       Ss   06:45   0:01 ora_tt02_ORDQ
+-                               oracle   1049976  0.0  0.0 1525852 77380 ?       Ss   06:46   0:00 ora_aqpc_ORDQ
+-                               oracle   1050700  0.0  0.0 1525624 80152 ?       Ss   06:46   0:00 ora_w003_ORDQ
+-                               oracle   1050946  0.0  0.0 1524432 63232 ?       Ss   06:46   0:00 ora_qm02_ORDQ
+-                               oracle   1050950  0.0  0.0 1534876 95848 ?       Ss   06:46   0:00 ora_q002_ORDQ
+-                               oracle   1050952  0.0  0.0 1524428 66196 ?       Ss   06:46   0:00 ora_q003_ORDQ
+-                               oracle   1050970  0.0  0.0 1526792 90732 ?       Ss   06:46   0:21 ora_m001_ORDQ
+-                               oracle   1050972  0.0  0.0 1532660 95520 ?       Ss   06:46   0:21 ora_m002_ORDQ
+-                               oracle   1051990  0.0  0.0 1524416 58152 ?       Ss   06:47   0:00 ora_cl00_ORDQ
+-                               oracle   1051992  0.0  0.0 1524416 58432 ?       Ss   06:47   0:00 ora_cl01_ORDQ
+-                               oracle   1051994  0.0  0.0 1524416 58356 ?       Ss   06:47   0:00 ora_cl02_ORDQ
+-                               oracle   1051998  0.0  0.0 1524412 58168 ?       Ss   06:47   0:00 ora_cl03_ORDQ
+-                               oracle   1061415  0.0  0.0 1528996 99532 ?       Ss   06:55   0:22 ora_m003_ORDQ
+-                               oracle   1062053  0.0  0.0 1525516 70976 ?       Ss   06:56   0:00 ora_w008_ORDQ
+-                               oracle   1062086  0.0  0.0 1524460 70308 ?       Ss   06:56   0:00 ora_w009_ORDQ
+-                               oracle   1062094  0.0  0.0 1524464 66700 ?       Ss   06:56   0:00 ora_w00a_ORDQ
+-                               oracle   1062112  0.0  0.0 1524432 65052 ?       Ss   06:56   0:00 ora_w00c_ORDQ
+-                               oracle   1062162  0.0  0.0 1524460 68976 ?       Ss   06:56   0:00 ora_w00h_ORDQ
+-                               oracle   1062338  0.0  0.0 1525516 69204 ?       Ss   06:56   0:00 ora_w00k_ORDQ
+-                               oracle   1062358  0.0  0.0 1524464 66528 ?       Ss   06:56   0:00 ora_w00l_ORDQ
+-                               oracle   1062368  0.0  0.0 1525512 69532 ?       Ss   06:56   0:00 ora_w00n_ORDQ
+-                               oracle   1062382  0.0  0.0 1524464 68408 ?       Ss   06:57   0:00 ora_w00p_ORDQ
+-                               oracle   1062635  0.0  0.0 21449416 69428 ?      Ss   06:57   0:00 ora_w007_ORD
+-                               oracle   1062698  0.0  0.0 1524464 68260 ?       Ss   06:57   0:00 ora_w00x_ORDQ
+-                               oracle   1062705  0.0  0.0 1525520 70468 ?       Ss   06:57   0:00 ora_w00z_ORDQ
+-                               oracle   1062707  0.0  0.0 1524432 66116 ?       Ss   06:57   0:00 ora_w010_ORDQ
+-                               oracle   1062890  0.0  0.0 1524460 69308 ?       Ss   06:57   0:00 ora_w013_ORDQ
+-                               oracle   1062918  0.0  0.0 1524460 69700 ?       Ss   06:57   0:00 ora_w015_ORDQ
+-                               oracle   1062923  0.0  0.0 1524460 66348 ?       Ss   06:57   0:00 ora_w016_ORDQ
+-                               oracle   1062929  0.0  0.0 1524464 66856 ?       Ss   06:57   0:00 ora_w017_ORDQ
+-                               oracle   1063028  0.0  0.0 1524460 69496 ?       Ss   06:58   0:00 ora_w018_ORDQ
+-                               oracle   1063342  0.0  0.0 1525516 68884 ?       Ss   06:58   0:00 ora_w01a_ORDQ
+-                               oracle   1063436  0.0  0.0 1525512 69192 ?       Ss   06:58   0:00 ora_w01b_ORDQ
+-                               oracle   1090035  0.0  0.0 4410056 69660 ?       Ss   07:29   0:00 ora_w00l_PPDM
+-                               oracle   1090220  0.0  0.0 4410052 66836 ?       Ss   07:29   0:00 ora_w00c_PPDM
+-                               oracle   1090224  0.0  0.0 4413248 79464 ?       Ss   07:29   0:00 ora_w00i_PPDM
+-                               oracle   1112952  0.0  0.0 1524460 66312 ?       Ss   07:56   0:00 ora_w019_ORDQ
+-                               oracle   1140896  0.0  0.0 4410056 68676 ?       Ss   08:29   0:00 ora_w00f_PPDM
+-                               oracle   1163689  0.0  0.0 1524428 66548 ?       Ss   08:56   0:00 ora_w00t_ORDQ
+-                               oracle   1163869  0.0  0.0 1524460 68252 ?       Ss   08:56   0:00 ora_w00d_ORDQ
+-                               oracle   1164634  0.0  0.0 21449416 69208 ?      Ss   08:57   0:00 ora_w00p_ORD
+-                               root     1175372  0.0  0.0      0     0 ?        I<   09:08   0:00 [kworker/6:0H-kblockd]
+-                               oracle   1191858  0.0  0.0 4410024 62048 ?       Ss   09:29   0:00 ora_w00n_PPDM
+-                               oracle   1192132  0.0  0.0 4411204 79612 ?       Ss   09:30   0:00 ora_w00g_PPDM
+-                               oracle   1214751  0.0  0.0 1524572 77384 ?       Ss   09:56   0:00 ora_w00o_ORDQ
+-                               oracle   1214778  0.0  0.0 1525596 78340 ?       Ss   09:56   0:00 ora_w00v_ORDQ
+-                               oracle   1214886  0.0  0.0 1524460 66116 ?       Ss   09:56   0:00 ora_w005_ORDQ
+-                               oracle   1215679  0.0  0.0 21449420 68012 ?      Ss   09:57   0:00 ora_w005_ORD
+-                               oracle   1215682  0.0  0.0 21449412 67684 ?      Ss   09:57   0:00 ora_w00r_ORD
+-                               root     1238921  0.0  0.0      0     0 ?        I<   10:24   0:00 [kworker/16:0H-kblockd]
+-                               oracle   1242806  0.0  0.0 4411108 69208 ?       Ss   10:29   0:00 ora_w014_PPDM
+-                               oracle   1243437  0.0  0.0 4410024 65424 ?       Ss   10:30   0:00 ora_w00z_PPDM
+-                               oracle   1266256  0.0  0.0 21449416 67012 ?      Ss   10:57   0:00 ora_w00v_ORD
+-                               oracle   1266929  0.0  0.0 21449416 69472 ?      Ss   10:58   0:00 ora_w00b_ORD
+-                               oracle   1293641  0.0  0.0 4410056 68476 ?       Ss   11:29   0:00 ora_w010_PPDM
+-                               oracle   1316393  0.0  0.0 1524464 68164 ?       Ss   11:56   0:00 ora_w001_ORDQ
+-                               oracle   1316500  0.0  0.0 1524460 69364 ?       Ss   11:56   0:00 ora_w007_ORDQ
+-                               oracle   1317355  0.0  0.0 21449416 69000 ?      Ss   11:57   0:00 ora_w00x_ORD
+-                               oracle   1317384  0.0  0.0 21449384 67428 ?      Ss   11:57   0:00 ora_w014_ORD
+-                               oracle   1319945  0.0  0.0 21463380 90036 ?      Ss   12:00   0:00 ora_q004_ORD
+-                               root     1319948  0.0  0.0      0     0 ?        I<   12:00   0:00 [kworker/2:0H-kblockd]
+-                               root     1326886  0.0  0.0      0     0 ?        I<   12:07   0:00 [kworker/9:1H-kblockd]
+-                               root     1327833  0.0  0.0      0     0 ?        I<   12:08   0:00 [kworker/13:0H-kblockd]
+-                               root     1337791  0.0  0.0      0     0 ?        I<   12:20   0:00 [kworker/11:2H-kblockd]
+-                               oracle   1345104  0.0  0.0 4411084 66656 ?       Ss   12:30   0:00 ora_w00d_PPDM
+-                               oracle   1367272  0.0  0.0 1524432 64956 ?       Ss   12:56   0:00 ora_w00e_ORDQ
+-                               oracle   1368065  0.0  0.0 21449412 68288 ?      Ss   12:57   0:00 ora_w00u_ORD
+-                               oracle   1368149  0.0  0.0 21449420 68360 ?      Ss   12:57   0:00 ora_w000_ORD
+-                               oracle   1368978  0.0  0.0 1524428 66516 ?       Ss   12:58   0:00 ora_w004_ORDQ
+-                               root     1381136  0.0  0.0      0     0 ?        I<   13:12   0:00 [kworker/21:0H-kblockd]
+-                               oracle   1387045  1.5  0.0 21470060 85016 ?      Ss   13:19   5:55 ora_mz00_ORD
+-                               oracle   1395374  0.0  0.0 4410060 66188 ?       Ss   13:29   0:00 ora_w01a_PPDM
+-                               oracle   1398032  0.0  0.0 4411112 69196 ?       Ss   13:32   0:00 ora_w006_PPDM
+-                               oracle   1400912  0.0  0.0 1526768 79264 ?       Ss   13:35   0:10 ora_m004_ORDQ
+-                               root     1407118  0.0  0.0   5136  1980 ?        Ss   Nov27   0:09 mdadm -F /dev/md1 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/bin/md_event -d 5 -f
+-                               oracle   1418097  0.0  0.0 1524460 66160 ?       Ss   13:56   0:00 ora_w00w_ORDQ
+-                               oracle   1418202  0.0  0.0 1524464 66220 ?       Ss   13:56   0:00 ora_w011_ORDQ
+-                               oracle   1418217  0.0  0.0 1524464 66216 ?       Ss   13:56   0:00 ora_w00m_ORDQ
+-                               oracle   1419998  0.0  0.0 21449384 65312 ?      Ss   13:58   0:00 ora_w002_ORD
+-                               root     1443018  0.0  0.0      0     0 ?        I<   14:25   0:00 [kworker/7:0H]
+-                               oracle   1446249  0.0  0.0 4410044 67932 ?       Ss   14:29   0:00 ora_w00v_PPDM
+-                               oracle   1446304  0.0  0.0 4410024 61812 ?       Ss   14:29   0:00 ora_w000_PPDM
+-                               oracle   1451001  0.0  0.0 4410056 66236 ?       Ss   14:34   0:00 ora_w003_PPDM
+-                               oracle   1471240  0.0  0.0 4414328 89636 ?       Ss   14:59   0:01 oraclePPDM (LOCAL=NO)
+-                               oracle   1471306  0.1  0.0 4413248 88508 ?       Ss   14:59   0:18 oraclePPDM (LOCAL=NO)
+-                               oracle   1478788  0.0  0.0 1524432 62756 ?       Ss   15:06   0:00 ora_w00f_ORDQ
+-                               oracle   1478823  0.0  0.0 1524432 60968 ?       Ss   15:06   0:00 ora_w006_ORDQ
+-                               oracle   1478830  0.0  0.0 1524464 66128 ?       Ss   15:06   0:00 ora_w00r_ORDQ
+-                               root     1478883  0.0  0.0      0     0 ?        I<   Nov27   0:00 [kworker/15:0H-kblockd]
+-                               oracle   1497241  0.0  0.0 4410052 66352 ?       Ss   15:30   0:00 ora_w00m_PPDM
+-                               oracle   1498310  0.0  0.0 4413288 91104 ?       Ss   15:30   0:08 oraclePPDM (LOCAL=NO)
+-                               oracle   1505696  0.0  0.0 21498792 137036 ?     Ss   15:38   0:07 oracleORD (LOCAL=NO)
+-                               oracle   1508565  0.1  0.0 21452620 91548 ?      Ss   15:42   0:24 oracleORD (LOCAL=NO)
+-                               oracle   1508567  0.2  0.0 21459732 95168 ?      Ss   15:42   0:29 oracleORD (LOCAL=NO)
+-                               oracle   1520610  0.0  0.0 21449380 64364 ?      Ss   15:57   0:00 ora_w00g_ORD
+-                               oracle   1520614  0.0  0.0 21449384 65356 ?      Ss   15:57   0:00 ora_w016_ORD
+-                               oracle   1520625  0.0  0.0 21449416 66884 ?      Ss   15:57   0:00 ora_w013_ORD
+-                               oracle   1520662  0.0  0.0 21449388 65588 ?      Ss   15:57   0:00 ora_w00z_ORD
+-                               oracle   1547685  0.0  0.0 21462212 114976 ?     Ss   16:29   0:09 oracleORD (LOCAL=NO)
+-                               oracle   1548497  0.0  0.0 4410028 62420 ?       Ss   16:30   0:00 ora_w00u_PPDM
+-                               oracle   1548611  0.0  0.0 4410024 62160 ?       Ss   16:30   0:00 ora_w011_PPDM
+-                               oracle   1548794  0.0  0.0 4410056 66480 ?       Ss   16:30   0:00 ora_w00y_PPDM
+-                               oracle   1552627  0.0  0.0 4410040 65904 ?       Ss   16:34   0:00 ora_w00x_PPDM
+-                               oracle   1566118  0.0  0.0 4413204 84824 ?       Ss   16:50   0:05 oraclePPDM (LOCAL=NO)
+-                               oracle   1571414  0.0  0.0 21449384 61896 ?      Ss   16:57   0:00 ora_w00k_ORD
+-                               oracle   1571419  0.0  0.0 21449420 70180 ?      Ss   16:57   0:00 ora_w00c_ORD
+-                               oracle   1571474  0.0  0.0 21450472 69632 ?      Ss   16:57   0:00 ora_w001_ORD
+-                               oracle   1571681  0.0  0.0 21449384 65500 ?      Ss   16:58   0:00 ora_w00e_ORD
+-                               oracle   1571888  0.0  0.0 21449416 67408 ?      Ss   16:58   0:00 ora_w00h_ORD
+-                               oracle   1580519  0.0  0.0 1524448 64932 ?       Ss   17:06   0:00 ora_w00y_ORDQ
+-                               oracle   1580624  0.0  0.0 1524488 67800 ?       Ss   17:06   0:00 ora_w00q_ORDQ
+-                               oracle   1580650  0.0  0.0 1524432 62632 ?       Ss   17:06   0:00 ora_w00j_ORDQ
+-                               root     1597330  0.0  0.0   5136  1980 ?        Ss   17:28   0:00 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/bin/md_event -d 5 -f
+-                               oracle   1599560  0.0  0.0 4410056 64960 ?       Ss   17:30   0:00 ora_w00s_PPDM
+-                               oracle   1599564  0.0  0.0 4410024 64668 ?       Ss   17:30   0:00 ora_w00p_PPDM
+-                               oracle   1599734  0.0  0.0 4410060 66068 ?       Ss   17:30   0:00 ora_w005_PPDM
+-                               oracle   1622897  0.0  0.0 21449384 62616 ?      Ss   17:58   0:00 ora_w01b_ORD
+-                               oracle   1623008  0.0  0.0 21449384 61380 ?      Ss   17:58   0:00 ora_w018_ORD
+-                               root     1625610  0.2  0.0      0     0 ?        I    18:00   0:13 [kworker/u48:2-iscsi_q_3]
+-                               oracle   1641212  0.0  0.0 1524448 66132 ?       Ss   18:16   0:00 ora_w014_ORDQ
+-                               oracle   1641218  0.0  0.0 1524432 61308 ?       Ss   18:16   0:00 ora_w002_ORDQ
+-                               oracle   1641350  0.0  0.0 1524428 64504 ?       Ss   18:16   0:00 ora_w00i_ORDQ
+-                               root     1642646  0.0  0.0      0     0 ?        I<   18:18   0:05 [kworker/u49:0-xprtiod]
+-                               oracle   1643573  0.0  0.0 1524432 66492 ?       Ss   18:19   0:00 ora_w000_ORDQ
+-                               postfix  1652266  0.0  0.0 136896  9984 ?        S    18:29   0:00 pickup -l -t unix -u
+-                               oracle   1653028  0.0  0.0 4410008 58600 ?       Ss   18:30   0:00 ora_w00w_PPDM
+-                               oracle   1653034  0.0  0.0 4410056 66124 ?       Ss   18:30   0:00 ora_w00q_PPDM
+-                               oracle   1653141  0.0  0.0 4410012 61880 ?       Ss   18:30   0:00 ora_w00j_PPDM
+-                               oracle   1653215  0.0  0.0 4410012 61900 ?       Ss   18:30   0:00 ora_w00h_PPDM
+-                               oracle   1654680  0.1  0.0 21452568 85792 ?      Ss   18:32   0:07 oracleORD (LOCAL=NO)
+-                               oracle   1666241  0.0  0.0 21474144 107040 ?     Ss   18:44   0:01 oracleORD (LOCAL=NO)
+-                               oracle   1676936  0.0  0.0 21449380 66472 ?      Ss   18:58   0:00 ora_w009_ORD
+-                               oracle   1677158  0.0  0.0 21449376 58488 ?      Ss   18:58   0:00 ora_w00f_ORD
+-                               oracle   1677263  0.0  0.0 21449384 61656 ?      Ss   18:58   0:00 ora_w00o_ORD
+-                               oracle   1677271  0.0  0.0 21449416 65492 ?      Ss   18:58   0:00 ora_w019_ORD
+-                               oracle   1677276  0.0  0.0 21449416 65500 ?      Ss   18:58   0:00 ora_w011_ORD
+-                               oracle   1679319  0.0  0.0 21449380 61696 ?      Ss   19:00   0:00 ora_w017_ORD
+-                               oracle   1679585  0.0  0.0 4413284 90388 ?       Ss   19:00   0:01 oraclePPDM (LOCAL=NO)
+-                               oracle   1679998  0.0  0.0 21449380 61700 ?      Ss   19:01   0:00 ora_w00d_ORD
+-                               root     1681949  0.0  0.0      0     0 ?        I<   19:03   0:00 [kworker/5:0H-kblockd]
+-                               root     1684813  0.0  0.0      0     0 ?        I    19:06   0:00 [kworker/23:3-events]
+-                               root     1689161  0.0  0.0      0     0 ?        I    19:11   0:00 [kworker/12:2-events]
+-                               oracle   1693567  0.0  0.0 1524416 58656 ?       Ss   19:16   0:00 ora_w00g_ORDQ
+-                               oracle   1693645  0.0  0.0 1524428 61024 ?       Ss   19:16   0:00 ora_w012_ORDQ
+-                               oracle   1694976  0.0  0.0 1524428 61044 ?       Ss   19:18   0:00 ora_w00b_ORDQ
+-                               oracle   1696380  0.2  0.0 21452560 85184 ?      Ss   19:20   0:05 oracleORD (LOCAL=NO)
+-                               root     1697086  0.0  0.0      0     0 ?        I    19:20   0:00 [kworker/14:0-events]
+-                               root     1698025  0.0  0.0      0     0 ?        I    19:22   0:00 [kworker/17:1-cgroup_pidlist_destroy]
+-                               root     1699439  0.0  0.0      0     0 ?        I    19:23   0:00 [kworker/20:1-xfs-conv/dm-0]
+-                               oracle   1700292 18.3  0.0 21709780 331096 ?     Ss   19:24   4:52 ora_j000_ORD
+-                               root     1700715  0.0  0.0      0     0 ?        I    19:25   0:00 [kworker/8:0-events]
+-                               root     1700867  0.0  0.0      0     0 ?        I    19:25   0:00 [kworker/3:2-events]
+-                               root     1701476  0.0  0.0      0     0 ?        I    19:26   0:00 [kworker/10:1-cgroup_pidlist_destroy]
+-                               root     1702201  0.0  0.0      0     0 ?        I    19:27   0:00 [kworker/5:0-events]
+-                               root     1702240  0.0  0.0      0     0 ?        I    19:27   0:00 [kworker/15:0-events]
+-                               oracle   1704095 17.3  0.0 21488504 129008 ?     Rs   19:29   3:42 ora_j001_ORD
+-                               root     1704484  0.0  0.0      0     0 ?        I    19:30   0:00 [kworker/6:2-events]
+-                               oracle   1704843  0.0  0.0 4410016 58792 ?       Ss   19:30   0:00 ora_w019_PPDM
+-                               oracle   1704919  0.0  0.0 4410016 64512 ?       Ss   19:30   0:00 ora_w01b_PPDM
+-                               oracle   1704955  0.0  0.0 4410012 62068 ?       Ss   19:30   0:00 ora_w004_PPDM
+-                               oracle   1705002  0.0  0.0 4410012 62208 ?       Ss   19:30   0:00 ora_w001_PPDM
+-                               oracle   1705009  0.0  0.0 4410008 61812 ?       Ss   19:30   0:00 ora_w017_PPDM
+-                               root     1705145  0.0  0.0      0     0 ?        I    19:30   0:00 [kworker/21:0-events]
+-                               oracle   1705486  0.0  0.0 21452552 74060 ?      Ss   19:31   0:00 oracleORD (LOCAL=NO)
+-                               oracle   1706697  0.0  0.0 21456708 88172 ?      Ss   19:32   0:00 oracleORD (LOCAL=NO)
+-                               oracle   1706699  0.0  0.0 21452616 88228 ?      Ss   19:32   0:00 oracleORD (LOCAL=NO)
+-                               root     1707217  0.0  0.0      0     0 ?        I    19:33   0:00 [kworker/5:2-xfs-conv/dm-0]
+-                               root     1707302  0.0  0.0      0     0 ?        I    19:33   0:00 [kworker/1:2-events]
+-                               root     1707378  0.0  0.0      0     0 ?        I    19:33   0:00 [kworker/11:2-rcu_par_gp]
+-                               root     1707479  0.0  0.0      0     0 ?        I    19:33   0:00 [kworker/7:1-events]
+-                               root     1707550  0.0  0.0      0     0 ?        I    19:33   0:00 [kworker/18:0-cgroup_pidlist_destroy]
+-                               root     1707557  0.0  0.0      0     0 ?        I    19:33   0:00 [kworker/0:0-events]
+-                               root     1707619  0.0  0.0      0     0 ?        I    19:33   0:00 [kworker/4:0-mm_percpu_wq]
+-                               root     1708138  0.0  0.0      0     0 ?        I    19:34   0:00 [kworker/20:2-events]
+-                               oracle   1708661  0.0  0.0 21452620 88284 ?      Ss   19:35   0:00 oracleORD (LOCAL=NO)
+-                               oracle   1708673  0.0  0.0 21456712 88816 ?      Ss   19:35   0:00 oracleORD (LOCAL=NO)
+-                               root     1709006  0.0  0.0      0     0 ?        I    19:35   0:00 [kworker/6:1-events]
+-                               root     1709134  0.0  0.0      0     0 ?        I    19:35   0:00 [kworker/16:1-xfs-conv/dm-0]
+-                               root     1709260  0.0  0.0      0     0 ?        I    19:35   0:00 [kworker/u48:3-iscsi_q_3]
+-                               root     1709581  0.0  0.0      0     0 ?        I    19:36   0:00 [kworker/13:1-events]
+-                               root     1710206  0.0  0.0      0     0 ?        I    19:36   0:00 [kworker/u48:4-iscsi_q_2]
+-                               root     1710374  0.0  0.0      0     0 ?        I    19:36   0:00 [kworker/22:0-cgroup_pidlist_destroy]
+-                               root     1710456  0.0  0.0      0     0 ?        I    19:36   0:00 [kworker/9:0-events]
+-                               oracle   1711934  0.0  0.0 21452604 87780 ?      Ss   19:37   0:00 oracleORD (LOCAL=NO)
+-                               root     1712944  0.0  0.0      0     0 ?        I    19:39   0:00 [kworker/10:2-rcu_par_gp]
+-                               root     1713162  0.0  0.0      0     0 ?        I    19:39   0:00 [kworker/1:0-xfs-conv/dm-0]
+-                               root     1713483  0.0  0.0      0     0 ?        I    19:40   0:00 [kworker/2:3-events]
+-                               root     1713655  0.0  0.0      0     0 ?        I    19:40   0:00 [kworker/17:2-cgroup_pidlist_destroy]
+-                               root     1713964  0.0  0.0      0     0 ?        I    19:40   0:00 [kworker/7:0-events]
+-                               root     1714165  0.0  0.0      0     0 ?        I    19:40   0:00 [kworker/18:1-cgroup_pidlist_destroy]
+-                               root     1714759  0.0  0.0      0     0 ?        I    19:41   0:00 [kworker/11:1-rcu_par_gp]
+-                               root     1714835  0.0  0.0      0     0 ?        I    19:41   0:00 [kworker/14:2-xfs-conv/dm-0]
+-                               root     1714850  0.0  0.0      0     0 ?        I    19:41   0:00 [kworker/4:2-cgroup_pidlist_destroy]
+-                               root     1715021  0.0  0.0      0     0 ?        I    19:41   0:00 [kworker/21:2-events]
+-                               root     1715282  0.0  0.0      0     0 ?        I    19:42   0:00 [kworker/3:0]
+-                               root     1715286  0.0  0.0      0     0 ?        I    19:42   0:00 [kworker/22:1-events]
+-                               root     1715395  0.0  0.0      0     0 ?        I    19:42   0:00 [kworker/9:2-events]
+-                               root     1715608  0.0  0.0      0     0 ?        I    19:42   0:00 [kworker/19:1-events]
+-                               root     1715852  0.0  0.0      0     0 ?        I    19:42   0:00 [kworker/8:1-events]
+-                               root     1715902  0.0  0.0      0     0 ?        I    19:42   0:00 [kworker/0:2-events]
+-                               root     1716172  0.0  0.0      0     0 ?        I    19:42   0:00 [kworker/19:3-cgroup_pidlist_destroy]
+-                               root     1717121  0.0  0.0      0     0 ?        I    19:44   0:00 [kworker/13:0-events]
+-                               oracle   1717553  0.0  0.0 21496760 126276 ?     Ss   19:44   0:00 ora_j002_ORD
+-                               root     1717610  0.0  0.0      0     0 ?        I    19:45   0:00 [kworker/23:1-events]
+-                               root     1717903  0.0  0.0      0     0 ?        I    19:45   0:00 [kworker/2:1-events]
+-                               root     1717904  0.0  0.0      0     0 ?        I    19:45   0:00 [kworker/16:2-events]
+-                               root     1718600  0.0  0.0      0     0 ?        I    19:46   0:00 [kworker/15:2-events]
+-                               root     1718675  0.0  0.0      0     0 ?        I    19:46   0:00 [kworker/12:1-cgroup_pidlist_destroy]
+-                               root     1718821  0.0  0.0      0     0 ?        I    19:46   0:00 [kworker/18:2-events]
+-                               root     1719236  0.0  0.0      0     0 ?        I    19:46   0:00 [kworker/21:1-events]
+-                               root     1719326  0.0  0.0      0     0 ?        I    19:47   0:00 [kworker/4:1-events]
+-                               oracle   1719330  0.2  0.0 21453596 84036 ?      Ss   19:47   0:00 oracleORD (LOCAL=NO)
+-                               oracle   1719332  0.2  0.0 21453588 84264 ?      Ss   19:47   0:00 oracleORD (LOCAL=NO)
+-                               oracle   1719338  0.0  0.0 21452548 78840 ?      Ss   19:47   0:00 oracleORD (LOCAL=NO)
+-                               oracle   1719605  0.0  0.0 21452552 74376 ?      Ss   19:47   0:00 oracleORD (LOCAL=NO)
+-                               root     1719744  0.0  0.0      0     0 ?        I    19:47   0:00 [kworker/u48:0-flush-9:1]
+-                               root     1719774  0.0  0.0      0     0 ?        I    19:47   0:00 [kworker/8:2-events]
+-                               oracle   1719776  0.0  0.0 1524420 58560 ?       Ss   19:47   0:00 ora_m000_ORDPILOT
+-                               oracle   1720278  0.0  0.0 21452556 78912 ?      Ss   19:48   0:00 oracleORD (LOCAL=NO)
+-                               oracle   1720280  0.0  0.0 21452556 78776 ?      Ss   19:48   0:00 oracleORD (LOCAL=NO)
+-                               oracle   1720483  0.0  0.0 21452556 74400 ?      Ss   19:48   0:00 oracleORD (LOCAL=NO)
+-                               oracle   1720948  0.2  0.0 21454720 104168 ?     Ss   19:49   0:00 oracleORD (LOCAL=NO)
+-                               oracle   1720952  0.0  0.0 21452564 78780 ?      Ss   19:49   0:00 oracleORD (LOCAL=NO)
+-                               oracle   1721065  2.8  0.0 21461780 83236 ?      Ss   19:49   0:02 oracleORD (LOCAL=NO)
+-                               root     1721190  0.0  0.0 165928 10884 ?        Ss   19:49   0:00 sshd: vaske.esteed [priv]
+-                               root     1721193  0.0  0.0 558752 14604 ?        Ss   19:49   0:00 /usr/libexec/samba/samba-dcerpcd --libexec-rpcds --ready-signal-fd=26 --np-helper --debuglevel=3
+-                               root     1721202  0.0  0.0 606172 22500 ?        S    19:49   0:00 /usr/libexec/samba/rpcd_lsad --configfile=/etc/samba/smb.conf --worker-group=2 --worker-index=5 --debuglevel=3
+-                               root     1721204  0.0  0.0 606172 22164 ?        S    19:49   0:00 /usr/libexec/samba/rpcd_lsad --configfile=/etc/samba/smb.conf --worker-group=2 --worker-index=6 --debuglevel=3
+-                               vaske.e+ 1721208  0.2  0.0  89832 10028 ?        Ss   19:49   0:00 /usr/lib/systemd/systemd --user
+-                               vaske.e+ 1721210  0.0  0.0 333460  3936 ?        S    19:49   0:00 (sd-pam)
+-                               root     1721214  0.0  0.0      0     0 ?        I    19:49   0:00 [kworker/18:3-cgroup_pidlist_destroy]
+-                               root     1721217  0.0  0.0      0     0 ?        I    19:49   0:00 [kworker/13:2-events]
+-                               vaske.e+ 1721218  0.0  0.0 165924  8020 ?        S    19:49   0:00 sshd: vaske.esteed@pts/0
+-                               vaske.e+ 1721219  0.0  0.0 236128  4236 pts/0    Ss   19:49   0:00 -bash
+-                               root     1721251  0.0  0.0 382044  9192 pts/0    S    19:49   0:00 sudo su -
+-                               root     1721252  0.0  0.0 369372  7412 pts/0    S    19:49   0:00 su -
+-                               root     1721253  0.0  0.0 224976  3920 pts/0    S    19:49   0:00 -bash
+-                               oracle   1721280  0.0  0.0 21450572 81828 ?      Ss   19:49   0:00 ora_j003_ORD
+-                               root     1721522  0.0  0.0      0     0 ?        I    19:50   0:00 [kworker/9:1-rcu_par_gp]
+-                               root     1721733  0.0  0.0      0     0 ?        I    19:50   0:00 [kworker/5:1]
+-                               oracle   1731039  1.6  0.0 21455636 89040 ?      Ss   19:50   0:00 oracleORD (LOCAL=NO)
+-                               root     1731939  0.0  0.0   5136  1896 ?        Ss   Nov24   0:16 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/bin/md_event -d 5 -f
+-                               root     1741811  0.0  0.0      0     0 ?        I    19:50   0:00 [kworker/23:0-cgroup_pidlist_destroy]
+-                               root     1742425  0.0  0.0      0     0 ?        I    19:50   0:00 [kworker/7:2]
+-                               root     1742426  0.0  0.0      0     0 ?        I    19:50   0:00 [kworker/19:0-cgroup_pidlist_destroy]
+-                               root     1742427  0.0  0.0      0     0 ?        I    19:50   0:00 [kworker/19:2-cgroup_pidlist_destroy]
+-                               root     1742488 43.2  0.0 1302800 147464 pts/0  Sl+  19:50   0:17 /usr/libexec/platform-python -s /usr/sbin/sos report
+-                               oracle   1742560  0.0  0.0   4472   912 ?        S    19:50   0:00 sleep 60
+-                               root     1742627  0.0  0.0      0     0 ?        I    19:50   0:00 [kworker/22:2-events]
+-                               root     1742651  0.0  0.0      0     0 ?        I    19:50   0:00 [kworker/17:0-events]
+-                               root     1742861  0.0  0.0 396196 11040 ?        Ss   19:50   0:00 /usr/libexec/sssd/sssd_ifp --uid 0 --gid 0 --dbus-activated --logger=files
+-                               oracle   1742924  0.0  0.0 21449368 58572 ?      Ss   19:50   0:00 ora_j004_ORD
+-                               root     1742977  0.0  0.0      0     0 ?        I    19:50   0:00 [kworker/20:0-cgroup_pidlist_destroy]
+-                               oracle   1743055  0.0  0.0   4472   932 ?        S    19:50   0:00 sleep 30
+-                               root     1744103  0.0  0.0      0     0 ?        I    19:50   0:00 [kworker/3:1-events]
+-                               root     1744109  1.0  0.0      0     0 ?        I    19:50   0:00 [kworker/u48:1-flush-252:0]
+-                               root     1745901  0.2  0.0      0     0 ?        I    19:50   0:00 [kworker/2:0-events]
+-                               root     1746156  0.0  0.0 288736  7304 ?        Ssl  19:50   0:00 /usr/sbin/timedatex
+-                               root     1748817  0.0  0.0      0     0 ?        I    19:50   0:00 [kworker/14:1-cgroup_pidlist_destroy]
+-                               root     1748911  0.2  0.0  79196  7160 ?        Ss   19:50   0:00 /usr/lib/systemd/systemd-hostnamed
+-                               root     1748915  0.0  0.0      0     0 ?        I    19:50   0:00 [kworker/11:0-events]
+-                               root     1748916  0.0  0.0      0     0 ?        I    19:50   0:00 [kworker/10:0-events]
+-                               root     1749259  0.1  0.0      0     0 ?        I    19:50   0:00 [kworker/16:0-mm_percpu_wq]
+-                               root     1749267  0.0  0.0      0     0 ?        I<   19:50   0:00 [cnic_wq]
+-                               root     1749268  0.0  0.0      0     0 ?        I    19:50   0:00 [kworker/1:1-events]
+-                               root     1749341  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/0]
+-                               root     1749342  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/1]
+-                               root     1749343  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/2]
+-                               root     1749344  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/3]
+-                               root     1749345  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/4]
+-                               root     1749346  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/5]
+-                               root     1749347  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/6]
+-                               root     1749349  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/7]
+-                               root     1749350  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/8]
+-                               root     1749351  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/9]
+-                               root     1749352  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/10]
+-                               root     1749353  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/11]
+-                               root     1749354  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/12]
+-                               root     1749355  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/13]
+-                               root     1749356  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/14]
+-                               root     1749357  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/15]
+-                               root     1749358  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/16]
+-                               root     1749359  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/17]
+-                               root     1749360  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/18]
+-                               root     1749361  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/19]
+-                               root     1749364  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/20]
+-                               root     1749365  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/21]
+-                               root     1749366  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/22]
+-                               root     1749367  0.0  0.0      0     0 ?        S<   19:50   0:00 [bnx2i_thread/23]
+-                               root     1750487  0.2  0.0 360332  7168 ?        S    19:51   0:00 su oracle -c /var/rubrik/oracle/5ef1a4be-e1a9-4692-b12e-9717759a770d_log_backup/script/oracle_log_backup_script
+-                               oracle   1750488  0.0  0.0 222604  3100 ?        Ss   19:51   0:00 /bin/sh /var/rubrik/oracle/5ef1a4be-e1a9-4692-b12e-9717759a770d_log_backup/script/oracle_log_backup_script
+-                               oracle   1750533  5.1  0.0 143292 53548 ?        S    19:51   0:00 rman app/oracle/product/19.0.0/dbhome_1/bin/rman
+-                               root     1750534  0.0  0.0 217164   936 ?        S    19:51   0:00 /bin/sleep 30
+-                               oracle   1750544  2.8  0.0 4416532 90696 ?       Ss   19:51   0:00 oraclePPDM (DESCRIPTION=(LOCAL=YES)(ADDRESS=(PROTOCOL=beq)))
+-                               oracle   1750546  0.1  0.0 4413444 76424 ?       Ss   19:51   0:00 oraclePPDM (DESCRIPTION=(LOCAL=YES)(ADDRESS=(PROTOCOL=beq)))
+-                               oracle   1750549  0.1  0.0 4413456 79188 ?       Ss   19:51   0:00 oraclePPDM (DESCRIPTION=(LOCAL=YES)(ADDRESS=(PROTOCOL=beq)))
+-                               oracle   1750611 30.3  0.0 21460384 87760 ?      Ss   19:51   0:03 oracleORD (LOCAL=NO)
+-                               postfix  1751111  0.0  0.0 136896  9968 ?        S    19:51   0:00 showq -t unix -u
+-                               root     1751819  0.0  0.0 228620  1052 pts/0    S    19:51   0:00 timeout 15s turbostat --debug sleep 10
+-                               root     1751821  0.0  0.0 150192  1160 pts/0    Sl   19:51   0:00 /usr/libexec/turbostat.5.4.17-2136.349.3.1.el8uek.x86_64 --debug sleep 10
+-                               root     1751825  0.0  0.0 224352   904 pts/0    S    19:51   0:00 sleep 10
+-                               oracle   1751937  0.0  0.0 21452548 74552 ?      Ss   19:51   0:00 oracleORD (LOCAL=NO)
+-                               root     1751964  0.0  0.0 228620  1016 pts/0    S    19:51   0:00 timeout 300s dnf -C repolist --verbose
+-                               root     1751966 54.8  0.0 781692 231636 pts/0   R    19:51   0:01 /usr/libexec/platform-python /usr/bin/dnf -C repolist --verbose
+-                               root     1751968  0.0  0.0 370592  9848 ?        Ss   19:51   0:00 /usr/libexec/sssd/sssd_kcm --uid 0 --gid 0 --logger=files
+-                               root     1752322  0.0  0.0      0     0 ?        I    19:51   0:00 [kworker/15:1]
+-                               root     1752869  0.0  0.0 228620  1028 pts/0    S    19:51   0:00 timeout 300s ps auxZww
+-                               root     1752871  0.0  0.0 275808  4052 pts/0    R    19:51   0:00 ps auxZww
+-                               oracle   1800658  0.0  0.0 21460836 102484 ?     Ss   Nov24   4:55 oracleORD (LOCAL=NO)
+-                               oracle   1801973  0.0  0.0 21453604 79136 ?      Ss   Nov24   0:00 oracleORD (LOCAL=NO)
+-                               oracle   1962914  0.0  0.0 21457992 96568 ?      Ss   Nov24   0:15 oracleORD (LOCAL=NO)
+-                               oracle   1975613  0.0  0.0 21457992 96440 ?      Ss   Nov24   0:20 oracleORD (LOCAL=NO)
+-                               root     1975822  0.0  0.0 630488 25744 ?        S    Nov24   2:22 /usr/sbin/smbd --foreground --no-process-group
+-                               oracle   2015830  0.0  0.0 21453896 92756 ?      Ss   Nov24   0:13 oracleORD (LOCAL=NO)
+-                               oracle   2149501  0.0  0.0 21453608 78912 ?      Ss   Nov24   0:00 oracleORD (LOCAL=NO)
+-                               oracle   2167303  0.0  0.0 21453608 79156 ?      Ss   Nov24   0:00 oracleORD (LOCAL=NO)
+-                               oracle   2187837  0.0  0.0 21453660 88524 ?      Ss   Nov24   0:00 oracleORD (LOCAL=NO)
+-                               oracle   2197820  0.0  0.0 21453608 79308 ?      Ss   Nov24   0:00 oracleORD (LOCAL=NO)
+-                               oracle   2209969  0.0  0.0 21455948 95564 ?      Ss   Nov24   0:13 oracleORD (LOCAL=NO)
+-                               oracle   2235850  0.0  0.0 21453612 79080 ?      Ss   Nov24   0:00 oracleORD (LOCAL=NO)
+-                               oracle   2273013  0.0  0.0 21453612 76740 ?      Ss   Nov24   0:00 oracleORD (LOCAL=NO)
+-                               oracle   2312632  0.0  0.0 21453604 77004 ?      Ss   Nov24   0:00 oracleORD (LOCAL=NO)
+-                               oracle   2324504  0.0  0.0 21453624 77508 ?      Ss   Nov24   0:00 oracleORD (LOCAL=NO)
+-                               oracle   2330003  0.0  0.0 21453604 79136 ?      Ss   Nov24   0:00 oracleORD (LOCAL=NO)
+-                               oracle   2330588  0.0  0.0 21453612 78492 ?      Ss   Nov24   0:00 oracleORD (LOCAL=NO)
+-                               oracle   2333354  0.0  0.0 21453612 78744 ?      Ss   Nov24   0:00 oracleORD (LOCAL=NO)
+-                               root     2533294  0.0  0.0      0     0 ?        I<   Nov28   0:01 [kworker/8:2H-xfs-log/dm-0]
+-                               root     2670518  0.0  0.0      0     0 ?        I<   Nov28   0:00 [kworker/1:1H-kblockd]
+-                               oracle   2927126  0.0  0.0 21452608 82292 ?      Ss   Nov28   0:02 ora_w00m_ORD
+-                               root     2941130  0.0  0.0      0     0 ?        I<   Nov25   0:00 [kworker/0:2H-kblockd]
+-                               root     2967032  0.0  0.0      0     0 ?        I<   Nov28   0:00 [kworker/3:0H-kblockd]
+-                               oracle   3099396  0.0  0.0 21453612 79240 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3106181  0.0  0.0 4420468 88140 ?       Ss   Nov28   0:02 ora_q00h_PPDM
+-                               root     3107175  0.0  0.0      0     0 ?        I<   Nov28   0:00 [kworker/20:0H-kblockd]
+-                               oracle   3133740  0.0  0.0 21453620 79740 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3167915  0.0  0.0 21453612 77296 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               root     3171836  0.0  0.0      0     0 ?        I<   Nov28   0:00 [kworker/4:2H]
+-                               oracle   3175069  0.0  0.0 21453620 79712 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3206385  0.0  0.0 21453612 78932 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3215498  0.0  0.0 21453612 78968 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               root     3311932  0.0  0.0   5136  1872 ?        Ss   Nov25   0:13 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/bin/md_event -d 5 -f
+-                               oracle   3331452  0.0  0.0 21453612 81220 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3362634  0.0  0.0 21453624 82312 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               root     3414809  0.0  0.0      0     0 ?        I<   Nov28   0:00 [kworker/23:0H-kblockd]
+-                               oracle   3448693  0.0  0.0 21453608 81572 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3449729  0.0  0.0 21453604 81616 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3456635  0.0  0.0 21453604 81312 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3484724  0.0  0.0 21453604 81520 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3528000  0.0  0.0 21453608 81212 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3534514  0.0  0.0 21452872 90168 ?      Ss   Nov25   0:01 oracleORD (LOCAL=NO)
+-                               oracle   3562637  0.0  0.0 21453604 81108 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3563995  0.0  0.0 21453612 81144 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3565098  0.0  0.0 21453608 81264 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3573730  0.0  0.0 21453604 81368 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3582542  0.0  0.0 21453608 81324 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3593005  0.0  0.0 21453616 81424 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3607279  0.0  0.0 21453604 81240 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3607772  0.0  0.0 21453608 81084 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3722288  0.0  0.0 21452616 88496 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               root     3756186  0.0  0.0 608944 23552 ?        S    Nov25   0:01 /usr/sbin/smbd --foreground --no-process-group
+-                               oracle   3757672  0.0  0.0 21465028 96560 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3757948  0.0  0.0 21462924 95976 ?      Ss   Nov25   0:00 oracleORD (LOCAL=NO)
+-                               oracle   3779047  0.0  0.0 21473116 97368 ?      Ss   Nov25   0:11 oracleORD (LOCAL=NO)
+-                               oracle   3930138  0.0  0.0 4411080 68696 ?       Ss   Nov29   0:01 ora_w009_PPDM
+-                               oracle   4100225  0.0  0.0 4411204 79272 ?       Ss   Nov29   0:01 ora_w00e_PPDM
+-                               oracle   4123227  0.0  0.0 21449580 71128 ?      Ss   Nov29   0:01 ora_w00s_ORD

@@ -1,0 +1,56 @@
+Name:	ora_w000_ord
+Umask:	0022
+State:	S (sleeping)
+Tgid:	1368149
+Ngid:	0
+Pid:	1368149
+PPid:	1
+TracerPid:	0
+Uid:	54321	54321	54321	54321
+Gid:	54321	54321	54321	54321
+FDSize:	512
+Groups:	54321 54322 54323 54324 54325 54326 54330 
+NStgid:	1368149
+NSpid:	1368149
+NSpgid:	1368149
+NSsid:	1368149
+VmPeak:	21450444 kB
+VmSize:	21449420 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   68464 kB
+VmRSS:	   68360 kB
+RssAnon:	    3180 kB
+RssFile:	   65180 kB
+RssShmem:	       0 kB
+VmData:	    4560 kB
+VmStk:	     176 kB
+VmExe:	  386560 kB
+VmLib:	   27324 kB
+VmPTE:	     596 kB
+VmSwap:	       0 kB
+HugetlbPages:	  180224 kB
+CoreDumping:	0
+THP_enabled:	1
+Threads:	1
+SigQ:	1/1543438
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000016400207
+SigCgt:	00000003c9887cf8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	0
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	ffffff
+Cpus_allowed_list:	0-23
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	6559
+nonvoluntary_ctxt_switches:	54

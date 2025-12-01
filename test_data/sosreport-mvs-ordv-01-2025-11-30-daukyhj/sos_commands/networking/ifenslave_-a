@@ -1,0 +1,25 @@
+The result of SIOCGIFFLAGS on lo is 49.
+The result of SIOCGIFADDR is 7f.00.00.01.
+The result of SIOCGIFHWADDR is type 772  00:00:00:00:00:00.
+The result of SIOCGIFMETRIC is 0
+The result of SIOCGIFMTU is 65536
+The result of SIOCGIFFLAGS on eno5 is 1043.
+The result of SIOCGIFADDR is 0a.78.ffffffdc.2b.
+The result of SIOCGIFHWADDR is type 1  b4:7a:f1:5f:2b:a8.
+The result of SIOCGIFMETRIC is 0
+The result of SIOCGIFMTU is 1500
+The result of SIOCGIFFLAGS on ens1f1 is 1043.
+The result of SIOCGIFADDR is 0a.78.ffffffdd.2b.
+The result of SIOCGIFHWADDR is type 1  d4:f5:ef:33:7c:88.
+The result of SIOCGIFMETRIC is 0
+The result of SIOCGIFMTU is 1500
+The result of SIOCGIFFLAGS on LAN-bond is 1443.
+The result of SIOCGIFADDR is 0a.78.08.38.
+The result of SIOCGIFHWADDR is type 1  b4:7a:f1:5f:2b:ac.
+The result of SIOCGIFMETRIC is 0
+The result of SIOCGIFMTU is 1500
+The result of SIOCGIFFLAGS on private-bond is 1443.
+The result of SIOCGIFADDR is ffffffc0.ffffffa8.08.36.
+The result of SIOCGIFHWADDR is type 1  d4:f5:ef:54:1b:3c.
+The result of SIOCGIFMETRIC is 0
+The result of SIOCGIFMTU is 1500

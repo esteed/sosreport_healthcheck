@@ -1,0 +1,34 @@
+handler:  handle_edge_irq
+device:   (null)
+status:   0x00000000
+istate:   0x00004000
+ddepth:   0
+wdepth:   0
+dstate:   0x25401300
+            IRQD_ACTIVATED
+            IRQD_IRQ_STARTED
+            IRQD_SINGLE_TARGET
+            IRQD_AFFINITY_SET
+            IRQD_SETAFFINITY_PENDING
+            IRQD_CAN_RESERVE
+node:     -1
+affinity: 0
+effectiv: 0
+pending:  0-23
+domain:  DMAR-MSI
+ hwirq:   0x3
+ chip:    DMAR-MSI
+  flags:   0x410
+             IRQCHIP_SKIP_SET_WAKE
+ parent:
+    domain:  VECTOR
+     hwirq:   0x3b
+     chip:    APIC
+      flags:   0x0
+     Vector:    36
+     Target:     0
+     move_in_progress: 0
+     is_managed:       0
+     can_reserve:      1
+     has_reserved:     0
+     cleanup_pending:  0

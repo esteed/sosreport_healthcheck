@@ -1,0 +1,56 @@
+Name:	OSWatcher.sh
+Umask:	0022
+State:	S (sleeping)
+Tgid:	11186
+Ngid:	0
+Pid:	11186
+PPid:	1
+TracerPid:	0
+Uid:	54321	54321	54321	54321
+Gid:	54321	54321	54321	54321
+FDSize:	256
+Groups:	54321 54322 54323 54324 54325 54326 54330 
+NStgid:	11186
+NSpid:	11186
+NSpgid:	4312
+NSsid:	4312
+VmPeak:	   10144 kB
+VmSize:	   10144 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    3036 kB
+VmRSS:	    3036 kB
+RssAnon:	     520 kB
+RssFile:	    2516 kB
+RssShmem:	       0 kB
+VmData:	     532 kB
+VmStk:	     132 kB
+VmExe:	    1056 kB
+VmLib:	    2220 kB
+VmPTE:	      68 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+Threads:	1
+SigQ:	1/1543438
+SigPnd:	0000000000000000
+ShdPnd:	0000000000010000
+SigBlk:	0000000000010000
+SigIgn:	0000000000001006
+SigCgt:	0000000000010000
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	0
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	ffffff
+Cpus_allowed_list:	0-23
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	839252
+nonvoluntary_ctxt_switches:	33754

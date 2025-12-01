@@ -1,0 +1,7 @@
+[device]
+managed=true
+perm-hw-addr-fake=F2:C8:08:B6:F5:D7
+connection-uuid=7dc9d491-0dcf-49b3-b5cd-21d2e57466c5
+nm-owned=true
+route-metric-default-effective=301
+route-metric-default-aspired=300

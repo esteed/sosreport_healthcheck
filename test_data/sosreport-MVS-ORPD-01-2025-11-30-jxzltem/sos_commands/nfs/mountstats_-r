@@ -1,0 +1,58 @@
+Stats for 10.120.240.54:/sd/mount/oracle/5ef1a4be-e1a9-4692-b12e-9717759a770d_log_backup_2025-12-01_01-50-31/script mounted on /var/rubrik/oracle/5ef1a4be-e1a9-4692-b12e-9717759a770d_log_backup/script:
+
+RPC statistics:
+  32 RPC requests sent, 32 RPC replies received (0 XIDs not found)
+  average backlog queue length: 0
+
+ACCESS:
+	9 ops (28%) 
+	avg bytes sent per op: 124	avg bytes received per op: 120
+	backlog wait: 0.000000 	RTT: 0.222222 	total execute time: 0.222222 (milliseconds)
+GETATTR:
+	8 ops (25%) 
+	avg bytes sent per op: 117	avg bytes received per op: 112
+	backlog wait: 0.000000 	RTT: 0.125000 	total execute time: 0.125000 (milliseconds)
+LOOKUP:
+	2 ops (6%) 
+	avg bytes sent per op: 156	avg bytes received per op: 228
+	backlog wait: 0.000000 	RTT: 153.500000 	total execute time: 153.500000 (milliseconds)
+READ:
+	2 ops (6%) 
+	avg bytes sent per op: 152	avg bytes received per op: 1514
+	backlog wait: 0.000000 	RTT: 7.500000 	total execute time: 7.500000 (milliseconds)
+FSINFO:
+	2 ops (6%) 
+	avg bytes sent per op: 104	avg bytes received per op: 80
+	backlog wait: 0.000000 	RTT: 225.500000 	total execute time: 225.500000 (milliseconds)
+NULL:
+	1 ops (3%) 
+	avg bytes sent per op: 44	avg bytes received per op: 24
+	backlog wait: 0.000000 	RTT: 0.000000 	total execute time: 0.000000 (milliseconds)
+PATHCONF:
+	1 ops (3%) 
+	avg bytes sent per op: 104	avg bytes received per op: 56
+	backlog wait: 0.000000 	RTT: 0.000000 	total execute time: 0.000000 (milliseconds)
+
+Stats for 10.120.240.54:/sd/mount/oracle/5ef1a4be-e1a9-4692-b12e-9717759a770d_log_backup_2025-12-01_01-50-31/c0 mounted on /var/rubrik/oracle/5ef1a4be-e1a9-4692-b12e-9717759a770d_log_backup/c0:
+
+RPC statistics:
+  32 RPC requests sent, 32 RPC replies received (0 XIDs not found)
+  average backlog queue length: 0
+
+GETATTR:
+	2 ops (6%) 
+	avg bytes sent per op: 104	avg bytes received per op: 112
+	backlog wait: 0.000000 	RTT: 0.000000 	total execute time: 0.000000 (milliseconds)
+FSINFO:
+	2 ops (6%) 
+	avg bytes sent per op: 104	avg bytes received per op: 80
+	backlog wait: 0.000000 	RTT: 3.000000 	total execute time: 3.000000 (milliseconds)
+NULL:
+	1 ops (3%) 
+	avg bytes sent per op: 44	avg bytes received per op: 24
+	backlog wait: 0.000000 	RTT: 0.000000 	total execute time: 0.000000 (milliseconds)
+PATHCONF:
+	1 ops (3%) 
+	avg bytes sent per op: 104	avg bytes received per op: 56
+	backlog wait: 0.000000 	RTT: 0.000000 	total execute time: 0.000000 (milliseconds)
+

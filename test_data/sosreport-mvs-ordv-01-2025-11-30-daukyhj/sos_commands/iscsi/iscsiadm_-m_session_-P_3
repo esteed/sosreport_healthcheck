@@ -1,0 +1,109 @@
+iSCSI Transport Class version 2.0-870
+version 6.2.1.4-1
+Target: iqn.2007-11.com.nimblestorage:mvs-dhci-grp-01-g64498ce4e4952044 (non-flash)
+	Current Portal: 10.120.220.21:3260,2461
+	Persistent Portal: 10.120.220.21:3260,2461
+		**********
+		Interface:
+		**********
+		Iface Name: default
+		Iface Transport: tcp
+		Iface Initiatorname: iqn.1988-12.com.oracle:6b904a98202
+		Iface IPaddress: 10.120.220.43
+		Iface HWaddress: default
+		Iface Netdev: default
+		SID: 1
+		iSCSI Connection State: LOGGED IN
+		iSCSI Session State: LOGGED_IN
+		Internal iscsid Session State: NO CHANGE
+		*********
+		Timeouts:
+		*********
+		Recovery Timeout: 5
+		Target Reset Timeout: 30
+		LUN Reset Timeout: 30
+		Abort Timeout: 15
+		*****
+		CHAP:
+		*****
+		username: <empty>
+		password: ********
+		username_in: <empty>
+		password_in: ********
+		************************
+		Negotiated iSCSI params:
+		************************
+		HeaderDigest: None
+		DataDigest: None
+		MaxRecvDataSegmentLength: 262144
+		MaxXmitDataSegmentLength: 262144
+		FirstBurstLength: 32768
+		MaxBurstLength: 16773120
+		ImmediateData: Yes
+		InitialR2T: Yes
+		MaxOutstandingR2T: 1
+		************************
+		Attached SCSI devices:
+		************************
+		Host Number: 2	State: running
+		scsi2 Channel 00 Id 0 Lun: 1
+			Attached scsi disk sdc		State: running
+		scsi2 Channel 00 Id 0 Lun: 10
+			Attached scsi disk sde		State: running
+		scsi2 Channel 00 Id 0 Lun: 20
+			Attached scsi disk sdg		State: running
+		scsi2 Channel 00 Id 0 Lun: 31
+			Attached scsi disk sdh		State: running
+	Current Portal: 10.120.221.21:3260,2461
+	Persistent Portal: 10.120.221.21:3260,2461
+		**********
+		Interface:
+		**********
+		Iface Name: default
+		Iface Transport: tcp
+		Iface Initiatorname: iqn.1988-12.com.oracle:6b904a98202
+		Iface IPaddress: 10.120.221.43
+		Iface HWaddress: default
+		Iface Netdev: default
+		SID: 2
+		iSCSI Connection State: LOGGED IN
+		iSCSI Session State: LOGGED_IN
+		Internal iscsid Session State: NO CHANGE
+		*********
+		Timeouts:
+		*********
+		Recovery Timeout: 5
+		Target Reset Timeout: 30
+		LUN Reset Timeout: 30
+		Abort Timeout: 15
+		*****
+		CHAP:
+		*****
+		username: <empty>
+		password: ********
+		username_in: <empty>
+		password_in: ********
+		************************
+		Negotiated iSCSI params:
+		************************
+		HeaderDigest: None
+		DataDigest: None
+		MaxRecvDataSegmentLength: 262144
+		MaxXmitDataSegmentLength: 262144
+		FirstBurstLength: 32768
+		MaxBurstLength: 16773120
+		ImmediateData: Yes
+		InitialR2T: Yes
+		MaxOutstandingR2T: 1
+		************************
+		Attached SCSI devices:
+		************************
+		Host Number: 3	State: running
+		scsi3 Channel 00 Id 0 Lun: 1
+			Attached scsi disk sdd		State: running
+		scsi3 Channel 00 Id 0 Lun: 10
+			Attached scsi disk sdf		State: running
+		scsi3 Channel 00 Id 0 Lun: 20
+			Attached scsi disk sdi		State: running
+		scsi3 Channel 00 Id 0 Lun: 31
+			Attached scsi disk sdj		State: running

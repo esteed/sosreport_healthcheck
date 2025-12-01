@@ -1,0 +1,164 @@
+  Configuration setting "dmeventd/filter" unknown.
+  Configuration setting "activation/filter" unknown.
+  Configuration setting "global/filter" unknown.
+  Configuration setting "shell/filter" unknown.
+  Configuration setting "backup/filter" unknown.
+  Configuration setting "log/filter" unknown.
+  Configuration setting "allocation/filter" unknown.
+  Reloading config files
+  Loading config file: /etc/lvm/lvm.conf
+  Configuration setting "dmeventd/filter" unknown.
+  Configuration setting "activation/filter" unknown.
+  Configuration setting "global/filter" unknown.
+  Configuration setting "shell/filter" unknown.
+  Configuration setting "backup/filter" unknown.
+  Configuration setting "log/filter" unknown.
+  Configuration setting "allocation/filter" unknown.
+  global/locking_type not found in config: defaulting to 1
+  WARNING: File locking is disabled.
+  devices/md_component_checks not found in config: defaulting to "auto"
+  devices/multipath_wwids_file not found in config: defaulting to "/etc/multipath/wwids"
+  devices/use_devicesfile not found in config: defaulting to 0
+  Device /dev/md0 metadata_version is none.
+  /dev/sda: size is 468776700 sectors
+  /dev/md0: size is 6442450944 sectors
+  /dev/sda1: size is 1228800 sectors
+  /dev/sda2: size is 4194304 sectors
+  /dev/sda3: size is 356524032 sectors
+  /dev/nimblestorage/TOR-DB-25e9e36cbb179f1e56c9ce900a0acdc80: size is 6442450944 sectors
+  /dev/nimblestorage/TPDM-DB-26340a1d74a94db036c9ce900a0acdc80: size is 157286400 sectors
+  /dev/nimblestorage/ORDV-01-INSTALL-2561fcb46c3315e106c9ce900a0acdc80: size is 209715200 sectors
+  /dev/nimblestorage/IGN-DB-2099aed450ea2df5e6c9ce900a0acdc80: size is 419430400 sectors
+  /dev/sdc: size is 209715200 sectors
+  /dev/sdd: size is 209715200 sectors
+  /dev/sde: size is 6442450944 sectors
+  /dev/sdf: size is 6442450944 sectors
+  /dev/sdg: size is 157286400 sectors
+  /dev/sdh: size is 419430400 sectors
+  /dev/sdi: size is 157286400 sectors
+  /dev/sdj: size is 419430400 sectors
+  devices/global_filter not found in config: defaulting to global_filter = [ "a|.*|" ]
+  Setting devices/filter to filter = [ "r|/dev/nbd.*|", "r|/dev/block/.*|", "a/.*/" ]
+  devices/devicesfile not found in config: defaulting to "system.devices"
+  /dev/sda: using cached size 468776700 sectors
+  /dev/md0: using cached size 6442450944 sectors
+  /dev/sda1: using cached size 1228800 sectors
+  /dev/sda2: using cached size 4194304 sectors
+  /dev/sda3: using cached size 356524032 sectors
+  /dev/nimblestorage/TOR-DB-25e9e36cbb179f1e56c9ce900a0acdc80: using cached size 6442450944 sectors
+  /dev/nimblestorage/TPDM-DB-26340a1d74a94db036c9ce900a0acdc80: using cached size 157286400 sectors
+  /dev/nimblestorage/ORDV-01-INSTALL-2561fcb46c3315e106c9ce900a0acdc80: using cached size 209715200 sectors
+  /dev/nimblestorage/IGN-DB-2099aed450ea2df5e6c9ce900a0acdc80: using cached size 419430400 sectors
+  /dev/sdc: using cached size 209715200 sectors
+  /dev/sdd: using cached size 209715200 sectors
+  /dev/sde: using cached size 6442450944 sectors
+  /dev/sdf: using cached size 6442450944 sectors
+  /dev/sdg: using cached size 157286400 sectors
+  /dev/sdh: using cached size 419430400 sectors
+  /dev/sdi: using cached size 157286400 sectors
+  /dev/sdj: using cached size 419430400 sectors
+  /dev/sda3: using cached size 356524032 sectors
+  /dev/sda3: using cached size 356524032 sectors
+  Obtaining the complete list of VGs to process
+  report/output_format not found in config: defaulting to "basic"
+  log/report_command_log not found in config: defaulting to 0
+  Processing VG ol_mvs-orpd-02 t8fGBJ-yFBi-OenB-sh8g-3ufj-3xW5-x2JpIf
+  metadata/lvs_history_retention_time not found in config: defaulting to 0
+  /dev/sda3: using cached size 356524032 sectors
+  Running command for VG ol_mvs-orpd-02 t8fGBJ-yFBi-OenB-sh8g-3ufj-3xW5-x2JpIf
+  --- Volume group ---
+  VG Name               ol_mvs-orpd-02
+  System ID             
+  Format                lvm2
+  Metadata Areas        1
+  Metadata Sequence No  4
+  VG Access             read/write
+  VG Status             resizable
+  MAX LV                0
+  Cur LV                3
+  Open LV               3
+  Max PV                0
+  Cur PV                1
+  Act PV                1
+  VG Size               170.00 GiB
+  PE Size               4.00 MiB
+  Total PE              43520
+  Alloc PE / Size       43520 / 170.00 GiB
+  Free  PE / Size       0 / 0   
+  VG UUID               t8fGBJ-yFBi-OenB-sh8g-3ufj-3xW5-x2JpIf
+   
+  Adding ol_mvs-orpd-02/root to the list of LVs to be processed.
+  Adding ol_mvs-orpd-02/home to the list of LVs to be processed.
+  Adding ol_mvs-orpd-02/swap to the list of LVs to be processed.
+  Processing LV root in VG ol_mvs-orpd-02.
+  --- Logical volume ---
+  global/lvdisplay_shows_full_device_path not found in config: defaulting to 0
+  LV Path                /dev/ol_mvs-orpd-02/root
+  LV Name                root
+  VG Name                ol_mvs-orpd-02
+  LV UUID                HeQM6y-Dnx3-mg0t-SqSA-urCC-P9Mq-bEnc1w
+  LV Write Access        read/write
+  LV Creation host, time mvs-orpd-02, 2021-10-22 10:14:22 -0500
+  LV Status              available
+  # open                 1
+  LV Size                100.00 GiB
+  Current LE             25600
+  Segments               1
+  Allocation             inherit
+  Read ahead sectors     auto
+  - currently set to     8192
+  Block device           252:0
+   
+  Processing LV home in VG ol_mvs-orpd-02.
+  --- Logical volume ---
+  global/lvdisplay_shows_full_device_path not found in config: defaulting to 0
+  LV Path                /dev/ol_mvs-orpd-02/home
+  LV Name                home
+  VG Name                ol_mvs-orpd-02
+  LV UUID                wyv9Q0-k7MP-qt0b-0I54-nenM-V2ok-PlLSkJ
+  LV Write Access        read/write
+  LV Creation host, time mvs-orpd-02, 2021-10-22 10:14:22 -0500
+  LV Status              available
+  # open                 1
+  LV Size                30.00 GiB
+  Current LE             7680
+  Segments               1
+  Allocation             inherit
+  Read ahead sectors     auto
+  - currently set to     8192
+  Block device           252:2
+   
+  Processing LV swap in VG ol_mvs-orpd-02.
+  --- Logical volume ---
+  global/lvdisplay_shows_full_device_path not found in config: defaulting to 0
+  LV Path                /dev/ol_mvs-orpd-02/swap
+  LV Name                swap
+  VG Name                ol_mvs-orpd-02
+  LV UUID                fXrvUe-Wt8o-N2sR-tmy2-WVVp-peXX-TOpCU4
+  LV Write Access        read/write
+  LV Creation host, time mvs-orpd-02, 2021-10-22 10:14:23 -0500
+  LV Status              available
+  # open                 2
+  LV Size                40.00 GiB
+  Current LE             10240
+  Segments               1
+  Allocation             inherit
+  Read ahead sectors     auto
+  - currently set to     8192
+  Block device           252:1
+   
+  --- Physical volumes ---
+  PV Name               /dev/sda3     
+  PV UUID               uz2fDf-14Bb-EIOh-h4hk-5v04-SmjX-lCJ1DP
+  PV Status             allocatable
+  Total PE / Free PE    43520 / 0
+   
+  Reloading config files
+  Loading config file: /etc/lvm/lvm.conf
+  Configuration setting "dmeventd/filter" unknown.
+  Configuration setting "activation/filter" unknown.
+  Configuration setting "global/filter" unknown.
+  Configuration setting "shell/filter" unknown.
+  Configuration setting "backup/filter" unknown.
+  Configuration setting "log/filter" unknown.
+  Configuration setting "allocation/filter" unknown.

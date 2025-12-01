@@ -1,0 +1,3 @@
+DEVICE  TYPE      STATE                   CONNECTION 
+enp0s3  ethernet  connected               enp0s3     
+lo      loopback  connected (externally)  lo         

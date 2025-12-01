@@ -1,0 +1,9 @@
+Model: Linux Software RAID Array (md)
+Disk /dev/md1: 104857600s
+Sector size (logical/physical): 512B/512B
+Partition Table: loop
+Disk Flags: 
+
+Number  Start  End         Size        File system  Flags
+ 1      0s     104857599s  104857600s  xfs
+

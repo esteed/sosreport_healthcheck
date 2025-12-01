@@ -1,0 +1,12 @@
+Nov 22 18:00:20 MVS-ORPD-01.mayvl.local systemd[1]: Starting NTP client/server...
+Nov 22 18:00:20 MVS-ORPD-01.mayvl.local chronyd[2781]: chronyd version 4.5 starting (+CMDMON +NTP +REFCLOCK +RTC +PRIVDROP +SCFILTER +SIGND +ASYNCDNS +NTS +SECHASH +IPV6 +DEBUG)
+Nov 22 18:00:20 MVS-ORPD-01.mayvl.local chronyd[2781]: Loaded 0 symmetric keys
+Nov 22 18:00:20 MVS-ORPD-01.mayvl.local chronyd[2781]: Frequency -13.270 +/- 0.034 ppm read from /var/lib/chrony/drift
+Nov 22 18:00:20 MVS-ORPD-01.mayvl.local chronyd[2781]: Using right/UTC timezone to obtain leap second data
+Nov 22 18:00:20 MVS-ORPD-01.mayvl.local systemd[1]: Started NTP client/server.
+Nov 22 18:00:25 MVS-ORPD-01.mayvl.local chronyd[2781]: Selected source 141.11.228.173 (2.pool.ntp.org)
+Nov 22 18:00:25 MVS-ORPD-01.mayvl.local chronyd[2781]: System clock wrong by 36.510789 seconds
+Nov 22 18:01:01 MVS-ORPD-01.mayvl.local chronyd[2781]: System clock was stepped by 36.510789 seconds
+Nov 22 18:01:01 MVS-ORPD-01.mayvl.local chronyd[2781]: System clock TAI offset set to 37 seconds
+Nov 25 18:24:33 MVS-ORPD-01.mayvl.local chronyd[2781]: Detected falseticker 12.205.28.193 (2.pool.ntp.org)
+-- Logs begin at Sat 2025-11-22 18:00:03 CST, end at Sun 2025-11-30 19:50:48 CST. --

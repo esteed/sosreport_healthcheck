@@ -1,0 +1,7 @@
+Verification failed, current system settings differ from the preset profile.
+You can mostly fix this by restarting the TuneD daemon, e.g.:
+  systemctl restart tuned
+or
+  service tuned restart
+Sometimes (if some plugins like bootloader are used) a reboot may be required.
+See TuneD log file ('/var/log/tuned/tuned.log') for details.

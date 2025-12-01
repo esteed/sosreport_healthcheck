@@ -1,0 +1,2 @@
+klist: Key table file '/var/kerberos/krb5kdc/.k5*' not found while starting keytab scan
+Keytab name: FILE:/var/kerberos/krb5kdc/.k5*

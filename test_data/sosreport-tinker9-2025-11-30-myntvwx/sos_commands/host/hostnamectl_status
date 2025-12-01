@@ -1,0 +1,13 @@
+ Static hostname: tinker9
+       Icon name: computer-vm
+         Chassis: vm 🖴
+      Machine ID: f20e502270e94d1f9152a47b4f3194b7
+         Boot ID: dff7a598b5224847a4f617897dd7ac50
+  Virtualization: oracle
+Operating System: Oracle Linux Server 9.6
+     CPE OS Name: cpe:/o:oracle:linux:9:6:server
+          Kernel: Linux 5.15.0-313.189.5.2.el9uek.x86_64
+    Architecture: x86-64
+ Hardware Vendor: innotek GmbH
+  Hardware Model: VirtualBox
+Firmware Version: VirtualBox

@@ -1,0 +1,63 @@
+total 2084
+drwxr-xr-x.  3 root root system_u:object_r:lib_t:s0   4096 Oct 16 18:52 .
+dr-xr-xr-x. 58 root root system_u:object_r:lib_t:s0  45056 Oct 16 18:54 ..
+-rwxr-xr-x   1 root root ?                           20144 Aug 26 04:41 pam_access.so
+-rwxr-xr-x   1 root root ?                           11704 Jan 12  2024 pam_cap.so
+-rwxr-xr-x   1 root root ?                           11752 Aug 26 04:41 pam_chroot.so
+-rwxr-xr-x   1 root root ?                           29032 Aug 26 04:41 pam_console.so
+-rwxr-xr-x   1 root root ?                           20016 Aug 26 04:41 pam_cracklib.so
+-rwxr-xr-x   1 root root ?                           11840 Aug 26 04:41 pam_debug.so
+-rwxr-xr-x   1 root root ?                            7600 Aug 26 04:41 pam_deny.so
+-rwxr-xr-x   1 root root ?                           11856 Aug 26 04:41 pam_echo.so
+-rwxr-xr-x   1 root root ?                           20200 Aug 26 04:41 pam_env.so
+-rwxr-xr-x   1 root root ?                           15920 Aug 26 04:41 pam_exec.so
+-rwxr-xr-x   1 root root ?                           11768 Aug 26 04:41 pam_faildelay.so
+-rwxr-xr-x   1 root root ?                           24728 Aug 26 04:41 pam_faillock.so
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0     24 Sep  4 16:48 pam_filter
+-rwxr-xr-x   1 root root ?                           15952 Aug 26 04:41 pam_filter.so
+-rwxr-xr-x   1 root root ?                           11752 Aug 26 04:41 pam_ftp.so
+-rwxr-xr-x   1 root root ?                           15928 Aug 26 04:41 pam_group.so
+-rwxr-xr-x   1 root root ?                           11792 Aug 26 04:41 pam_issue.so
+-rwxr-xr-x   1 root root ?                           11856 Aug 26 04:41 pam_keyinit.so
+-rwxr-xr-x   1 root root ?                           20176 Aug 26 04:41 pam_lastlog.so
+-rwxr-xr-x   1 root root ?                           24096 Aug 26 04:41 pam_limits.so
+-rwxr-xr-x   1 root root ?                           11800 Aug 26 04:41 pam_listfile.so
+-rwxr-xr-x   1 root root ?                           11792 Aug 26 04:41 pam_localuser.so
+-rwxr-xr-x   1 root root ?                           11808 Aug 26 04:41 pam_loginuid.so
+-rwxr-xr-x   1 root root ?                           15896 Aug 26 04:41 pam_mail.so
+-rwxr-xr-x   1 root root ?                           11752 Aug 26 04:41 pam_mkhomedir.so
+-rwxr-xr-x   1 root root ?                           11840 Aug 26 04:41 pam_motd.so
+-rwxr-xr-x   1 root root ?                           49512 Aug 26 04:41 pam_namespace.so
+-rwxr-xr-x   1 root root ?                           11816 Aug 26 04:41 pam_nologin.so
+-rwxr-xr-x   1 root root ?                           41880 Mar 31  2023 pam_oddjob_mkhomedir.so
+-rwxr-xr-x   1 root root ?                            7688 Aug 26 04:41 pam_permit.so
+-rwxr-xr-x   1 root root ?                            7664 Aug 26 04:41 pam_postgresok.so
+-rwxr-xr-x   1 root root ?                           24632 Aug 26 04:41 pam_pwhistory.so
+-rwxr-xr-x   1 root root ?                           11760 Apr  1  2023 pam_pwquality.so
+-rwxr-xr-x   1 root root ?                           11760 Aug 26 04:41 pam_rhosts.so
+-rwxr-xr-x   1 root root ?                           11816 Aug 26 04:41 pam_rootok.so
+-rwxr-xr-x   1 root root ?                           11816 Aug 26 04:41 pam_securetty.so
+-rwxr-xr-x   1 root root ?                           24208 Aug 26 04:41 pam_selinux.so
+lrwxrwxrwx   1 root root ?                              15 Aug 26 04:41 pam_selinux_permit.so -> pam_sepermit.so
+-rwxr-xr-x   1 root root ?                           15928 Aug 26 04:41 pam_sepermit.so
+-rwxr-xr-x   1 root root ?                           11784 Aug 26 04:41 pam_shells.so
+-rwxr-xr-x   1 root root ?                           62152 Jun  3 04:43 pam_sss.so
+-rwxr-xr-x   1 root root ?                           29080 Jun  3 04:43 pam_sss_gss.so
+-rwxr-xr-x   1 root root ?                           16000 Aug 26 04:41 pam_stress.so
+-rwxr-xr-x   1 root root ?                           15976 Aug 26 04:41 pam_succeed_if.so
+-rwxr-xr-x   1 root root ?                          944688 Jul 24 14:12 pam_systemd.so
+-rwxr-xr-x   1 root root ?                           15912 Aug 26 04:41 pam_time.so
+-rwxr-xr-x   1 root root ?                           24832 Aug 26 04:41 pam_timestamp.so
+-rwxr-xr-x   1 root root ?                           15920 Aug 26 04:41 pam_tty_audit.so
+-rwxr-xr-x   1 root root ?                           11776 Aug 26 04:41 pam_umask.so
+-rwxr-xr-x   1 root root ?                           58112 Aug 26 04:41 pam_unix.so
+lrwxrwxrwx   1 root root ?                              11 Aug 26 04:41 pam_unix_acct.so -> pam_unix.so
+lrwxrwxrwx   1 root root ?                              11 Aug 26 04:41 pam_unix_auth.so -> pam_unix.so
+lrwxrwxrwx   1 root root ?                              11 Aug 26 04:41 pam_unix_passwd.so -> pam_unix.so
+lrwxrwxrwx   1 root root ?                              11 Aug 26 04:41 pam_unix_session.so -> pam_unix.so
+-rwxr-xr-x   1 root root ?                           15936 Aug 26 04:41 pam_userdb.so
+-rwxr-xr-x   1 root root ?                           11864 Aug 26 04:41 pam_usertype.so
+-rwxr-xr-x   1 root root ?                            7704 Aug 26 04:41 pam_warn.so
+-rwxr-xr-x   1 root root ?                           11800 Aug 26 04:41 pam_wheel.so
+-rwxr-xr-x   1 root root ?                          109592 Oct  7 04:16 pam_winbind.so
+-rwxr-xr-x   1 root root ?                           24088 Aug 26 04:41 pam_xauth.so

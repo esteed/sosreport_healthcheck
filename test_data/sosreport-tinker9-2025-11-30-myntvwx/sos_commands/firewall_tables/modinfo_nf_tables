@@ -1,0 +1,6 @@
+name:           nf_tables
+filename:       (builtin)
+alias:          nfnetlink-subsys-10
+author:         Patrick McHardy <kaber@trash.net>
+license:        GPL
+file:           net/netfilter/nf_tables

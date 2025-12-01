@@ -1,0 +1,4 @@
+Private flags for eno5:
+iSCSI offload support : off
+FCoE offload support  : on
+Storage only interface: off

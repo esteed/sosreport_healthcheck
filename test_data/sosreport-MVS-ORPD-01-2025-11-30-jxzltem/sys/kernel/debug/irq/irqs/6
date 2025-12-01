@@ -1,0 +1,38 @@
+handler:  handle_edge_irq
+device:   (null)
+status:   0x00004000
+istate:   0x00004000
+ddepth:   1
+wdepth:   0
+dstate:   0x25038000
+            IRQD_IRQ_DISABLED
+            IRQD_IRQ_MASKED
+            IRQD_SINGLE_TARGET
+            IRQD_MOVE_PCNTXT
+            IRQD_CAN_RESERVE
+node:     0
+affinity: 0-23
+effectiv: 0
+pending:  
+domain:  IO-APIC-IR-0
+ hwirq:   0x6
+ chip:    IR-IO-APIC
+  flags:   0x410
+             IRQCHIP_SKIP_SET_WAKE
+ parent:
+    domain:  INTEL-IR-3
+     hwirq:   0x50000
+     chip:    INTEL-IR
+      flags:   0x0
+     parent:
+        domain:  VECTOR
+         hwirq:   0x6
+         chip:    APIC
+          flags:   0x0
+         Vector:     0
+         Target:     0
+         move_in_progress: 0
+         is_managed:       0
+         can_reserve:      1
+         has_reserved:     1
+         cleanup_pending:  0

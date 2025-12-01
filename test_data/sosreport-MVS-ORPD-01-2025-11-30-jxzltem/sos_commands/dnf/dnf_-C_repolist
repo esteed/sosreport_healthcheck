@@ -1,0 +1,7 @@
+This system is receiving updates from Unbreakable Linux Network or Spacewalk.
+repo id                     repo name
+ol8_x86_64_UEKR6            Unbreakable Enterprise Kernel Release 6 for Oracle Linux 8 (x86_64)
+ol8_x86_64_appstream        Oracle Linux 8 Application Stream Packages  (x86_64)
+ol8_x86_64_baseos_latest    Oracle Linux 8 BaseOS Latest  (x86_64)
+packages-microsoft-com-prod packages-microsoft-com-prod
+snowflake-odbc              snowflake-odbc

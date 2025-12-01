@@ -1,0 +1,4 @@
+PR in (Read reservation): command not supported
+sg_persist failed: Illegal request, Invalid opcode
+  HPE       LOGICAL VOLUME    3.53
+  Peripheral device type: disk

@@ -1,0 +1,2 @@
+#Allow admins to sudo anything
+%IT\ Linux\ Admins      ALL=(ALL)       NOPASSWD:       ALL

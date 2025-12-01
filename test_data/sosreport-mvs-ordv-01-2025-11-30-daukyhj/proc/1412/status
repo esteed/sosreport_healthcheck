@@ -1,0 +1,56 @@
+Name:	elastic-endpoin
+Umask:	0022
+State:	S (sleeping)
+Tgid:	1412
+Ngid:	0
+Pid:	1412
+PPid:	1
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	2048
+Groups:	 
+NStgid:	1412
+NSpid:	1412
+NSpgid:	1412
+NSsid:	1412
+VmPeak:	 1063088 kB
+VmSize:	 1063088 kB
+VmLck:	       0 kB
+VmPin:	   36864 kB
+VmHWM:	  175212 kB
+VmRSS:	  141440 kB
+RssAnon:	   81732 kB
+RssFile:	   59708 kB
+RssShmem:	       0 kB
+VmData:	  941748 kB
+VmStk:	     132 kB
+VmExe:	   20208 kB
+VmLib:	    5876 kB
+VmPTE:	    1372 kB
+VmSwap:	    6736 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+Threads:	57
+SigQ:	11/1543438
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000001000
+SigCgt:	00000001c18046fe
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	0
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	ffffff
+Cpus_allowed_list:	0-23
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	65248
+nonvoluntary_ctxt_switches:	52

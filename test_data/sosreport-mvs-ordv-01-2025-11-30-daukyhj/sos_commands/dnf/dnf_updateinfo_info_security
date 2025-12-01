@@ -1,0 +1,828 @@
+This system is receiving updates from Unbreakable Linux Network or Spacewalk.
+Last metadata expiration check: 1:22:20 ago on Sun Nov 30 18:31:23 2025.
+===============================================================================
+   bind security update
+===============================================================================
+  Update ID: ELSA-2025-19835
+       Type: security
+    Updated: 2025-11-04 18:00:00
+       CVEs: CVE-2025-40778
+Description: [32:9.11.36-16.6]
+           : - Address various spoofing attacks (CVE-2025-40778)
+           : 
+           : [32:9.11.36-16.5]
+           : - Add support for max-records-per-type and max-types-per-name options
+           :   (RHEL-61936)
+           : - Support reading of new options also in named-checkconf -z, v2
+   Severity: Important
+
+===============================================================================
+   cups security update
+===============================================================================
+  Update ID: ELSA-2025-22063
+       Type: security
+    Updated: 2025-11-24 18:00:00
+       CVEs: CVE-2025-58364
+Description: [1:2.2.6-64]
+           : - RHEL-122666 CVE-2025-58364 cups: Null Pointer Dereference in CUPS ipp_read_io() Leading to Remote DoS
+   Severity: Moderate
+
+===============================================================================
+   expat security update
+===============================================================================
+  Update ID: ELSA-2025-21776
+       Type: security
+    Updated: 2025-11-19 18:00:00
+       CVEs: CVE-2025-59375
+Description: [2.5.0-1]
+           : - Rebase to version 2.5.0
+           : - Fix CVE-2025-59375
+           : - Resolves: RHEL-114618
+   Severity: Important
+
+===============================================================================
+   java-1.8.0-openjdk security update
+===============================================================================
+  Update ID: ELSA-2025-18815
+       Type: security
+    Updated: 2025-10-23 19:00:00
+       CVEs: CVE-2025-53057
+           : CVE-2025-53066
+Description: [1:1.8.0.472.b08-1.0.1]
+           : - Add Oracle vendor bug URL [Orabug: 34340155]
+           : 
+           : [1:1.8.0.472.b08-1]
+           : - Update to 8u472-b08 (GA).
+           : - Update release notes for 8u472-b08.
+           : - Drop local JDK-8339414 fix as this is now included upstream
+           : - Reset rpmrelease to 1 now there are no other RPM builds on RHEL 9
+           : - Sync the copy of the portable specfile with the latest update
+           : - ** This tarball is embargoed until 2025-10-21 @ 1pm PT. **
+           : - Resolves: RHEL-118767
+           : - Resolves: RHEL-119455
+           : 
+           : [1:1.8.0.462.b08-5]
+           : - Update get_bundle_versions.sh to match other scripts
+           : - * get_bundle_versions.sh: Add license
+           : - * get_bundle_versions.sh: Set compile-command in Emacs
+           : - * get_bundle_versions.sh: Use different error codes for different failures
+           : - * get_bundle_versions.sh: Remove unneeded '.' in JPEG version
+           : - * get_bundle_versions.sh: shellcheck: Double-quote variable references (SC2086)
+           : - * get_bundle_versions.sh: shellcheck: Drop use of cat and pass file to awk directly (SC2002)
+           : - Add OpenJDK 8u support to get_bundle_versions.sh
+           : - Print bundle updates and backouts at end of openjdk_news.sh output
+           : - Refer user to get_bundle_versions.sh when bundle updates are found by openjdk_news.sh
+           : - Add timezone data update check to openjdk_news.sh
+           : - Add duplicate check to openjdk_news.sh
+           : - Exit if no fixes are obtained rather than try to run filters in openjdk_news.sh
+           : - Sync the copy of the portable specfile with the latest update
+           : - Resolves: RHEL-119329
+           : 
+           : [1:1.8.0.462.b08-5]
+           : - Add script to obtain bundled library versions from OpenJDK sources
+           : - Related: RHEL-119329
+           : 
+           : [1:1.8.0.462.b08-5]
+           : - Warn about bundled provide version bumps and backouts in openjdk_news.sh
+           : - Related: RHEL-119329
+           : 
+           : [1:1.8.0.462.b08-5]
+           : - Bump rpmrelease for move to portables only on RHEL 8
+           : - Resolves: RHEL-118775
+           : 
+           : [1:1.8.0.462.b08-4]
+           : - Bump rpmrelease for CentOS build
+           : - Remove obsolete hack to hardcode newer portable version on RHEL
+           : - Related: RHEL-101648
+           : - Related: RHEL-102312
+           : - Related: RHEL-97496
+   Severity: Moderate
+
+===============================================================================
+   kernel security update
+===============================================================================
+  Update ID: ELSA-2025-18297
+       Type: security
+    Updated: 2025-10-19 19:00:00
+       CVEs: CVE-2023-53373
+           : CVE-2025-39751
+           : CVE-2025-39757
+Description: [4.18.0-553.80.1_10.OL8]
+           : - Update Oracle Linux certificates (Kevin Lyons)
+           : - Disable signing for aarch64 (Ilya Okomin)
+           : - Oracle Linux RHCK Module Signing Key was added to the kernel trusted keys list (olkmod_signing_key.pem) [Orabug: 29539237]
+           : - Update x509.genkey [Orabug: 24817676]
+           : - Conflict with shim-ia32 and shim-x64 <= 15.3-1.0.3
+           : - Remove upstream reference during boot (Kevin Lyons) [Orabug: 34750652]
+           : - Add new Oracle Linux Driver Signing (key 1) certificate [Orabug: 37985772]
+           : 
+           : [4.18.0-553.80.1_10]
+           : - block: remove some blk_mq_hw_ctx debugfs entries (Ricardo Robaina) [RHEL-8816]
+           : - blk-mq: Remove the hctx 'run' debugfs attribute (Ricardo Robaina) [RHEL-8816]
+           : - block: remove debugfs blk_mq_ctx dispatched/merged/completed attributes (Ricardo Robaina) [RHEL-8816]
+           : - ALSA: hda/ca0132: Fix buffer overflow in add_tuning_control (CKI Backport Bot) [RHEL-114840] {CVE-2025-39751}
+           : - crypto: seqiv - Handle EBUSY correctly (CKI Backport Bot) [RHEL-117228] {CVE-2023-53373}
+           : - ALSA: usb-audio: Validate UAC3 power domain descriptors, too (Jaroslav Kysela) [RHEL-114681] {CVE-2025-38729}
+           : - ALSA: usb-audio: Fix size validation in convert_chmap_v3() (Jaroslav Kysela) [RHEL-114681]
+           : - ALSA: usb-audio: Validate UAC3 cluster segment descriptors (Jaroslav Kysela) [RHEL-114681] {CVE-2025-39757}
+   Severity: Moderate
+
+===============================================================================
+   kernel security update
+===============================================================================
+  Update ID: ELSA-2025-19102
+       Type: security
+    Updated: 2025-10-26 19:00:00
+       CVEs: CVE-2022-50386
+           : CVE-2023-53297
+           : CVE-2023-53386
+           : CVE-2025-39817
+           : CVE-2025-39841
+           : CVE-2025-39849
+Description: [4.18.0-553.81.1]
+           : - Update Oracle Linux certificates (Kevin Lyons)
+           : - Disable signing for aarch64 (Ilya Okomin)
+           : - Oracle Linux RHCK Module Signing Key was added to the kernel trusted keys list (olkmod_signing_key.pem) [Orabug: 29539237]
+           : - Update x509.genkey [Orabug: 24817676]
+           : - Conflict with shim-ia32 and shim-x64 <= 15.3-1.0.3
+           : - Remove upstream reference during boot (Kevin Lyons) [Orabug: 34750652]
+           : - Add new Oracle Linux Driver Signing (key 1) certificate [Orabug: 37985772]
+           : 
+           : [4.18.0-553.81.1]
+           : - Bluetooth: L2CAP: Fix user-after-free (CKI Backport Bot) [RHEL-117369] {CVE-2022-50386}
+           : - Bluetooth: Fix potential use-after-free when clear keys (CKI Backport Bot) [RHEL-117193] {CVE-2023-53386}
+           : - efivarfs: Fix slab-out-of-bounds in efivarfs_d_compare (CKI Backport Bot) [RHEL-117924] {CVE-2025-39817}
+           : - scsi: lpfc: Fix buffer free/clear order in deferred receive path (CKI Backport Bot) [RHEL-117707] {CVE-2025-39841}
+           : - mm, meminit: recalculate pcpu batch and high limits after init completes (Audra Mitchell) [RHEL-108920]
+           : - Bluetooth: L2CAP: fix 'bad unlock balance' in l2cap_disconnect_rsp (CKI Backport Bot) [RHEL-118478] {CVE-2023-53297}
+           : - net/mlx5: Stop waiting for PCI if pci channel is offline (CKI Backport Bot) [RHEL-114111]
+           : - mm/shmem: fix potential dead loop in shmem_unuse() (Rafael Aquini) [RHEL-104909]
+           : - mm/gup: fix wrongly calculated returned value in fault_in_safe_writeable() (Rafael Aquini) [RHEL-104909]
+           : - mm: fix apply_to_existing_page_range() (Rafael Aquini) [RHEL-104909]
+           : - arm64: mm: Correct the update of max_pfn (Rafael Aquini) [RHEL-104909]
+           : - mm, percpu: do not consider sleepable allocations atomic (Rafael Aquini) [RHEL-104909]
+           : - mm/hugetlb: wait for hugetlb folios to be freed (Rafael Aquini) [RHEL-104909]
+           : - x86/mm: Fix flush_tlb_range() when used for zapping normal PMDs (Rafael Aquini) [RHEL-104909]
+           : - x86/mm/pat: cpa-test: fix length for CPA_ARRAY test (Rafael Aquini) [RHEL-104909]
+           : - arm64: Fix KASAN random tag seed initialization (Rafael Aquini) [RHEL-104909]
+           : - mm/numa_balancing: teach mpol_to_str about the balancing mode (Rafael Aquini) [RHEL-104909]
+           : - s390/mm: Fix clearing storage keys for huge pages (Rafael Aquini) [RHEL-104909]
+           : - s390/mm: Fix storage key clearing for guest huge pages (Rafael Aquini) [RHEL-104909]
+           : - mm/slub, kunit: Use inverted data to corrupt kmem cache (Rafael Aquini) [RHEL-104909]
+           : - mm: memcg: use larger batches for proactive reclaim (Rafael Aquini) [RHEL-104909]
+           : - mm: memcg: don't periodically flush stats when memcg is disabled (Rafael Aquini) [RHEL-104909]
+           : - mm: writeback: ratelimit stat flush from mem_cgroup_wb_stats (Rafael Aquini) [RHEL-104909]
+           : - mm: memcontrol: don't throttle dying tasks on memory.high (Rafael Aquini) [RHEL-104909]
+           : - arm64: mm: Always make sw-dirty PTEs hw-dirty in pte_modify (Rafael Aquini) [RHEL-104909]
+           : - arm64/mm: Set only the PTE_DIRTY bit while preserving the HW dirty state (Rafael Aquini) [RHEL-104909]
+           : - base/node.c: initialize the accessor list before registering (Rafael Aquini) [RHEL-104909]
+           : - mm: hugetlb: eliminate memory-less nodes handling (Rafael Aquini) [RHEL-104909]
+           : - mm: hugetlb: simplify per-node sysfs creation and removal (Rafael Aquini) [RHEL-104909]
+           : - powerpc/pseries: fix potential memory leak in init_cpu_associativity() (Rafael Aquini) [RHEL-104909]
+           : - writeback, cgroup: switch inodes with dirty timestamps to release dying cgwbs (Rafael Aquini) [RHEL-104909]
+           : - vfs: fix readahead(2) on block devices (Rafael Aquini) [RHEL-104909]
+           : - mm/page_alloc: correct start page when guard page debug is enabled (Rafael Aquini) [RHEL-104909]
+           : - mm/memory_hotplug: use pfn math in place of direct struct page manipulation (Rafael Aquini) [RHEL-104909]
+           : - mm/cma: use nth_page() in place of direct struct page manipulation (Rafael Aquini) [RHEL-104909]
+           : - slab: kmalloc_size_roundup() must not return 0 for non-zero size (Rafael Aquini) [RHEL-104909]
+           : - mm: memcontrol: fix GFP_NOFS recursion in memory.high enforcement (Rafael Aquini) [RHEL-104909]
+           : - mm/vmalloc: add a safer version of find_vm_area() for debug (Rafael Aquini) [RHEL-104909]
+           : - mm/vmalloc: extend __find_vmap_area() with one more argument (Rafael Aquini) [RHEL-104909]
+           : - mm: memory-failure: fix unexpected return value in soft_offline_page() (Rafael Aquini) [RHEL-104909]
+           : - mm: memory-failure: kill soft_offline_free_page() (Rafael Aquini) [RHEL-104909]
+           : - radix tree: remove unused variable (Rafael Aquini) [RHEL-104909]
+           : - mm: add a call to flush_cache_vmap() in vmap_pfn() (Rafael Aquini) [RHEL-104909]
+           : - tmpfs: verify {g,u}id mount options correctly (Rafael Aquini) [RHEL-104909]
+           : - powerpc/mm/altmap: Fix altmap boundary check (Rafael Aquini) [RHEL-104909]
+           : - powerpc/mm/dax: Fix the condition when checking if altmap vmemap can cross-boundary (Rafael Aquini) [RHEL-104909]
+           : - writeback: fix dereferencing NULL mapping->host on writeback_page_template (Rafael Aquini) [RHEL-104909]
+           : - x86/mm: Avoid using set_pgd() outside of real PGD pages (Rafael Aquini) [RHEL-104909]
+           : - mm: vmalloc must set pte via arch code (Rafael Aquini) [RHEL-104909]
+           : - mm: zswap: shrink until can accept (Rafael Aquini) [RHEL-104909]
+           : - mm, compaction: finish pageblocks on complete migration failure (Rafael Aquini) [RHEL-104909]
+           : - mm, compaction: finish scanning the current pageblock if requested (Rafael Aquini) [RHEL-104909]
+           : - mm, compaction: check if a page has been captured before draining PCP pages (Rafael Aquini) [RHEL-104909]
+           : - mm, compaction: rename compact_control->rescan to finish_pageblock (Rafael Aquini) [RHEL-104909]
+           : - mm/compaction: move compaction_suitable's comment to right place (Rafael Aquini) [RHEL-104909]
+           : - mm/compaction: rename 'start_pfn' to 'iteration_start_pfn' in compact_zone() (Rafael Aquini) [RHEL-104909]
+           : - mm: memcg: fix NULL pointer in mem_cgroup_track_foreign_dirty_slowpath() (Rafael Aquini) [RHEL-104909]
+           : - Revert 'mm/compaction: fix set skip in fast_find_migrateblock' (Rafael Aquini) [RHEL-104909]
+           : - mm/page_reporting: replace rcu_access_pointer() with rcu_dereference_protected() (Rafael Aquini) [RHEL-104909]
+           : - mm/compaction: fix set skip in fast_find_migrateblock (Rafael Aquini) [RHEL-104909]
+           : - memregion: Fix memregion_free() fallback definition (Rafael Aquini) [RHEL-104909]
+           : - s390/extable: fix exception table sorting (Rafael Aquini) [RHEL-104909]
+           : - shmem: shmem_writepage() split unlikely i915 THP (Rafael Aquini) [RHEL-104909]
+           : - huge tmpfs: decide stat.st_blksize by shmem_is_huge() (Rafael Aquini) [RHEL-104909]
+           : - huge tmpfs: shmem_is_huge(vma, inode, index) (Rafael Aquini) [RHEL-104909]
+           : - huge tmpfs: SGP_NOALLOC to stop collapse_file() on race (Rafael Aquini) [RHEL-104909]
+           : - huge tmpfs: move shmem_huge_enabled() upwards (Rafael Aquini) [RHEL-104909]
+           : - huge tmpfs: remove shrinklist addition from shmem_setattr() (Rafael Aquini) [RHEL-104909]
+           : - mm,shmem,thp: limit shmem THP allocations to requested zones (Rafael Aquini) [RHEL-104909]
+           : - mm,thp,shm: limit gfp mask to no more than specified (Rafael Aquini) [RHEL-104909]
+           : - mm,thp,shmem: limit shmem THP alloc gfp_mask (Rafael Aquini) [RHEL-104909]
+           : - mm/swap: optimise get_shadow_from_swap_cache (Rafael Aquini) [RHEL-104909]
+           : - mm/shmem: use pagevec_lookup in shmem_unlock_mapping (Rafael Aquini) [RHEL-104909]
+           : - mm: make pagecache tagged lookups return only head pages (Rafael Aquini) [RHEL-104909]
+           : - mm: fix madvise WILLNEED performance problem (Rafael Aquini) [RHEL-104909]
+           : - mm: pagemap.h: fix two kernel-doc markups (Rafael Aquini) [RHEL-104909]
+           : - mm: add find_lock_head (Rafael Aquini) [RHEL-104909]
+           : - mm/shmem: return head page from find_lock_entry (Rafael Aquini) [RHEL-104909]
+           : - mm: convert find_get_entry to return the head page (Rafael Aquini) [RHEL-104909]
+           : - i915: use find_lock_page instead of find_lock_entry (Rafael Aquini) [RHEL-104909]
+           : - proc: optimise smaps for shmem entries (Rafael Aquini) [RHEL-104909]
+           : - mm: optimise madvise WILLNEED (Rafael Aquini) [RHEL-104909]
+           : - mm: use find_get_incore_page in memcontrol (Rafael Aquini) [RHEL-104909]
+           : - mm: factor find_get_incore_page out of mincore_page (Rafael Aquini) [RHEL-104909]
+           : - mm/shmem: fix build without THP (Rafael Aquini) [RHEL-104909]
+           : - mm: huge tmpfs: try to split_huge_page() when punching hole (Rafael Aquini) [RHEL-104909]
+           : - mm/shmem.c: clean code by removing unnecessary assignment (Rafael Aquini) [RHEL-104909]
+           : - mm/shmem.c: distribute switch variables for initialization (Rafael Aquini) [RHEL-104909]
+           : - include/linux/pagemap.h: optimise find_subpage for !THP (Rafael Aquini) [RHEL-104909]
+           : - mm/filemap.c: unexport find_get_entry (Rafael Aquini) [RHEL-104909]
+           : - include/linux/pagemap.h: rename arguments to find_subpage (Rafael Aquini) [RHEL-104909]
+           : - powerpc/mm: drop #ifdef CONFIG_MMU in is_ioremap_addr() (Rafael Aquini) [RHEL-104909]
+           : - powerpc: remove the __kernel_io_end export (Rafael Aquini) [RHEL-104909]
+           : - mm/shmem: make find_get_pages_range() work for huge page (Rafael Aquini) [RHEL-104909]
+           : - wifi: cfg80211: sme: cap SSID length in __cfg80211_connect_result() (CKI Backport Bot) [RHEL-117577] {CVE-2025-39849}
+           : - dlm: move to rinfo for all middle conversion cases (Alexander Aring) [RHEL-110032]
+   Severity: Moderate
+
+===============================================================================
+   kernel security update
+===============================================================================
+  Update ID: ELSA-2025-19447
+       Type: security
+    Updated: 2025-11-02 18:00:00
+       CVEs: CVE-2023-53226
+           : CVE-2023-53257
+           : CVE-2025-39864
+Description: [4.18.0-553.82.1]
+           : - Update Oracle Linux certificates (Kevin Lyons)
+           : - Disable signing for aarch64 (Ilya Okomin)
+           : - Oracle Linux RHCK Module Signing Key was added to the kernel trusted keys list (olkmod_signing_key.pem) [Orabug: 29539237]
+           : - Update x509.genkey [Orabug: 24817676]
+           : - Conflict with shim-ia32 and shim-x64 <= 15.3-1.0.3
+           : - Remove upstream reference during boot (Kevin Lyons) [Orabug: 34750652]
+           : - Add new Oracle Linux Driver Signing (key 1) certificate [Orabug: 37985772]
+           : 
+           : [4.18.0-553.82.1]
+           : - smb: client: fix missing timestamp updates after utime(2) (Paulo Alcantara) [RHEL-109431]
+           : - cifs: fix leak of iface for primary channel (Paulo Alcantara) [RHEL-109546]
+           : - cifs: reset iface weights when we cannot find a candidate (Paulo Alcantara) [RHEL-109546]
+           : - cifs: deal with the channel loading lag while picking channels (Paulo Alcantara) [RHEL-109546]
+           : - smb3: missing lock when picking channel (Paulo Alcantara) [RHEL-109546] {CVE-2024-35999}
+           : - smb: client: fix potential deadlock when reconnecting channels (Paulo Alcantara) [RHEL-109546] {CVE-2025-38244}
+           : - cifs: update dstaddr whenever channel iface is updated (Paulo Alcantara) [RHEL-109546]
+           : - smb: client: fix oops due to unset link speed (Paulo Alcantara) [RHEL-109546] {CVE-2025-21725}
+           : - smb: client: fix use-after-free of signing key (Paulo Alcantara) [RHEL-109546] {CVE-2024-53179}
+           : - smb: client: fix UAF in smb2_reconnect_server() (Paulo Alcantara) [RHEL-109546] {CVE-2024-35870}
+           : - cifs: failure to add channel on iface should bump up weight (Paulo Alcantara) [RHEL-109546]
+           : - cifs: update iface_last_update on each query-and-update (Paulo Alcantara) [RHEL-109546]
+           : - cifs: do not depend on release_iface for maintaining iface_list (Paulo Alcantara) [RHEL-109546]
+           : - cifs: cifs_chan_is_iface_active should be called with chan_lock held (Paulo Alcantara) [RHEL-109546]
+           : - cifs: account for primary channel in the interface list (Paulo Alcantara) [RHEL-109546]
+           : - cifs: distribute channels across interfaces based on speed (Paulo Alcantara) [RHEL-109546]
+           : - cifs: handle cases where a channel is closed (Paulo Alcantara) [RHEL-109546]
+           : - cifs: force interface update before a fresh session setup (Paulo Alcantara) [RHEL-109546]
+           : - cifs: do not reset chan_max if multichannel is not supported at mount (Paulo Alcantara) [RHEL-109546]
+           : - cifs: reconnect helper should set reconnect for the right channel (Paulo Alcantara) [RHEL-109546]
+           : - smb: client: fix use-after-free bug in cifs_debug_data_proc_show() (Paulo Alcantara) [RHEL-109546] {CVE-2023-52752}
+           : - cifs: print last update time for interface list (Paulo Alcantara) [RHEL-109546]
+           : - cifs: fix session state transition to avoid use-after-free issue (Paulo Alcantara) [RHEL-109546]
+           : - cifs: log session id when a matching ses is not found (Paulo Alcantara) [RHEL-109546]
+           : - cifs: fix session state check in smb2_find_smb_ses (Paulo Alcantara) [RHEL-109546]
+           : - cifs: fix session state check in reconnect to avoid use-after-free issue (Paulo Alcantara) [RHEL-109546]
+           : - cifs: do all necessary checks for credits within or before locking (Paulo Alcantara) [RHEL-109546]
+           : - cifs: fix potential use-after-free bugs in TCP_Server_Info::hostname (Paulo Alcantara) [RHEL-109546]
+           : - cifs: print smb3_fs_context::source when mounting (Paulo Alcantara) [RHEL-109546]
+           : - cifs: protect session status check in smb2_reconnect() (Paulo Alcantara) [RHEL-109546]
+           : - cifs: missing lock when updating session status (Paulo Alcantara) [RHEL-109546]
+           : - cifs: refcount only the selected iface during interface update (Paulo Alcantara) [RHEL-109546]
+           : - cifs: double lock in cifs_reconnect_tcon() (Paulo Alcantara) [RHEL-109546]
+           : - cifs: get rid of dead check in smb2_reconnect() (Paulo Alcantara) [RHEL-109546]
+           : - cifs: avoid races in parallel reconnects in smb1 (Paulo Alcantara) [RHEL-109546]
+           : - cifs: fix missing unload_nls() in smb2_reconnect() (Paulo Alcantara) [RHEL-109546]
+           : - cifs: avoid race conditions with parallel reconnects (Paulo Alcantara) [RHEL-109546]
+           : - cifs: empty interface list when server doesn't support query interfaces (Paulo Alcantara) [RHEL-109546]
+           : - cifs: do not poll server interfaces too regularly (Paulo Alcantara) [RHEL-109546]
+           : - cifs: generate signkey for the channel that's reconnecting (Paulo Alcantara) [RHEL-109546]
+           : - cifs: Move the in_send statistic to __smb_send_rqst() (Paulo Alcantara) [RHEL-109546]
+           : - cifs: prevent data race in cifs_reconnect_tcon() (Paulo Alcantara) [RHEL-109546]
+           : - cifs: reuse cifs_match_ipaddr for comparison of dstaddr too (Paulo Alcantara) [RHEL-109546]
+           : - cifs: match even the scope id for ipv6 addresses (Paulo Alcantara) [RHEL-109546]
+           : - cifs: update ip_addr for ses only for primary chan setup (Paulo Alcantara) [RHEL-109546]
+           : - cifs: use tcon allocation functions even for dummy tcon (Paulo Alcantara) [RHEL-109546]
+           : - cifs: use the least loaded channel for sending requests (Paulo Alcantara) [RHEL-109546]
+           : - cifs: get rid of dns resolve worker (Paulo Alcantara) [RHEL-109546]
+           : - cifs: prevent data race in smb2_reconnect() (Paulo Alcantara) [RHEL-109546]
+           : - cifs: do not query ifaces on smb1 mounts (Paulo Alcantara) [RHEL-109546]
+           : - cifs: fix interface count calculation during refresh (Paulo Alcantara) [RHEL-109546]
+           : - cifs: protect access of TCP_Server_Info::{dstaddr,hostname} (Paulo Alcantara) [RHEL-109546]
+           : - cifs: fix race in assemble_neg_contexts() (Paulo Alcantara) [RHEL-109546]
+           : - cifs: set correct status of tcon ipc when reconnecting (Paulo Alcantara) [RHEL-109546]
+           : - cifs: set correct ipc status after initial tree connect (Paulo Alcantara) [RHEL-109546]
+           : - cifs: set correct tcon status after initial tree connect (Paulo Alcantara) [RHEL-109546]
+           : - cifs: Use after free in debug code (Paulo Alcantara) [RHEL-109546]
+           : - cifs: avoid unnecessary iteration of tcp sessions (Paulo Alcantara) [RHEL-109546]
+           : - smb3: interface count displayed incorrectly (Paulo Alcantara) [RHEL-109546]
+           : - cifs: Fix xid leak in cifs_ses_add_channel() (Paulo Alcantara) [RHEL-109546]
+           : - smb3: clarify multichannel warning (Paulo Alcantara) [RHEL-109546]
+           : - smb3: do not log confusing message when server returns no network interfaces (Paulo Alcantara) [RHEL-109546]
+           : - cifs: return correct error in ->calc_signature() (Paulo Alcantara) [RHEL-109546]
+           : - cifs: add missing spinlock around tcon refcount (Paulo Alcantara) [RHEL-109546]
+           : - cifs: fix small mempool leak in SMB2_negotiate() (Paulo Alcantara) [RHEL-109546] {CVE-2022-49938}
+           : - cifs: remove useless parameter 'is_fsctl' from SMB2_ioctl() (Paulo Alcantara) [RHEL-109546]
+           : - cifs: remove unused server parameter from calc_smb_size() (Paulo Alcantara) [RHEL-109546]
+           : - smb3: limit noisy error (Paulo Alcantara) [RHEL-109546]
+           : - cifs: alloc_mid function should be marked as static (Paulo Alcantara) [RHEL-109546]
+           : - cifs: remove 'cifs_' prefix from init/destroy mids functions (Paulo Alcantara) [RHEL-109546]
+           : - cifs: fix wrong unlock before return from cifs_tree_connect() (Paulo Alcantara) [RHEL-109546]
+           : - cifs: avoid use of global locks for high contention data (Paulo Alcantara) [RHEL-109546]
+           : - cifs: remove remaining build warnings (Paulo Alcantara) [RHEL-109546]
+           : - cifs: remove minor build warning (Paulo Alcantara) [RHEL-109546]
+           : - cifs: remove some camelCase and also some static build warnings (Paulo Alcantara) [RHEL-109546]
+           : - cifs: remove unnecessary (void*) conversions. (Paulo Alcantara) [RHEL-109546]
+           : - cifs: remove unnecessary type castings (Paulo Alcantara) [RHEL-109546]
+           : - cifs: remove redundant initialization to variable mnt_sign_enabled (Paulo Alcantara) [RHEL-109546]
+           : - smb3: check xattr value length earlier (Paulo Alcantara) [RHEL-109546]
+           : - cifs: remove unnecessary locking of chan_lock while freeing session (Paulo Alcantara) [RHEL-109546]
+           : - cifs: fix race condition with delayed threads (Paulo Alcantara) [RHEL-109546]
+           : - cifs: update cifs_ses::ip_addr after failover (Paulo Alcantara) [RHEL-109546]
+           : - cifs: avoid deadlocks while updating iface (Paulo Alcantara) [RHEL-109546]
+           : - cifs: periodically query network interfaces from server (Paulo Alcantara) [RHEL-109546]
+           : - cifs: during reconnect, update interface if necessary (Paulo Alcantara) [RHEL-109546]
+           : - cifs: change iface_list from array to sorted linked list (Paulo Alcantara) [RHEL-109546]
+           : - cifs: when a channel is not found for server, log its connection id (Paulo Alcantara) [RHEL-109546]
+           : - cifs: fix potential deadlock in direct reclaim (Paulo Alcantara) [RHEL-109546]
+           : - cifs: return errors during session setup during reconnects (Paulo Alcantara) [RHEL-109546]
+           : - cifs: remove repeated debug message on cifs_put_smb_ses() (Paulo Alcantara) [RHEL-109546]
+           : - cifs: avoid parallel session setups on same channel (Paulo Alcantara) [RHEL-109546]
+           : - cifs: use new enum for ses_status (Paulo Alcantara) [RHEL-109546]
+           : - cifs: fix incorrect use of list iterator after the loop (Paulo Alcantara) [RHEL-109546]
+           : - cifs: do not use tcpStatus after negotiate completes (Paulo Alcantara) [RHEL-109546]
+           : - cifs: use correct lock type in cifs_reconnect() (Paulo Alcantara) [RHEL-109546]
+           : - cifs: Use kzalloc instead of kmalloc/memset (Paulo Alcantara) [RHEL-109546]
+           : - cifs: force new session setup and tcon for dfs (Paulo Alcantara) [RHEL-109546]
+           : - cifs: fix potential race with cifsd thread (Paulo Alcantara) [RHEL-109546]
+           : - smb3: cleanup and clarify status of tree connections (Paulo Alcantara) [RHEL-109546]
+           : - cifs: use a different reconnect helper for non-cifsd threads (Paulo Alcantara) [RHEL-109546]
+           : - smb3: fix incorrect session setup check for multiuser mounts (Paulo Alcantara) [RHEL-109546]
+           : - cifs: mark sessions for reconnection in helper function (Paulo Alcantara) [RHEL-109546]
+           : - cifs: call helper functions for marking channels for reconnect (Paulo Alcantara) [RHEL-109546]
+           : - cifs: call cifs_reconnect when a connection is marked (Paulo Alcantara) [RHEL-109546]
+           : - cifs: unlock chan_lock before calling cifs_put_tcp_session (Paulo Alcantara) [RHEL-109546]
+           : - cifs: cifs_ses_mark_for_reconnect should also update reconnect bits (Paulo Alcantara) [RHEL-109546]
+           : - cifs: update tcpStatus during negotiate and sess setup (Paulo Alcantara) [RHEL-109546]
+           : - cifs: make status checks in version independent callers (Paulo Alcantara) [RHEL-109546]
+           : - cifs: remove repeated state change in dfs tree connect (Paulo Alcantara) [RHEL-109546]
+           : - cifs: fix the cifs_reconnect path for DFS (Paulo Alcantara) [RHEL-109546]
+           : - cifs: remove unused variable ses_selected (Paulo Alcantara) [RHEL-109546]
+           : - cifs: protect all accesses to chan_* with chan_lock (Paulo Alcantara) [RHEL-109546]
+           : - cifs: fix the connection state transitions with multichannel (Paulo Alcantara) [RHEL-109546]
+           : - cifs: check reconnects for channels of active tcons too (Paulo Alcantara) [RHEL-109546]
+           : - cifs: avoid race during socket reconnect between send and recv (Paulo Alcantara) [RHEL-109546]
+           : - cifs: maintain a state machine for tcp/smb/tcon sessions (Paulo Alcantara) [RHEL-109546]
+           : - cifs: fix hang on cifs_get_next_mid() (Paulo Alcantara) [RHEL-109546]
+           : - cifs: take cifs_tcp_ses_lock for status checks (Paulo Alcantara) [RHEL-109546]
+           : - cifs: reconnect only the connection and not smb session where possible (Paulo Alcantara) [RHEL-109546]
+           : - cifs: add WARN_ON for when chan_count goes below minimum (Paulo Alcantara) [RHEL-109546]
+           : - cifs: adjust DebugData to use chans_need_reconnect for conn status (Paulo Alcantara) [RHEL-109546]
+           : - cifs: use the chans_need_reconnect bitmap for reconnect status (Paulo Alcantara) [RHEL-109546]
+           : - cifs: track individual channel status using chans_need_reconnect (Paulo Alcantara) [RHEL-109546]
+           : - cifs: Adjust key sizes and key generation routines for AES256 encryption (Paulo Alcantara) [RHEL-109546]
+           : - cifs: fix allocation size on newly created files (Paulo Alcantara) [RHEL-109546]
+           : - veth: try harder when allocating queue memory (Davide Caratti) [RHEL-92515]
+           : - net: enable memcg accounting for veth queues (Davide Caratti) [RHEL-92515]
+           : - gfs2: No more gfs2_find_jhead caching (Andreas Gruenbacher) [RHEL-92461]
+           : - gfs2: Clean up revokes on normal withdraws (Bob Peterson) [RHEL-92461]
+           : - gfs2: Get rid of duplicate log head lookup (Andreas Gruenbacher) [RHEL-92461]
+           : - gfs2: Improve gfs2_make_fs_rw error handling (Andreas Gruenbacher) [RHEL-92461]
+           : - gfs2: Simplify clean_journal (Andreas Gruenbacher) [RHEL-92461]
+           : - gfs2: Simplify gfs2_log_pointers_init (Andreas Gruenbacher) [RHEL-92461]
+           : - gfs2: Fix glock recursion in freeze_go_xmote_bh (Bob Peterson) [RHEL-92461]
+           : - gfs2: Move gfs2_log_pointers_init (Andreas Gruenbacher) [RHEL-92461]
+           : - mm: hugetlb: conditionally disable tlb_remove_table_sync_one() in huge_pmd_unshare() (Rafael Aquini) [RHEL-120391]
+           : - kernel: extend rh_waived to cope better with the CVE mitigations case (Rafael Aquini) [RHEL-120391]
+           : - Add support to rh_waived cmdline boot parameter (Rafael Aquini) [RHEL-120391]
+           : - wifi: cfg80211: fix use-after-free in cmp_bss() (CKI Backport Bot) [RHEL-117792] {CVE-2025-39864}
+           : - ext4: prevent stale extent cache entries caused by concurrent I/O writeback (Brian Foster) [RHEL-50745]
+           : - ext4: ext4: unify EXT4_EX_NOCACHE|NOFAIL flags in ext4_ext_remove_space() (Brian Foster) [RHEL-50745]
+           : - ext4: check the extent status again before inserting delalloc block (Brian Foster) [RHEL-50745]
+           : - ext4: factor out a common helper to query extent map (Brian Foster) [RHEL-50745]
+           : - ext4: convert to exclusive lock while inserting delalloc extents (Brian Foster) [RHEL-50745]
+           : - ext4: refactor ext4_da_map_blocks() (Brian Foster) [RHEL-50745]
+           : - wifi: mac80211: check S1G action frame size (Jose Ignacio Tornos Martinez) [RHEL-116069] {CVE-2023-53257}
+           : - wifi: mwifiex: Fix oob check condition in mwifiex_process_rx_packet (Jose Ignacio Tornos Martinez) [RHEL-115516] {CVE-2023-53226}
+           : - wifi: mwifiex: Fix missed return in oob checks failed path (Jose Ignacio Tornos Martinez) [RHEL-115516] {CVE-2023-53226}
+           : - wifi: mwifiex: Fix OOB and integer underflow when rx packets (Jose Ignacio Tornos Martinez) [RHEL-115516] {CVE-2023-53226}
+   Severity: Moderate
+
+===============================================================================
+   kernel security update
+===============================================================================
+  Update ID: ELSA-2025-19931
+       Type: security
+    Updated: 2025-11-09 18:00:00
+       CVEs: CVE-2022-50367
+           : CVE-2023-53178
+           : CVE-2025-40300
+Description: [4.18.0-553.83.1]
+           : - Update Oracle Linux certificates (Kevin Lyons)
+           : - Disable signing for aarch64 (Ilya Okomin)
+           : - Oracle Linux RHCK Module Signing Key was added to the kernel trusted keys list (olkmod_signing_key.pem) [Orabug: 29539237]
+           : - Update x509.genkey [Orabug: 24817676]
+           : - Conflict with shim-ia32 and shim-x64 <= 15.3-1.0.3
+           : - Remove upstream reference during boot (Kevin Lyons) [Orabug: 34750652]
+           : - Add new Oracle Linux Driver Signing (key 1) certificate [Orabug: 37985772]
+           : 
+           : [4.18.0-553.83.1]
+           : - fs: fix UAF/GPF bug in nilfs_mdt_destroy (Abhi Das) [RHEL-116658] {CVE-2022-50367}
+           : - redhat/configs: Enable CONFIG_MITIGATION_VMSCAPE for x86_64 (Waiman Long) [RHEL-114285]
+           : - x86/vmscape: Add old Intel CPUs to affected list (Waiman Long) [RHEL-114285] {CVE-2025-40300}
+           : - x86/vmscape: Warn when STIBP is disabled with SMT (Waiman Long) [RHEL-114285] {CVE-2025-40300}
+           : - x86/bugs: Move cpu_bugs_smt_update() down (Waiman Long) [RHEL-114285] {CVE-2025-40300}
+           : - x86/vmscape: Enable the mitigation (Waiman Long) [RHEL-114285] {CVE-2025-40300}
+           : - x86/vmscape: Add conditional IBPB mitigation (Waiman Long) [RHEL-114285] {CVE-2025-40300}
+           : - x86/vmscape: Enumerate VMSCAPE bug (Waiman Long) [RHEL-114285] {CVE-2025-40300}
+           : - Documentation/hw-vuln: Add VMSCAPE documentation (Waiman Long) [RHEL-114285] {CVE-2025-40300}
+           : - i40e: fix Jumbo Frame support after iPXE boot (Mohammad Heib) [RHEL-121781]
+           : - i40e: Report MFS in decimal base instead of hex (Mohammad Heib) [RHEL-121781]
+           : - i40e: Fix unexpected MFS warning message (Mohammad Heib) [RHEL-121781]
+           : - bitfield: Add FIELD_MODIFY() helper (Mohammad Heib) [RHEL-121781]
+           : - bitops: Add non-atomic bitops for pointers (Mohammad Heib) [RHEL-121781]
+           : - qed/qede: Fix scheduling while atomic (CKI Backport Bot) [RHEL-9757]
+           : - fanotify: add watchdog for permission events (Miklos Szeredi) [RHEL-123215]
+           : - jiffies: Cast to unsigned long in secs_to_jiffies() conversion (Miklos Szeredi) [RHEL-123215]
+           : - jiffies: Define secs_to_jiffies() (Miklos Szeredi) [RHEL-123215]
+           : - s390/pci: Fix __pcilg_mio_inuser() inline assembly (Mete Durlu) [RHEL-105611]
+           : - mm: zswap: fix missing folio cleanup in writeback race path (Aristeu Rozanski) [RHEL-116239] {CVE-2023-53178}
+           : - mm: fix zswap writeback race condition (Aristeu Rozanski) [RHEL-116239] {CVE-2023-53178}
+   Severity: Moderate
+
+===============================================================================
+   kernel security update
+===============================================================================
+  Update ID: ELSA-2025-21398
+       Type: security
+    Updated: 2025-11-16 18:00:00
+       CVEs: CVE-2025-39718
+Description: [4.18.0-553.84.1]
+           : - Update Oracle Linux certificates (Kevin Lyons)
+           : - Disable signing for aarch64 (Ilya Okomin)
+           : - Oracle Linux RHCK Module Signing Key was added to the kernel trusted keys list (olkmod_signing_key.pem) [Orabug: 29539237]
+           : - Update x509.genkey [Orabug: 24817676]
+           : - Conflict with shim-ia32 and shim-x64 <= 15.3-1.0.3
+           : - Remove upstream reference during boot (Kevin Lyons) [Orabug: 34750652]
+           : - Add new Oracle Linux Driver Signing (key 1) certificate [Orabug: 37985772]
+           : 
+           : [4.18.0-553.84.1]
+           : - cgroup: don't put ERR_PTR() into fc->root (CKI Backport Bot) [RHEL-123775]
+           : - vsock/virtio: Validate length in packet header before skb_put() (Jon Maloy) [RHEL-114296] {CVE-2025-39718}
+           : - NFS: remove revoked delegation from server's delegation list (Benjamin Coddington) [RHEL-123005]
+   Severity: Moderate
+
+===============================================================================
+   kernel security update
+===============================================================================
+  Update ID: ELSA-2025-21917
+       Type: security
+    Updated: 2025-11-23 18:00:00
+       CVEs: CVE-2025-39697
+           : CVE-2025-39971
+Description: [4.18.0-553.85.1]
+           : - Update Oracle Linux certificates (Kevin Lyons)
+           : - Disable signing for aarch64 (Ilya Okomin)
+           : - Oracle Linux RHCK Module Signing Key was added to the kernel trusted keys list (olkmod_signing_key.pem) [Orabug: 29539237]
+           : - Update x509.genkey [Orabug: 24817676]
+           : - Conflict with shim-ia32 and shim-x64 <= 15.3-1.0.3
+           : - Remove upstream reference during boot (Kevin Lyons) [Orabug: 34750652]
+           : - Add new Oracle Linux Driver Signing (key 1) certificate [Orabug: 37985772]
+           : 
+           : [4.18.0-553.85.1]
+           : - i40e: add mask to apply valid bits for itr_idx (Michal Schmidt) [RHEL-123799]
+           : - i40e: add max boundary check for VF filters (Michal Schmidt) [RHEL-123799] {CVE-2025-39968}
+           : - i40e: fix validation of VF state in get resources (Michal Schmidt) [RHEL-123799] {CVE-2025-39969}
+           : - i40e: fix input validation logic for action_meta (Michal Schmidt) [RHEL-123799] {CVE-2025-39970}
+           : - i40e: Fix filter input checks to prevent config with invalid values (Michal Schmidt) [RHEL-123799]
+           : - i40e: fix idx validation in config queues msg (Michal Schmidt) [RHEL-123799] {CVE-2025-39971}
+           : - i40e: fix: remove needless retries of NVM update (Michal Schmidt) [RHEL-123799]
+           : - i40e: remove i40e_status (Michal Schmidt) [RHEL-123799]
+           : - i40e: fix idx validation in i40e_validate_queue_map (Michal Schmidt) [RHEL-123799] {CVE-2025-39972}
+           : - i40e: add validation for ring_len param (Michal Schmidt) [RHEL-123799] {CVE-2025-39973}
+           : - i40e: increase max descriptors for XL710 (Michal Schmidt) [RHEL-123799]
+           : - drm/nouveau: Don't create connectors that aren't in disp.conn_mask (Lyude Paul) [RHEL-22122]
+           : - NFS: Fix a race when updating an existing write (Olga Kornievskaia) [RHEL-113849] {CVE-2025-39697}
+           : - nfs: fold nfs_page_group_lock_subrequests into nfs_lock_and_join_requests (Olga Kornievskaia) [RHEL-113849] {CVE-2025-39697}
+           : - The rpminspect.yaml emptyrpm list needs to be expanded (Alexandra Hajkova)
+   Severity: Moderate
+
+===============================================================================
+   libssh security update
+===============================================================================
+  Update ID: ELSA-2025-18286
+       Type: security
+    Updated: 2025-10-18 19:00:00
+       CVEs: CVE-2025-5318
+Description: [0.9.6-15]
+           : - Fix CVE-2025-5318
+           :   Resolves: RHEL-111724
+   Severity: Moderate
+
+===============================================================================
+   libssh security update
+===============================================================================
+  Update ID: ELSA-2025-21977
+       Type: security
+    Updated: 2025-11-23 18:00:00
+       CVEs: CVE-2025-5372
+Description: [0.9.6-16]
+           : - Fix CVE-2025-5372
+           :   Resolves: RHEL-121232
+   Severity: Moderate
+
+===============================================================================
+   libtiff security update
+===============================================================================
+  Update ID: ELSA-2025-19276
+       Type: security
+    Updated: 2025-10-28 19:00:00
+       CVEs: CVE-2025-9900
+Description: [4.0.9-35]
+           : - fix CVE-2025-9900: buffer underflow crash in TIFFReadRGBAImageOriented()
+           :   (RHEL-112533)
+   Severity: Important
+
+===============================================================================
+   libtiff security update
+===============================================================================
+  Update ID: ELSA-2025-20034-0
+       Type: security
+    Updated: 2025-11-09 18:00:00
+       CVEs: CVE-2025-8176
+Description: [4.0.9-36]
+           : - fix CVE-2025-8176: prevent skipping first line in tiffdither and
+           :   tiffmedian tools (RHEL-120230)
+   Severity: Important
+
+===============================================================================
+   perl:5.32 security update
+===============================================================================
+  Update ID: ELSA-2024-3128
+       Type: security
+    Updated: 2024-05-23 19:00:00
+       CVEs: CVE-2023-47038
+Description: perl-Algorithm-Diff
+           : perl-Archive-Tar
+           : perl-Archive-Zip
+           : perl-autodie
+           : perl-bignum
+           : perl-Carp
+           : perl-Compress-Bzip2
+           : perl-Compress-Raw-Bzip2
+           : perl-Compress-Raw-Lzma
+           : perl-Compress-Raw-Zlib
+           : [2.096-2]
+           : - Fix test broken by update in zlib on s390x
+           : - Related: RHEL-16371
+           : 
+           : perl-Config-Perl-V
+           : perl-constant
+           : perl-CPAN-DistnameInfo
+           : perl-CPAN-Meta
+           : perl-CPAN-Meta-Requirements
+           : perl-CPAN-Meta-YAML
+           : perl-CPAN
+           : perl-Data-Dumper
+           : perl-Data-OptList
+           : perl-Data-Section
+           : perl-DB_File
+           : perl-Devel-PPPort
+           : perl-Devel-Size
+           : perl-Digest-MD5
+           : perl-Digest
+           : perl-Digest-SHA
+           : perl-Encode-Locale
+           : perl-Encode
+           : perl-Env
+           : perl-experimental
+           : perl-Exporter
+           : perl-ExtUtils-CBuilder
+           : perl-ExtUtils-Install
+           : perl-ExtUtils-MakeMaker
+           : perl-ExtUtils-Manifest
+           : perl-ExtUtils-ParseXS
+           : perl-Fedora-VSP
+           : perl-File-Fetch
+           : perl-File-HomeDir
+           : perl-File-Path
+           : perl-File-Temp
+           : perl-File-Which
+           : perl-Filter
+           : perl-Filter-Simple
+           : perl-generators
+           : perl-Getopt-Long
+           : perl-HTTP-Tiny
+           : perl-Importer
+           : perl-inc-latest
+           : perl-IO-Compress-Lzma
+           : perl-IO-Compress
+           : perl-IO-Socket-IP
+           : perl-IPC-Cmd
+           : perl-IPC-System-Simple
+           : perl-IPC-SysV
+           : perl-JSON-PP
+           : perl-libnet
+           : perl-Locale-Maketext
+           : perl-local-lib
+           : perl-Math-BigInt-FastCalc
+           : perl-Math-BigInt
+           : perl-Math-BigRat
+           : perl-MIME-Base64
+           : perl-Module-Build
+           : perl-Module-CoreList
+           : perl-Module-Load-Conditional
+           : perl-Module-Load
+           : perl-Module-Metadata
+           : perl-MRO-Compat
+           : perl-Object-HashBase
+           : perl-Package-Generator
+           : perl-Params-Check
+           : perl-Params-Util
+           : perl-parent
+           : perl-PathTools
+           : perl
+           : [4:5.32.1-473]
+           : - Fix CVE-2023-47038
+           : - Added perl-autouse and perl-ExtUtils-MM-Utils to perl run-requires
+           : 
+           : perl-perlfaq
+           : perl-PerlIO-via-QuotedPrint
+           : perl-Perl-OSType
+           : perl-Pod-Checker
+           : perl-Pod-Escapes
+           : perl-podlators
+           : perl-Pod-Parser
+           : perl-Pod-Perldoc
+           : perl-Pod-Simple
+           : perl-Pod-Usage
+           : perl-Scalar-List-Utils
+           : perl-Socket
+           : perl-Software-License
+           : perl-Storable
+           : perl-Sub-Exporter
+           : perl-Sub-Install
+           : perl-Sys-Syslog
+           : perl-Term-ANSIColor
+           : perl-Term-Cap
+           : perl-Term-Table
+           : perl-Test-Harness
+           : perl-Test-Simple
+           : perl-Text-Balanced
+           : perl-Text-Diff
+           : perl-Text-Glob
+           : perl-Text-ParseWords
+           : perl-Text-Tabs+Wrap
+           : perl-Text-Template
+           : perl-Thread-Queue
+           : perl-threads
+           : perl-threads-shared
+           : perl-Time-HiRes
+           : perl-Time-Local
+           : perl-Unicode-Collate
+           : perl-Unicode-Normalize
+           : perl-URI
+           : perl-version
+   Severity: Moderate
+
+===============================================================================
+   sssd security update
+===============================================================================
+  Update ID: ELSA-2025-19610
+       Type: security
+    Updated: 2025-11-03 18:00:00
+       CVEs: CVE-2025-11561
+Description: [2.9.4-5.0.2.3]
+           : - Missing ntohs to service port [Orabug: 37389651]
+           : - Restore default debug level for sss_cache [Orabug: 32810448]
+           : 
+           : [2.9.4-5.3]
+           : - Resolves: RHEL-112455 - p11_child currently has an infinite timeout [rhel-8.10.z]
+           : - Resolves: RHEL-120292 - CVE-2025-11561 sssd: SSSD default Kerberos configuration allows privilege escalation on AD-joined Linux systems [rhel-8.10.z]
+           : 
+           : [2.9.4-5.2]
+           : - Resolves: RHEL-78300 - 'sssd_kcm' leaks memory [rhel-8.10.z]
+           : - Resolves: RHEL-82420 - Disk cache failure with large db sizes [rhel-8.10.z]
+           : - Resolves: RHEL-76022 - Use the DN from existing entry when updating a cached group [rhel-8.10.z]
+           : 
+           : [2.9.4-5.1]
+           : - Resolves: RHEL-67671 - Label DP_OPT_DYNDNS_REFRESH_OFFSET has no corresponding option [rhel-8.10.z]
+           : - Resolves: RHEL-68507 - sssd backend process segfaults when krb5.conf is invalid [rhel-8.10.z]
+           : - Resolves: RHEL-66267 - SSSD needs an option to indicate if the LDAP server can run the exop with an anonymous bind or not [rhel-8.10.z]
+           : - Resolves: RHEL-67128 - Excessive 'Domain not found' messages logged to sssd_nss & sssd_be in multidomain AD forest [rhel-8.10.z]
+           : - Resolves: RHEL-66272 - sssd is skipping GPO evaluation with auto_private_groups [rhel-8.10.z]
+           : - Resolves: RHEL-66277 - possible regression of rhbz#2196521 [rhel-8.10.z]
+   Severity: Important
+
+===============================================================================
+  linux-firmware security update
+===============================================================================
+  Update ID: ELSA-2025-25743
+       Type: security
+    Updated: 2025-11-05 18:00:00
+       CVEs: CVE-2025-62626
+Description: [20251030-999.44.1.gite9292517.el8]
+           : - Include AMD ucode fix [Orabug: 38523856] {CVE-2025-62626}
+   Severity: Moderate
+
+===============================================================================
+  Unbreakable Enterprise kernel security update
+===============================================================================
+  Update ID: ELSA-2025-25731
+       Type: security
+    Updated: 2025-11-01 19:00:00
+       CVEs: CVE-2025-39973
+Description: [5.4.17-2136.348.3.1]
+           : - i40e: add validation for ring_len param (Lukasz Czapnik)  [Orabug: 38604168]  {CVE-2025-39973}
+           : - i40e: increase max descriptors for XL710 (Justin Bronder)  [Orabug: 38604168]  {CVE-2025-39973}
+   Severity: Important
+
+===============================================================================
+  Unbreakable Enterprise kernel security update
+===============================================================================
+  Update ID: ELSA-2025-25755
+       Type: security
+    Updated: 2025-11-08 18:00:00
+       CVEs: CVE-2025-37968
+           : CVE-2025-39841
+           : CVE-2025-39847
+           : CVE-2025-39853
+           : CVE-2025-39860
+           : CVE-2025-39864
+           : CVE-2025-39891
+           : CVE-2025-39898
+           : CVE-2025-39902
+           : CVE-2025-39973
+Description: [5.4.17-2136.349.3.1]
+           : - i40e: add validation for ring_len param (Lukasz Czapnik)  [Orabug: 38604171]  {CVE-2025-39973}
+           : - i40e: increase max descriptors for XL710 (Justin Bronder)  [Orabug: 38604171]  {CVE-2025-39973}
+           : 
+           : [5.4.17-2136.349.3]
+           : - Revert 'net/mlx5e: Update and set Xon/Xoff upon MTU set' (Jakub Kicinski) [Orabug: 38545204]
+           : - KVM: x86: Take irqfds.lock when adding/deleting IRQ bypass producer (Sean Christopherson) [Orabug: 38494247]
+           : - rds: Free all frags when rds_ib_recv_cache_put() fails (Hans Westgaard Ry) [Orabug: 38492234]
+           : 
+           : [5.4.17-2136.349.2]
+           : - bpf/bpf_get,set_sockopt: add option to set TCP-BPF sock ops flags (Alan Maguire) [Orabug: 36699199]
+           : 
+           : [5.4.17-2136.349.1]
+           : - NFSv4: Don't clear capabilities that won't be reset (Trond Myklebust)
+           : - power: supply: bq27xxx: restrict no-battery detection to bq27000 (H. Nikolaus Schaller)
+           : - power: supply: bq27xxx: fix error return in case of no bq27000 hdq battery (H. Nikolaus Schaller)
+           : - usb: hub: Fix flushing of delayed work used for post resume purposes (Mathias Nyman)
+           : - soc: qcom: mdt_loader: Deal with zero e_shentsize (Bjorn Andersson)
+           : - Revert 'net/mlx5e: Update and set Xon/Xoff upon port speed set' (Tariq Toukan)
+           : - LTS tag: v5.4.299 (Alok Tiwari)
+           : - scsi: lpfc: Fix buffer free/clear order in deferred receive path (John Evans) [Orabug: 38456754] {CVE-2025-39841}
+           : - dmaengine: mediatek: Fix a flag reuse error in mtk_cqdma_tx_status() (Qiu-Ji Chen)
+           : - cifs: fix integer overflow in match_server() (Roman Smirnov)
+           : - spi: spi-fsl-lpspi: Reset FIFO and disable module on transfer abort (Larisa Grigore)
+           : - spi: spi-fsl-lpspi: Set correct chip-select polarity bit (Larisa Grigore)
+           : - spi: spi-fsl-lpspi: Fix transmissions when using CONT (Larisa Grigore)
+           : - pcmcia: Add error handling for add_interval() in do_validate_mem() (Xu Wang)
+           : - ALSA: hda/hdmi: Add pin fix for another HP EliteDesk 800 G4 model (Takashi Iwai)
+           : - randstruct: gcc-plugin: Fix attribute addition (Kees Cook)
+           : - randstruct: gcc-plugin: Remove bogus void member (Kees Cook)
+           : - vmxnet3: update MTU after device quiesce (Ronak Doshi)
+           : - net: dsa: microchip: linearize skb for tail-tagging switches (Jakob Unterwurzacher)
+           : - net: dsa: microchip: update tag_ksz masks for KSZ9477 family (Pieter Van Trappen)
+           : - dmaengine: mediatek: Fix a possible deadlock error in mtk_cqdma_tx_status() (Qiu-Ji Chen)
+           : - ALSA: hda/realtek - Add new HP ZBook laptop with micmute led fixup (Chris Chiu)
+           : - gpio: pca953x: fix IRQ storm on system wake up (Emanuele Ghidoli)
+           : - iio: light: opt3001: fix deadlock due to concurrent flag access (Luca Ceresoli) [Orabug: 37977028] {CVE-2025-37968}
+           : - iio: chemical: pms7003: use aligned_s64 for timestamp (David Lechner)
+           : - cpufreq/sched: Explicitly synchronize limits_changed flag handling (Rafael J. Wysocki)
+           : - mm/slub: avoid accessing metadata when pointer is invalid in object_err() (Li Qiong) [Orabug: 38494761] {CVE-2025-39902}
+           : - mm/khugepaged: fix ->anon_vma race (Jann Horn)
+           : - e1000e: fix heap overflow in e1000_set_eeprom (Vitaly Lifshits) [Orabug: 38494740] {CVE-2025-39898}
+           : - batman-adv: fix OOB read/write in network-coding decode (Stanislav Fort)
+           : - drm/amdgpu: drop hw access in non-DC audio fini (Alex Deucher)
+           : - wifi: mwifiex: Initialize the chan_stats array to zero (Rong Qianfeng) [Orabug: 38494723] {CVE-2025-39891}
+           : - pcmcia: Fix a NULL pointer dereference in __iodyn_find_io_region() (Ma Ke)
+           : - ALSA: usb-audio: Add mute TLV for playback volumes on some devices (Cryolitia Pukngae)
+           : - ppp: fix memory leak in pad_compress_skb (Qingfang Deng) [Orabug: 38456781] {CVE-2025-39847}
+           : - net: atm: fix memory leak in atm_register_sysfs when device_register fail (Wang Liang)
+           : - ax25: properly unshare skbs in ax25_kiss_rcv() (Eric Dumazet)
+           : - ipv4: Fix NULL vs error pointer check in inet_blackhole_dev_init() (Dan Carpenter)
+           : - net: thunder_bgx: add a missing of_node_put (Rosen Penev)
+           : - wifi: libertas: cap SSID len in lbs_associate() (Dan Carpenter)
+           : - wifi: cw1200: cap SSID length in cw1200_do_join() (Dan Carpenter)
+           : - net: ethernet: mtk_eth_soc: fix tx vlan tag for llc packets (Felix Fietkau)
+           : - i40e: Fix potential invalid access when MAC list is empty (Zhen Ni) [Orabug: 38456814] {CVE-2025-39853}
+           : - icmp: fix icmp_ndo_send address translation for reply direction (Fabian Blase)
+           : - mISDN: Fix memory leak in dsp_hwec_enable() (Miaoqian Lin)
+           : - xirc2ps_cs: fix register access when enabling FullDuplex (Alok Tiwari)
+           : - Bluetooth: Fix use-after-free in l2cap_sock_cleanup_listen() (Kuniyuki Iwashima) [Orabug: 38456834] {CVE-2025-39860}
+           : - netfilter: conntrack: helper: Replace -EEXIST by -EBUSY (Phil Sutter)
+           : - wifi: cfg80211: fix use-after-free in cmp_bss() (Dmitry Antipov) [Orabug: 38456860] {CVE-2025-39864}
+           : - powerpc: boot: Remove leading zero in label in udelay() (Nathan Chancellor)
+   Severity: Important

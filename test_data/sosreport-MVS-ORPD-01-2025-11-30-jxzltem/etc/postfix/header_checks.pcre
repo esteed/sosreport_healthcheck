@@ -1,0 +1,1 @@
+/^Subject: (.*)$/i    REPLACE Subject: $1 [mvs-orpd-01.mayvl.local]

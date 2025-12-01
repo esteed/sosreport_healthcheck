@@ -1,0 +1,16 @@
+  Reloading config files
+  WARNING: File locking is disabled.
+  PV                                                                   VG     Fmt  Attr PSize    PFree DevSize  PV UUID                                PMdaFree  PMdaSize  #PMda #PMdaUse 1st PE 
+  /dev/md0                                                                         ---        0     0     3.00t                                               0         0      0        0      0 
+  /dev/md1                                                                         ---        0     0    50.00g                                               0         0      0        0      0 
+  /dev/nimblestorage/ORD-BMP-256294bd8fc9182776c9ce900a0acdc80                     ---        0     0     2.00g                                               0         0      0        0      0 
+  /dev/nimblestorage/ORD-DB-275c3d24c7acd1b7e6c9ce900a0acdc80                      ---        0     0     3.00t                                               0         0      0        0      0 
+  /dev/nimblestorage/ORD-PLT-DB-25bcf882bd465c7f26c9ce900a0acdc80                  ---        0     0     3.00t                                               0         0      0        0      0 
+  /dev/nimblestorage/ORDQ-DB-2027dd7e46dd46d236c9ce900a0acdc80                     ---        0     0     3.00t                                               0         0      0        0      0 
+  /dev/nimblestorage/ORPD-01-INSTALL-2a50ee239bdc452566c9ce900a0acdc80 VG_U01 lvm2 a--  <100.00g    0   100.00g mPosdF-TRQi-zqsJ-tPZf-Y3Eo-ib3z-BdGDm2   508.00k  1020.00k     1        1   1.00m
+  /dev/nimblestorage/PPDM-BMP-2219fe81d35ffb8e16c9ce900a0acdc80                    ---        0     0     2.00g                                               0         0      0        0      0 
+  /dev/nimblestorage/PPDM-DB-2a453956052ac33a36c9ce900a0acdc80                     ---        0     0    50.00g                                               0         0      0        0      0 
+  /dev/sda1                                                                        ---        0     0   600.00m                                               0         0      0        0      0 
+  /dev/sda2                                                                        ---        0     0     2.00g                                               0         0      0        0      0 
+  /dev/sda3                                                            ol     lvm2 a--   170.00g 4.00m <170.01g B3iRsk-3MRA-qCRY-htDF-1QQF-rKic-hegsUP   507.00k  1020.00k     1        1   1.00m
+  Reloading config files

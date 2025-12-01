@@ -1,0 +1,33 @@
+Property,Value
+Hostname,tinker9
+OS: name,Oracle Linux Server
+OS: version,9.6
+OS: id,ol
+OS: id_like,fedora
+OS: variant,Server
+OS: variant_id,server
+OS: version_id,9.6
+OS: platform_id,platform:el9
+OS: pretty_name,Oracle Linux Server 9.6
+OS: ansi_color,0;31
+OS: cpe_name,cpe:/o:oracle:linux:9:6:server
+OS: home_url,https://linux.oracle.com/
+OS: bug_report_url,https://github.com/oracle/oracle-linux
+OS: oracle_bugzilla_product,Oracle Linux 9
+OS: oracle_bugzilla_product_version,9.6
+OS: oracle_support_product,Oracle Linux
+OS: oracle_support_product_version,9.6
+Kernel: full,Linux tinker9 5.15.0-313.189.5.2.el9uek.x86_64 #2 SMP Fri Oct 24 08:57:42 PDT 2025 x86_64 x86_64 x86_64 GNU/Linux
+Kernel: version,5.15.0-313.189.5.2.el9uek.x86_64
+Kernel: cmdline,"BOOT_IMAGE=(hd0,msdos1)/vmlinuz-5.15.0-313.189.5.2.el9uek.x86_64 root=/dev/mapper/ol_vbox-root ro crashkernel=1G-64G:448M,64G-:512M rd.lvm.lv=ol_vbox/root selinux=0"
+CPU: count,2
+CPU: model,AMD Ryzen 9 5900X 12-Core Processor
+CPU: vendor,AuthenticAMD
+CPU: architecture,Unknown
+CPU: physical_cpus,1
+CPU: cores_per_cpu,2
+Memory: memtotal,15908592 kB
+Memory: memfree,13055380 kB
+Memory: memavailable,14467272 kB
+Memory: swaptotal,0 kB
+Memory: swapfree,0 kB

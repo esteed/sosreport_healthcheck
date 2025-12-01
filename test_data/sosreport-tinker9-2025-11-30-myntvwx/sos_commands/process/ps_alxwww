@@ -1,0 +1,147 @@
+F   UID     PID    PPID PRI  NI    VSZ   RSS WCHAN  STAT TTY        TIME COMMAND
+4     0       1       0  20   0 105160 13484 ep_pol Ss   ?          0:03 /usr/lib/systemd/systemd --switched-root --system --deserialize 31
+1     0       2       0  20   0      0     0 kthrea S    ?          0:00 [kthreadd]
+1     0       3       2   0 -20      0     0 rescue I<   ?          0:00 [rcu_gp]
+1     0       4       2   0 -20      0     0 rescue I<   ?          0:00 [rcu_par_gp]
+1     0       5       2   0 -20      0     0 rescue I<   ?          0:00 [slub_flushwq]
+1     0       6       2   0 -20      0     0 rescue I<   ?          0:00 [netns]
+1     0       8       2   0 -20      0     0 worker I<   ?          0:00 [kworker/0:0H-events_highpri]
+1     0      10       2   0 -20      0     0 worker I<   ?          0:00 [kworker/0:1H-events_highpri]
+1     0      11       2   0 -20      0     0 rescue I<   ?          0:00 [mm_percpu_wq]
+1     0      12       2  20   0      0     0 rcu_ta S    ?          0:00 [rcu_tasks_rude_]
+1     0      13       2  20   0      0     0 rcu_ta S    ?          0:00 [rcu_tasks_trace]
+1     0      14       2  20   0      0     0 smpboo S    ?          0:00 [ksoftirqd/0]
+1     0      15       2  20   0      0     0 rcu_gp I    ?          0:31 [rcu_sched]
+1     0      16       2 -100  -      0     0 smpboo S    ?          0:00 [migration/0]
+1     0      18       2  20   0      0     0 smpboo S    ?          0:00 [cpuhp/0]
+1     0      19       2  20   0      0     0 smpboo S    ?          0:00 [cpuhp/1]
+1     0      20       2 -100  -      0     0 smpboo S    ?          0:01 [migration/1]
+1     0      21       2  20   0      0     0 smpboo S    ?          0:02 [ksoftirqd/1]
+1     0      23       2   0 -20      0     0 worker I<   ?          0:00 [kworker/1:0H-events_highpri]
+5     0      26       2  20   0      0     0 devtmp S    ?          0:00 [kdevtmpfs]
+1     0      27       2   0 -20      0     0 rescue I<   ?          0:00 [inet_frag_wq]
+1     0      28       2  20   0      0     0 kaudit S    ?          0:00 [kauditd]
+1     0      29       2  20   0      0     0 watchd S    ?          0:00 [khungtaskd]
+1     0      30       2  20   0      0     0 oom_re S    ?          0:00 [oom_reaper]
+1     0      31       2   0 -20      0     0 rescue I<   ?          0:00 [writeback]
+1     0      32       2  20   0      0     0 kcompa S    ?          0:02 [kcompactd0]
+1     0      33       2  25   5      0     0 ksm_sc SN   ?          0:00 [ksmd]
+1     0      34       2  39  19      0     0 khugep SN   ?          0:00 [khugepaged]
+1     0      90       2   0 -20      0     0 rescue I<   ?          0:00 [kintegrityd]
+1     0      91       2   0 -20      0     0 rescue I<   ?          0:00 [kblockd]
+1     0      92       2   0 -20      0     0 rescue I<   ?          0:00 [blkcg_punt_bio]
+1     0      94       2   0 -20      0     0 rescue I<   ?          0:00 [tpm_dev_wq]
+1     0      95       2   0 -20      0     0 rescue I<   ?          0:00 [md]
+1     0      96       2   0 -20      0     0 rescue I<   ?          0:00 [edac-poller]
+1     0      97       2   0 -20      0     0 rescue I<   ?          0:00 [devfreq_wq]
+1     0      98       2 -51   -      0     0 kthrea S    ?          0:00 [watchdogd]
+1     0      99       2   0 -20      0     0 worker I<   ?          0:00 [kworker/1:1H-kblockd]
+1     0     101       2  20   0      0     0 kswapd S    ?          0:00 [kswapd0:0]
+1     0     105       2   0 -20      0     0 rescue I<   ?          0:00 [kthrotld]
+1     0     107       2   0 -20      0     0 rescue I<   ?          0:00 [acpi_thermal_pm]
+1     0     109       2   0 -20      0     0 rescue I<   ?          0:00 [kmpath_rdacd]
+1     0     110       2   0 -20      0     0 rescue I<   ?          0:00 [kaluad]
+1     0     112       2   0 -20      0     0 rescue I<   ?          0:00 [bch_btree_io]
+1     0     113       2   0 -20      0     0 rescue I<   ?          0:00 [bcache]
+1     0     114       2   0 -20      0     0 rescue I<   ?          0:00 [bch_journal]
+1     0     115       2   0 -20      0     0 rescue I<   ?          0:00 [mld]
+1     0     116       2   0 -20      0     0 rescue I<   ?          0:00 [ipv6_addrconf]
+1     0     117       2   0 -20      0     0 rescue I<   ?          0:00 [dsa_ordered]
+1     0     118       2   0 -20      0     0 rescue I<   ?          0:00 [kstrp]
+1     0     119       2  20   0      0     0 printk S    ?          0:00 [kprintkd]
+1     0     122       2   0 -20      0     0 rescue I<   ?          0:00 [zswap-shrink]
+1     0     124       2   0 -20      0     0 worker I<   ?          0:00 [kworker/u5:0]
+1     0     129       2   0 -20      0     0 rescue I<   ?          0:00 [charger_manager]
+1     0     325       2   0 -20      0     0 rescue I<   ?          0:00 [cryptd]
+1     0     326       2   0 -20      0     0 rescue I<   ?          0:00 [ata_sff]
+1     0     327       2  20   0      0     0 scsi_e S    ?          0:00 [scsi_eh_0]
+1     0     328       2  20   0      0     0 scsi_e S    ?          0:00 [scsi_eh_1]
+1     0     329       2   0 -20      0     0 rescue I<   ?          0:00 [scsi_tmf_0]
+1     0     332       2  20   0      0     0 scsi_e S    ?          0:00 [scsi_eh_2]
+1     0     333       2   0 -20      0     0 rescue I<   ?          0:00 [scsi_tmf_1]
+1     0     335       2   0 -20      0     0 rescue I<   ?          0:00 [scsi_tmf_2]
+1     0     472       2   0 -20      0     0 rescue I<   ?          0:00 [kdmflush]
+1     0     488       2   0 -20      0     0 rescue I<   ?          0:00 [xfsalloc]
+1     0     489       2   0 -20      0     0 rescue I<   ?          0:00 [xfs_mru_cache]
+1     0     490       2   0 -20      0     0 rescue I<   ?          0:00 [xfs-buf/dm-0]
+1     0     491       2   0 -20      0     0 rescue I<   ?          0:00 [xfs-conv/dm-0]
+1     0     492       2   0 -20      0     0 rescue I<   ?          0:00 [xfs-reclaim/dm-]
+1     0     493       2   0 -20      0     0 rescue I<   ?          0:00 [xfs-blockgc/dm-]
+1     0     494       2   0 -20      0     0 rescue I<   ?          0:00 [xfs-inodegc/dm-]
+1     0     495       2   0 -20      0     0 rescue I<   ?          0:00 [xfs-log/dm-0]
+1     0     496       2   0 -20      0     0 rescue I<   ?          0:00 [xfs-cil/dm-0]
+1     0     497       2  20   0      0     0 xfsail S    ?          0:00 [xfsaild/dm-0]
+4     0     566       1  20   0  27580 10652 ep_pol Ss   ?          0:00 /usr/lib/systemd/systemd-journald
+4     0     578       1  20   0  35076 10340 ep_pol Ss   ?          0:00 /usr/lib/systemd/systemd-udevd
+1     0     630       2   0 -20      0     0 rescue I<   ?          0:00 [xfs-buf/sda1]
+1     0     631       2   0 -20      0     0 rescue I<   ?          0:00 [xfs-conv/sda1]
+1     0     632       2   0 -20      0     0 rescue I<   ?          0:00 [xfs-reclaim/sda]
+1     0     634       2   0 -20      0     0 rescue I<   ?          0:00 [xfs-blockgc/sda]
+1     0     636       2   0 -20      0     0 rescue I<   ?          0:00 [xfs-inodegc/sda]
+1     0     637       2   0 -20      0     0 rescue I<   ?          0:00 [xfs-log/sda1]
+1     0     638       2   0 -20      0     0 rescue I<   ?          0:00 [xfs-cil/sda1]
+1     0     639       2  20   0      0     0 xfsail S    ?          0:00 [xfsaild/sda1]
+1     0     643       2   0 -20      0     0 rescue I<   ?          0:00 [ttm_swap]
+1     0     646       2 -51   -      0     0 irq_th S    ?          0:00 [irq/18-vmwgfx]
+1     0     647       2 -51   -      0     0 kthrea S    ?          0:00 [card0-crtc0]
+1     0     648       2 -51   -      0     0 kthrea S    ?          0:00 [card0-crtc1]
+1     0     649       2 -51   -      0     0 kthrea S    ?          0:00 [card0-crtc2]
+1     0     650       2 -51   -      0     0 kthrea S    ?          0:00 [card0-crtc3]
+1     0     651       2 -51   -      0     0 kthrea S    ?          0:00 [card0-crtc4]
+1     0     652       2 -51   -      0     0 kthrea S    ?          0:00 [card0-crtc5]
+1     0     653       2 -51   -      0     0 kthrea S    ?          0:00 [card0-crtc6]
+1     0     654       2 -51   -      0     0 kthrea S    ?          0:00 [card0-crtc7]
+5     0     661       1  16  -4  19088  2240 do_sel S<sl ?          0:00 /sbin/auditd
+4    81     692       1  20   0  10704  4716 ep_pol Ss   ?          0:00 /usr/bin/dbus-broker-launch --scope system --audit
+4    81     693     692  20   0   5092  2832 ep_pol S    ?          0:00 dbus-broker --log 4 --controller 9 --machine-id f20e502270e94d1f9152a47b4f3194b7 --max-bytes 536870912 --max-fds 4096 --max-matches 131072 --audit
+4     0     694       1  20   0 259228 19588 do_pol Ssl  ?          0:34 /usr/sbin/NetworkManager --no-daemon
+4     0     696       1  20   0  82636  3932 do_pol Ssl  ?          0:03 /usr/sbin/irqbalance
+4     0     697       1  20   0  28240  9280 ep_pol Ss   ?          0:00 /usr/lib/systemd/systemd-logind
+4     0     710       1  20   0 238160 11084 do_pol Ssl  ?          0:00 /usr/libexec/nm-dispatcher --persist
+4     0     714       1  20   0  16684  9424 do_sel Ss   ?          0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+4     0     722       1  20   0   8624  3532 hrtime Ss   ?          0:00 /usr/sbin/crond -n
+4     0     723       1  20   0   3044  1160 wait_w Ss+  tty1       0:00 /sbin/agetty -o -p -- \u --noclear - linux
+4     0     731       1  20   0 230276  8556 do_sel Ssl  ?          0:06 /usr/sbin/rsyslogd -n
+5   997     748       1  20   0  84748  3680 do_sel S    ?          0:00 /usr/sbin/chronyd -F 2
+4    27     797       1  20   0 1742248 416164 do_pol Ssl ?         4:32 /usr/sbin/mysqld
+1     0   16793       2   0 -20      0     0 rescue I<   ?          0:00 [nvme-wq]
+1     0   16796       2   0 -20      0     0 rescue I<   ?          0:00 [nvme-reset-wq]
+1     0   16797       2   0 -20      0     0 rescue I<   ?          0:00 [nvme-delete-wq]
+1     0   16802       2   0 -20      0     0 rescue I<   ?          0:00 [nvmet-zbd-wq]
+1     0   16803       2   0 -20      0     0 rescue I<   ?          0:00 [nvmet-buffered-]
+1     0   16804       2   0 -20      0     0 rescue I<   ?          0:00 [nvmet-wq]
+4  1000   20971       1  20   0  21672 11652 ep_pol Ss   ?          0:00 /usr/lib/systemd/systemd --user
+1     0   20974       2  20   0      0     0 worker I    ?          0:00 [kworker/u4:1-events_unbound]
+5  1000   20975   20971  20   0 106424  3524 do_sig S    ?          0:00 (sd-pam)
+4     0   21016     714  20   0  20040 11784 do_pol Ss   ?          0:00 sshd: esteed [priv]
+5  1000   21020   21016  20   0  20380  7108 do_sel S    ?          0:00 sshd: esteed@pts/0
+0  1000   21021   21020  20   0   7444  4200 do_sel Ss+  pts/0      0:00 -bash
+1     0   21628       2  20   0      0     0 worker I    ?          0:00 [kworker/0:2-ata_sff]
+4     0   21771     714  20   0  20040 11744 do_pol Ss   ?          0:00 sshd: esteed [priv]
+5  1000   21775   21771  20   0  20384  7136 do_sel S    ?          0:00 sshd: esteed@pts/1
+0  1000   21776   21775  20   0  10744  7664 do_wai Ss   pts/1      0:00 -bash
+1     0   22421       2  20   0      0     0 worker I    ?          0:00 [kworker/u4:4-events_unbound]
+1     0   23097       2  20   0      0     0 worker I    ?          0:00 [kworker/1:0-ata_sff]
+0  1000   23132   21776  20   0 27165692 442972 ep_pol Sl+ pts/1    1:02 claude
+1     0   23827       2  20   0      0     0 worker I    ?          0:00 [kworker/0:1-events]
+1     0   24823       2  20   0      0     0 worker I    ?          0:00 [kworker/u4:0-writeback]
+1     0   25327       2  20   0      0     0 worker I    ?          0:00 [kworker/u4:2-events_unbound]
+1     0   25331       2  20   0      0     0 worker I    ?          0:00 [kworker/1:2-cgroup_destroy]
+4     0   25363     714  20   0  20044 11824 do_pol Ss   ?          0:00 sshd: esteed [priv]
+5  1000   25368   25363  20   0  20384  7220 do_sel S    ?          0:00 sshd: esteed@pts/2
+0  1000   25370   25368  20   0  11272  7984 do_wai Ss   pts/2      0:00 -bash
+1     0   25796       2  20   0      0     0 worker I    ?          0:00 [kworker/0:3-ata_sff]
+1     0   27814       2  20   0      0     0 worker I    ?          0:00 [kworker/1:1-cgroup_destroy]
+1     0   27815       2  20   0      0     0 worker I    ?          0:00 [kworker/1:3-events]
+1     0   27844       2  20   0      0     0 worker I    ?          0:00 [kworker/0:0-ata_sff]
+4     0   27848   25370  20   0  20888  8256 do_pol S+   pts/2      0:00 sudo sos report
+4     0   27850   27848  20   0 946672 60436 futex_ Sl+  pts/2      0:03 /usr/bin/python3 -s /sbin/sos report
+4     0   29713       1  20   0  19104  6700 ep_pol Ss   ?          0:00 /usr/lib/systemd/systemd-hostnamed
+0     0   30720   27850  20   0   3068   996 sigsus S    pts/2      0:00 timeout 300s dnf -C repolist --verbose
+0     0   30723   30720  20   0 161036 136368 -     R    pts/2      0:00 /usr/bin/python3.9 /usr/bin/dnf -C repolist --verbose
+0     0   30840   27850  20   0   3068  1000 sigsus S    pts/2      0:00 timeout 300s sh -c rpm --nodigest -qa --qf="%-59{NVRA} %{INSTALLTIME:date} " | sort -V
+0     0   30841   30840  20   0   4600  3196 do_wai S    pts/2      0:00 sh -c rpm --nodigest -qa --qf="%-59{NVRA} %{INSTALLTIME:date} " | sort -V
+0     0   30846   30841  20   0  31624 26828 -      R    pts/2      0:00 rpm --nodigest -qa --qf=%-59{NVRA} %{INSTALLTIME:date} 
+0     0   30847   30841  20   0  16784  2160 pipe_r S    pts/2      0:00 sort -V
+0     0   30874   27850  20   0   3068   988 sigsus S    pts/2      0:00 timeout 300s ps alxwww
+4     0   30877   30874  20   0   7452  3104 -      R    pts/2      0:00 ps alxwww

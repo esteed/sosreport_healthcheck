@@ -1,0 +1,7 @@
+SG_IO: bad/missing sense data, sb[]:  70 00 05 00 00 00 00 0a 00 00 00 00 24 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+/dev/sdb:
+ multcount     =  0 (off)
+ readonly      =  0 (off)
+ readahead     = 256 (on)
+ geometry      = 1024/0/62, sectors = 0, start = 0

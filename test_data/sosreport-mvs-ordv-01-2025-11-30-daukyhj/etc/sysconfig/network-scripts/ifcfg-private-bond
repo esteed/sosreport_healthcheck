@@ -1,0 +1,16 @@
+BONDING_OPTS="mode=balance-rr downdelay=0 miimon=100 updelay=0"
+TYPE=Bond
+BONDING_MASTER=yes
+HWADDR=
+PROXY_METHOD=none
+BROWSER_ONLY=no
+BOOTPROTO=none
+IPADDR=192.168.8.54
+PREFIX=24
+DEFROUTE=yes
+IPV4_FAILURE_FATAL=no
+IPV6INIT=no
+NAME=private-bond
+UUID=7dc9d491-0dcf-49b3-b5cd-21d2e57466c5
+DEVICE=private-bond
+ONBOOT=yes

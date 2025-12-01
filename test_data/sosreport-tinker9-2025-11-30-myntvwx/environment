@@ -1,0 +1,2 @@
+TERM=xterm
+PATH=/usr/sbin:/usr/bin:/root/bin:/usr/local/bin:/usr/local/sbin

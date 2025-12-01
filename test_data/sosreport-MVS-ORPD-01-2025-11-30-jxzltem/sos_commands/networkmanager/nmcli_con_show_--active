@@ -1,0 +1,6 @@
+NAME             UUID                                  TYPE      DEVICE   
+LAN-bond         63608a2a-d1fb-4c29-9f85-184ecbdedf60  bond      LAN-bond 
+eno5             49552cd3-6f98-3f2a-9725-99e8a0d3a7a7  ethernet  eno5     
+ens1f1           8ac7f6cf-5af8-3f2c-9eb3-9d7d95e9bd38  ethernet  ens1f1   
+LAN-bond-eno6    26d192dc-3d8b-47af-83c0-386ac9ef1295  ethernet  eno6     
+LAN-bond-ens1f0  e0c162bd-1aef-418f-b2c6-223cfaaa8a48  ethernet  ens1f0   

@@ -1,0 +1,112 @@
+
+Remote address  : 12.205.28.193 (0CCD1CC1)
+Remote port     : 123
+Local address   : 10.120.8.52 (0A780834)
+Leap status     : Normal
+Version         : 4
+Mode            : Server
+Stratum         : 2
+Poll interval   : 10 (1024 seconds)
+Precision       : -23 (0.000000119 seconds)
+Root delay      : 0.025192 seconds
+Root dispersion : 0.001205 seconds
+Reference ID    : 2A14CAE6 ()
+Reference time  : Mon Dec 01 01:35:17 2025
+Offset          : -0.003690410 seconds
+Peer delay      : 0.052286398 seconds
+Peer dispersion : 0.000000179 seconds
+Response time   : 0.000045970 seconds
+Jitter asymmetry: +0.00
+NTP tests       : 111 111 1111
+Interleaved     : No
+Authenticated   : No
+TX timestamping : Kernel
+RX timestamping : Kernel
+Total TX        : 725
+Total RX        : 724
+Total valid RX  : 724
+Total good RX   : 698
+
+Remote address  : 162.244.81.139 (A2F4518B)
+Remote port     : 123
+Local address   : 10.120.8.52 (0A780834)
+Leap status     : Normal
+Version         : 4
+Mode            : Server
+Stratum         : 2
+Poll interval   : 10 (1024 seconds)
+Precision       : -23 (0.000000119 seconds)
+Root delay      : 0.087357 seconds
+Root dispersion : 0.000580 seconds
+Reference ID    : ED11CC5F ()
+Reference time  : Mon Dec 01 01:48:17 2025
+Offset          : -0.005346195 seconds
+Peer delay      : 0.044924133 seconds
+Peer dispersion : 0.000000151 seconds
+Response time   : 0.000108339 seconds
+Jitter asymmetry: +0.16
+NTP tests       : 111 111 1111
+Interleaved     : No
+Authenticated   : No
+TX timestamping : Kernel
+RX timestamping : Kernel
+Total TX        : 790
+Total RX        : 790
+Total valid RX  : 790
+Total good RX   : 736
+
+Remote address  : 141.11.228.173 (8D0BE4AD)
+Remote port     : 123
+Local address   : 10.120.8.52 (0A780834)
+Leap status     : Normal
+Version         : 4
+Mode            : Server
+Stratum         : 2
+Poll interval   : 10 (1024 seconds)
+Precision       : -26 (0.000000015 seconds)
+Root delay      : 0.000763 seconds
+Root dispersion : 0.000244 seconds
+Reference ID    : 11FD0223 ()
+Reference time  : Mon Dec 01 01:35:18 2025
+Offset          : -0.000344915 seconds
+Peer delay      : 0.033128515 seconds
+Peer dispersion : 0.000000034 seconds
+Response time   : 0.000010007 seconds
+Jitter asymmetry: +0.50
+NTP tests       : 111 111 1111
+Interleaved     : No
+Authenticated   : No
+TX timestamping : Kernel
+RX timestamping : Kernel
+Total TX        : 801
+Total RX        : 800
+Total valid RX  : 800
+Total good RX   : 700
+
+Remote address  : 129.250.35.250 (81FA23FA)
+Remote port     : 123
+Local address   : 10.120.8.52 (0A780834)
+Leap status     : Normal
+Version         : 4
+Mode            : Server
+Stratum         : 2
+Poll interval   : 10 (1024 seconds)
+Precision       : -24 (0.000000060 seconds)
+Root delay      : 0.052872 seconds
+Root dispersion : 0.013428 seconds
+Reference ID    : 81FA23DE ()
+Reference time  : Mon Dec 01 01:40:49 2025
+Offset          : -0.000290693 seconds
+Peer delay      : 0.016505547 seconds
+Peer dispersion : 0.000000086 seconds
+Response time   : 0.000021369 seconds
+Jitter asymmetry: +0.50
+NTP tests       : 111 111 1111
+Interleaved     : No
+Authenticated   : No
+TX timestamping : Kernel
+RX timestamping : Kernel
+Total TX        : 1112
+Total RX        : 1112
+Total valid RX  : 1112
+Total good RX   : 872

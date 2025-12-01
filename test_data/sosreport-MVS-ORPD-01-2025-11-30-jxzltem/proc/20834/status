@@ -1,0 +1,56 @@
+Name:	ora_clmn_ord
+Umask:	0022
+State:	S (sleeping)
+Tgid:	20834
+Ngid:	0
+Pid:	20834
+PPid:	1
+TracerPid:	0
+Uid:	54321	54321	54321	54321
+Gid:	54321	54321	54321	54321
+FDSize:	64
+Groups:	54321 54322 54323 54324 54325 54326 54330 
+NStgid:	20834
+NSpid:	20834
+NSpgid:	20834
+NSsid:	20834
+VmPeak:	21449636 kB
+VmSize:	21449636 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   61016 kB
+VmRSS:	   56672 kB
+RssAnon:	     348 kB
+RssFile:	   56324 kB
+RssShmem:	       0 kB
+VmData:	    4944 kB
+VmStk:	     144 kB
+VmExe:	  386560 kB
+VmLib:	   27324 kB
+VmPTE:	     496 kB
+VmSwap:	    2760 kB
+HugetlbPages:	   10240 kB
+CoreDumping:	0
+THP_enabled:	1
+Threads:	1
+SigQ:	1/1543438
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000016400207
+SigCgt:	00000003c9887cf8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	0
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	ffffff
+Cpus_allowed_list:	0-23
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	233715
+nonvoluntary_ctxt_switches:	675

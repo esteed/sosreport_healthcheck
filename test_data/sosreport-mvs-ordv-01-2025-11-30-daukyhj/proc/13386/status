@@ -1,0 +1,56 @@
+Name:	runGuiServer
+Umask:	0022
+State:	S (sleeping)
+Tgid:	13386
+Ngid:	0
+Pid:	13386
+PPid:	1427
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	 
+NStgid:	13386
+NSpid:	13386
+NSpgid:	1427
+NSsid:	1427
+VmPeak:	  224756 kB
+VmSize:	  224728 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    3488 kB
+VmRSS:	    3128 kB
+RssAnon:	       4 kB
+RssFile:	    3124 kB
+RssShmem:	       0 kB
+VmData:	     296 kB
+VmStk:	     132 kB
+VmExe:	    1056 kB
+VmLib:	    2264 kB
+VmPTE:	      88 kB
+VmSwap:	     332 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+Threads:	1
+SigQ:	11/1543438
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000010000
+SigIgn:	0000000000001000
+SigCgt:	0000000000016aff
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	0
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	ffffff
+Cpus_allowed_list:	0-23
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	38
+nonvoluntary_ctxt_switches:	0

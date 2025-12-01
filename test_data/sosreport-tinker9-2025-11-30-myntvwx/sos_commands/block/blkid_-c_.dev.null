@@ -1,0 +1,3 @@
+/dev/mapper/ol_vbox-root: UUID="1221f4bd-3d52-44aa-b0a0-3688286d4efc" TYPE="xfs"
+/dev/sda2: UUID="MfvpeX-tNB3-c9yo-llKS-JqoQ-XfOP-ZzUtzv" TYPE="LVM2_member" PARTUUID="e0fd0285-02"
+/dev/sda1: UUID="904e93a5-ab77-4633-bd7a-41482241a457" TYPE="xfs" PARTUUID="e0fd0285-01"

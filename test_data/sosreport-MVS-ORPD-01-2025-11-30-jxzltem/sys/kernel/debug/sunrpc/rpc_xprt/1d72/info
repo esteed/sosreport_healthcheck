@@ -1,0 +1,4 @@
+netid: tcp
+addr:  10.120.240.54
+port:  2049
+state: 0x12

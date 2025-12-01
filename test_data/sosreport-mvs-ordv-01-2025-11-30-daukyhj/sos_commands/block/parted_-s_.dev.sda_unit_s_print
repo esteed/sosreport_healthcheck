@@ -1,0 +1,11 @@
+Model: HPE LOGICAL VOLUME (scsi)
+Disk /dev/sda: 468776700s
+Sector size (logical/physical): 512B/4096B
+Partition Table: gpt
+Disk Flags: 
+
+Number  Start     End         Size        File system  Name                  Flags
+ 1      2048s     1230847s    1228800s    fat32        EFI System Partition  boot, esp
+ 2      1230848s  5425151s    4194304s    xfs
+ 3      5425152s  361949183s  356524032s                                     lvm
+

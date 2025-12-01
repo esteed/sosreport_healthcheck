@@ -1,0 +1,16 @@
+turbostat version 21.05.04 - Len Brown <lenb@kernel.org>
+cpu 0 pkg 0 die 0 node 0 lnode 0 core 0 thread 0
+cpu 1 pkg 0 die 0 node 0 lnode 0 core 1 thread 0
+CPUID(0): AuthenticAMD 0x10 CPUID levels
+CPUID(1): family:model:stepping 0x19:21:0 (25:33:0) microcode 0x0
+CPUID(0x80000000): max_extended_levels: 0x80000021
+CPUID(1): SSE3 - - - - TSC MSR - HT -
+CPUID(6): No-APERF, No-TURBO, No-DTS, No-PTM, No-HWP, No-HWPnotify, No-HWPwindow, No-HWPepp, No-HWPpkg, No-EPB
+CPUID(7): No-SGX
+/dev/cpu_dma_latency: 2000000000 usec (default)
+current_driver: none
+current_governor: menu
+current_governor_ro: menu
+NSFOD /sys/devices/system/cpu/cpu0/cpufreq/scaling_driver
+turbostat.5.15.0-313.189.5.2.el9uek.x86_64: cpu0: perf instruction counter
+: No such file or directory

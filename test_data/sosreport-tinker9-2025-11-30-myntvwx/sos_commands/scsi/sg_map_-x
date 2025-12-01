@@ -1,0 +1,2 @@
+/dev/sg0  1 0 0 0  0  /dev/sda
+/dev/sg1  2 0 0 0  5  /dev/sr0

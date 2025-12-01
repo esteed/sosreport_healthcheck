@@ -1,0 +1,96 @@
+    MEC-1: struct secrets_domain_infoB
+        version                  : SECRETS_DOMAIN_INFO_VERSION_1 (1)
+        reserved                 : 0x00000000 (0)
+        info                     : union secrets_domain_infoU(case 1)
+        info1                    : *
+            info1: struct secrets_domain_info1
+                reserved_flags           : 0x0000000000000000 (0)
+                join_time                : Thu May  2 08:19:15 2024 CDT
+                computer_name            : 'MVS-ORPD-01'
+                account_name             : 'MVS-ORPD-01$'
+                secure_channel_type      : SEC_CHAN_WKSTA (2)
+                domain_info: struct lsa_DnsDomainInfo
+                    name: struct lsa_StringLarge
+                        length                   : 0x000a (10)
+                        size                     : 0x000c (12)
+                        string                   : *
+                            string                   : 'MEC-1'
+                    dns_domain: struct lsa_StringLarge
+                        length                   : 0x0016 (22)
+                        size                     : 0x0018 (24)
+                        string                   : *
+                            string                   : 'mayvl.local'
+                    dns_forest: struct lsa_StringLarge
+                        length                   : 0x0016 (22)
+                        size                     : 0x0018 (24)
+                        string                   : *
+                            string                   : 'mayvl.local'
+                    domain_guid              : 4b6010b6-8392-4433-bfa2-3f3f00250eae
+                    sid                      : *
+                        sid                      : S-1-5-21-2093710296-829701515-281947949
+                trust_flags              : 0x0000001a (26)
+                       0: NETR_TRUST_FLAG_IN_FOREST
+                       1: NETR_TRUST_FLAG_OUTBOUND 
+                       0: NETR_TRUST_FLAG_TREEROOT 
+                       1: NETR_TRUST_FLAG_PRIMARY  
+                       1: NETR_TRUST_FLAG_NATIVE   
+                       0: NETR_TRUST_FLAG_INBOUND  
+                       0: NETR_TRUST_FLAG_MIT_KRB5 
+                       0: NETR_TRUST_FLAG_AES      
+                trust_type               : LSA_TRUST_TYPE_UPLEVEL (2)
+                trust_attributes         : 0x00000040 (64)
+                       0: LSA_TRUST_ATTRIBUTE_NON_TRANSITIVE
+                       0: LSA_TRUST_ATTRIBUTE_UPLEVEL_ONLY
+                       0: LSA_TRUST_ATTRIBUTE_QUARANTINED_DOMAIN
+                       0: LSA_TRUST_ATTRIBUTE_FOREST_TRANSITIVE
+                       0: LSA_TRUST_ATTRIBUTE_CROSS_ORGANIZATION
+                       0: LSA_TRUST_ATTRIBUTE_WITHIN_FOREST
+                       1: LSA_TRUST_ATTRIBUTE_TREAT_AS_EXTERNAL
+                       0: LSA_TRUST_ATTRIBUTE_USES_RC4_ENCRYPTION
+                       0: LSA_TRUST_ATTRIBUTE_CROSS_ORGANIZATION_NO_TGT_DELEGATION
+                       0: LSA_TRUST_ATTRIBUTE_PIM_TRUST
+                       0: LSA_TRUST_ATTRIBUTE_CROSS_ORGANIZATION_ENABLE_TGT_DELEGATION
+                reserved_routing         : NULL
+                supported_enc_types      : 0x0000001c (28)
+                       0: KERB_ENCTYPE_DES_CBC_CRC 
+                       0: KERB_ENCTYPE_DES_CBC_MD5 
+                       1: KERB_ENCTYPE_RC4_HMAC_MD5
+                       1: KERB_ENCTYPE_AES128_CTS_HMAC_SHA1_96
+                       1: KERB_ENCTYPE_AES256_CTS_HMAC_SHA1_96
+                       0: KERB_ENCTYPE_AES256_CTS_HMAC_SHA1_96_SK
+                       0: KERB_ENCTYPE_FAST_SUPPORTED
+                       0: KERB_ENCTYPE_COMPOUND_IDENTITY_SUPPORTED
+                       0: KERB_ENCTYPE_CLAIMS_SUPPORTED
+                       0: KERB_ENCTYPE_RESOURCE_SID_COMPRESSION_DISABLED
+                salt_principal           : *
+                    salt_principal           : 'host/mvs-orpd-01.mayvl.local@MAYVL.LOCAL'
+                password_last_change     : Thu May  2 08:19:15 2024 CDT
+                password_changes         : 0x0000000000000001 (1)
+                next_change              : NULL
+                password                 : *
+                    password: struct secrets_domain_info1_password
+                        change_time              : Thu May  2 08:19:15 2024 CDT
+                        change_server            : 'MVS-DC22-01.mayvl.local'
+                        cleartext_blob           : DATA_BLOB length=240
+                        nt_hash: struct samr_Password
+                            hash: ARRAY(16): <REDACTED SECRET VALUES>
+                        salt_data                : *
+                            salt_data                : 'MAYVL.LOCALhostmvs-orpd-01.mayvl.local'
+                        default_iteration_count  : 0x00001000 (4096)
+                        num_keys                 : 0x0003 (3)
+                        keys: ARRAY(3)
+                            keys: struct secrets_domain_info1_kerberos_key
+                                keytype                  : 0x00000012 (18)
+                                iteration_count          : 0x00001000 (4096)
+                                value                    : DATA_BLOB length=32
+                            keys: struct secrets_domain_info1_kerberos_key
+                                keytype                  : 0x00000011 (17)
+                                iteration_count          : 0x00001000 (4096)
+                                value                    : DATA_BLOB length=16
+                            keys: struct secrets_domain_info1_kerberos_key
+                                keytype                  : 0x00000017 (23)
+                                iteration_count          : 0x00001000 (4096)
+                                value                    : DATA_BLOB length=16
+                old_password             : NULL
+                older_password           : NULL
+The password values are only included using -f flag.

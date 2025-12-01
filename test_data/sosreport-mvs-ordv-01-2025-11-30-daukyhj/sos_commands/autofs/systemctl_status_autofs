@@ -1,0 +1,19 @@
+● autofs.service - Automounts filesystems on demand
+   Loaded: loaded (/usr/lib/systemd/system/autofs.service; enabled; vendor preset: disabled)
+   Active: active (running) since Thu 2025-10-16 19:01:29 CDT; 1 months 14 days ago
+ Main PID: 3927 (automount)
+    Tasks: 6 (limit: 2469500)
+   Memory: 3.3M
+   CGroup: /system.slice/autofs.service
+           └─3927 /usr/sbin/automount --systemd-service --dont-check-daemon
+
+Nov 25 23:09:45 mvs-ordv-01.mayvl.local automount[3927]: create_client: hostname lookup for .equarantine failed: Name or service not known
+Nov 25 23:09:45 mvs-ordv-01.mayvl.local automount[3927]: key ".equarantine" not found in map source(s).
+Nov 26 23:09:51 mvs-ordv-01.mayvl.local automount[3927]: key ".equarantine" not found in map source(s).
+Nov 26 23:09:51 mvs-ordv-01.mayvl.local automount[3927]: create_client: hostname lookup for .equarantine failed: Name or service not known
+Nov 26 23:09:51 mvs-ordv-01.mayvl.local automount[3927]: create_client: hostname lookup for .equarantine failed: Name or service not known
+Nov 26 23:09:51 mvs-ordv-01.mayvl.local automount[3927]: key ".equarantine" not found in map source(s).
+Nov 27 23:09:56 mvs-ordv-01.mayvl.local automount[3927]: key ".equarantine" not found in map source(s).
+Nov 27 23:09:56 mvs-ordv-01.mayvl.local automount[3927]: create_client: hostname lookup for .equarantine failed: Name or service not known
+Nov 27 23:09:56 mvs-ordv-01.mayvl.local automount[3927]: create_client: hostname lookup for .equarantine failed: Name or service not known
+Nov 27 23:09:56 mvs-ordv-01.mayvl.local automount[3927]: key ".equarantine" not found in map source(s).

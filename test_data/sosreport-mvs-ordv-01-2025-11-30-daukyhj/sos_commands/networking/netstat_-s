@@ -1,0 +1,128 @@
+Ip:
+    Forwarding: 2
+    3077480480 total packets received
+    5772 with invalid addresses
+    0 forwarded
+    0 incoming packets discarded
+    3077474703 incoming packets delivered
+    3315589285 requests sent out
+    54 dropped because of missing route
+Icmp:
+    190455 ICMP messages received
+    8755 input ICMP message failed
+    ICMP input histogram:
+        destination unreachable: 1212
+        timeout in transit: 2
+        echo requests: 106768
+        echo replies: 73825
+    189498 ICMP messages sent
+    0 ICMP messages failed
+    ICMP output histogram:
+        destination unreachable: 8899
+        echo requests: 73831
+        echo replies: 106768
+IcmpMsg:
+        InType0: 73825
+        InType3: 1212
+        InType8: 106768
+        InType11: 2
+        InType165: 8648
+        OutType0: 106768
+        OutType3: 8899
+        OutType8: 73831
+Tcp:
+    3719784 active connection openings
+    697377 passive connection openings
+    412668 failed connection attempts
+    64633 connection resets received
+    57 connections established
+    3063757357 segments received
+    12690053228 segments sent out
+    852236 segments retransmitted
+    1 bad segments received
+    2835319 resets sent
+Udp:
+    13144236 packets received
+    8900 packets to unknown port received
+    0 packet receive errors
+    6155541 packets sent
+    0 receive buffer errors
+    0 send buffer errors
+    IgnoredMulti: 734751
+UdpLite:
+TcpExt:
+    1 invalid SYN cookies received
+    3 packets pruned from receive queue because of socket buffer overrun
+    960 ICMP packets dropped because they were out-of-window
+    822055 TCP sockets finished time wait in fast timer
+    80 time wait sockets recycled by time stamp
+    1344 packets rejected in established connections because of timestamp
+    2430458 delayed acks sent
+    5858 delayed acks further delayed because of locked socket
+    Quick ack mode was activated 759540 times
+    1689921241 packet headers predicted
+    417426163 acknowledgments not containing data payload received
+    869648617 predicted acknowledgments
+    TCPSackRecovery: 6438
+    TCPSACKReneging: 15
+    Detected reordering 45349 times using SACK
+    Detected reordering 536 times using time stamp
+    29 congestion windows fully recovered without slow start
+    340 congestion windows partially recovered using Hoe heuristic
+    TCPDSACKUndo: 110
+    28 congestion windows recovered without slow start after partial ack
+    TCPLostRetransmit: 7047
+    10 timeouts in loss state
+    663958 fast retransmits
+    201 retransmits in slow start
+    TCPTimeouts: 1627
+    TCPLossProbes: 216705
+    TCPLossProbeRecovery: 398
+    TCPSackRecoveryFail: 21
+    TCPBacklogCoalesce: 113575248
+    TCPDSACKOldSent: 766985
+    TCPDSACKOfoSent: 6
+    TCPDSACKRecv: 185645
+    TCPDSACKOfoRecv: 5
+    1256397 connections reset due to unexpected data
+    14038 connections reset due to early user close
+    297 connections aborted due to timeout
+    TCPDSACKIgnoredOld: 15
+    TCPDSACKIgnoredNoUndo: 167096
+    TCPSpuriousRTOs: 6
+    TCPSackShifted: 80954
+    TCPSackMerged: 381912
+    TCPSackShiftFallback: 306050
+    TCPDeferAcceptDrop: 91110
+    TCPRcvCoalesce: 104604473
+    TCPOFOQueue: 30460632
+    TCPOFOMerge: 5
+    TCPChallengeACK: 2
+    TCPSYNChallenge: 1
+    TCPSpuriousRtxHostQueues: 3644
+    TCPAutoCorking: 453167041
+    TCPFromZeroWindowAdv: 288
+    TCPToZeroWindowAdv: 288
+    TCPWantZeroWindowAdv: 5455
+    TCPSynRetrans: 835
+    TCPOrigDataSent: 11170363444
+    TCPHystartTrainDetect: 8139
+    TCPHystartTrainCwnd: 1269604
+    TCPHystartDelayDetect: 4702
+    TCPHystartDelayCwnd: 232190
+    TCPACKSkippedPAWS: 523
+    TCPACKSkippedSeq: 2880
+    TCPKeepAlive: 2091322
+    TCPDelivered: 11173421361
+    TCPAckCompressed: 6530760
+IpExt:
+    InMcastPkts: 7020144
+    OutMcastPkts: 31332
+    InBcastPkts: 734751
+    InOctets: 38321090411970
+    OutOctets: 15479439220196
+    InMcastOctets: 494768823
+    OutMcastOctets: 1283519
+    InBcastOctets: 227716916
+    InNoECTPkts: 27941797976
+    InECT0Pkts: 163524

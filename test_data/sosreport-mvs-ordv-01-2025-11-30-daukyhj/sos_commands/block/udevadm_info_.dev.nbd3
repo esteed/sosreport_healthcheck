@@ -1,0 +1,12 @@
+P: /devices/virtual/block/nbd3
+N: nbd3
+E: DEVNAME=/dev/nbd3
+E: DEVPATH=/devices/virtual/block/nbd3
+E: DEVTYPE=disk
+E: MAJOR=43
+E: MINOR=3
+E: SUBSYSTEM=block
+E: SYSTEMD_READY=0
+E: TAGS=:systemd:
+E: USEC_INITIALIZED=44165960
+

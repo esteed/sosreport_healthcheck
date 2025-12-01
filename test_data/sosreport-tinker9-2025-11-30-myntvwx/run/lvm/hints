@@ -1,0 +1,8 @@
+# Created by lvs pid 965 Fri Nov 28 06:47:36 2025
+hints_version: 2.1
+global_filter:a|.*|
+filter:a|.*|
+scan_lvs:0
+devices_file:system.devices
+scan:/dev/sda2 pvid:MfvpeXtNB3c9yollKSJqoQXfOPZzUtzv devn:8:2 vg:ol_vbox
+devs_hash: 2827244314 1

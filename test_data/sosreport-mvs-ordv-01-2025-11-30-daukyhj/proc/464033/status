@@ -1,0 +1,56 @@
+Name:	ora_cjq0_tor
+Umask:	0022
+State:	S (sleeping)
+Tgid:	464033
+Ngid:	0
+Pid:	464033
+PPid:	1
+TracerPid:	0
+Uid:	54321	54321	54321	54321
+Gid:	54321	54321	54321	54321
+FDSize:	512
+Groups:	54321 54322 54323 54324 54325 54326 54330 
+NStgid:	464033
+NSpid:	464033
+NSpgid:	464033
+NSsid:	464033
+VmPeak:	42439248 kB
+VmSize:	42439248 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  109572 kB
+VmRSS:	  109572 kB
+RssAnon:	    7276 kB
+RssFile:	  102296 kB
+RssShmem:	       0 kB
+VmData:	    9036 kB
+VmStk:	     364 kB
+VmExe:	  385140 kB
+VmLib:	   26972 kB
+VmPTE:	     872 kB
+VmSwap:	       0 kB
+HugetlbPages:	  124928 kB
+CoreDumping:	0
+THP_enabled:	1
+Threads:	1
+SigQ:	0/1543438
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000016400207
+SigCgt:	00000003c9887cf8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	0
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	ffffff
+Cpus_allowed_list:	0-23
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	88830
+nonvoluntary_ctxt_switches:	765

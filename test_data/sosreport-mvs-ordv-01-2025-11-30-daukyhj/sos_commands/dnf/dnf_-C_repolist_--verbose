@@ -1,0 +1,92 @@
+Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, needs-restarting, playground, repoclosure, repodiff, repograph, repomanage, reposync, spacewalk, system-upgrade, ulninfo
+ulninfo plugin: linux-update.oracle.com
+initialized Spacewalk plugin
+This system is receiving updates from Unbreakable Linux Network or Spacewalk.
+DNF version: 4.7.0
+cachedir: /var/cache/dnf
+Last metadata expiration check: 1:22:45 ago on Sun Nov 30 18:31:23 2025.
+Repo-id            : ol8_addons
+Repo-name          : Oracle Linux 8 Addons (x86_64)
+Repo-revision      : 1763994926
+Repo-updated       : Mon Nov 24 08:35:29 2025
+Repo-pkgs          : 1164
+Repo-available-pkgs: 1164
+Repo-size          : 25 G
+Repo-baseurl       : https://yum.oracle.com/repo/OracleLinux/OL8/addons/x86_64/
+Repo-expire        : 172800 second(s) (last: Sun Nov 30 18:31:22 2025)
+Repo-filename      : /etc/yum.repos.d/oracle-linux-ol8.repo
+
+Repo-id            : ol8_developer_EPEL
+Repo-name          : Oracle Linux 8 EPEL Packages for Development (x86_64)
+Repo-revision      : 1764299586
+Repo-updated       : Thu Nov 27 21:13:12 2025
+Repo-pkgs          : 45009
+Repo-available-pkgs: 44964
+Repo-size          : 378 G
+Repo-baseurl       : https://yum.oracle.com/repo/OracleLinux/OL8/developer/EPEL/x86_64/
+Repo-expire        : 172800 second(s) (last: Sun Nov 30 18:31:22 2025)
+Repo-filename      : /etc/yum.repos.d/oracle-epel-ol8.repo
+
+Repo-id            : ol8_developer_EPEL_modular
+Repo-name          : Oracle Linux 8 EPEL Modular Packages for Development (x86_64)
+Repo-revision      : 1721415504
+Repo-updated       : Fri Jul 19 14:01:15 2024
+Repo-pkgs          : 324
+Repo-available-pkgs: 20
+Repo-size          : 885 M
+Repo-baseurl       : https://yum.oracle.com/repo/OracleLinux/OL8/developer/EPEL/modular/x86_64/
+Repo-expire        : 172800 second(s) (last: Sun Nov 30 18:31:22 2025)
+Repo-filename      : /etc/yum.repos.d/oracle-epel-ol8.repo
+
+Repo-id            : ol8_x86_64_UEKR6
+Repo-name          : Unbreakable Enterprise Kernel Release 6 for Oracle Linux 8 (x86_64)
+Repo-revision      : 1762786847
+Repo-updated       : Mon Nov 10 09:00:52 2025
+Repo-pkgs          : 1512
+Repo-available-pkgs: 1512
+Repo-size          : 67 G
+Repo-baseurl       : https://linux-update.oracle.com/XMLRPC/GET-REQ/ol8_x86_64_UEKR6
+Repo-expire        : 172800 second(s) (last: Sun Nov 30 18:31:21 2025)
+
+Repo-id            : ol8_x86_64_appstream
+Repo-name          : Oracle Linux 8 Application Stream Packages  (x86_64)
+Repo-revision      : 1764287480
+Repo-updated       : Thu Nov 27 18:07:14 2025
+Repo-pkgs          : 57125
+Repo-available-pkgs: 47248
+Repo-size          : 547 G
+Repo-baseurl       : https://linux-update.oracle.com/XMLRPC/GET-REQ/ol8_x86_64_appstream
+Repo-expire        : 172800 second(s) (last: Sun Nov 30 18:31:21 2025)
+
+Repo-id            : ol8_x86_64_baseos_latest
+Repo-name          : Oracle Linux 8 BaseOS Latest  (x86_64)
+Repo-revision      : 1764287457
+Repo-updated       : Thu Nov 27 17:51:02 2025
+Repo-pkgs          : 27753
+Repo-available-pkgs: 27736
+Repo-size          : 105 G
+Repo-baseurl       : https://linux-update.oracle.com/XMLRPC/GET-REQ/ol8_x86_64_baseos_latest
+Repo-expire        : 172800 second(s) (last: Sun Nov 30 18:31:21 2025)
+
+Repo-id            : packages-microsoft-com-prod
+Repo-name          : packages-microsoft-com-prod
+Repo-revision      : 1764089341
+Repo-updated       : Tue Nov 25 10:49:01 2025
+Repo-pkgs          : 1651
+Repo-available-pkgs: 1635
+Repo-size          : 48 G
+Repo-baseurl       : https://packages.microsoft.com/rhel/8/prod/
+Repo-expire        : 172800 second(s) (last: Sun Nov 30 18:31:22 2025)
+Repo-filename      : /etc/yum.repos.d/mssql-release.repo
+
+Repo-id            : snowflake-odbc
+Repo-name          : snowflake-odbc
+Repo-revision      : 1688671369
+Repo-updated       : Thu Jul  6 14:22:50 2023
+Repo-pkgs          : 1
+Repo-available-pkgs: 1
+Repo-size          : 60 M
+Repo-baseurl       : https://sfc-repo.snowflakecomputing.com/odbc/linux/3.0.1/
+Repo-expire        : 172800 second(s) (last: Sun Nov 30 18:31:23 2025)
+Repo-filename      : /etc/yum.repos.d/snowflake-odbc.repo
+Total packages: 134539

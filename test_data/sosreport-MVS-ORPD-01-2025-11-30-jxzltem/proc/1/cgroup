@@ -1,0 +1,12 @@
+12:pids:/init.scope
+11:perf_event:/
+10:cpuset:/
+9:rdma:/
+8:blkio:/init.scope
+7:net_cls,net_prio:/
+6:devices:/init.scope
+5:memory:/init.scope
+4:freezer:/
+3:cpu,cpuacct:/
+2:hugetlb:/
+1:name=systemd:/init.scope

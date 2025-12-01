@@ -1,0 +1,38 @@
+
+Per-node system memory usage (in MBs):
+Token FileHugePages not in hash table.
+Token FilePmdMapped not in hash table.
+                          Node 0           Total
+                 --------------- ---------------
+MemTotal               385966.95       385966.95
+MemFree                  4404.18         4404.18
+MemUsed                381562.77       381562.77
+Active                  57616.52        57616.52
+Inactive               273447.97       273447.97
+Active(anon)             3056.14         3056.14
+Inactive(anon)           2664.79         2664.79
+Active(file)            54560.38        54560.38
+Inactive(file)         270783.18       270783.18
+Unevictable                43.20           43.20
+Mlocked                    43.20           43.20
+Dirty                     104.68          104.68
+Writeback                   0.02            0.02
+FilePages              325801.92       325801.92
+Mapped                    959.73          959.73
+AnonPages                5315.91         5315.91
+Shmem                     369.96          369.96
+KernelStack                26.14           26.14
+PageTables                264.70          264.70
+NFS_Unstable                0.00            0.00
+Bounce                      0.00            0.00
+WritebackTmp                0.00            0.00
+Slab                     3252.81         3252.81
+SReclaimable             2840.50         2840.50
+SUnreclaim                412.30          412.30
+AnonHugePages               0.00            0.00
+ShmemHugePages              0.00            0.00
+ShmemPmdMapped              0.00            0.00
+HugePages_Total         45800.00        45800.00
+HugePages_Free          19714.00        19714.00
+HugePages_Surp              0.00            0.00
+KReclaimable             2840.50         2840.50

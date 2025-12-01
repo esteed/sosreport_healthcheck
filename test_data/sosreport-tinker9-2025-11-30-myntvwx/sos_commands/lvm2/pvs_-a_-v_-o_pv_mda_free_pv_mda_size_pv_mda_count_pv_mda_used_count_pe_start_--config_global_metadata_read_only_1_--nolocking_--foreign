@@ -1,0 +1,4 @@
+  Reloading config files
+  PV         VG      Fmt  Attr PSize   PFree DevSize PV UUID                                PMdaFree  PMdaSize  #PMda #PMdaUse 1st PE 
+  /dev/sda2  ol_vbox lvm2 a--  <49.00g    0  <49.00g MfvpeX-tNB3-c9yo-llKS-JqoQ-XfOP-ZzUtzv   508.00k  1020.00k     1        1   1.00m
+  Reloading config files

@@ -1,0 +1,4 @@
+Disk /dev/sde: 3 TiB, 3298534883328 bytes, 6442450944 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes

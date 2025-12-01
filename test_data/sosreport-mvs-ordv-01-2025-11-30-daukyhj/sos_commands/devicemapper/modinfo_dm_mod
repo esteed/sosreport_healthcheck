@@ -1,0 +1,52 @@
+filename:       /lib/modules/5.4.17-2136.348.3.el8uek.x86_64/kernel/drivers/md/dm-mod.ko.xz
+license:        GPL
+author:         Joe Thornber <dm-devel@redhat.com>
+description:    device-mapper driver
+alias:          devname:mapper/control
+alias:          char-major-10-236
+srcversion:     C159AD63B4AF0736F8BEA2B
+depends:        
+retpoline:      Y
+intree:         Y
+name:           dm_mod
+vermagic:       5.4.17-2136.348.3.el8uek.x86_64 SMP mod_unload modversions 
+sig_id:         PKCS#7
+signer:         Oracle CA Server
+sig_key:        6A:1B:6F:F0:5F:3A:4F:41:D9:63:F1:8E:CF:0B:76:A7:76:A9:B8:DE
+sig_hashalgo:   sha512
+signature:      13:15:E5:C1:B3:25:1D:DD:BA:A4:8E:F6:BF:97:47:B5:7B:B1:94:E4:
+		86:97:CC:2D:14:8C:3F:DB:47:65:AB:9A:AC:3C:53:CA:43:31:81:97:
+		A2:B5:BA:81:AD:DE:AF:65:A5:1C:3E:54:A6:0B:BD:B6:04:00:CB:09:
+		E8:AF:D6:A9:80:9B:CA:12:E4:D6:FA:8C:1D:84:B5:71:8C:A3:A8:59:
+		01:C2:E7:FB:82:2F:51:14:86:F6:2E:84:0C:01:87:8C:41:C4:F3:26:
+		9B:F6:67:46:25:17:A9:9E:63:5B:77:E6:0D:5C:F9:A8:42:57:CA:25:
+		55:D0:39:D8:10:E3:B9:69:73:45:9E:EC:41:37:E2:55:14:AF:C4:B3:
+		FC:39:BA:E3:49:2A:25:8F:93:B3:89:0F:B1:A6:BC:01:C0:C2:9B:E4:
+		FE:D0:DA:46:6D:46:E2:53:76:89:C5:54:02:0B:95:5D:04:8F:1A:83:
+		A7:C2:71:90:AF:31:7C:7D:0B:E5:5E:25:9D:15:C0:F7:F6:C9:DD:82:
+		58:E8:72:50:86:F6:AB:56:2D:6C:E9:58:42:D9:37:02:CA:7D:72:EA:
+		22:5A:77:B9:1C:4A:91:D2:14:26:FF:89:E6:D0:73:63:35:82:2A:8C:
+		06:0C:EA:6E:38:47:EA:A3:57:D1:82:E5:EA:E2:26:1B:13:24:B6:09:
+		14:D4:29:46:70:45:D2:96:1B:BA:61:6A:BA:33:5E:F7:92:50:62:96:
+		1A:8D:CC:1B:F6:FE:4C:20:2F:3C:7F:B2:B9:04:2F:69:B4:CF:56:82:
+		68:20:50:92:5C:AA:59:B9:E9:F1:2A:17:97:DF:64:42:B7:EC:FE:91:
+		66:72:BC:BC:ED:C5:CB:FA:02:92:C5:0D:8B:A0:75:B7:72:AF:48:61:
+		2E:55:CA:53:78:ED:DC:46:1F:67:9A:E3:C4:36:C9:DF:9C:A5:4C:34:
+		27:4F:C2:F8:A5:E1:00:6B:14:AB:5B:2A:34:DD:AF:1F:03:4F:BA:E1:
+		75:4D:CA:5A:B8:E8:CF:EA:9A:56:F2:B0:2D:B2:3A:6F:88:43:45:BB:
+		F9:73:4D:AB:A4:CF:15:58:63:F2:1F:AB:19:34:2C:F7:0F:E8:95:C8:
+		8A:6F:01:A3:43:BE:69:16:3A:E6:76:8A:36:68:93:67:D7:79:41:53:
+		DC:7E:54:3A:8B:E5:2E:E4:9C:6B:14:18:A1:52:7B:06:8E:FE:01:36:
+		56:7D:59:A6:89:2B:A8:62:3C:71:80:67:6E:7D:E9:6B:94:70:14:74:
+		3D:D8:CF:5A:8D:8D:73:F3:70:8E:A7:05:6B:D5:8B:25:75:27:6C:04:
+		30:08:40:F8:AD:0C:CD:06:40:91:AB:BD
+parm:           reserved_rq_based_ios:Reserved IOs in request-based mempools (uint)
+parm:           use_blk_mq:Use block multiqueue for request-based DM devices (bool)
+parm:           dm_mq_nr_hw_queues:Number of hardware queues for request-based dm-mq devices (uint)
+parm:           dm_mq_queue_depth:Queue depth for request-based dm-mq devices (uint)
+parm:           stats_current_allocated_bytes:Memory currently used by statistics (ulong)
+parm:           kcopyd_subjob_size_kb:Sub-job size for dm-kcopyd clients (uint)
+parm:           major:The major number of the device mapper (uint)
+parm:           reserved_bio_based_ios:Reserved IOs in bio-based mempools (uint)
+parm:           dm_numa_node:NUMA node for DM device memory allocations (int)
+parm:           swap_bios:Maximum allowed inflight swap IOs (int)

@@ -1,0 +1,24 @@
+##
+# Copyright 2014-2015 Nimble Storage, Inc.  All rights reserved.
+#
+##
+ACTION!="add|change", GOTO="nimble_tuning_end"
+SUBSYSTEM!="block", GOTO="nimble_tuning_end"
+KERNEL!="sd*|dm-*", GOTO="nimble_tuning_end"
+KERNEL=="sd*", ENV{ID_SERIAL}!="*6c9ce9*", GOTO="nimble_tuning_end"
+KERNEL=="dm-*", ENV{DM_UUID}!="*6c9ce9*", GOTO="nimble_tuning_end"
+ENV{DEVTYPE}=="partition", GOTO="nimble_tuning_end"
+
+# Below rules are to assist in easily setting block device configurations
+# suiting user application needs.
+# Please uncomment the lines beginning with ATTR to enable these rules
+# and run "udevadm trigger" to apply for all Nimble devices.
+
+# set max_sectors_kb to max_hw_sectors_kb.
+#ATTR{queue/max_sectors_kb}="$attr{queue/max_hw_sectors_kb}"
+# set nr_requests to 512.
+#ATTR{queue/nr_requests}="512"
+# set scheduler to noop.
+#ATTR{queue/scheduler}="noop"
+
+LABEL="nimble_tuning_end"

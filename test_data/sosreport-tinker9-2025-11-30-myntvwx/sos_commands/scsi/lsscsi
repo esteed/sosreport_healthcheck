@@ -1,0 +1,2 @@
+[1:0:0:0]    disk    ATA      VBOX HARDDISK    1.0   /dev/sda   SATA_VBOX_HARDDISK_VB76152e8e-9d60fee4
+[2:0:0:0]    cd/dvd  VBOX     CD-ROM           1.0   /dev/sr0   -

@@ -1,0 +1,56 @@
+Name:	(sd-pam)
+Umask:	0022
+State:	S (sleeping)
+Tgid:	4155
+Ngid:	0
+Pid:	4155
+PPid:	4124
+TracerPid:	0
+Uid:	54321	54321	54321	54321
+Gid:	54321	54321	54321	54321
+FDSize:	64
+Groups:	 
+NStgid:	4155
+NSpid:	4155
+NSpgid:	4124
+NSsid:	4124
+VmPeak:	  176752 kB
+VmSize:	  176752 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	    3832 kB
+VmRSS:	    3824 kB
+RssAnon:	    3808 kB
+RssFile:	      16 kB
+RssShmem:	       0 kB
+VmData:	    3264 kB
+VmStk:	     132 kB
+VmExe:	    1300 kB
+VmLib:	   22192 kB
+VmPTE:	     332 kB
+VmSwap:	       4 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+Threads:	1
+SigQ:	0/1543438
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000001000
+SigCgt:	0000000180000000
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	0
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	ffffff
+Cpus_allowed_list:	0-23
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	1
+nonvoluntary_ctxt_switches:	0

@@ -1,0 +1,27 @@
+<device DEVNO="0x0801" TIME="1764553848.361439" UUID="975A-4026" BLOCK_SIZE="512" TYPE="vfat" PARTLABEL="EFI System Partition" PARTUUID="a7c12ded-62e5-4e1b-905b-86b09741831a">/dev/sda1</device>
+<device DEVNO="0x0802" TIME="1764553848.368988" UUID="2db9193d-0522-4586-a703-d0cba02370ee" BLOCK_SIZE="4096" TYPE="xfs" PARTUUID="507423aa-8a76-4af9-b8f5-4c9cf86f6e3c">/dev/sda2</device>
+<device DEVNO="0x0803" TIME="1764553848.369771" UUID="B3iRsk-3MRA-qCRY-htDF-1QQF-rKic-hegsUP" TYPE="LVM2_member" PARTUUID="8e50a05c-f7a1-4e8a-9683-c792482e4e02">/dev/sda3</device>
+<device DEVNO="0xfc00" TIME="1764553848.374348" PRI="45" UUID="87e515ba-d82a-47dc-8d36-769ab0aaabf4" BLOCK_SIZE="4096" TYPE="xfs">/dev/mapper/ol-root</device>
+<device DEVNO="0xfc01" TIME="1764553848.379249" PRI="45" UUID="603d7a58-636c-4089-8fcf-52bb564c0224" TYPE="swap">/dev/mapper/ol-swap</device>
+<device DEVNO="0xfc02" TIME="1764553848.384846" PRI="45" UUID="471d5e55-d2ad-4d6e-8634-f5627c351fd4" BLOCK_SIZE="4096" TYPE="xfs">/dev/mapper/ol-home</device>
+<device DEVNO="0x0860" TIME="1764553848.443245" UUID="4ea74df7-cd8c-4308-9b88-58f1f6d2358f" BLOCK_SIZE="512" TYPE="xfs">/dev/sdg</device>
+<device DEVNO="0x0840" TIME="1764553848.506348" UUID="d4d768a6-4799-4cd6-a96c-79420ca361b1" BLOCK_SIZE="512" TYPE="xfs">/dev/sde</device>
+<device DEVNO="0x0870" TIME="1764553848.531097" UUID="61354fe5-f0f6-4869-9788-5a14c61233d4" BLOCK_SIZE="512" TYPE="xfs">/dev/sdh</device>
+<device DEVNO="0x0880" TIME="1764553848.555040" UUID="cc3f9506-73d0-48bd-9904-8d43b1a4608e" BLOCK_SIZE="512" TYPE="xfs">/dev/sdi</device>
+<device DEVNO="0x0830" TIME="1764553848.565114" UUID="mPosdF-TRQi-zqsJ-tPZf-Y3Eo-ib3z-BdGDm2" TYPE="LVM2_member">/dev/sdd</device>
+<device DEVNO="0x0890" TIME="1764553848.599466" UUID="093d0c12-7400-4675-8aba-57d86592fb03" BLOCK_SIZE="512" TYPE="xfs">/dev/sdj</device>
+<device DEVNO="0x0820" TIME="1764553848.624772" UUID="mPosdF-TRQi-zqsJ-tPZf-Y3Eo-ib3z-BdGDm2" TYPE="LVM2_member">/dev/sdc</device>
+<device DEVNO="0x08a0" TIME="1764553848.654969" UUID="d4d768a6-4799-4cd6-a96c-79420ca361b1" BLOCK_SIZE="512" TYPE="xfs">/dev/sdk</device>
+<device DEVNO="0x08c0" TIME="1764553848.693916" UUID="4ea74df7-cd8c-4308-9b88-58f1f6d2358f" BLOCK_SIZE="512" TYPE="xfs">/dev/sdm</device>
+<device DEVNO="0x08d0" TIME="1764553848.723918" UUID="61354fe5-f0f6-4869-9788-5a14c61233d4" BLOCK_SIZE="512" TYPE="xfs">/dev/sdn</device>
+<device DEVNO="0x08e0" TIME="1764553848.742280" UUID="cc3f9506-73d0-48bd-9904-8d43b1a4608e" BLOCK_SIZE="512" TYPE="xfs">/dev/sdo</device>
+<device DEVNO="0x08f0" TIME="1764553848.773974" UUID="093d0c12-7400-4675-8aba-57d86592fb03" BLOCK_SIZE="512" TYPE="xfs">/dev/sdp</device>
+<device DEVNO="0xfc04" TIME="1764553848.749939" PRI="40" UUID="mPosdF-TRQi-zqsJ-tPZf-Y3Eo-ib3z-BdGDm2" TYPE="LVM2_member">/dev/mapper/mpatha</device>
+<device DEVNO="0xfc05" TIME="1764553848.840322" PRI="45" UUID="3f4e5292-1ee8-4581-a244-7df22c093e3d" BLOCK_SIZE="512" TYPE="xfs">/dev/mapper/VG_U01-LV_U01</device>
+<device DEVNO="0xfc06" TIME="1764553848.860131" PRI="45" UUID="61354fe5-f0f6-4869-9788-5a14c61233d4" BLOCK_SIZE="512" TYPE="xfs">/dev/mapper/mpathf</device>
+<device DEVNO="0xfc07" TIME="1764553848.887340" PRI="45" UUID="d4d768a6-4799-4cd6-a96c-79420ca361b1" BLOCK_SIZE="512" TYPE="xfs">/dev/mapper/mpathg</device>
+<device DEVNO="0xfc08" TIME="1764553848.923919" PRI="45" UUID="4ea74df7-cd8c-4308-9b88-58f1f6d2358f" BLOCK_SIZE="512" TYPE="xfs">/dev/mapper/mpathc</device>
+<device DEVNO="0xfc09" TIME="1764553848.949301" PRI="45" UUID="093d0c12-7400-4675-8aba-57d86592fb03" BLOCK_SIZE="512" TYPE="xfs">/dev/mapper/mpathb</device>
+<device DEVNO="0xfc0a" TIME="1764553848.977190" PRI="45" UUID="cc3f9506-73d0-48bd-9904-8d43b1a4608e" BLOCK_SIZE="512" TYPE="xfs">/dev/mapper/mpathd</device>
+<device DEVNO="0x0900" TIME="1764553848.978174" PRI="10" UUID="d4d768a6-4799-4cd6-a96c-79420ca361b1" BLOCK_SIZE="512" TYPE="xfs">/dev/md0</device>
+<device DEVNO="0x0901" TIME="1764553848.978784" PRI="10" UUID="61354fe5-f0f6-4869-9788-5a14c61233d4" BLOCK_SIZE="512" TYPE="xfs">/dev/md1</device>

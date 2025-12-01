@@ -1,0 +1,19 @@
+252:0 Read 111
+252:0 Write 0
+252:0 Sync 111
+252:0 Async 0
+252:0 Discard 0
+252:0 Total 111
+8:0 Read 3398
+8:0 Write 0
+8:0 Sync 3398
+8:0 Async 0
+8:0 Discard 0
+8:0 Total 3398
+252:1 Read 3262
+252:1 Write 0
+252:1 Sync 3262
+252:1 Async 0
+252:1 Discard 0
+252:1 Total 3262
+Total 6771

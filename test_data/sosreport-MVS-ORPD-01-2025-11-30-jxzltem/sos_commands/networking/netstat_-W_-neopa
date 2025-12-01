@@ -1,0 +1,714 @@
+Active Internet connections (servers and established)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       User       Inode      PID/Program name     Timer
+tcp        0      0 0.0.0.0:778             0.0.0.0:*               LISTEN      0          128591     13333/steeleye-ligh  off (0.00/0/0)
+tcp        0      0 0.0.0.0:779             0.0.0.0:*               LISTEN      0          128589     13333/steeleye-ligh  off (0.00/0/0)
+tcp        0      0 0.0.0.0:139             0.0.0.0:*               LISTEN      0          25145      2777/smbd            off (0.00/0/0)
+tcp        0      0 0.0.0.0:19599           0.0.0.0:*               LISTEN      0          43613      -                    off (0.00/0/0)
+tcp        0      0 0.0.0.0:111             0.0.0.0:*               LISTEN      0          30037      1/systemd            off (0.00/0/0)
+tcp        0      0 0.0.0.0:20048           0.0.0.0:*               LISTEN      0          32383      2794/rpc.mountd      off (0.00/0/0)
+tcp        0      0 0.0.0.0:81              0.0.0.0:*               LISTEN      0          128587     13333/steeleye-ligh  off (0.00/0/0)
+tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      0          17001      1489/sshd            off (0.00/0/0)
+tcp        0      0 127.0.0.1:631           0.0.0.0:*               LISTEN      0          31100      1712/cupsd           off (0.00/0/0)
+tcp        0      0 127.0.0.1:25            0.0.0.0:*               LISTEN      0          27345      2606/master          off (0.00/0/0)
+tcp        0      0 0.0.0.0:445             0.0.0.0:*               LISTEN      0          25144      2777/smbd            off (0.00/0/0)
+tcp        0      0 0.0.0.0:2049            0.0.0.0:*               LISTEN      0          16198      -                    off (0.00/0/0)
+tcp        0      0 10.120.8.52:7365        0.0.0.0:*               LISTEN      0          115558     12547/lcm            off (0.00/0/0)
+tcp        0      0 0.0.0.0:24905           0.0.0.0:*               LISTEN      29         44186      2779/rpc.statd       off (0.00/0/0)
+tcp        0      0 10.120.8.52:681         10.120.240.54:32767     TIME_WAIT   0          0          -                    timewait (38.16/0/0)
+tcp        0      0 10.120.8.52:24624       138.1.51.46:443         TIME_WAIT   0          0          -                    timewait (37.54/0/0)
+tcp        0      0 10.120.8.52:52716       10.120.0.201:3268       ESTABLISHED 0          228583531  1513/sssd_be         keepalive (6778.14/0/0)
+tcp        0      0 10.120.8.52:14410       10.120.240.54:111       TIME_WAIT   0          0          -                    timewait (55.77/0/0)
+tcp        0      0 10.120.8.52:37678       54.209.32.124:443       ESTABLISHED 991        228649702  2554/s1-network      keepalive (57.60/0/0)
+tcp        0      0 10.120.8.52:25326       138.1.51.46:443         TIME_WAIT   0          0          -                    timewait (28.82/0/0)
+tcp        0      0 10.120.8.52:445         10.254.1.4:57284        ESTABLISHED 0          204114214  743771/smbd          keepalive (4821.75/0/0)
+tcp        0      0 10.120.8.52:22          10.120.0.82:41916       ESTABLISHED 0          228630039  1721190/sshd: vaske  keepalive (7129.09/0/0)
+tcp        0      0 10.120.8.52:27312       138.1.51.46:443         TIME_WAIT   0          0          -                    timewait (57.25/0/0)
+tcp        0      0 10.120.8.52:43974       138.1.51.46:443         TIME_WAIT   0          0          -                    timewait (53.34/0/0)
+tcp        0      0 10.120.8.52:27082       10.120.240.54:32767     TIME_WAIT   0          0          -                    timewait (37.84/0/0)
+tcp        0      0 10.120.220.41:29062     10.120.220.21:3260      ESTABLISHED 0          17119      2778/iscsid          off (0.00/0/0)
+tcp        0      0 10.120.8.52:14396       10.120.240.54:111       TIME_WAIT   0          0          -                    timewait (55.77/0/0)
+tcp        0      0 10.120.8.52:773         10.120.240.54:32767     TIME_WAIT   0          0          -                    timewait (55.77/0/0)
+tcp        0      0 10.120.8.52:26964       52.7.165.65:443         ESTABLISHED 991        228667605  2554/s1-network      keepalive (51.08/0/0)
+tcp        0      0 10.120.8.52:48546       10.120.240.54:111       TIME_WAIT   0          0          -                    timewait (38.16/0/0)
+tcp        0      0 10.120.8.52:27314       138.1.51.46:443         TIME_WAIT   0          0          -                    timewait (57.71/0/0)
+tcp        0      0 10.120.8.52:19194       10.120.8.52:1521        ESTABLISHED 54321      213002138  1049835/ora_lreg_OR  off (0.00/0/0)
+tcp        0      0 10.120.221.41:26458     10.120.221.21:3260      ESTABLISHED 0          17142      2778/iscsid          off (0.00/0/0)
+tcp        0      0 10.120.8.52:25314       138.1.51.46:443         TIME_WAIT   0          0          -                    timewait (16.03/0/0)
+tcp        0      0 10.120.8.52:43972       138.1.51.46:443         TIME_WAIT   0          0          -                    timewait (52.92/0/0)
+tcp        0      0 10.120.8.52:30788       10.120.240.54:2049      TIME_WAIT   0          0          -                    timewait (55.77/0/0)
+tcp        0      0 10.120.8.52:445         10.120.4.177:63584      ESTABLISHED 0          84872362   3756186/smbd         keepalive (4137.23/0/0)
+tcp        0      0 10.120.8.52:25304       138.1.51.46:443         TIME_WAIT   0          0          -                    timewait (13.97/0/0)
+tcp        0      0 10.120.8.52:43958       138.1.51.46:443         TIME_WAIT   0          0          -                    timewait (48.46/0/0)
+tcp        0      0 10.120.8.52:62104       10.120.8.52:1521        ESTABLISHED 54321      388722     25612/ora_lreg_PPDM  off (0.00/0/0)
+tcp        0      0 10.120.8.52:10970       10.120.240.54:2049      TIME_WAIT   0          0          -                    timewait (37.84/0/0)
+tcp        0      0 10.120.8.52:38608       138.1.51.46:443         TIME_WAIT   0          0          -                    timewait (9.78/0/0)
+tcp        0      0 10.120.8.52:48540       10.120.240.54:111       TIME_WAIT   0          0          -                    timewait (37.84/0/0)
+tcp        0      0 10.120.8.52:25306       138.1.51.46:443         TIME_WAIT   0          0          -                    timewait (13.96/0/0)
+tcp        0      0 10.120.8.52:445         120.0.0.71:64435        ESTABLISHED 0          45858523   1975822/smbd         keepalive (3039.65/0/0)
+tcp        0      0 10.120.8.52:52578       10.120.8.52:1521        ESTABLISHED 54321      254485     20989/ora_lreg_ORD   off (0.00/0/0)
+tcp        0      0 10.120.8.52:24632       138.1.51.46:443         TIME_WAIT   0          0          -                    timewait (38.00/0/0)
+tcp        0      0 10.120.8.52:25298       138.1.51.46:443         TIME_WAIT   0          0          -                    timewait (13.97/0/0)
+tcp        0      0 10.120.8.52:887         10.120.240.54:2049      ESTABLISHED 0          228973962  -                    keepalive (38.15/0/0)
+tcp        0      0 10.120.8.52:48526       10.120.240.54:111       TIME_WAIT   0          0          -                    timewait (37.83/0/0)
+tcp        0      0 10.120.8.52:40260       10.120.240.54:32767     TIME_WAIT   0          0          -                    timewait (55.77/0/0)
+tcp        0      0 10.120.8.52:38592       138.1.51.46:443         TIME_WAIT   0          0          -                    timewait (9.30/0/0)
+tcp        0      0 10.120.8.52:11276       10.120.8.52:1521        ESTABLISHED 54321      201356476  606178/ora_lreg_ORD  off (0.00/0/0)
+tcp        0      0 10.120.8.52:14592       10.120.0.201:389        ESTABLISHED 0          228604672  1513/sssd_be         keepalive (6847.66/0/0)
+tcp        0      0 10.120.8.52:43942       138.1.51.46:443         TIME_WAIT   0          0          -                    timewait (48.01/0/0)
+tcp6       0      0 :::778                  :::*                    LISTEN      0          128592     13333/steeleye-ligh  off (0.00/0/0)
+tcp6       0      0 :::779                  :::*                    LISTEN      0          128590     13333/steeleye-ligh  off (0.00/0/0)
+tcp6       0      0 :::139                  :::*                    LISTEN      0          25143      2777/smbd            off (0.00/0/0)
+tcp6       0      0 127.0.0.1:10445         :::*                    LISTEN      0          49438      5852/java            off (0.00/0/0)
+tcp6       0      0 :::111                  :::*                    LISTEN      0          30039      1/systemd            off (0.00/0/0)
+tcp6       0      0 :::20048                :::*                    LISTEN      0          32387      2794/rpc.mountd      off (0.00/0/0)
+tcp6       0      0 :::81                   :::*                    LISTEN      0          128588     13333/steeleye-ligh  off (0.00/0/0)
+tcp6       0      0 :::1521                 :::*                    LISTEN      54321      68654      6382/tnslsnr         off (0.00/0/0)
+tcp6       0      0 :::82                   :::*                    LISTEN      0          139366     13517/java           off (0.00/0/0)
+tcp6       0      0 :::11829                :::*                    LISTEN      54321      399477     25628/ora_d000_PPDM  off (0.00/0/0)
+tcp6       0      0 127.0.0.1:25045         :::*                    LISTEN      0          16008      920/java             off (0.00/0/0)
+tcp6       0      0 :::22                   :::*                    LISTEN      0          17003      1489/sshd            off (0.00/0/0)
+tcp6       0      0 127.0.0.1:13207         :::*                    LISTEN      0          61593      5852/java            off (0.00/0/0)
+tcp6       0      0 ::1:631                 :::*                    LISTEN      0          31099      1712/cupsd           off (0.00/0/0)
+tcp6       0      0 :::12699                :::*                    LISTEN      54321      258111     21005/ora_d000_ORD   off (0.00/0/0)
+tcp6       0      0 :::27451                :::*                    LISTEN      0          142317     13517/java           off (0.00/0/0)
+tcp6       0      0 :::44029                :::*                    LISTEN      29         44190      2779/rpc.statd       off (0.00/0/0)
+tcp6       0      0 127.0.0.1:21629         :::*                    LISTEN      0          29430      920/java             off (0.00/0/0)
+tcp6       0      0 :::445                  :::*                    LISTEN      0          25142      2777/smbd            off (0.00/0/0)
+tcp6       0      0 :::59999                :::*                    LISTEN      0          30704      2174/linux_agent_ex  off (0.00/0/0)
+tcp6       0      0 :::12800                :::*                    LISTEN      0          69798      8568/bootstrap_agen  off (0.00/0/0)
+tcp6       0      0 :::12801                :::*                    LISTEN      0          57954      4740/backup_agent_m  off (0.00/0/0)
+tcp6       0      0 :::2049                 :::*                    LISTEN      0          43611      -                    off (0.00/0/0)
+tcp6       0      0 :::50051                :::*                    LISTEN      0          16092      2174/linux_agent_ex  off (0.00/0/0)
+tcp6       0      0 :::23465                :::*                    LISTEN      0          43615      -                    off (0.00/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.8.52:62104       ESTABLISHED 54321      402772     6382/tnslsnr         keepalive (3575.70/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:60128      ESTABLISHED 54321      102739459  379715/oracleORD     keepalive (2901.49/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.8.52:19194       ESTABLISHED 54321      212989737  6382/tnslsnr         keepalive (3416.35/0/0)
+tcp6       0      0 10.120.8.52:1521        120.0.0.71:50797        ESTABLISHED 54321      12451476   584004/oracleORD     keepalive (7095.80/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.4.177:64939      ESTABLISHED 54321      85292612   3779047/oracleORD    keepalive (804.34/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:60899      ESTABLISHED 54321      50181015   2197820/oracleORD    keepalive (3950.07/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.164:56134      ESTABLISHED 54321      228642241  1720483/oracleORD    keepalive (14252.15/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.251.22:60676     ESTABLISHED 54321      228642331  1720952/oracleORD    keepalive (14311.81/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:61849      ESTABLISHED 54321      105145906  504473/oracleORD     keepalive (12862.97/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.164:58513      ESTABLISHED 54321      109912369  684517/oracleORD     keepalive (9192.95/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.4.177:64186      ESTABLISHED 54321      84899414   3757948/oracleORD    keepalive (4998.65/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.4.177:63969      ESTABLISHED 54321      84899191   3757672/oracleORD    keepalive (4998.65/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:62536      ESTABLISHED 54321      78554154   3484724/oracleORD    keepalive (12076.53/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.8.52:11276       ESTABLISHED 54321      201341248  6382/tnslsnr         keepalive (475.69/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:58327      ESTABLISHED 54321      71670672   3133740/oracleORD    keepalive (10503.67/0/0)
+tcp6       0      0 127.0.0.1:13207         127.0.0.1:21674         TIME_WAIT   0          0          -                    timewait (39.07/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:58806      ESTABLISHED 54321      100542037  266789/oracleORD     keepalive (9717.24/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:60214      ESTABLISHED 54321      49226656   2149501/oracleORD    keepalive (6309.37/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:64155      ESTABLISHED 54321      109618449  669104/oracleORD     keepalive (8144.37/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.164:54772      ESTABLISHED 54321      42472984   1801973/oracleORD    keepalive (3950.07/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.164:54937      ESTABLISHED 54321      103033057  394949/oracleORD     keepalive (10503.67/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:61373      ESTABLISHED 54321      104500853  471289/oracleORD     keepalive (9192.95/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:58823      ESTABLISHED 54321      72443797   3175069/oracleORD    keepalive (1590.77/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.164:61020      ESTABLISHED 54321      49972026   2187837/oracleORD    keepalive (2901.49/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:59238      ESTABLISHED 54321      101220589  301256/oracleORD     keepalive (12076.53/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:60753      ESTABLISHED 54321      103557037  423141/oracleORD     keepalive (6047.22/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.4.175:58127      ESTABLISHED 54321      102458341  365774/oracleORD     keepalive (2377.20/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.4.175:64071      ESTABLISHED 54321      84218123   3722288/oracleORD    keepalive (3163.64/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.4.177:64138      ESTABLISHED 54321      101778681  329922/oracleORD     keepalive (17.91/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.164:55187      ESTABLISHED 54321      103427723  415789/oracleORD     keepalive (10503.67/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.53:45144       ESTABLISHED 54321      222553246  1498310/oraclePPDM   keepalive (13383.34/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:64203      ESTABLISHED 54321      109829032  680580/oracleORD     keepalive (8930.80/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:59538      ESTABLISHED 54321      101698192  325894/oracleORD     keepalive (13649.40/0/0)
+tcp6       0      0 10.120.8.52:1521        120.0.0.81:62852        ESTABLISHED 54321      228622166  1719332/oracleORD    keepalive (14161.11/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.4.175:58126      ESTABLISHED 54321      102458338  365771/oracleORD     keepalive (10765.81/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:58075      ESTABLISHED 54321      99366797   206724/oracleORD     keepalive (10503.67/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.92:61900       ESTABLISHED 54321      222013877  1471240/oraclePPDM   keepalive (11549.15/0/0)
+tcp6       0      0 10.120.8.52:1521        10.6.5.58:64667         ESTABLISHED 54321      208047998  899360/oracleORD     keepalive (263.77/0/0)
+tcp6       0      0 10.120.8.52:1521        120.0.0.91:61767        ESTABLISHED 54321      228422216  1708673/oracleORD    keepalive (13442.88/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:59291      ESTABLISHED 54321      73094551   3206385/oracleORD    keepalive (3950.07/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:62441      ESTABLISHED 54321      106034925  550456/oracleORD     keepalive (17.91/0/0)
+tcp6       0      0 10.120.8.52:1521        10.2.5.65:63984         ESTABLISHED 54321      228642205  1720278/oracleORD    keepalive (14231.06/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.92:61909       ESTABLISHED 54321      222013886  1471306/oraclePPDM   keepalive (11544.50/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.164:58299      ESTABLISHED 54321      46656926   2015830/oracleORD    keepalive (3123.52/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.164:57288      ESTABLISHED 54321      45626768   1962914/oracleORD    keepalive (14160.41/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:63364      ESTABLISHED 54321      81130563   3563995/oracleORD    keepalive (6833.65/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:62865      ESTABLISHED 54321      106801394  576040/oracleORD     keepalive (3163.64/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:60445      ESTABLISHED 54321      49599972   2167303/oracleORD    keepalive (1590.77/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:62924      ESTABLISHED 54321      107073605  581321/oracleORD     keepalive (2901.49/0/0)
+tcp6       0      0 10.120.8.52:1521        120.0.0.81:51146        ESTABLISHED 54321      17122874   744929/oracleORD     keepalive (12338.68/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:62037      ESTABLISHED 54321      77844940   3448693/oracleORD    keepalive (3950.07/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.139:62421      ESTABLISHED 54321      42459259   1800658/oracleORD    keepalive (10503.67/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:64471      ESTABLISHED 54321      110125078  695014/oracleORD     keepalive (9717.24/0/0)
+tcp6       0      0 10.120.8.52:1521        120.0.0.91:61759        ESTABLISHED 54321      228413392  1708661/oracleORD    keepalive (13437.77/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:49864      ESTABLISHED 54321      81978923   3607772/oracleORD    keepalive (4474.36/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.164:57601      ESTABLISHED 54321      108600257  621154/oracleORD     keepalive (5260.79/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:60898      ESTABLISHED 54321      103776612  433773/oracleORD     keepalive (6571.51/0/0)
+tcp6       0      0 10.120.8.52:1521        120.0.0.91:61578        ESTABLISHED 54321      228326075  1705486/oracleORD    keepalive (13217.75/0/0)
+tcp6       0      0 127.0.0.1:59999         127.0.0.1:52308         ESTABLISHED 0          229156175  2174/linux_agent_ex  keepalive (7198.94/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.5.3:63117        TIME_WAIT   0          0          -                    timewait (54.73/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:62599      ESTABLISHED 54321      53685593   2330003/oracleORD    keepalive (5260.79/0/0)
+tcp6       0      0 10.120.8.52:1521        10.105.4.22:61042       ESTABLISHED 54321      208048003  899368/oracleORD     keepalive (249.16/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.164:55213      ESTABLISHED 54321      103469247  417240/oracleORD     keepalive (9717.24/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.81:62841       ESTABLISHED 54321      228712131  1731039/oracleORD    keepalive (14357.95/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.81:62858       ESTABLISHED 54321      229162128  1750611/oracleORD    keepalive (14399.75/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.4.74:58405       ESTABLISHED 54321      102628670  374439/oracleORD     keepalive (4736.50/0/0)
+tcp6       0      0 127.0.0.1:52308         127.0.0.1:59999         ESTABLISHED 0          229157429  2140/linux_agent_ex  keepalive (7198.94/0/0)
+tcp6       0      0 10.120.8.52:1521        10.23.4.56:59369        ESTABLISHED 54321      228642208  1720280/oracleORD    keepalive (14232.86/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:58460      ESTABLISHED 54321      99913876   234654/oracleORD     keepalive (7882.23/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.53:43500       ESTABLISHED 54321      228171540  1696380/oracleORD    keepalive (12558.62/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:59013      ESTABLISHED 54321      101038120  291727/oracleORD     keepalive (5260.79/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:63561      ESTABLISHED 54321      81327398   3573730/oracleORD    keepalive (7357.94/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:59433      ESTABLISHED 54321      101467083  315390/oracleORD     keepalive (13125.11/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:63692      ESTABLISHED 54321      81481005   3582542/oracleORD    keepalive (8406.52/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:64215      ESTABLISHED 54321      109880936  683864/oracleORD     keepalive (9192.95/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.53:58838       ESTABLISHED 54321      227848726  1679585/oraclePPDM   keepalive (11388.61/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:62183      ESTABLISHED 54321      77998211   3456635/oracleORD    keepalive (4474.36/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:54202      ESTABLISHED 54321      228636973  1719605/oracleORD    keepalive (14195.53/0/0)
+tcp6       0      0 10.120.8.52:12800       10.120.240.54:47746     TIME_WAIT   0          0          -                    timewait (36.72/0/0)
+tcp6       0      0 127.0.0.1:31528         127.0.0.1:59999         TIME_WAIT   0          0          -                    timewait (18.89/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:60607      ESTABLISHED 54321      75550929   3331452/oracleORD    keepalive (13649.40/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.4.74:58332       ESTABLISHED 54321      102529572  369712/oracleORD     keepalive (4212.21/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:61127      ESTABLISHED 54321      104290289  459925/oracleORD     keepalive (8144.37/0/0)
+tcp6       0      0 10.120.8.52:1521        10.10.5.24:59649        ESTABLISHED 54321      228642358  1721065/oracleORD    keepalive (14320.44/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:58060      ESTABLISHED 54321      71018162   3099396/oracleORD    keepalive (13125.11/0/0)
+tcp6       0      0 127.0.0.1:64016         127.0.0.1:59999         TIME_WAIT   0          0          -                    timewait (38.90/0/0)
+tcp6       0      0 10.120.8.52:1521        120.0.0.91:61657        ESTABLISHED 54321      228392138  1706697/oracleORD    keepalive (13312.79/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:63175      ESTABLISHED 54321      107878270  598281/oracleORD     keepalive (3163.64/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:58134      ESTABLISHED 54321      45852273   1975613/oracleORD    keepalive (511.58/0/0)
+tcp6       0      0 10.120.8.52:1521        120.0.0.91:61659        ESTABLISHED 54321      228392141  1706699/oracleORD    keepalive (13312.81/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.5.3:52565        ESTABLISHED 54321      80474181   3534514/oracleORD    keepalive (4474.36/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:61337      ESTABLISHED 54321      51684352   2235850/oracleORD    keepalive (4474.36/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:63310      ESTABLISHED 54321      81089061   3562637/oracleORD    keepalive (6309.36/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.4.177:56679      ESTABLISHED 54321      190840242  144812/oracleORD     keepalive (4998.64/0/0)
+tcp6       0      0 10.120.8.52:1521        10.9.5.23:57880         ESTABLISHED 54321      98206683   147420/oracleORD     keepalive (1815.72/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.53:39386       ESTABLISHED 54321      222717821  1508567/oracleORD    keepalive (13878.65/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:63374      ESTABLISHED 54321      81152183   3565098/oracleORD    keepalive (7357.94/0/0)
+tcp6       0      0 10.120.8.52:1521        120.0.0.81:62853        ESTABLISHED 54321      228622165  1719330/oracleORD    keepalive (14161.11/0/0)
+tcp6       0      0 127.0.0.1:31602         127.0.0.1:59999         TIME_WAIT   0          0          -                    timewait (48.91/0/0)
+tcp6       0      0 10.120.8.52:1521        10.6.5.10:59940         ESTABLISHED 54321      228584595  1717594/oracleORD    keepalive (14027.85/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:62608      ESTABLISHED 54321      53760044   2333354/oracleORD    keepalive (7882.23/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.251.22:60675     ESTABLISHED 54321      228642328  1720948/oracleORD    keepalive (14309.33/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.164:57048      ESTABLISHED 54321      73294055   3215498/oracleORD    keepalive (8406.52/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:62459      ESTABLISHED 54321      53351022   2312632/oracleORD    keepalive (9192.95/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:63799      ESTABLISHED 54321      81681756   3593005/oracleORD    keepalive (8406.52/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:58422      ESTABLISHED 54321      99792624   229294/oracleORD     keepalive (1066.48/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.53:39396       ESTABLISHED 54321      222717822  1508565/oracleORD    keepalive (13911.31/0/0)
+tcp6       0      0 127.0.0.1:64206         127.0.0.1:59999         TIME_WAIT   0          0          -                    timewait (58.94/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.8.52:52578       ESTABLISHED 54321      231067     6382/tnslsnr         keepalive (1779.26/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:62966      ESTABLISHED 54321      80298534   3528000/oracleORD    keepalive (4998.64/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:49862      ESTABLISHED 54321      81957584   3607279/oracleORD    keepalive (5522.93/0/0)
+tcp6       0      0 10.120.8.52:1521        10.2.5.13:52358         ESTABLISHED 54321      228622171  1719338/oracleORD    keepalive (14162.42/0/0)
+tcp6       0      0 10.120.8.52:1521        120.0.0.91:61900        ESTABLISHED 54321      228474439  1711934/oracleORD    keepalive (13615.30/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.53:40892       ESTABLISHED 54321      223851072  1566118/oraclePPDM   keepalive (3588.60/0/0)
+tcp6       0      0 10.120.8.52:1521        10.106.0.9:63839        ESTABLISHED 54321      227584033  1666241/oracleORD    keepalive (10434.62/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.164:61424      ESTABLISHED 54321      50442327   2209969/oracleORD    keepalive (1302.06/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.53:42800       ESTABLISHED 54321      226944975  1654680/oracleORD    keepalive (9678.62/0/0)
+tcp6       0      0 127.0.0.1:43702         127.0.0.1:59999         TIME_WAIT   0          0          -                    timewait (8.88/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:58303      ESTABLISHED 54321      99561891   217236/oracleORD     keepalive (7620.08/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:58744      ESTABLISHED 54321      72340815   3167915/oracleORD    keepalive (6309.36/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:62552      ESTABLISHED 54321      53581974   2324504/oracleORD    keepalive (9717.24/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:62601      ESTABLISHED 54321      53683934   2330588/oracleORD    keepalive (7357.94/0/0)
+tcp6       0      0 10.120.8.52:1521        120.0.0.91:52843        ESTABLISHED 54321      223506223  1547685/oracleORD    keepalive (2310.64/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:62043      ESTABLISHED 54321      77856742   3449729/oracleORD    keepalive (3950.07/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:60957      ESTABLISHED 54321      76153428   3362634/oracleORD    keepalive (2901.49/0/0)
+tcp6       0      0 127.0.0.1:43680         127.0.0.1:59999         TIME_WAIT   0          0          -                    timewait (28.89/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.251.19:56836     ESTABLISHED 54321      222668381  1505696/oracleORD    keepalive (13858.22/0/0)
+tcp6       0      0 10.120.8.52:1521        10.120.0.165:61881      ESTABLISHED 54321      52578319   2273013/oracleORD    keepalive (6571.51/0/0)
+udp        0      0 0.0.0.0:47531           0.0.0.0:*                           29         44184      2779/rpc.statd       off (0.00/0/0)
+udp        0      0 0.0.0.0:54030           0.0.0.0:*                           0          43612      -                    off (0.00/0/0)
+udp        0      0 0.0.0.0:111             0.0.0.0:*                           0          30038      1/systemd            off (0.00/0/0)
+udp        0      0 127.0.0.1:323           0.0.0.0:*                           0          25128      2781/chronyd         off (0.00/0/0)
+udp        0      0 127.0.0.1:835           0.0.0.0:*                           0          25120      2779/rpc.statd       off (0.00/0/0)
+udp        0      0 0.0.0.0:5353            0.0.0.0:*                           70         30375      1413/avahi-daemon:   off (0.00/0/0)
+udp        0      0 0.0.0.0:20048           0.0.0.0:*                           0          32381      2794/rpc.mountd      off (0.00/0/0)
+udp        0      0 0.0.0.0:34084           0.0.0.0:*                           70         30377      1413/avahi-daemon:   off (0.00/0/0)
+udp6       0      0 :::45855                :::*                                70         30378      1413/avahi-daemon:   off (0.00/0/0)
+udp6       0      0 :::46887                :::*                                29         44188      2779/rpc.statd       off (0.00/0/0)
+udp6       0      0 ::1:64013               :::*                                54321      254446     20989/ora_lreg_ORD   off (0.00/0/0)
+udp6       0      0 ::1:64213               :::*                                54321      388715     25612/ora_lreg_PPDM  off (0.00/0/0)
+udp6       0      0 :::111                  :::*                                0          30040      1/systemd            off (0.00/0/0)
+udp6       0      0 ::1:323                 :::*                                0          25129      2781/chronyd         off (0.00/0/0)
+udp6       0      0 :::5353                 :::*                                70         30376      1413/avahi-daemon:   off (0.00/0/0)
+udp6       0      0 ::1:9997                :::*                                54321      256177     21007/ora_s000_ORD   off (0.00/0/0)
+udp6       0      0 ::1:10363               :::*                                54321      201356467  606178/ora_lreg_ORD  off (0.00/0/0)
+udp6       0      0 ::1:10418               :::*                                54321      213002131  1049835/ora_lreg_OR  off (0.00/0/0)
+udp6       0      0 ::1:16722               :::*                                54321      398009     25630/ora_s000_PPDM  off (0.00/0/0)
+udp6       0      0 :::20048                :::*                                0          32385      2794/rpc.mountd      off (0.00/0/0)
+udp6       0      0 ::1:27606               :::*                                54321      213042980  1049801/ora_dbw0_OR  off (0.00/0/0)
+udp6       0      0 ::1:40125               :::*                                54321      258107     21005/ora_d000_ORD   off (0.00/0/0)
+udp6       0      0 ::1:41991               :::*                                54321      399473     25628/ora_d000_PPDM  off (0.00/0/0)
+udp6       0      0 :::42500                :::*                                0          43614      -                    off (0.00/0/0)
+raw        0      0 0.0.0.0:255             0.0.0.0:*               7           0          22896      2560/s1-firewall     off (0.00/0/0)
+raw6       0      0 :::58                   :::*                    7           0          27396      1409/NetworkManager  off (0.00/0/0)
+raw6       0      0 :::255                  :::*                    7           0          22897      2560/s1-firewall     off (0.00/0/0)
+Active UNIX domain sockets (servers and established)
+Proto RefCnt Flags       Type       State         I-Node   PID/Program name     Path
+unix  2      [ ACC ]     STREAM     LISTENING     49210    2606/master          private/error
+unix  2      [ ACC ]     STREAM     LISTENING     27359    2606/master          private/tlsmgr
+unix  2      [ ACC ]     STREAM     LISTENING     27362    2606/master          private/retry
+unix  2      [ ACC ]     STREAM     LISTENING     49177    2606/master          private/rewrite
+unix  2      [ ACC ]     STREAM     LISTENING     16041    1610/sssd_pam        /var/lib/sss/pipes/private/pam
+unix  2      [ ACC ]     STREAM     LISTENING     27365    2606/master          private/discard
+unix  2      [ ACC ]     STREAM     LISTENING     49180    2606/master          private/bounce
+unix  2      [ ACC ]     STREAM     LISTENING     27368    2606/master          private/local
+unix  2      [ ACC ]     STREAM     LISTENING     49183    2606/master          private/defer
+unix  2      [ ]         DGRAM                    27592    2800/smbd            /var/lib/samba/private/msg.sock/2800
+unix  2      [ ACC ]     STREAM     LISTENING     27371    2606/master          private/virtual
+unix  2      [ ]         DGRAM                    204118353 743771/smbd          /var/lib/samba/private/msg.sock/743771
+unix  2      [ ]         DGRAM                    32400    2808/winbindd        /var/lib/samba/private/msg.sock/2808
+unix  2      [ ACC ]     STREAM     LISTENING     27374    2606/master          private/lmtp
+unix  2      [ ACC ]     STREAM     LISTENING     27377    2606/master          private/anvil
+unix  2      [ ACC ]     STREAM     LISTENING     27380    2606/master          private/scache
+unix  2      [ ACC ]     STREAM     LISTENING     24076    1412/sssd            /var/lib/sss/pipes/private/sbus-monitor
+unix  2      [ ACC ]     STREAM     LISTENING     68662    6382/tnslsnr         /var/tmp/.oracle/sEXTPROC1521
+unix  2      [ ACC ]     SEQPACKET  LISTENING     39318    2554/s1-network      @sentinetwork_ipc
+unix  2      [ ACC ]     SEQPACKET  LISTENING     31563    2556/s1-scanner      @sentiscanner_ipc
+unix  2      [ ACC ]     STREAM     LISTENING     68661    6382/tnslsnr         /var/tmp/.oracle/s#6382.1
+unix  2      [ ]         DGRAM                    228671522 1721202/rpcd_lsad    /var/lib/samba/private/msg.sock/1721202
+unix  2      [ ACC ]     STREAM     LISTENING     68663    6382/tnslsnr         /var/tmp/.oracle/s#6382.2
+unix  2      [ ]         DGRAM                    22845    2132/winbindd        /var/lib/samba/private/msg.sock/2132
+unix  2      [ ACC ]     STREAM     LISTENING     23791    1/systemd            @/org/kernel/linux/storage/multipathd
+unix  2      [ ]         DGRAM                    228660852 1721204/rpcd_lsad    /var/lib/samba/private/msg.sock/1721204
+unix  2      [ ACC ]     STREAM     LISTENING     24090    1513/sssd_be         /var/lib/sss/pipes/private/sbus-dp_mayvl.local.1513
+unix  2      [ ACC ]     SEQPACKET  LISTENING     31564    2556/s1-scanner      @sentiscanner_express_ipc
+unix  2      [ ACC ]     STREAM     LISTENING     49186    2606/master          private/trace
+unix  2      [ ]         DGRAM                    44826    4534/systemd         /run/user/54321/systemd/notify
+unix  2      [ ACC ]     STREAM     LISTENING     49189    2606/master          private/verify
+unix  2      [ ACC ]     STREAM     LISTENING     26397    1/systemd            /run/systemd/private
+unix  2      [ ACC ]     STREAM     LISTENING     44830    4534/systemd         /run/user/54321/systemd/private
+unix  2      [ ACC ]     STREAM     LISTENING     128594   13343/perl           /tmp/LKfastcgi.socket-0
+unix  2      [ ACC ]     STREAM     LISTENING     51767    4740/backup_agent_m  /etc/rubrik/oracle.socket
+unix  2      [ ACC ]     STREAM     LISTENING     60772    4740/backup_agent_m  /etc/rubrik/db2/rba.sock
+unix  2      [ ]         DGRAM                    25130    2781/chronyd         /run/chrony/chronyd.sock
+unix  2      [ ]         DGRAM                    228643692 1721193/samba-dcerp  /var/lib/samba/private/msg.sock/1721193
+unix  2      [ ACC ]     STREAM     LISTENING     21803    1/systemd            /run/dbus/system_bus_socket
+unix  2      [ ACC ]     STREAM     LISTENING     49195    2606/master          private/proxymap
+unix  2      [ ACC ]     STREAM     LISTENING     49198    2606/master          private/proxywrite
+unix  2      [ ]         DGRAM                    24229    2777/smbd            /var/lib/samba/private/msg.sock/2777
+unix  2      [ ACC ]     STREAM     LISTENING     49201    2606/master          private/smtp
+unix  2      [ ACC ]     STREAM     LISTENING     49204    2606/master          private/relay
+unix  2      [ ]         DGRAM                    24234    2799/smbd            /var/lib/samba/private/msg.sock/2799
+unix  2      [ ACC ]     STREAM     LISTENING     16040    1610/sssd_pam        /var/lib/sss/pipes/pam
+unix  2      [ ACC ]     STREAM     LISTENING     43108    1432/lk_logmgr       /opt/LifeKeeper/out/.admin
+unix  2      [ ACC ]     STREAM     LISTENING     22828    1609/sssd_nss        /var/lib/sss/pipes/nss
+unix  2      [ ACC ]     STREAM     LISTENING     24940    1507/gssproxy        /var/lib/gssproxy/default.sock
+unix  2      [ ACC ]     STREAM     LISTENING     115552   12547/lcm            /opt/LifeKeeper/config/.lkcore_parameter
+unix  2      [ ACC ]     STREAM     LISTENING     115551   12547/lcm            /opt/LifeKeeper/config/.lcm_pipe
+unix  2      [ ACC ]     STREAM     LISTENING     33597    1/systemd            @ISCSID_UIP_ABSTRACT_NAMESPACE
+unix  2      [ ACC ]     STREAM     LISTENING     30034    1/systemd            /run/rpcbind.sock
+unix  2      [ ]         DGRAM                    228672597 1721208/systemd      /run/user/932044302/systemd/notify
+unix  2      [ ACC ]     STREAM     LISTENING     42405    1611/sssd_pac        /var/lib/sss/pipes/pac
+unix  2      [ ACC ]     STREAM     LISTENING     31064    1/systemd            /var/run/.heim_org.h5l.kcm-socket
+unix  4      [ ]         DGRAM                    18008    1/systemd            /run/systemd/notify
+unix  2      [ ACC ]     STREAM     LISTENING     228672601 1721208/systemd      /run/user/932044302/systemd/private
+unix  2      [ ]         DGRAM                    18010    1/systemd            /run/systemd/cgroups-agent
+unix  2      [ ACC ]     STREAM     LISTENING     228672609 1721208/systemd      /run/user/932044302/bus
+unix  2      [ ACC ]     STREAM     LISTENING     31843    1/systemd            /run/lvm/lvmpolld.socket
+unix  2      [ ACC ]     STREAM     LISTENING     18020    1/systemd            /run/systemd/journal/stdout
+unix  2      [ ACC ]     SEQPACKET  LISTENING     31847    1/systemd            /run/systemd/coredump
+unix  2      [ ACC ]     STREAM     LISTENING     24936    1403/irqbalance      /run/irqbalance/irqbalance1403.sock
+unix  8      [ ]         DGRAM                    18024    1/systemd            /run/systemd/journal/socket
+unix  2      [ ACC ]     SEQPACKET  LISTENING     41816    2564/s1-perf         @sentiperf_ipc
+unix  2      [ ACC ]     STREAM     LISTENING     24941    1507/gssproxy        /run/gssproxy.sock
+unix  2      [ ACC ]     SEQPACKET  LISTENING     47153    2557/s1-agent        @agent_provider_ipc
+unix  37     [ ]         DGRAM                    18045    1/systemd            /run/systemd/journal/dev-log
+unix  2      [ ACC ]     STREAM     LISTENING     228643712 1721193/samba-dcerp  /run/samba/ncalrpc/np/fssagentrpc
+unix  2      [ ACC ]     STREAM     LISTENING     33716    1483/winbindd        /var/lib/samba/winbindd_privileged/pipe
+unix  2      [ ACC ]     SEQPACKET  LISTENING     47152    2557/s1-agent        @agent_general_ipc
+unix  2      [ ACC ]     SEQPACKET  LISTENING     32341    2563/s1-fanotify     @sentifanotify_ipc
+unix  2      [ ACC ]     STREAM     LISTENING     228658582 1721193/samba-dcerp  /run/samba/ncalrpc/np/epmapper
+unix  2      [ ACC ]     STREAM     LISTENING     228658584 1721193/samba-dcerp  /run/samba/ncalrpc/np/lsarpc
+unix  2      [ ACC ]     STREAM     LISTENING     228658586 1721193/samba-dcerp  /run/samba/ncalrpc/np/lsass
+unix  2      [ ACC ]     STREAM     LISTENING     228658588 1721193/samba-dcerp  /run/samba/ncalrpc/np/samr
+unix  2      [ ACC ]     STREAM     LISTENING     228658590 1721193/samba-dcerp  /run/samba/ncalrpc/np/winreg
+unix  2      [ ACC ]     STREAM     LISTENING     228658592 1721193/samba-dcerp  /run/samba/ncalrpc/np/mdssvc
+unix  2      [ ACC ]     STREAM     LISTENING     228658594 1721193/samba-dcerp  /run/samba/ncalrpc/np/srvsvc
+unix  2      [ ACC ]     STREAM     LISTENING     228658596 1721193/samba-dcerp  /run/samba/ncalrpc/np/netdfs
+unix  2      [ ACC ]     SEQPACKET  LISTENING     47151    2557/s1-agent        @agent_ipc
+unix  3      [ ]         SEQPACKET  CONNECTED     47147    2557/s1-agent        @0000a
+unix  3      [ ]         SEQPACKET  CONNECTED     229149983 2564/s1-perf         @0089a
+unix  2      [ ]         SEQPACKET  CONNECTED     47941    2557/s1-agent        @0001a
+unix  2      [ ACC ]     STREAM     LISTENING     228658598 1721193/samba-dcerp  /run/samba/ncalrpc/np/initshutdown
+unix  2      [ ACC ]     STREAM     LISTENING     228658600 1721193/samba-dcerp  /run/samba/ncalrpc/np/svcctl
+unix  2      [ ACC ]     STREAM     LISTENING     228658602 1721193/samba-dcerp  /run/samba/ncalrpc/np/ntsvcs
+unix  2      [ ACC ]     STREAM     LISTENING     228658604 1721193/samba-dcerp  /run/samba/ncalrpc/np/plugplay
+unix  2      [ ACC ]     STREAM     LISTENING     228658606 1721193/samba-dcerp  /run/samba/ncalrpc/np/eventlog
+unix  2      [ ACC ]     STREAM     LISTENING     228658608 1721193/samba-dcerp  /run/samba/ncalrpc/np/wkssvc
+unix  2      [ ACC ]     STREAM     LISTENING     228658610 1721193/samba-dcerp  /run/samba/ncalrpc/np/spoolss
+unix  2      [ ACC ]     STREAM     LISTENING     33714    1483/winbindd        /run/samba/winbindd/pipe
+unix  2      [ ACC ]     STREAM     LISTENING     16849    1/systemd            @ISCSIADM_ABSTRACT_NAMESPACE
+unix  2      [ ACC ]     STREAM     LISTENING     20928    1/systemd            /var/run/cups/cups.sock
+unix  2      [ ACC ]     STREAM     LISTENING     27348    2606/master          public/pickup
+unix  2      [ ACC ]     STREAM     LISTENING     27352    2606/master          public/cleanup
+unix  2      [ ACC ]     STREAM     LISTENING     27355    2606/master          public/qmgr
+unix  2      [ ACC ]     STREAM     LISTENING     49192    2606/master          public/flush
+unix  2      [ ACC ]     STREAM     LISTENING     49207    2606/master          public/showq
+unix  2      [ ]         DGRAM                    33710    1483/winbindd        /var/lib/samba/private/msg.sock/1483
+unix  2      [ ]         DGRAM                    27383    2606/master          public/postlog
+unix  2      [ ACC ]     STREAM     LISTENING     22732    1414/lsmd            /var/run/lsm/ipc/simc
+unix  2      [ ACC ]     STREAM     LISTENING     22734    1414/lsmd            /var/run/lsm/ipc/sim
+unix  2      [ ACC ]     SEQPACKET  LISTENING     22898    2560/s1-firewall     @sentifirewall_ipc
+unix  2      [ ACC ]     STREAM     LISTENING     34004    1/systemd            /run/avahi-daemon/socket
+unix  2      [ ACC ]     SEQPACKET  LISTENING     39319    2554/s1-network      @sentinetwork_shell_fds_ipc
+unix  2      [ ACC ]     SEQPACKET  LISTENING     23780    1/systemd            /run/udev/control
+unix  2      [ ]         SEQPACKET  CONNECTED     86507    2564/s1-perf         @00013
+unix  2      [ ACC ]     STREAM     LISTENING     52981    4534/systemd         /run/user/54321/bus
+unix  2      [ ]         DGRAM                    45874482 1975822/smbd         /var/lib/samba/private/msg.sock/1975822
+unix  2      [ ]         DGRAM                    24989    2111/winbindd        /var/lib/samba/private/msg.sock/2111
+unix  2      [ ]         DGRAM                    84853454 3756186/smbd         /var/lib/samba/private/msg.sock/3756186
+unix  3      [ ]         SEQPACKET  CONNECTED     24202    2557/s1-agent        @00009
+unix  2      [ ]         STREAM     CONNECTED     228656549 1406/dbus-daemon     
+unix  3      [ ]         SEQPACKET  CONNECTED     66888    2556/s1-scanner      @sentiscanner_ipc
+unix  3      [ ]         STREAM     CONNECTED     27044    1455/avahi-daemon:   
+unix  3      [ ]         STREAM     CONNECTED     57948    4740/backup_agent_m  
+unix  3      [ ]         STREAM     CONNECTED     49176    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     24958    1507/gssproxy        /var/lib/gssproxy/default.sock
+unix  3      [ ]         STREAM     CONNECTED     22818    1507/gssproxy        
+unix  2      [ ]         DGRAM                    64616    4578/(sd-pam)        
+unix  2      [ ]         STREAM     CONNECTED     169085   13517/java           
+unix  2      [ ]         DGRAM                    118710   13238/tlsmgr         
+unix  3      [ ]         STREAM     CONNECTED     228669999 1721190/sshd: vaske  
+unix  3      [ ]         STREAM     CONNECTED     27382    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     44105    1412/sssd            /var/lib/sss/pipes/private/sbus-monitor
+unix  2      [ ]         STREAM     CONNECTED     227453941 3756186/smbd         
+unix  2      [ ]         STREAM     CONNECTED     39275    1743/polkitd         
+unix  3      [ ]         STREAM     CONNECTED     228966642 1742861/sssd_ifp     
+unix  3      [ ]         STREAM     CONNECTED     228649482 1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     49203    2606/master          
+unix  3      [ ]         DGRAM                    21683    950/systemd-udevd    
+unix  3      [ ]         STREAM     CONNECTED     228660881 1721252/su           
+unix  3      [ ]         SEQPACKET  CONNECTED     25084    2557/s1-agent        
+unix  2      [ ]         STREAM     CONNECTED     18789    920/java             
+unix  2      [ ]         DGRAM                    33192    1/systemd            
+unix  3      [ ]         STREAM     CONNECTED     228671536 1721190/sshd: vaske  
+unix  3      [ ]         STREAM     CONNECTED     69794    8568/bootstrap_agen  
+unix  3      [ ]         STREAM     CONNECTED     57947    4740/backup_agent_m  
+unix  3      [ ]         SEQPACKET  CONNECTED     25081    2553/s1-orchestrato  
+unix  3      [ ]         STREAM     CONNECTED     49194    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     229108325 1/systemd            /run/systemd/journal/stdout
+unix  2      [ ]         STREAM     CONNECTED     44180    2779/rpc.statd       
+unix  3      [ ]         STREAM     CONNECTED     14275    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     229041071 1742861/sssd_ifp     
+unix  3      [ ]         DGRAM                    228672600 1721208/systemd      
+unix  3      [ ]         STREAM     CONNECTED     22740    1406/dbus-daemon     
+unix  3      [ ]         DGRAM                    229124660 1/systemd            
+unix  3      [ ]         STREAM     CONNECTED     41384    1599/nm-dispatcher   
+unix  3      [ ]         STREAM     CONNECTED     229145244 1721204/rpcd_lsad    /run/samba/ncalrpc/np/lsarpc
+unix  2      [ ]         STREAM     CONNECTED     228301036 3756186/smbd         
+unix  3      [ ]         STREAM     CONNECTED     41247    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     29188    950/systemd-udevd    
+unix  2      [ ]         STREAM     CONNECTED     34255    2777/smbd            
+unix  2      [ ]         STREAM     CONNECTED     39315    2554/s1-network      
+unix  3      [ ]         SEQPACKET  CONNECTED     25089    2553/s1-orchestrato  
+unix  3      [ ]         STREAM     CONNECTED     30456    1489/sshd            
+unix  2      [ ]         DGRAM                    16630    872/systemd-journal  
+unix  3      [ ]         STREAM     CONNECTED     310873   12547/lcm            /opt/LifeKeeper/config/.lcm_pipe
+unix  3      [ ]         STREAM     CONNECTED     43240    1406/dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     42298    1406/dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     43103    1412/sssd            
+unix  3      [ ]         STREAM     CONNECTED     69792    8568/bootstrap_agen  
+unix  3      [ ]         STREAM     CONNECTED     27381    2606/master          
+unix  2      [ ]         STREAM     CONNECTED     556768   2564/s1-perf         
+unix  3      [ ]         DGRAM                    18012    1/systemd            
+unix  3      [ ]         STREAM     CONNECTED     24485    4312/sh              
+unix  3      [ ]         STREAM     CONNECTED     27357    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     41408    1513/sssd_be         /var/lib/sss/pipes/private/sbus-dp_mayvl.local.1513
+unix  3      [ ]         DGRAM                    228672599 1721208/systemd      
+unix  2      [ ]         DGRAM                    22826    1609/sssd_nss        
+unix  3      [ ]         STREAM     CONNECTED     52850    1/systemd            /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    19118    1391/rpc.idmapd      
+unix  3      [ ]         STREAM     CONNECTED     33538    1294/multipathd      
+unix  3      [ ]         STREAM     CONNECTED     41251    1/systemd            /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    229141407 1750487/su           
+unix  3      [ ]         STREAM     CONNECTED     228636484 1609/sssd_nss        /var/lib/sss/pipes/nss
+unix  3      [ ]         STREAM     CONNECTED     41403    1513/sssd_be         /var/lib/sss/pipes/private/sbus-dp_mayvl.local.1513
+unix  3      [ ]         STREAM     CONNECTED     229147228 2111/winbindd        
+unix  3      [ ]         STREAM     CONNECTED     27349    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     27384    2606/master          
+unix  3      [ ]         SEQPACKET  CONNECTED     25093    2553/s1-orchestrato  
+unix  3      [ ]         STREAM     CONNECTED     228216280 1609/sssd_nss        /var/lib/sss/pipes/nss
+unix  3      [ ]         DGRAM                    44828    4534/systemd         
+unix  3      [ ]         STREAM     CONNECTED     34074    1406/dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     24991    1483/winbindd        
+unix  3      [ ]         STREAM     CONNECTED     29249    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     228938581 1412/sssd            /var/lib/sss/pipes/private/sbus-monitor
+unix  3      [ ]         STREAM     CONNECTED     27369    2606/master          
+unix  2      [ ]         STREAM     CONNECTED     204118634 743771/smbd          
+unix  3      [ ]         STREAM     CONNECTED     52854    1/systemd            /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    228671521 1721202/rpcd_lsad    
+unix  3      [ ]         SEQPACKET  CONNECTED     25074    2554/s1-network      
+unix  3      [ ]         STREAM     CONNECTED     47576    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     27364    2606/master          
+unix  3      [ ]         SEQPACKET  CONNECTED     25083    2553/s1-orchestrato  
+unix  3      [ ]         STREAM     CONNECTED     34110    2111/winbindd        
+unix  3      [ ]         STREAM     CONNECTED     40344    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     53800    2554/s1-network      
+unix  3      [ ]         STREAM     CONNECTED     49184    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     27363    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     27048    1413/avahi-daemon:   
+unix  3      [ ]         STREAM     CONNECTED     42161    1414/lsmd            
+unix  2      [ ]         STREAM     CONNECTED     64617    4578/(sd-pam)        
+unix  2      [ ]         DGRAM                    25121    2781/chronyd         
+unix  3      [ ]         STREAM     CONNECTED     51858    5852/java            
+unix  2      [ ]         STREAM     CONNECTED     118717   13238/tlsmgr         
+unix  3      [ ]         STREAM     CONNECTED     40487    1/systemd            /run/systemd/journal/stdout
+unix  2      [ ]         STREAM     CONNECTED     224575722 1975822/smbd         
+unix  3      [ ]         STREAM     CONNECTED     39259    1713/systemd-logind  
+unix  3      [ ]         STREAM     CONNECTED     40348    1476/oddjobd         
+unix  3      [ ]         STREAM     CONNECTED     49178    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     27206    1412/sssd            /var/lib/sss/pipes/private/sbus-monitor
+unix  2      [ ]         DGRAM                    128684   13519/lklogmsg       
+unix  3      [ ]         STREAM     CONNECTED     27356    2606/master          
+unix  3      [ ]         SEQPACKET  CONNECTED     47150    2557/s1-agent        
+unix  3      [ ]         STREAM     CONNECTED     49239    2808/winbindd        
+unix  3      [ ]         STREAM     CONNECTED     14290    1/systemd            /run/systemd/journal/stdout
+unix  2      [ ]         STREAM     CONNECTED     118718   13238/tlsmgr         
+unix  3      [ ]         STREAM     CONNECTED     41402    1513/sssd_be         /var/lib/sss/pipes/private/sbus-dp_mayvl.local.1513
+unix  3      [ ]         STREAM     CONNECTED     29560    1409/NetworkManager  
+unix  3      [ ]         STREAM     CONNECTED     28658    1406/dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         SEQPACKET  CONNECTED     25087    2553/s1-orchestrato  
+unix  3      [ ]         SEQPACKET  CONNECTED     25080    2556/s1-scanner      
+unix  2      [ ]         DGRAM                    24074    1412/sssd            
+unix  3      [ ]         STREAM     CONNECTED     49181    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     49240    1483/winbindd        
+unix  3      [ ]         STREAM     CONNECTED     27378    2606/master          
+unix  3      [ ]         SEQPACKET  CONNECTED     25096    2564/s1-perf         
+unix  2      [ ]         STREAM     CONNECTED     139364   13517/java           
+unix  3      [ ]         STREAM     CONNECTED     27354    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     39282    1491/platform-pytho  
+unix  3      [ ]         STREAM     CONNECTED     16856    1/systemd            /run/systemd/journal/stdout
+unix  2      [ ]         STREAM     CONNECTED     228643719 1721218/sshd: vaske  
+unix  3      [ ]         STREAM     CONNECTED     27361    2606/master          
+unix  2      [ ]         STREAM     CONNECTED     228670000 1721190/sshd: vaske  
+unix  3      [ ]         STREAM     CONNECTED     27212    1412/sssd            /var/lib/sss/pipes/private/sbus-monitor
+unix  3      [ ]         STREAM     CONNECTED     44103    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     228966640 1742861/sssd_ifp     
+unix  3      [ ]         STREAM     CONNECTED     228667612 1721251/sudo         
+unix  3      [ ]         STREAM     CONNECTED     49208    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     24096    1409/NetworkManager  
+unix  3      [ ]         STREAM     CONNECTED     228995099 12555/ttymonlcm      
+unix  3      [ ]         STREAM     CONNECTED     228656548 1406/dbus-daemon     /run/dbus/system_bus_socket
+unix  2      [ ]         DGRAM                    16045    1610/sssd_pam        
+unix  2      [ ]         DGRAM                    105248   12580/lcd            
+unix  3      [ ]         STREAM     CONNECTED     39281    1491/platform-pytho  
+unix  2      [ ]         STREAM     CONNECTED     226863919 1652266/pickup       
+unix  3      [ ]         STREAM     CONNECTED     49187    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     27347    2606/master          
+unix  3      [ ]         SEQPACKET  CONNECTED     25085    2553/s1-orchestrato  
+unix  3      [ ]         SEQPACKET  CONNECTED     25077    2553/s1-orchestrato  
+unix  3      [ ]         STREAM     CONNECTED     228997271 1406/dbus-daemon     /run/dbus/system_bus_socket
+unix  2      [ ]         DGRAM                    228671564 1721251/sudo         
+unix  3      [ ]         STREAM     CONNECTED     49206    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     51552    4310/automount       
+unix  3      [ ]         STREAM     CONNECTED     22827    1609/sssd_nss        
+unix  3      [ ]         STREAM     CONNECTED     44169    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     229094591 1746156/timedatex    
+unix  3      [ ]         STREAM     CONNECTED     49188    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     14867    1712/cupsd           
+unix  3      [ ]         STREAM     CONNECTED     42390    1515/rpc.gssd        
+unix  3      [ ]         STREAM     CONNECTED     16680    1/systemd            /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    228643693 1721193/samba-dcerp  
+unix  2      [ ]         STREAM     CONNECTED     224575721 1975822/smbd         
+unix  2      [ ]         DGRAM                    21941    2770/rsyslogd        
+unix  3      [ ]         STREAM     CONNECTED     27367    2606/master          
+unix  3      [ ]         DGRAM                    34009    1/systemd            
+unix  2      [ ]         DGRAM                    43282    2647/qmgr            
+unix  3      [ ]         STREAM     CONNECTED     22739    1406/dbus-daemon     
+unix  3      [ ]         STREAM     CONNECTED     228671559 1721251/sudo         
+unix  3      [ ]         STREAM     CONNECTED     382157   12580/lcd            
+unix  2      [ ]         STREAM     CONNECTED     228660882 1721252/su           
+unix  3      [ ]         STREAM     CONNECTED     57950    4740/backup_agent_m  
+unix  2      [ ]         STREAM     CONNECTED     32380    2794/rpc.mountd      
+unix  3      [ ]         SEQPACKET  CONNECTED     25091    2553/s1-orchestrato  
+unix  3      [ ]         STREAM     CONNECTED     39268    1713/systemd-logind  
+unix  2      [ ]         DGRAM                    39999    950/systemd-udevd    
+unix  2      [ ]         DGRAM                    44815    4534/systemd         
+unix  3      [ ]         STREAM     CONNECTED     40333    1/systemd            /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    44144    2606/master          
+unix  3      [ ]         DGRAM                    229124659 1/systemd            
+unix  3      [ ]         STREAM     CONNECTED     228672603 1721208/systemd      
+unix  2      [ ]         STREAM     CONNECTED     224558810 1975822/smbd         
+unix  3      [ ]         STREAM     CONNECTED     34049    1406/dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     228986247 1513/sssd_be         /var/lib/sss/pipes/private/sbus-dp_mayvl.local.1513
+unix  3      [ ]         STREAM     CONNECTED     228663647 1610/sssd_pam        /var/lib/sss/pipes/private/pam
+unix  3      [ ]         STREAM     CONNECTED     49196    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     40302    1476/oddjobd         
+unix  3      [ ]         STREAM     CONNECTED     46807    1386/rpcbind         /run/rpcbind.sock
+unix  3      [ ]         STREAM     CONNECTED     16860    1/systemd            /run/systemd/journal/stdout
+unix  2      [ ]         STREAM     CONNECTED     27342    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     229141408 1750487/su           
+unix  3      [ ]         STREAM     CONNECTED     228643698 1721193/samba-dcerp  
+unix  2      [ ]         STREAM     CONNECTED     228394769 4740/backup_agent_m  
+unix  2      [ ]         STREAM     CONNECTED     157363389 4336/crond           
+unix  2      [ ]         DGRAM                    169084   13517/java           
+unix  3      [ ]         STREAM     CONNECTED     42300    1406/dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     228672578 1721210/(sd-pam)     
+unix  3      [ ]         STREAM     CONNECTED     49197    2606/master          
+unix  2      [ ]         DGRAM                    31561    2557/s1-agent        
+unix  3      [ ]         STREAM     CONNECTED     228627342 1721218/sshd: vaske  
+unix  3      [ ]         STREAM     CONNECTED     24041    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     49191    2606/master          
+unix  3      [ ]         SEQPACKET  CONNECTED     25079    2553/s1-orchestrato  
+unix  3      [ ]         STREAM     CONNECTED     41248    1/systemd            /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM                    61448    4310/automount       
+unix  3      [ ]         STREAM     CONNECTED     16204    -                    
+unix  3      [ ]         STREAM     CONNECTED     27376    2606/master          
+unix  2      [ ]         DGRAM                    50492    2794/rpc.mountd      
+unix  3      [ ]         STREAM     CONNECTED     31098    1712/cupsd           
+unix  2      [ ]         STREAM     CONNECTED     228667613 1721251/sudo         
+unix  3      [ ]         DGRAM                    44829    4534/systemd         
+unix  2      [ ]         STREAM     CONNECTED     228301035 3756186/smbd         
+unix  3      [ ]         STREAM     CONNECTED     49193    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     43247    1406/dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     228223222 12547/lcm            
+unix  2      [ ]         STREAM     CONNECTED     226863918 1652266/pickup       
+unix  3      [ ]         STREAM     CONNECTED     27353    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     229159090 1483/winbindd        /run/samba/winbindd/pipe
+unix  3      [ ]         STREAM     CONNECTED     229137463 1748911/systemd-hos  
+unix  3      [ ]         SEQPACKET  CONNECTED     25073    2553/s1-orchestrato  
+unix  3      [ ]         STREAM     CONNECTED     228636483 1609/sssd_nss        /var/lib/sss/pipes/nss
+unix  2      [ ]         STREAM     CONNECTED     228268136 1975822/smbd         
+unix  2      [ ]         DGRAM                    139290   13288/lkcheck        
+unix  3      [ ]         STREAM     CONNECTED     16047    1610/sssd_pam        
+unix  2      [ ]         DGRAM                    27038    1413/avahi-daemon:   
+unix  3      [ ]         STREAM     CONNECTED     228636517 1609/sssd_nss        /var/lib/sss/pipes/nss
+unix  3      [ ]         STREAM     CONNECTED     42160    1414/lsmd            
+unix  3      [ ]         STREAM     CONNECTED     229141402 1750487/su           
+unix  3      [ ]         STREAM     CONNECTED     64604    4534/systemd         
+unix  3      [ ]         DGRAM                    18013    1/systemd            
+unix  3      [ ]         STREAM     CONNECTED     228627343 1721190/sshd: vaske  
+unix  3      [ ]         STREAM     CONNECTED     46816    1406/dbus-daemon     /run/dbus/system_bus_socket
+unix  2      [ ]         DGRAM                    24938    1507/gssproxy        
+unix  2      [ ]         STREAM     CONNECTED     22911    2647/qmgr            
+unix  2      [ ]         DGRAM                    115550   12547/lcm            
+unix  3      [ ]         STREAM     CONNECTED     49199    2606/master          
+unix  2      [ ]         DGRAM                    29632    1409/NetworkManager  
+unix  3      [ ]         STREAM     CONNECTED     42226    1415/runsvdir        
+unix  2      [ ]         STREAM     CONNECTED     64601    4578/(sd-pam)        
+unix  3      [ ]         SEQPACKET  CONNECTED     25075    2553/s1-orchestrato  
+unix  3      [ ]         STREAM     CONNECTED     228663654 1610/sssd_pam        /var/lib/sss/pipes/private/pam
+unix  2      [ ]         STREAM     CONNECTED     34257    2777/smbd            
+unix  2      [ ]         DGRAM                    39262    1713/systemd-logind  
+unix  3      [ ]         STREAM     CONNECTED     26592    1409/NetworkManager  
+unix  3      [ ]         STREAM     CONNECTED     229095471 1406/dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     27346    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     29494    1406/dbus-daemon     
+unix  3      [ ]         SEQPACKET  CONNECTED     25086    2560/s1-firewall     
+unix  3      [ ]         STREAM     CONNECTED     228966641 1742861/sssd_ifp     
+unix  3      [ ]         STREAM     CONNECTED     17395    4336/crond           
+unix  3      [ ]         STREAM     CONNECTED     24039    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     229161058 2111/winbindd        
+unix  2      [ ]         DGRAM                    228660851 1721204/rpcd_lsad    
+unix  3      [ ]         STREAM     CONNECTED     27373    2606/master          
+unix  2      [ ]         DGRAM                    21263    2777/smbd            
+unix  3      [ ]         SEQPACKET  CONNECTED     53759    2554/s1-network      @sentinetwork_ipc
+unix  3      [ ]         STREAM     CONNECTED     49205    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     34072    1406/dbus-daemon     /run/dbus/system_bus_socket
+unix  2      [ ]         DGRAM                    16908    1483/winbindd        
+unix  3      [ ]         STREAM     CONNECTED     69793    8568/bootstrap_agen  
+unix  2      [ ]         DGRAM                    39280    1743/polkitd         
+unix  3      [ ]         STREAM     CONNECTED     49175    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     42294    1406/dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     228992482 12547/lcm            /opt/LifeKeeper/config/.lcm_pipe
+unix  3      [ ]         STREAM     CONNECTED     27370    2606/master          
+unix  2      [ ]         DGRAM                    25118    2779/rpc.statd       
+unix  3      [ ]         STREAM     CONNECTED     228636485 1609/sssd_nss        /var/lib/sss/pipes/nss
+unix  2      [ ]         DGRAM                    115646   13299/lkscsid        
+unix  3      [ ]         STREAM     CONNECTED     50400    2778/iscsid          
+unix  2      [ ]         DGRAM                    24089    1513/sssd_be         
+unix  3      [ ]         SEQPACKET  CONNECTED     25088    2560/s1-firewall     
+unix  3      [ ]         STREAM     CONNECTED     42406    1611/sssd_pac        
+unix  3      [ ]         SEQPACKET  CONNECTED     25082    2557/s1-agent        
+unix  3      [ ]         STREAM     CONNECTED     229093639 1/systemd            /run/systemd/journal/stdout
+unix  2      [ ]         STREAM     CONNECTED     21230    2647/qmgr            
+unix  2      [ ]         STREAM     CONNECTED     28659    1406/dbus-daemon     
+unix  3      [ ]         STREAM     CONNECTED     24092    1513/sssd_be         /var/lib/sss/pipes/private/sbus-dp_mayvl.local.1513
+unix  2      [ ]         STREAM     CONNECTED     45875543 2808/winbindd        
+unix  3      [ ]         STREAM     CONNECTED     27360    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     16026    1476/oddjobd         
+unix  3      [ ]         STREAM     CONNECTED     29649    1513/sssd_be         
+unix  3      [ ]         STREAM     CONNECTED     34111    1483/winbindd        
+unix  3      [ ]         STREAM     CONNECTED     24091    1513/sssd_be         
+unix  3      [ ]         STREAM     CONNECTED     31078    1/systemd            
+unix  3      [ ]         STREAM     CONNECTED     228991364 1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     21146    1491/platform-pytho  
+unix  3      [ ]         STREAM     CONNECTED     27372    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     24070    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     19187    1393/dtprobed        
+unix  3      [ ]         STREAM     CONNECTED     228671527 1721202/rpcd_lsad    
+unix  3      [ ]         STREAM     CONNECTED     24079    1412/sssd            /var/lib/sss/pipes/private/sbus-monitor
+unix  3      [ ]         STREAM     CONNECTED     228636486 1609/sssd_nss        /var/lib/sss/pipes/nss
+unix  3      [ ]         DGRAM                    21682    950/systemd-udevd    
+unix  3      [ ]         STREAM     CONNECTED     44832    4534/systemd         
+unix  3      [ ]         STREAM     CONNECTED     49185    2606/master          
+unix  2      [ ]         DGRAM                    42403    1611/sssd_pac        
+unix  3      [ ]         STREAM     CONNECTED     34050    1406/dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     40226    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     57949    4740/backup_agent_m  
+unix  3      [ ]         STREAM     CONNECTED     228672567 1721208/systemd      
+unix  2      [ ]         STREAM     CONNECTED     59827    5852/java            
+unix  3      [ ]         STREAM     CONNECTED     49179    2606/master          
+unix  2      [ ]         DGRAM                    228627339 1721190/sshd: vaske  
+unix  2      [ ]         DGRAM                    42297    1406/dbus-daemon     
+unix  2      [ ]         STREAM     CONNECTED     48687    5852/java            
+unix  3      [ ]         STREAM     CONNECTED     27350    2606/master          
+unix  2      [ ]         DGRAM                    207209   13290/lklogmsg       
+unix  3      [ ]         STREAM     CONNECTED     49209    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     228652956 1610/sssd_pam        /var/lib/sss/pipes/pam
+unix  3      [ ]         STREAM     CONNECTED     27375    2606/master          
+unix  3      [ ]         SEQPACKET  CONNECTED     25090    2563/s1-fanotify     
+unix  3      [ ]         STREAM     CONNECTED     42404    1611/sssd_pac        
+unix  3      [ ]         STREAM     CONNECTED     44102    1412/sssd            /var/lib/sss/pipes/private/sbus-monitor
+unix  2      [ ]         STREAM     CONNECTED     39316    2554/s1-network      
+unix  2      [ ]         DGRAM                    226863910 1652266/pickup       
+unix  2      [ ]         STREAM     CONNECTED     228277968 2111/winbindd        
+unix  2      [ ]         STREAM     CONNECTED     224979428 743771/smbd          
+unix  3      [ ]         STREAM     CONNECTED     32284    1609/sssd_nss        
+unix  3      [ ]         STREAM     CONNECTED     49200    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     16046    1610/sssd_pam        
+unix  3      [ ]         SEQPACKET  CONNECTED     229143722 2557/s1-agent        @agent_provider_ipc
+unix  3      [ ]         STREAM     CONNECTED     229094592 1746156/timedatex    
+unix  2      [ ]         STREAM     CONNECTED     227453937 3756186/smbd         
+unix  3      [ ]         STREAM     CONNECTED     25146    2777/smbd            
+unix  3      [ ]         SEQPACKET  CONNECTED     47149    2557/s1-agent        
+unix  3      [ ]         STREAM     CONNECTED     27366    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     229159097 1610/sssd_pam        /var/lib/sss/pipes/private/pam
+unix  3      [ ]         STREAM     CONNECTED     69791    8568/bootstrap_agen  
+unix  3      [ ]         STREAM     CONNECTED     27043    1413/avahi-daemon:   
+unix  3      [ ]         STREAM     CONNECTED     16850    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     30531    1491/platform-pytho  
+unix  3      [ ]         SEQPACKET  CONNECTED     25092    2563/s1-fanotify     
+unix  3      [ ]         STREAM     CONNECTED     24966    1599/nm-dispatcher   
+unix  3      [ ]         STREAM     CONNECTED     24078    1412/sssd            
+unix  3      [ ]         STREAM     CONNECTED     27379    2606/master          
+unix  2      [ ]         STREAM     CONNECTED     16006    920/java             
+unix  3      [ ]         STREAM     CONNECTED     228636518 1609/sssd_nss        /var/lib/sss/pipes/nss
+unix  3      [ ]         STREAM     CONNECTED     22741    1406/dbus-daemon     /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     229141403 1750487/su           
+unix  3      [ ]         STREAM     CONNECTED     40489    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     49182    2606/master          
+unix  3      [ ]         SEQPACKET  CONNECTED     25095    2553/s1-orchestrato  
+unix  3      [ ]         STREAM     CONNECTED     42293    1406/dbus-daemon     /run/dbus/system_bus_socket
+unix  2      [ ]         DGRAM                    228672577 1721210/(sd-pam)     
+unix  3      [ ]         SEQPACKET  CONNECTED     25078    2556/s1-scanner      
+unix  2      [ ]         DGRAM                    228660886 1721252/su           
+unix  3      [ ]         STREAM     CONNECTED     49202    2606/master          
+unix  3      [ ]         STREAM     CONNECTED     20173    1386/rpcbind         
+unix  2      [ ]         DGRAM                    141128   13329/lklogmsg       
+unix  3      [ ]         STREAM     CONNECTED     53799    2554/s1-network      
+unix  3      [ ]         STREAM     CONNECTED     52944    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         SEQPACKET  CONNECTED     25094    2564/s1-perf         
+unix  3      [ ]         STREAM     CONNECTED     39278    1743/polkitd         
+unix  2      [ ]         STREAM     CONNECTED     228669995 1721190/sshd: vaske  
+unix  3      [ ]         STREAM     CONNECTED     51859    5852/java            
+unix  3      [ ]         STREAM     CONNECTED     24990    2132/winbindd        
+unix  2      [ ]         DGRAM                    228672581 1721208/systemd      
+unix  3      [ ]         STREAM     CONNECTED     229145242 1721202/rpcd_lsad    /run/samba/ncalrpc/np/samr
+unix  3      [ ]         STREAM     CONNECTED     27385    2606/master          
+unix  2      [ ]         DGRAM                    139313   12557/lklogmsg       
+unix  3      [ ]         STREAM     CONNECTED     29626    1413/avahi-daemon:   
+unix  3      [ ]         STREAM     CONNECTED     229162048 1609/sssd_nss        /var/lib/sss/pipes/nss
+unix  3      [ ]         STREAM     CONNECTED     49190    2606/master          
+unix  3      [ ]         SEQPACKET  CONNECTED     25076    2554/s1-network      
+unix  3      [ ]         DGRAM                    34008    1/systemd            
+unix  2      [ ]         DGRAM                    228966639 1742861/sssd_ifp     
+unix  3      [ ]         STREAM     CONNECTED     228660857 1721204/rpcd_lsad    
+unix  2      [ ]         DGRAM                    60426    4336/crond           
+unix  3      [ ]         STREAM     CONNECTED     42013    1403/irqbalance      
+Active Bluetooth connections (servers and established)
+Proto  Destination       Source            State         PSM DCID   SCID      IMTU    OMTU Security
+Proto  Destination       Source            State     Channel

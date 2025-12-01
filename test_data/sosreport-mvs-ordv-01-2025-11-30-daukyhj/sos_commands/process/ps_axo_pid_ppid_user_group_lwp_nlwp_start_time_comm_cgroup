@@ -1,0 +1,716 @@
+    PID    PPID USER     GROUP        LWP NLWP START COMMAND         CGROUP
+      1       0 root     root           1    1 Oct16 systemd         12:devices:/init.scope,11:pids:/init.scope,10:memory:/init.scope,9:blkio:/init.scope,1:name=systemd:/init.scope
+      2       0 root     root           2    1 Oct16 kthreadd        -
+      3       2 root     root           3    1 Oct16 rcu_gp          -
+      4       2 root     root           4    1 Oct16 rcu_par_gp      -
+      9       2 root     root           9    1 Oct16 mm_percpu_wq    -
+     10       2 root     root          10    1 Oct16 ksoftirqd/0     -
+     11       2 root     root          11    1 Oct16 rcu_sched       -
+     12       2 root     root          12    1 Oct16 migration/0     -
+     14       2 root     root          14    1 Oct16 cpuhp/0         -
+     15       2 root     root          15    1 Oct16 cpuhp/1         -
+     16       2 root     root          16    1 Oct16 migration/1     -
+     17       2 root     root          17    1 Oct16 ksoftirqd/1     -
+     20       2 root     root          20    1 Oct16 cpuhp/2         -
+     21       2 root     root          21    1 Oct16 migration/2     -
+     22       2 root     root          22    1 Oct16 ksoftirqd/2     -
+     25       2 root     root          25    1 Oct16 cpuhp/3         -
+     26       2 root     root          26    1 Oct16 migration/3     -
+     27       2 root     root          27    1 Oct16 ksoftirqd/3     -
+     30       2 root     root          30    1 Oct16 cpuhp/4         -
+     31       2 root     root          31    1 Oct16 migration/4     -
+     32       2 root     root          32    1 Oct16 ksoftirqd/4     -
+     35       2 root     root          35    1 Oct16 cpuhp/5         -
+     36       2 root     root          36    1 Oct16 migration/5     -
+     37       2 root     root          37    1 Oct16 ksoftirqd/5     -
+     40       2 root     root          40    1 Oct16 cpuhp/6         -
+     41       2 root     root          41    1 Oct16 migration/6     -
+     42       2 root     root          42    1 Oct16 ksoftirqd/6     -
+     45       2 root     root          45    1 Oct16 cpuhp/7         -
+     46       2 root     root          46    1 Oct16 migration/7     -
+     47       2 root     root          47    1 Oct16 ksoftirqd/7     -
+     50       2 root     root          50    1 Oct16 cpuhp/8         -
+     51       2 root     root          51    1 Oct16 migration/8     -
+     52       2 root     root          52    1 Oct16 ksoftirqd/8     -
+     55       2 root     root          55    1 Oct16 cpuhp/9         -
+     56       2 root     root          56    1 Oct16 migration/9     -
+     57       2 root     root          57    1 Oct16 ksoftirqd/9     -
+     60       2 root     root          60    1 Oct16 cpuhp/10        -
+     61       2 root     root          61    1 Oct16 migration/10    -
+     62       2 root     root          62    1 Oct16 ksoftirqd/10    -
+     65       2 root     root          65    1 Oct16 cpuhp/11        -
+     66       2 root     root          66    1 Oct16 migration/11    -
+     67       2 root     root          67    1 Oct16 ksoftirqd/11    -
+     70       2 root     root          70    1 Oct16 cpuhp/12        -
+     71       2 root     root          71    1 Oct16 migration/12    -
+     72       2 root     root          72    1 Oct16 ksoftirqd/12    -
+     75       2 root     root          75    1 Oct16 cpuhp/13        -
+     76       2 root     root          76    1 Oct16 migration/13    -
+     77       2 root     root          77    1 Oct16 ksoftirqd/13    -
+     80       2 root     root          80    1 Oct16 cpuhp/14        -
+     81       2 root     root          81    1 Oct16 migration/14    -
+     82       2 root     root          82    1 Oct16 ksoftirqd/14    -
+     85       2 root     root          85    1 Oct16 cpuhp/15        -
+     86       2 root     root          86    1 Oct16 migration/15    -
+     87       2 root     root          87    1 Oct16 ksoftirqd/15    -
+     90       2 root     root          90    1 Oct16 cpuhp/16        -
+     91       2 root     root          91    1 Oct16 migration/16    -
+     92       2 root     root          92    1 Oct16 ksoftirqd/16    -
+     95       2 root     root          95    1 Oct16 cpuhp/17        -
+     96       2 root     root          96    1 Oct16 migration/17    -
+     97       2 root     root          97    1 Oct16 ksoftirqd/17    -
+    100       2 root     root         100    1 Oct16 cpuhp/18        -
+    101       2 root     root         101    1 Oct16 migration/18    -
+    102       2 root     root         102    1 Oct16 ksoftirqd/18    -
+    105       2 root     root         105    1 Oct16 cpuhp/19        -
+    106       2 root     root         106    1 Oct16 migration/19    -
+    107       2 root     root         107    1 Oct16 ksoftirqd/19    -
+    110       2 root     root         110    1 Oct16 cpuhp/20        -
+    111       2 root     root         111    1 Oct16 migration/20    -
+    112       2 root     root         112    1 Oct16 ksoftirqd/20    -
+    115       2 root     root         115    1 Oct16 cpuhp/21        -
+    116       2 root     root         116    1 Oct16 migration/21    -
+    117       2 root     root         117    1 Oct16 ksoftirqd/21    -
+    120       2 root     root         120    1 Oct16 cpuhp/22        -
+    121       2 root     root         121    1 Oct16 migration/22    -
+    122       2 root     root         122    1 Oct16 ksoftirqd/22    -
+    125       2 root     root         125    1 Oct16 cpuhp/23        -
+    126       2 root     root         126    1 Oct16 migration/23    -
+    127       2 root     root         127    1 Oct16 ksoftirqd/23    -
+    154       2 root     root         154    1 Oct16 kdevtmpfs       -
+    155       2 root     root         155    1 Oct16 netns           -
+    156       2 root     root         156    1 Oct16 kauditd         -
+    160       2 root     root         160    1 Oct16 khungtaskd      -
+    161       2 root     root         161    1 Oct16 oom_reaper      -
+    162       2 root     root         162    1 Oct16 writeback       -
+    163       2 root     root         163    1 Oct16 kcompactd0      -
+    164       2 root     root         164    1 Oct16 ksmd            -
+    229       2 root     root         229    1 Oct16 kintegrityd     -
+    230       2 root     root         230    1 Oct16 kblockd         -
+    231       2 root     root         231    1 Oct16 blkcg_punt_bio  -
+    232       2 root     root         232    1 Oct16 tpm_dev_wq      -
+    233       2 root     root         233    1 Oct16 md              -
+    234       2 root     root         234    1 Oct16 edac-poller     -
+    235       2 root     root         235    1 Oct16 devfreq_wq      -
+    236       2 root     root         236    1 Oct16 watchdogd       -
+    238       2 root     root         238    1 Oct16 kswapd0:0       -
+    240       2 root     root         240    1 Oct16 kthrotld        -
+    241       2 root     root         241    1 Oct16 acpi_thermal_pm -
+    242       2 root     root         242    1 Oct16 kmpath_rdacd    -
+    243       2 root     root         243    1 Oct16 kaluad          -
+    258       2 root     root         258    1 Oct16 bch_btree_io    -
+    259       2 root     root         259    1 Oct16 bcache          -
+    260       2 root     root         260    1 Oct16 bch_journal     -
+    261       2 root     root         261    1 Oct16 ipv6_addrconf   -
+    262       2 root     root         262    1 Oct16 dsa_ordered     -
+    263       2 root     root         263    1 Oct16 kstrp           -
+    264       2 root     root         264    1 Oct16 kprintkd        -
+    278       2 root     root         278    1 Oct16 charger_manager -
+    499       2 root     root         499    1 Oct16 scsi_eh_0       -
+    500       2 root     root         500    1 Oct16 scsi_tmf_0      -
+    501       2 root     root         501    1 Oct16 usb-storage     -
+    537       2 root     root         537    1 Oct16 cryptd          -
+    538       2 root     root         538    1 Oct16 uas             -
+    547       2 root     root         547    1 Oct16 bnx2x           -
+    548       2 root     root         548    1 Oct16 bnx2x_iov       -
+    597       2 root     root         597    1 Oct16 scsi_eh_1       -
+    598       2 root     root         598    1 Oct16 scsi_tmf_1      -
+    718       2 root     root         718    1 Oct16 kdmflush        -
+    733       2 root     root         733    1 Oct16 kdmflush        -
+    767       2 root     root         767    1 Oct16 xfsalloc        -
+    768       2 root     root         768    1 Oct16 xfs_mru_cache   -
+    770       2 root     root         770    1 Oct16 xfs-buf/dm-0    -
+    771       2 root     root         771    1 Oct16 xfs-conv/dm-0   -
+    772       2 root     root         772    1 Oct16 xfs-cil/dm-0    -
+    773       2 root     root         773    1 Oct16 xfs-reclaim/dm- -
+    774       2 root     root         774    1 Oct16 xfs-eofblocks/d -
+    775       2 root     root         775    1 Oct16 xfs-log/dm-0    -
+    776       2 root     root         776    1 Oct16 xfsaild/dm-0    -
+    875       1 root     root         875    1 Oct16 systemd-journal 12:devices:/system.slice/systemd-journald.service,11:pids:/system.slice/systemd-journald.service,10:memory:/system.slice/systemd-journald.service,9:blkio:/system.slice/systemd-journald.service,1:name=systemd:/system.slice/systemd-journald.service
+    890       2 root     root         890    1 Oct16 rpciod          -
+    891       2 root     root         891    1 Oct16 xprtiod         -
+    918       1 root     root         918   49 Oct16 java            12:devices:/system.slice/nlt.service,11:pids:/system.slice/nlt.service,10:memory:/system.slice/nlt.service,9:blkio:/system.slice/nlt.service,1:name=systemd:/system.slice/nlt.service
+    950       1 root     root         950    1 Oct16 systemd-udevd   12:devices:/system.slice/systemd-udevd.service,11:pids:/system.slice/systemd-udevd.service,10:memory:/system.slice/systemd-udevd.service,9:blkio:/system.slice/systemd-udevd.service,1:name=systemd:/system.slice/systemd-udevd.service
+   1051       2 root     root        1051    1 Oct16 ipmi-msghandler -
+   1119       2 root     root        1119    1 Oct16 kipmi0          -
+   1123       2 root     root        1123    1 Oct16 kdmflush        -
+   1173       2 root     root        1173    1 Oct16 ib-comp-wq      -
+   1174       2 root     root        1174    1 Oct16 ib-comp-unb-wq  -
+   1175       2 root     root        1175    1 Oct16 ib_mcast        -
+   1176       2 root     root        1176    1 Oct16 ib_nl_sa_wq     -
+   1217       2 root     root        1217    1 Oct16 ttm_swap        -
+   1218       2 root     root        1218    1 Oct16 nfit            -
+   1286       2 root     root        1286    1 Oct16 kmpathd         -
+   1287       2 root     root        1287    1 Oct16 kmpath_handlerd -
+   1293       1 root     root        1293    7 Oct16 multipathd      12:devices:/system.slice/multipathd.service,11:pids:/system.slice/multipathd.service,10:memory:/system.slice/multipathd.service,9:blkio:/system.slice/multipathd.service,1:name=systemd:/system.slice/multipathd.service
+   1306       2 root     root        1306    1 Oct16 xfs-buf/sda2    -
+   1307       2 root     root        1307    1 Oct16 xfs-conv/sda2   -
+   1308       2 root     root        1308    1 Oct16 xfs-cil/sda2    -
+   1309       2 root     root        1309    1 Oct16 xfs-reclaim/sda -
+   1310       2 root     root        1310    1 Oct16 xfs-eofblocks/s -
+   1311       2 root     root        1311    1 Oct16 xfs-log/sda2    -
+   1312       2 root     root        1312    1 Oct16 xfsaild/sda2    -
+   1313       2 root     root        1313    1 Oct16 xfs-buf/dm-2    -
+   1314       2 root     root        1314    1 Oct16 xfs-conv/dm-2   -
+   1315       2 root     root        1315    1 Oct16 xfs-cil/dm-2    -
+   1316       2 root     root        1316    1 Oct16 xfs-reclaim/dm- -
+   1317       2 root     root        1317    1 Oct16 xfs-eofblocks/d -
+   1318       2 root     root        1318    1 Oct16 xfs-log/dm-2    -
+   1319       2 root     root        1319    1 Oct16 xfsaild/dm-2    -
+   1381       1 rpc      rpc         1381    1 Oct16 rpcbind         12:devices:/system.slice/rpcbind.service,11:pids:/system.slice/rpcbind.service,10:memory:/system.slice/rpcbind.service,9:blkio:/system.slice/rpcbind.service,1:name=systemd:/system.slice/rpcbind.service
+   1388       1 root     root        1388    1 Oct16 rpc.idmapd      12:devices:/system.slice/nfs-idmapd.service,11:pids:/system.slice/nfs-idmapd.service,10:memory:/system.slice/nfs-idmapd.service,9:blkio:/system.slice/nfs-idmapd.service,1:name=systemd:/system.slice/nfs-idmapd.service
+   1389       1 root     root        1389    1 Oct16 nfsdcld         12:devices:/system.slice/nfsdcld.service,11:pids:/system.slice/nfsdcld.service,10:memory:/system.slice/nfsdcld.service,9:blkio:/system.slice/nfsdcld.service,1:name=systemd:/system.slice/nfsdcld.service
+   1390       1 root     root        1390    1 Oct16 dtprobed        12:devices:/system.slice/dtprobed.service,11:pids:/system.slice/dtprobed.service,10:memory:/system.slice/dtprobed.service,9:blkio:/system.slice/dtprobed.service,1:name=systemd:/system.slice/dtprobed.service
+   1397    1390 root     root        1397    1 Oct16 dtprobed        12:devices:/system.slice/dtprobed.service,11:pids:/system.slice/dtprobed.service,10:memory:/system.slice/dtprobed.service,9:blkio:/system.slice/dtprobed.service,1:name=systemd:/system.slice/dtprobed.service
+   1401       1 root     root        1401    1 Oct16 smartd          12:devices:/system.slice/smartd.service,11:pids:/system.slice/smartd.service,10:memory:/system.slice/smartd.service,9:blkio:/system.slice/smartd.service,1:name=systemd:/system.slice/smartd.service
+   1403       1 root     root        1403    2 Oct16 irqbalance      12:devices:/system.slice/irqbalance.service,11:pids:/system.slice/irqbalance.service,10:memory:/system.slice/irqbalance.service,9:blkio:/system.slice/irqbalance.service,1:name=systemd:/system.slice/irqbalance.service
+   1405       1 libstor+ libstor+    1405    1 Oct16 lsmd            12:devices:/system.slice/libstoragemgmt.service,11:pids:/system.slice/libstoragemgmt.service,10:memory:/system.slice/libstoragemgmt.service,9:blkio:/system.slice/libstoragemgmt.service,1:name=systemd:/system.slice/libstoragemgmt.service
+   1408       1 avahi    avahi       1408    1 Oct16 avahi-daemon    12:devices:/system.slice/avahi-daemon.service,11:pids:/system.slice/avahi-daemon.service,10:memory:/system.slice/avahi-daemon.service,9:blkio:/system.slice/avahi-daemon.service,1:name=systemd:/system.slice/avahi-daemon.service
+   1412       1 root     root        1412   57 Oct16 elastic-endpoin 12:devices:/system.slice/ElasticEndpoint.service,11:pids:/system.slice/ElasticEndpoint.service,10:memory:/system.slice/ElasticEndpoint.service,9:blkio:/system.slice/ElasticEndpoint.service,1:name=systemd:/system.slice/ElasticEndpoint.service
+   1414       1 root     root        1414    1 Oct16 runsvdir        12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+   1415       1 root     root        1415    1 Oct16 sssd            12:devices:/system.slice/sssd.service,11:pids:/system.slice/sssd.service,10:memory:/system.slice/sssd.service,9:blkio:/system.slice/sssd.service,1:name=systemd:/system.slice/sssd.service
+   1416       1 dbus     dbus        1416    1 Oct16 dbus-daemon     12:devices:/system.slice/dbus.service,11:pids:/system.slice/dbus.service,10:memory:/system.slice/dbus.service,9:blkio:/system.slice/dbus.service,1:name=systemd:/system.slice/dbus.service
+   1417       1 root     root        1417    3 Oct16 NetworkManager  12:devices:/system.slice/NetworkManager.service,11:pids:/system.slice/NetworkManager.service,10:memory:/system.slice/NetworkManager.service,9:blkio:/system.slice/NetworkManager.service,1:name=systemd:/system.slice/NetworkManager.service
+   1418    1414 root     root        1418    1 Oct16 runsv           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+   1419    1414 root     root        1419    1 Oct16 runsv           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+   1420    1414 root     root        1420    1 Oct16 runsv           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+   1421    1414 root     root        1421    1 Oct16 runsv           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+   1422    1414 root     root        1422    1 Oct16 runsv           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+   1423    1414 root     root        1423    1 Oct16 runsv           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+   1425    1414 root     root        1425    1 Oct16 runsv           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+   1426    1414 root     root        1426    1 Oct16 runsv           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+   1427    1414 root     root        1427    1 Oct16 runsv           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+   1431    1420 root     root        1431    1 Oct16 lk_logmgr       12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+   1473    1408 avahi    avahi       1473    1 Oct16 avahi-daemon    12:devices:/system.slice/avahi-daemon.service,11:pids:/system.slice/avahi-daemon.service,10:memory:/system.slice/avahi-daemon.service,9:blkio:/system.slice/avahi-daemon.service,1:name=systemd:/system.slice/avahi-daemon.service
+   1490       1 root     root        1490    1 Oct16 oddjobd         12:devices:/system.slice/oddjobd.service,11:pids:/system.slice/oddjobd.service,10:memory:/system.slice/oddjobd.service,9:blkio:/system.slice/oddjobd.service,1:name=systemd:/system.slice/oddjobd.service
+   1491       1 root     root        1491    1 Oct16 winbindd        12:devices:/system.slice/winbind.service,11:pids:/system.slice/winbind.service,10:memory:/system.slice/winbind.service,9:blkio:/system.slice/winbind.service,1:name=systemd:/system.slice/winbind.service
+   1492       1 root     root        1492    1 Oct16 sshd            12:devices:/system.slice/sshd.service,11:pids:/system.slice/sshd.service,10:memory:/system.slice/sshd.service,9:blkio:/system.slice/sshd.service,1:name=systemd:/system.slice/sshd.service
+   1493       1 root     root        1493    4 Oct16 tuned           12:devices:/system.slice/tuned.service,11:pids:/system.slice/tuned.service,10:memory:/system.slice/tuned.service,9:blkio:/system.slice/tuned.service,1:name=systemd:/system.slice/tuned.service
+   1499       1 root     root        1499    6 Oct16 gssproxy        12:devices:/system.slice/gssproxy.service,11:pids:/system.slice/gssproxy.service,10:memory:/system.slice/gssproxy.service,9:blkio:/system.slice/gssproxy.service,1:name=systemd:/system.slice/gssproxy.service
+   1500    1415 root     root        1500    1 Oct16 sssd_be         12:devices:/system.slice/sssd.service,11:pids:/system.slice/sssd.service,10:memory:/system.slice/sssd.service,9:blkio:/system.slice/sssd.service,1:name=systemd:/system.slice/sssd.service
+   1516       1 root     root        1516    2 Oct16 rpc.gssd        12:devices:/system.slice/rpc-gssd.service,11:pids:/system.slice/rpc-gssd.service,10:memory:/system.slice/rpc-gssd.service,9:blkio:/system.slice/rpc-gssd.service,1:name=systemd:/system.slice/rpc-gssd.service
+   1620       1 root     root        1620    3 Oct16 nm-dispatcher   12:devices:/system.slice/NetworkManager-dispatcher.service,11:pids:/system.slice/NetworkManager-dispatcher.service,10:memory:/system.slice/NetworkManager-dispatcher.service,9:blkio:/system.slice/NetworkManager-dispatcher.service,1:name=systemd:/system.slice/NetworkManager-dispatcher.service
+   1647    1415 root     root        1647    1 Oct16 sssd_nss        12:devices:/system.slice/sssd.service,11:pids:/system.slice/sssd.service,10:memory:/system.slice/sssd.service,9:blkio:/system.slice/sssd.service,1:name=systemd:/system.slice/sssd.service
+   1648    1415 root     root        1648    1 Oct16 sssd_pam        12:devices:/system.slice/sssd.service,11:pids:/system.slice/sssd.service,10:memory:/system.slice/sssd.service,9:blkio:/system.slice/sssd.service,1:name=systemd:/system.slice/sssd.service
+   1649    1415 root     root        1649    1 Oct16 sssd_pac        12:devices:/system.slice/sssd.service,11:pids:/system.slice/sssd.service,10:memory:/system.slice/sssd.service,9:blkio:/system.slice/sssd.service,1:name=systemd:/system.slice/sssd.service
+   1718       1 root     root        1718    1 Oct16 cupsd           12:devices:/system.slice/cups.service,11:pids:/system.slice/cups.service,10:memory:/system.slice/cups.service,9:blkio:/system.slice/cups.service,1:name=systemd:/system.slice/cups.service
+   1720       1 root     root        1720    1 Oct16 systemd-logind  12:devices:/system.slice/systemd-logind.service,11:pids:/system.slice/systemd-logind.service,10:memory:/system.slice/systemd-logind.service,9:blkio:/system.slice/systemd-logind.service,1:name=systemd:/system.slice/systemd-logind.service
+   1724       1 polkitd  polkitd     1724   12 Oct16 polkitd         12:devices:/system.slice/polkit.service,11:pids:/system.slice/polkit.service,10:memory:/system.slice/polkit.service,9:blkio:/system.slice/polkit.service,1:name=systemd:/system.slice/polkit.service
+   2150    1491 root     root        2150    1 Oct16 wb[MVS-ORDV-01] 12:devices:/system.slice/winbind.service,11:pids:/system.slice/winbind.service,10:memory:/system.slice/winbind.service,9:blkio:/system.slice/winbind.service,1:name=systemd:/system.slice/winbind.service
+   2158       1 root     root        2158    1 Oct16 linux_agent_exe 12:devices:/cohesity.slice,11:pids:/cohesity.slice/cohesity-agent.service,10:memory:/cohesity.slice/cohesity-agent.service,1:name=systemd:/cohesity.slice/cohesity-agent.service
+   2160    1491 root     root        2160    1 Oct16 wb[MEC-1]       12:devices:/system.slice/winbind.service,11:pids:/system.slice/winbind.service,10:memory:/system.slice/winbind.service,9:blkio:/system.slice/winbind.service,1:name=systemd:/system.slice/winbind.service
+   2190    2158 root     root        2190  393 Oct16 linux_agent_exe 12:devices:/cohesity.slice,11:pids:/cohesity.slice/cohesity-agent.service,10:memory:/cohesity.slice/cohesity-agent.service,1:name=systemd:/cohesity.slice/cohesity-agent.service
+   2231       1 root     root        2231    1 Oct16 s1-orchestrator 12:devices:/system.slice/sentinelone.service,11:pids:/system.slice/sentinelone.service,10:memory:/system.slice/sentinelone.service,9:blkio:/system.slice/sentinelone.service,1:name=systemd:/system.slice/sentinelone.service
+   2232    2231 sentine+ sentine+    2232   30 Oct16 s1-network      12:devices:/system.slice/sentinelone.service,11:pids:/system.slice/sentinelone.service,10:memory:/system.slice/sentinelone.service,9:blkio:/system.slice/sentinelone.service,1:name=systemd:/system.slice/sentinelone.service
+   2234    2231 root     root        2234    4 Oct16 s1-scanner      12:devices:/system.slice/sentinelone.service,11:pids:/system.slice/sentinelone.service,10:memory:/system.slice/sentinelone.service,9:blkio:/system.slice/sentinelone.service,1:name=systemd:/system.slice/sentinelone.service
+   2236    2231 root     root        2236   34 Oct16 s1-agent        12:devices:/system.slice/sentinelone.service,11:pids:/system.slice/sentinelone.service,10:memory:/system.slice/sentinelone.service,9:blkio:/system.slice/sentinelone.service,1:name=systemd:/system.slice/sentinelone.service
+   2239    2231 root     root        2239    3 Oct16 s1-firewall     12:devices:/system.slice/sentinelone.service,11:pids:/system.slice/sentinelone.service,10:memory:/system.slice/sentinelone.service,9:blkio:/system.slice/sentinelone.service,1:name=systemd:/system.slice/sentinelone.service
+   2242    2231 root     root        2242    1 Oct16 s1-fanotify     12:devices:/system.slice/sentinelone.service,11:pids:/system.slice/sentinelone.service,10:memory:/system.slice/sentinelone.service,9:blkio:/system.slice/sentinelone.service,1:name=systemd:/system.slice/sentinelone.service
+   2244    2231 root     root        2244    9 Oct16 s1-perf         12:devices:/system.slice/sentinelone.service,11:pids:/system.slice/sentinelone.service,10:memory:/system.slice/sentinelone.service,9:blkio:/system.slice/sentinelone.service,1:name=systemd:/system.slice/sentinelone.service
+   2293       1 root     root        2293    1 Oct16 master          12:devices:/system.slice/postfix.service,11:pids:/system.slice/postfix.service,10:memory:/system.slice/postfix.service,9:blkio:/system.slice/postfix.service,1:name=systemd:/system.slice/postfix.service
+   2296    2293 postfix  postfix     2296    1 Oct16 qmgr            12:devices:/system.slice/postfix.service,11:pids:/system.slice/postfix.service,10:memory:/system.slice/postfix.service,9:blkio:/system.slice/postfix.service,1:name=systemd:/system.slice/postfix.service
+   2297       2 root     root        2297    1 Oct16 LAN-bond        -
+   2301       2 root     root        2301    1 Oct16 private-bond    -
+   2860       1 root     root        2860    3 Oct16 rsyslogd        12:devices:/system.slice/rsyslog.service,11:pids:/system.slice/rsyslog.service,10:memory:/system.slice/rsyslog.service,9:blkio:/system.slice/rsyslog.service,1:name=systemd:/system.slice/rsyslog.service
+   2862       1 root     root        2862   27 Oct16 elastic-agent   12:devices:/system.slice/elastic-agent.service,11:pids:/system.slice/elastic-agent.service,10:memory:/system.slice/elastic-agent.service,9:blkio:/system.slice/elastic-agent.service,1:name=systemd:/system.slice/elastic-agent.service
+   2863       1 root     root        2863    1 Oct16 iscsid          12:devices:/system.slice/iscsid.service,11:pids:/system.slice/iscsid.service,10:memory:/system.slice/iscsid.service,9:blkio:/system.slice/iscsid.service,1:name=systemd:/system.slice/iscsid.service
+   2866       1 root     root        2866    1 Oct16 smbd            12:devices:/system.slice/smb.service,11:pids:/system.slice/smb.service,10:memory:/system.slice/smb.service,9:blkio:/system.slice/smb.service,1:name=systemd:/system.slice/smb.service
+   2884       1 rpcuser  rpcuser     2884    1 Oct16 rpc.statd       12:devices:/system.slice/rpc-statd.service,11:pids:/system.slice/rpc-statd.service,10:memory:/system.slice/rpc-statd.service,9:blkio:/system.slice/rpc-statd.service,1:name=systemd:/system.slice/rpc-statd.service
+   2888       2 root     root        2888    1 Oct16 iscsi_eh        -
+   2897       1 chrony   chrony      2897    1 Oct16 chronyd         12:devices:/system.slice/chronyd.service,11:pids:/system.slice/chronyd.service,10:memory:/system.slice/chronyd.service,9:blkio:/system.slice/chronyd.service,1:name=systemd:/system.slice/chronyd.service
+   2915       1 root     root        2915    1 Oct16 rpc.mountd      12:devices:/system.slice/nfs-mountd.service,11:pids:/system.slice/nfs-mountd.service,10:memory:/system.slice/nfs-mountd.service,9:blkio:/system.slice/nfs-mountd.service,1:name=systemd:/system.slice/nfs-mountd.service
+   2926       2 root     root        2926    1 Oct16 lockd           -
+   2928    2866 root     root        2928    1 Oct16 smbd-notifyd    12:devices:/system.slice/smb.service,11:pids:/system.slice/smb.service,10:memory:/system.slice/smb.service,9:blkio:/system.slice/smb.service,1:name=systemd:/system.slice/smb.service
+   2929    2866 root     root        2929    1 Oct16 smbd-cleanupd   12:devices:/system.slice/smb.service,11:pids:/system.slice/smb.service,10:memory:/system.slice/smb.service,9:blkio:/system.slice/smb.service,1:name=systemd:/system.slice/smb.service
+   2934       2 root     root        2934    1 Oct16 scsi_eh_2       -
+   2935       2 root     root        2935    1 Oct16 scsi_tmf_2      -
+   2936       2 root     root        2936    1 Oct16 iscsi_q_2       -
+   2938       2 root     root        2938    1 Oct16 scsi_wq_2       -
+   2944       2 root     root        2944    1 Oct16 scsi_eh_3       -
+   2952       2 root     root        2952    1 Oct16 scsi_tmf_3      -
+   2953       2 root     root        2953    1 Oct16 iscsi_q_3       -
+   2955       2 root     root        2955    1 Oct16 scsi_wq_3       -
+   2976    1491 root     root        2976    1 Oct16 wb-idmap        12:devices:/system.slice/winbind.service,11:pids:/system.slice/winbind.service,10:memory:/system.slice/winbind.service,9:blkio:/system.slice/winbind.service,1:name=systemd:/system.slice/winbind.service
+   2977       2 root     root        2977    1 Oct16 nfsd            -
+   2978       2 root     root        2978    1 Oct16 nfsd            -
+   2979       2 root     root        2979    1 Oct16 nfsd            -
+   2980       2 root     root        2980    1 Oct16 nfsd            -
+   2981       2 root     root        2981    1 Oct16 nfsd            -
+   2982       2 root     root        2982    1 Oct16 nfsd            -
+   2983       2 root     root        2983    1 Oct16 nfsd            -
+   2984       2 root     root        2984    1 Oct16 nfsd            -
+   3244       2 root     root        3244    1 Oct16 kdmflush        -
+   3364       2 root     root        3364    1 Oct16 kdmflush        -
+   3403       2 root     root        3403    1 Oct16 kdmflush        -
+   3442       2 root     root        3442    1 Oct16 kdmflush        -
+   3529    2862 root     root        3529   22 Oct16 agentbeat       12:devices:/system.slice/elastic-agent.service,11:pids:/system.slice/elastic-agent.service,10:memory:/system.slice/elastic-agent.service,9:blkio:/system.slice/elastic-agent.service,1:name=systemd:/system.slice/elastic-agent.service
+   3547    2862 root     root        3547   31 Oct16 agentbeat       12:devices:/system.slice/elastic-agent.service,11:pids:/system.slice/elastic-agent.service,10:memory:/system.slice/elastic-agent.service,9:blkio:/system.slice/elastic-agent.service,1:name=systemd:/system.slice/elastic-agent.service
+   3595    2862 root     root        3595   18 Oct16 agentbeat       12:devices:/system.slice/elastic-agent.service,11:pids:/system.slice/elastic-agent.service,10:memory:/system.slice/elastic-agent.service,9:blkio:/system.slice/elastic-agent.service,1:name=systemd:/system.slice/elastic-agent.service
+   3640    2862 root     root        3640   15 Oct16 agentbeat       12:devices:/system.slice/elastic-agent.service,11:pids:/system.slice/elastic-agent.service,10:memory:/system.slice/elastic-agent.service,9:blkio:/system.slice/elastic-agent.service,1:name=systemd:/system.slice/elastic-agent.service
+   3862    2862 root     root        3862   25 Oct16 agentbeat       12:devices:/system.slice/elastic-agent.service,11:pids:/system.slice/elastic-agent.service,10:memory:/system.slice/elastic-agent.service,9:blkio:/system.slice/elastic-agent.service,1:name=systemd:/system.slice/elastic-agent.service
+   3878       2 root     root        3878    1 Oct16 xfs-buf/dm-6    -
+   3879       2 root     root        3879    1 Oct16 xfs-conv/dm-6   -
+   3880       2 root     root        3880    1 Oct16 xfs-cil/dm-6    -
+   3881       2 root     root        3881    1 Oct16 xfs-reclaim/dm- -
+   3882       2 root     root        3882    1 Oct16 xfs-eofblocks/d -
+   3884       2 root     root        3884    1 Oct16 xfs-log/dm-6    -
+   3885       2 root     root        3885    1 Oct16 xfsaild/dm-6    -
+   3886       2 root     root        3886    1 Oct16 xfs-buf/dm-5    -
+   3887       2 root     root        3887    1 Oct16 xfs-conv/dm-5   -
+   3888       2 root     root        3888    1 Oct16 xfs-cil/dm-5    -
+   3889       2 root     root        3889    1 Oct16 xfs-reclaim/dm- -
+   3890       2 root     root        3890    1 Oct16 xfs-eofblocks/d -
+   3891       2 root     root        3891    1 Oct16 xfs-log/dm-5    -
+   3892       2 root     root        3892    1 Oct16 xfsaild/dm-5    -
+   3916    2862 root     root        3916   20 Oct16 agentbeat       12:devices:/system.slice/elastic-agent.service,11:pids:/system.slice/elastic-agent.service,10:memory:/system.slice/elastic-agent.service,9:blkio:/system.slice/elastic-agent.service,1:name=systemd:/system.slice/elastic-agent.service
+   3927       1 root     root        3927    6 Oct16 automount       12:devices:/system.slice/autofs.service,11:pids:/system.slice/autofs.service,10:memory:/system.slice/autofs.service,9:blkio:/system.slice/autofs.service,1:name=systemd:/system.slice/autofs.service
+   3928       1 root     root        3928    1 Oct16 init.tfa        12:devices:/system.slice/oracle-tfa.service,11:pids:/system.slice/oracle-tfa.service,10:memory:/system.slice/oracle-tfa.service,9:blkio:/system.slice/oracle-tfa.service,1:name=systemd:/system.slice/oracle-tfa.service
+   3957       1 root     root        3957    1 Oct16 crond           12:devices:/system.slice/crond.service,11:pids:/system.slice/crond.service,10:memory:/system.slice/crond.service,9:blkio:/system.slice/crond.service,1:name=systemd:/system.slice/crond.service
+   3964       1 root     root        3964    1 Oct16 atd             12:devices:/system.slice/atd.service,11:pids:/system.slice/atd.service,10:memory:/system.slice/atd.service,9:blkio:/system.slice/atd.service,1:name=systemd:/system.slice/atd.service
+   3967       1 root     root        3967    1 Oct16 agetty          12:devices:/system.slice/system-getty.slice,11:pids:/system.slice/system-getty.slice/getty@tty1.service,10:memory:/system.slice/system-getty.slice/getty@tty1.service,1:name=systemd:/system.slice/system-getty.slice/getty@tty1.service
+   4124       1 oracle   oinstall    4124    1 Oct16 systemd         12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/user@54321.service,10:memory:/user.slice/user-54321.slice/user@54321.service,1:name=systemd:/user.slice/user-54321.slice/user@54321.service/init.scope
+   4155    4124 oracle   oinstall    4155    1 Oct16 (sd-pam)        12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/user@54321.service,10:memory:/user.slice/user-54321.slice/user@54321.service,1:name=systemd:/user.slice/user-54321.slice/user@54321.service/init.scope
+   4302    2862 root     root        4302   19 Oct16 agentbeat       12:devices:/system.slice/elastic-agent.service,11:pids:/system.slice/elastic-agent.service,10:memory:/system.slice/elastic-agent.service,9:blkio:/system.slice/elastic-agent.service,1:name=systemd:/system.slice/elastic-agent.service
+   4414       1 root     root        4414    7 Oct16 backup_agent_ma 12:devices:/system.slice/rubrikagents-backup.service,11:pids:/system.slice/rubrikagents-backup.service,10:memory:/system.slice/rubrikagents-backup.service,9:blkio:/system.slice/rubrikagents-backup.service,1:name=systemd:/system.slice/rubrikagents-backup.service
+   4656       1 oracle   oinstall    4656    2 Oct16 tnslsnr         12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c1.scope,10:memory:/user.slice/user-54321.slice/session-c1.scope,1:name=systemd:/user.slice/user-54321.slice/session-c1.scope
+   4853    3640 root     root        4853   16 Oct16 osqueryd        12:devices:/system.slice/elastic-agent.service,11:pids:/system.slice/elastic-agent.service,10:memory:/system.slice/elastic-agent.service,9:blkio:/system.slice/elastic-agent.service,1:name=systemd:/system.slice/elastic-agent.service
+   4875    4853 root     root        4875   14 Oct16 osquery-extensi 12:devices:/system.slice/elastic-agent.service,11:pids:/system.slice/elastic-agent.service,10:memory:/system.slice/elastic-agent.service,9:blkio:/system.slice/elastic-agent.service,1:name=systemd:/system.slice/elastic-agent.service
+   5428       1 root     root        5428   62 Oct16 java            12:devices:/system.slice/oracle-tfa.service,11:pids:/system.slice/oracle-tfa.service,10:memory:/system.slice/oracle-tfa.service,9:blkio:/system.slice/oracle-tfa.service,1:name=systemd:/system.slice/oracle-tfa.service
+   8491       1 root     root        8491    2 Oct16 bootstrap_agent 12:devices:/system.slice/rubrikagents-bootstrap.service,11:pids:/system.slice/rubrikagents-bootstrap.service,10:memory:/system.slice/rubrikagents-bootstrap.service,9:blkio:/system.slice/rubrikagents-bootstrap.service,1:name=systemd:/system.slice/rubrikagents-bootstrap.service
+   9963       1 oracle   oinstall    9963    1 Oct16 ora_pmon_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+   9983       1 oracle   oinstall    9983    1 Oct16 ora_clmn_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+   9999       1 oracle   oinstall    9999    1 Oct16 ora_psp0_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10557       1 oracle   oinstall   10557    1 Oct16 ora_vktm_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10564       1 oracle   oinstall   10564    1 Oct16 ora_gen0_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10568       1 oracle   oinstall   10568    1 Oct16 ora_mman_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10574       1 oracle   oinstall   10574    2 Oct16 ora_scmn_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10578       1 oracle   oinstall   10578    1 Oct16 ora_diag_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10580       1 oracle   oinstall   10580    2 Oct16 ora_scmn_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10583       1 oracle   oinstall   10583    1 Oct16 ora_dbrm_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10591       1 oracle   oinstall   10591    1 Oct16 ora_vkrm_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10604       1 oracle   oinstall   10604    1 Oct16 ora_svcb_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10613       1 oracle   oinstall   10613    1 Oct16 ora_pman_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10617       1 oracle   oinstall   10617    1 Oct16 ora_dia0_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10619       1 oracle   oinstall   10619    1 Oct16 ora_dbw0_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10623       1 oracle   oinstall   10623    1 Oct16 ora_dbw1_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10627       1 oracle   oinstall   10627    1 Oct16 ora_dbw2_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10631       1 oracle   oinstall   10631    1 Oct16 ora_lgwr_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10635       1 oracle   oinstall   10635    1 Oct16 ora_ckpt_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10639       1 oracle   oinstall   10639    1 Oct16 ora_lg00_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10641       1 oracle   oinstall   10641    1 Oct16 ora_smon_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10645       1 oracle   oinstall   10645    1 Oct16 ora_lg01_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10648       1 oracle   oinstall   10648    1 Oct16 ora_smco_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10652       1 oracle   oinstall   10652    1 Oct16 ora_reco_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10658       1 oracle   oinstall   10658    1 Oct16 ora_lreg_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10664       1 oracle   oinstall   10664    1 Oct16 ora_pxmn_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10670       1 oracle   oinstall   10670    1 Oct16 ora_mmon_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10672       1 oracle   oinstall   10672    1 Oct16 ora_mmnl_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10674       1 oracle   oinstall   10674    1 Oct16 ora_d000_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10677       1 oracle   oinstall   10677    1 Oct16 ora_s000_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  10679       1 oracle   oinstall   10679    1 Oct16 ora_tmon_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  11031       1 oracle   oinstall   11031    1 Oct16 ora_tt00_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  11033       1 oracle   oinstall   11033    1 Oct16 ora_arc0_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  11035       1 oracle   oinstall   11035    1 Oct16 ora_tt01_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  11166       1 oracle   oinstall   11166    1 Oct16 ora_arc1_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  11168       1 oracle   oinstall   11168    1 Oct16 ora_arc2_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  11170       1 oracle   oinstall   11170    1 Oct16 ora_arc3_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  11172       1 oracle   oinstall   11172    1 Oct16 ora_tt02_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  11191       1 oracle   oinstall   11191    1 Oct16 ora_aqpc_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  11195       1 oracle   oinstall   11195    1 Oct16 ora_cjq0_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  11286       1 oracle   oinstall   11286    1 Nov29 ora_w017_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  11923    1419 root     root       11923    1 Oct16 lcm             12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  11925   11923 root     root       11925    1 Oct16 lklogmsg        12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  11931    1426 root     root       11931    1 Oct16 ttymonlcm       12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  11933   11931 root     root       11933    1 Oct16 lklogmsg        12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  11964    1418 root     root       11964    1 Oct16 lcd             12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  11966   11964 root     root       11966    1 Oct16 lklogmsg        12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  13066       1 oracle   oinstall   13066    1 Oct16 ora_qm02_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  13072       1 oracle   oinstall   13072    1 Oct16 ora_q003_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  13108    2862 root     root       13108   20 Oct16 agentbeat       12:devices:/system.slice/elastic-agent.service,11:pids:/system.slice/elastic-agent.service,10:memory:/system.slice/elastic-agent.service,9:blkio:/system.slice/elastic-agent.service,1:name=systemd:/system.slice/elastic-agent.service
+  13336    1421 root     root       13336    1 Oct16 lkcheck         12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  13338   13336 root     root       13338    1 Oct16 lklogmsg        12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  13340    1422 root     root       13340    1 Oct16 lkscsid         12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  13342   13340 root     root       13342    1 Oct16 lklogmsg        12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  13366    1423 root     root       13366    1 Oct16 lkvmhad         12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  13370   13366 root     root       13370    1 Oct16 lklogmsg        12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  13374    1425 root     root       13374    1 Oct16 steeleye-lightt 12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  13380   13374 root     root       13380    1 Oct16 lklogmsg        12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  13384   13374 root     root       13384    1 Oct16 DoRequest.fcgi  12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  13386    1427 root     root       13386    1 Oct16 runGuiServer    12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  13387   13386 root     root       13387    1 Oct16 lklogmsg        12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  13523   13386 root     root       13523   34 Oct16 java            12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  13525   13523 root     root       13525    1 Oct16 lklogmsg        12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  13799       1 oracle   oinstall   13799    1 Oct16 ora_q009_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  14531       1 root     root       14531    1 Oct16 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  14735       2 root     root       14735    1 Oct16 md0_raid1       -
+  15292       2 root     root       15292    1 Oct16 xfs-buf/md0     -
+  15293       2 root     root       15293    1 Oct16 xfs-conv/md0    -
+  15294       2 root     root       15294    1 Oct16 xfs-cil/md0     -
+  15295       2 root     root       15295    1 Oct16 xfs-reclaim/md0 -
+  15296       2 root     root       15296    1 Oct16 xfs-eofblocks/m -
+  15297       2 root     root       15297    1 Oct16 xfs-log/md0     -
+  15298       2 root     root       15298    1 Oct16 xfsaild/md0     -
+  15366       1 oracle   oinstall   15366    1 Oct16 ora_cl00_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  19620    1491 root     root       19620    1 Oct16 winbindd        12:devices:/system.slice/winbind.service,11:pids:/system.slice/winbind.service,10:memory:/system.slice/winbind.service,9:blkio:/system.slice/winbind.service,1:name=systemd:/system.slice/winbind.service
+  49867       1 root     root       49867    1 Oct16 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+  55301       1 oracle   oinstall   55301    1 Nov29 ora_w001_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+  69794       2 root     root       69794    1 Oct16 nfsiod          -
+ 131282       1 root     root      131282    1 Nov02 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+ 145495       1 oracle   oinstall  145495    1 00:37 ora_w00i_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 190594       1 oracle   oinstall  190594    1 01:37 ora_w00b_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 203366       1 root     root      203366    1 Oct29 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+ 266413       1 root     root      266413    1 03:19 OSWatcher       12:devices:/system.slice/oswatcher.service,11:pids:/system.slice/oswatcher.service,10:memory:/system.slice/oswatcher.service,9:blkio:/system.slice/oswatcher.service,1:name=systemd:/system.slice/oswatcher.service
+ 280061       1 oracle   oinstall  280061    1 03:37 ora_w00h_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 296751       1 root     root      296751    2 03:52 nbd-server      12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+ 365662       1 root     root      365662    1 Oct25 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+ 372658       1 oracle   oinstall  372658    1 05:37 ora_w00u_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 452888       1 oracle   oinstall  452888    1 07:37 ora_w00o_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 452892       1 oracle   oinstall  452892    1 07:38 ora_w003_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 463584       1 oracle   oinstall  463584    1 07:53 ora_pmon_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463590       1 oracle   oinstall  463590    1 07:53 ora_clmn_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463594       1 oracle   oinstall  463594    1 07:53 ora_psp0_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463727       1 oracle   oinstall  463727    1 07:53 ora_vktm_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463733       1 oracle   oinstall  463733    1 07:53 ora_gen0_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463737       1 oracle   oinstall  463737    1 07:53 ora_mman_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463743       1 oracle   oinstall  463743    2 07:53 ora_scmn_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463747       1 oracle   oinstall  463747    1 07:53 ora_diag_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463749       1 oracle   oinstall  463749    2 07:53 ora_scmn_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463752       1 oracle   oinstall  463752    1 07:53 ora_dbrm_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463756       1 oracle   oinstall  463756    1 07:53 ora_vkrm_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463758       1 oracle   oinstall  463758    1 07:53 ora_svcb_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463760       1 oracle   oinstall  463760    1 07:53 ora_pman_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463764       1 oracle   oinstall  463764    1 07:53 ora_dia0_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463766       1 oracle   oinstall  463766    1 07:53 ora_dbw0_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463770       1 oracle   oinstall  463770    1 07:53 ora_dbw1_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463774       1 oracle   oinstall  463774    1 07:53 ora_dbw2_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463778       1 oracle   oinstall  463778    1 07:53 ora_lgwr_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463782       1 oracle   oinstall  463782    1 07:53 ora_ckpt_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463786       1 oracle   oinstall  463786    1 07:53 ora_lg00_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463788       1 oracle   oinstall  463788    1 07:53 ora_smon_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463792       1 oracle   oinstall  463792    1 07:53 ora_lg01_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463794       1 oracle   oinstall  463794    1 07:53 ora_smco_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463796       1 oracle   oinstall  463796    1 07:53 ora_reco_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463800       1 oracle   oinstall  463800    1 07:53 ora_lreg_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463804       1 oracle   oinstall  463804    1 07:53 ora_w001_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463806       1 oracle   oinstall  463806    1 07:53 ora_pxmn_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463815       1 oracle   oinstall  463815    1 07:53 ora_mmon_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463820       1 oracle   oinstall  463820    1 07:53 ora_mmnl_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463822       1 oracle   oinstall  463822    1 07:53 ora_d000_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463824       1 oracle   oinstall  463824    1 07:53 ora_s000_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463826       1 oracle   oinstall  463826    1 07:53 ora_tmon_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463940       1 oracle   oinstall  463940    1 07:53 ora_m000_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 463942       1 oracle   oinstall  463942    1 07:53 ora_m001_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 464009       1 oracle   oinstall  464009    1 07:53 ora_tt00_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 464011       1 oracle   oinstall  464011    1 07:53 ora_arc0_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 464013       1 oracle   oinstall  464013    1 07:53 ora_tt01_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 464021       1 oracle   oinstall  464021    1 07:53 ora_arc1_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 464023       1 oracle   oinstall  464023    1 07:53 ora_arc2_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 464025       1 oracle   oinstall  464025    1 07:53 ora_arc3_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 464027       1 oracle   oinstall  464027    1 07:53 ora_tt02_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 464031       1 oracle   oinstall  464031    1 07:53 ora_aqpc_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 464033       1 oracle   oinstall  464033    1 07:53 ora_cjq0_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 464486       1 oracle   oinstall  464486    1 07:53 ora_qm02_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 464492       1 oracle   oinstall  464492    1 07:53 ora_q003_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 464500       1 oracle   oinstall  464500    1 07:53 ora_m002_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 464525       1 oracle   oinstall  464525    1 07:53 ora_w005_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 464555       1 oracle   oinstall  464555    1 07:53 ora_w007_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 464770       1 oracle   oinstall  464770    1 07:53 ora_w009_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 464903       1 oracle   oinstall  464903    1 07:53 ora_w00a_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 465333       1 oracle   oinstall  465333    1 07:54 ora_cl00_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 465337       1 oracle   oinstall  465337    1 07:54 ora_cl01_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 465339       1 oracle   oinstall  465339    1 07:54 ora_cl02_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 465341       1 oracle   oinstall  465341    1 07:54 ora_cl03_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 465568       1 root     root      465568    1 07:54 nbd-client      12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 465569       2 root     root      465569    1 07:54 knbd1-recv      -
+ 472151       1 oracle   oinstall  472151    1 08:03 ora_w00d_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 472192       1 oracle   oinstall  472192    1 08:03 ora_w00e_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 472200       1 oracle   oinstall  472200    1 08:03 ora_w00g_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 472364       1 oracle   oinstall  472364    1 08:03 ora_w00l_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 472367       1 oracle   oinstall  472367    1 08:03 ora_w00m_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 472405       1 oracle   oinstall  472405    1 08:03 ora_w00o_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 472418       1 oracle   oinstall  472418    1 08:03 ora_w00r_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 472425       1 oracle   oinstall  472425    1 08:04 ora_w00t_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 472575       1 oracle   oinstall  472575    1 08:04 ora_w00v_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 472673       1 oracle   oinstall  472673    1 08:04 ora_w00x_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 472720       1 oracle   oinstall  472720    1 08:04 ora_w00y_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 472725       1 oracle   oinstall  472725    1 08:04 ora_w00z_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 472836       1 oracle   oinstall  472836    1 08:04 ora_w010_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 472850       1 oracle   oinstall  472850    1 08:04 ora_w013_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 472945       1 oracle   oinstall  472945    1 08:04 ora_w014_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 473047       1 oracle   oinstall  473047    1 08:04 ora_w017_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 473058       1 oracle   oinstall  473058    1 08:04 ora_w019_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 473145       1 oracle   oinstall  473145    1 08:04 ora_w01b_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 500233       2 root     root      500233    1 Oct26 kworker/u49:1+k -
+ 513082       1 oracle   oinstall  513082    1 09:03 ora_w012_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 517194       2 root     root      517194    1 09:08 kworker/u49:0   -
+ 550122    2293 postfix  postfix   550122    1 Oct17 tlsmgr          12:devices:/system.slice/postfix.service,11:pids:/system.slice/postfix.service,10:memory:/system.slice/postfix.service,9:blkio:/system.slice/postfix.service,1:name=systemd:/system.slice/postfix.service
+ 569486       1 oracle   oinstall  569486    1 10:15 ora_m003_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 585617       1 oracle   oinstall  585617    1 10:38 ora_w00q_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 604015       1 oracle   oinstall  604015    1 11:03 ora_w018_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 604018       1 oracle   oinstall  604018    1 11:03 ora_w00w_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 629764       1 oracle   oinstall  629764    1 11:38 ora_w008_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 629768       1 oracle   oinstall  629768    1 11:38 ora_w00z_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 629775       1 oracle   oinstall  629775    1 11:38 ora_w015_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 631663       1 oracle   oinstall  631663    1 11:40 ora_w007_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 645520       1 oracle   oinstall  645520    1 12:00 ora_q002_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 648385       2 root     root      648385    1 12:04 kworker/14:1H-k -
+ 668021       2 root     root      668021    1 12:30 kworker/6:0H-kb -
+ 668108       2 root     root      668108    1 12:30 kworker/1:0H-kb -
+ 673654       1 oracle   oinstall  673654    1 12:38 ora_w00e_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 673656       1 oracle   oinstall  673656    1 12:38 ora_w010_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 673774       1 oracle   oinstall  673774    1 12:38 ora_w011_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 677283       1 oracle   oinstall  677283    1 12:42 ora_w019_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 677655       1 oracle   oinstall  677655    1 12:43 ora_w004_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 689900       2 root     root      689900    1 13:00 kworker/4:2H-kb -
+ 720130       1 oracle   oinstall  720130    1 13:41 ora_w013_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 735891       1 oracle   oinstall  735891    1 14:03 ora_w00c_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 735893       1 oracle   oinstall  735893    1 14:03 ora_w01a_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 735896       1 oracle   oinstall  735896    1 14:03 ora_w00j_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 735936       1 oracle   oinstall  735936    1 14:03 ora_w00h_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 735977       1 oracle   oinstall  735977    1 14:03 ora_w00p_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 736015       1 oracle   oinstall  736015    1 14:03 ora_w006_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 750729       2 root     root      750729    1 14:23 kworker/0:1H-ev -
+ 750769       2 root     root      750769    1 14:23 kworker/5:0H-ev -
+ 750773       2 root     root      750773    1 14:23 kworker/2:1H-ev -
+ 750776       2 root     root      750776    1 14:23 kworker/11:1H-e -
+ 750778       2 root     root      750778    1 14:23 kworker/3:2H-kb -
+ 750779       2 root     root      750779    1 14:23 kworker/1:2H-ev -
+ 750783       2 root     root      750783    1 14:23 kworker/23:0H-k -
+ 761621       1 oracle   oinstall  761621    1 14:38 ora_w00y_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 761688       1 oracle   oinstall  761688    1 14:38 ora_w016_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 761725       1 oracle   oinstall  761725    1 14:38 ora_w00k_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 761742       1 oracle   oinstall  761742    1 14:38 ora_w00v_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 761895       1 oracle   oinstall  761895    1 14:38 ora_w00c_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 763073       1 root     root      763073    1 14:40 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+ 787994       1 oracle   oinstall  787994    1 15:13 ora_w00s_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 794033       1 root     root      794033    1 Oct21 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+ 794897       2 root     root      794897    1 15:23 kworker/7:0H-kb -
+ 799194       1 root     root      799194    1 Nov07 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+ 800273       2 root     root      800273    1 15:30 kworker/16:0H-k -
+ 805971       1 oracle   oinstall  805971    1 15:38 ora_w00w_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 806037       1 oracle   oinstall  806037    1 15:38 ora_w018_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 806077       1 oracle   oinstall  806077    1 15:38 ora_w00d_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 806091       1 oracle   oinstall  806091    1 15:38 ora_w012_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 806210       1 oracle   oinstall  806210    1 15:38 ora_w006_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 820501       1 oracle   oinstall  820501    1 15:58 oracle_820501_t 12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c1.scope,10:memory:/user.slice/user-54321.slice/session-c1.scope,1:name=systemd:/user.slice/user-54321.slice/session-c1.scope
+ 832032       1 oracle   oinstall  832032    1 16:13 ora_w00b_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 832077       1 oracle   oinstall  832077    1 16:13 ora_w011_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 832080       1 oracle   oinstall  832080    1 16:13 ora_w00n_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 832111       1 oracle   oinstall  832111    1 16:13 ora_w002_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 839003       2 root     root      839003    1 16:23 kworker/10:1H-e -
+ 839004       2 root     root      839004    1 16:23 kworker/7:2H-ev -
+ 839010       2 root     root      839010    1 16:23 kworker/4:1H-ev -
+ 839011       2 root     root      839011    1 16:23 kworker/12:1H   -
+ 839013       2 root     root      839013    1 16:23 kworker/21:0H-k -
+ 839014       2 root     root      839014    1 16:23 kworker/2:0H-kb -
+ 849976       1 oracle   oinstall  849976    1 16:38 ora_w00l_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 850008       1 oracle   oinstall  850008    1 16:38 ora_w002_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 850014       1 oracle   oinstall  850014    1 16:38 ora_w005_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 866878       1 oracle   oinstall  866878    1 17:01 oracle_866878_d 12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c1.scope,10:memory:/user.slice/user-54321.slice/session-c1.scope,1:name=systemd:/user.slice/user-54321.slice/session-c1.scope
+ 866880       1 oracle   oinstall  866880    1 17:01 oracle_866880_d 12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c1.scope,10:memory:/user.slice/user-54321.slice/session-c1.scope,1:name=systemd:/user.slice/user-54321.slice/session-c1.scope
+ 866882       1 oracle   oinstall  866882    1 17:01 oracle_866882_d 12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c1.scope,10:memory:/user.slice/user-54321.slice/session-c1.scope,1:name=systemd:/user.slice/user-54321.slice/session-c1.scope
+ 876224       1 oracle   oinstall  876224    1 17:13 ora_w00f_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 876227       1 oracle   oinstall  876227    1 17:13 ora_w00u_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 876262       1 oracle   oinstall  876262    1 17:13 ora_w00i_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 876342       1 oracle   oinstall  876342    1 17:13 ora_w00q_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 883200       2 root     root      883200    1 17:23 kworker/13:1H-e -
+ 883201       2 root     root      883201    1 17:23 kworker/17:0H   -
+ 883203       2 root     root      883203    1 17:23 kworker/20:1H-k -
+ 883206       2 root     root      883206    1 17:23 kworker/5:2H-kb -
+ 894168       1 oracle   oinstall  894168    1 17:38 ora_w01b_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 894185       1 oracle   oinstall  894185    1 17:38 ora_w009_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 896908       1 oracle   oinstall  896908    1 17:42 ora_w00f_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 911241       1 oracle   oinstall  911241    1 18:01 oracle_911241_d 12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c1.scope,10:memory:/user.slice/user-54321.slice/session-c1.scope,1:name=systemd:/user.slice/user-54321.slice/session-c1.scope
+ 911243       1 oracle   oinstall  911243    1 18:01 oracle_911243_d 12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c1.scope,10:memory:/user.slice/user-54321.slice/session-c1.scope,1:name=systemd:/user.slice/user-54321.slice/session-c1.scope
+ 911245       1 oracle   oinstall  911245    1 18:01 oracle_911245_d 12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c1.scope,10:memory:/user.slice/user-54321.slice/session-c1.scope,1:name=systemd:/user.slice/user-54321.slice/session-c1.scope
+ 911247       1 oracle   oinstall  911247    1 18:01 oracle_911247_d 12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c1.scope,10:memory:/user.slice/user-54321.slice/session-c1.scope,1:name=systemd:/user.slice/user-54321.slice/session-c1.scope
+ 919556       2 root     root      919556    1 18:12 kworker/8:0-mm_ -
+ 919577       2 root     root      919577    1 18:12 kworker/14:2-mm -
+ 920583       1 oracle   oinstall  920583    1 18:13 ora_w016_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 920595       1 oracle   oinstall  920595    1 18:13 ora_w000_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 921206       1 oracle   oinstall  921206    1 18:14 ora_w004_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 926879       2 root     root      926879    1 18:22 kworker/0:1-rcu -
+ 927497       2 root     root      927497    1 18:23 kworker/9:2H-kb -
+ 927498       2 root     root      927498    1 18:23 kworker/17:2H-e -
+ 927499       2 root     root      927499    1 18:23 kworker/11:2H-k -
+ 927500       2 root     root      927500    1 18:23 kworker/13:2H-k -
+ 927503       2 root     root      927503    1 18:23 kworker/14:2H-e -
+ 927506       2 root     root      927506    1 18:23 kworker/22:2H-x -
+ 927507       2 root     root      927507    1 18:23 kworker/15:0H-e -
+ 927511       2 root     root      927511    1 18:23 kworker/0:0H-kb -
+ 927512       2 root     root      927512    1 18:23 kworker/8:1H    -
+ 927514       2 root     root      927514    1 18:23 kworker/6:2H-ev -
+ 927515       2 root     root      927515    1 18:23 kworker/19:0H   -
+ 932589       2 root     root      932589    1 18:30 kworker/18:1H-k -
+ 938454       1 oracle   oinstall  938454    1 18:38 ora_w01a_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 952993       2 root     root      952993    1 18:58 kworker/4:1-eve -
+ 954010       2 root     root      954010    1 19:00 kworker/20:0-rc -
+ 955183       1 oracle   oinstall  955183    1 19:01 oracle_955183_d 12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c1.scope,10:memory:/user.slice/user-54321.slice/session-c1.scope,1:name=systemd:/user.slice/user-54321.slice/session-c1.scope
+ 955185       1 oracle   oinstall  955185    1 19:01 oracle_955185_d 12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c1.scope,10:memory:/user.slice/user-54321.slice/session-c1.scope,1:name=systemd:/user.slice/user-54321.slice/session-c1.scope
+ 955187       1 oracle   oinstall  955187    1 19:01 oracle_955187_d 12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c1.scope,10:memory:/user.slice/user-54321.slice/session-c1.scope,1:name=systemd:/user.slice/user-54321.slice/session-c1.scope
+ 960291       2 root     root      960291    1 19:08 kworker/23:2-rc -
+ 960715       1 oracle   oinstall  960715    1 19:08 oracle_960715_t 12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c1.scope,10:memory:/user.slice/user-54321.slice/session-c1.scope,1:name=systemd:/user.slice/user-54321.slice/session-c1.scope
+ 961584    2293 postfix  postfix   961584    1 19:09 pickup          12:devices:/system.slice/postfix.service,11:pids:/system.slice/postfix.service,10:memory:/system.slice/postfix.service,9:blkio:/system.slice/postfix.service,1:name=systemd:/system.slice/postfix.service
+ 963468       2 root     root      963468    1 19:12 kworker/16:0-cg -
+ 963516       2 root     root      963516    1 19:12 kworker/17:2-rc -
+ 963535       2 root     root      963535    1 19:12 kworker/1:1-cgr -
+ 963660       2 root     root      963660    1 19:12 kworker/3:0-cgr -
+ 963716       2 root     root      963716    1 19:12 kworker/7:2-eve -
+ 964645       1 oracle   oinstall  964645    1 19:13 ora_w015_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 964655       1 oracle   oinstall  964655    1 19:13 ora_w003_tor    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-4282.scope,10:memory:/user.slice/user-54321.slice/session-4282.scope,1:name=systemd:/user.slice/user-54321.slice/session-4282.scope
+ 968166       2 root     root      968166    1 19:18 kworker/21:2-rc -
+ 969060       2 root     root      969060    1 19:20 kworker/20:2H-x -
+ 969555       2 root     root      969555    1 19:20 kworker/18:0-mm -
+ 970926       2 root     root      970926    1 19:22 kworker/9:0-cgr -
+ 971551       2 root     root      971551    1 19:23 kworker/8:2H-ev -
+ 971552       2 root     root      971552    1 19:23 kworker/12:2H-k -
+ 971554       2 root     root      971554    1 19:23 kworker/22:0H   -
+ 971555       2 root     root      971555    1 19:23 kworker/15:2H   -
+ 971556       2 root     root      971556    1 19:23 kworker/23:2H-x -
+ 971558       2 root     root      971558    1 19:23 kworker/3:1H-ev -
+ 971559       2 root     root      971559    1 19:23 kworker/16:2H-e -
+ 971560       2 root     root      971560    1 19:23 kworker/21:1H-e -
+ 971561       2 root     root      971561    1 19:23 kworker/19:2H-e -
+ 971562       2 root     root      971562    1 19:23 kworker/9:0H-ev -
+ 971563       2 root     root      971563    1 19:23 kworker/10:2H   -
+ 972304       2 root     root      972304    1 19:24 kworker/6:2-eve -
+ 972310       2 root     root      972310    1 19:24 kworker/u48:0-i -
+ 972991       2 root     root      972991    1 19:25 kworker/15:2-mm -
+ 973158       2 root     root      973158    1 19:25 kworker/13:2-ev -
+ 975589       1 oracle   oinstall  975589    1 19:28 oracle_975589_t 12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c1.scope,10:memory:/user.slice/user-54321.slice/session-c1.scope,1:name=systemd:/user.slice/user-54321.slice/session-c1.scope
+ 977156       2 root     root      977156    1 19:30 kworker/18:2H-k -
+ 978245       2 root     root      978245    1 19:32 kworker/10:1-ev -
+ 978517       2 root     root      978517    1 19:32 kworker/17:0-mm -
+ 979790       2 root     root      979790    1 19:34 kworker/19:3-rc -
+ 979903       2 root     root      979903    1 19:34 kworker/22:1-cg -
+ 981277       2 root     root      981277    1 19:36 kworker/2:2-i40 -
+ 981464       2 root     root      981464    1 19:36 kworker/12:0-cg -
+ 981496       2 root     root      981496    1 19:36 kworker/5:0-cgr -
+ 981592       2 root     root      981592    1 19:36 kworker/u48:5-x -
+ 981837       2 root     root      981837    1 19:36 kworker/15:1-mm -
+ 981840       2 root     root      981840    1 19:36 kworker/3:2-eve -
+ 983084       1 oracle   oinstall  983084    1 19:38 ora_w000_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 983209       1 oracle   oinstall  983209    1 19:38 ora_w00p_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 983218       1 oracle   oinstall  983218    1 19:38 ora_w00g_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 983229       1 oracle   oinstall  983229    1 19:38 ora_w014_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+ 983329       2 root     root      983329    1 19:38 kworker/18:1-cg -
+ 984146       2 root     root      984146    1 19:40 kworker/8:3-eve -
+ 984710       2 root     root      984710    1 19:40 kworker/1:2-eve -
+ 986105       2 root     root      986105    1 19:42 kworker/11:2-xf -
+ 986117       2 root     root      986117    1 19:42 kworker/19:0-rc -
+ 986176       2 root     root      986176    1 19:42 kworker/12:2-rc -
+ 986196       2 root     root      986196    1 19:42 kworker/20:2-mm -
+ 986211       2 root     root      986211    1 19:42 kworker/10:0-cg -
+ 986215       2 root     root      986215    1 19:42 kworker/5:1-mm_ -
+ 986220       2 root     root      986220    1 19:42 kworker/9:2-mm_ -
+ 986235       2 root     root      986235    1 19:42 kworker/6:0-eve -
+ 986245       2 root     root      986245    1 19:42 kworker/16:2-ev -
+ 986260       2 root     root      986260    1 19:42 kworker/22:2-cg -
+ 986277       2 root     root      986277    1 19:42 kworker/0:2-rcu -
+ 986298       2 root     root      986298    1 19:42 kworker/13:1    -
+ 986329       2 root     root      986329    1 19:42 kworker/14:0-ev -
+ 986335       2 root     root      986335    1 19:42 kworker/21:1-ev -
+ 986388       2 root     root      986388    1 19:42 kworker/2:1-mm_ -
+ 986396       2 root     root      986396    1 19:42 kworker/4:2-mm_ -
+ 986419       2 root     root      986419    1 19:42 kworker/7:0-mm_ -
+ 989084       2 root     root      989084    1 19:46 kworker/u48:2-L -
+ 989461       2 root     root      989461    1 19:46 kworker/23:0-ev -
+ 990407       2 root     root      990407    1 19:48 kworker/11:0-mm -
+ 990580       2 root     root      990580    1 19:48 kworker/12:1-mm -
+ 990591       1 oracle   oinstall  990591    1 19:48 oracle_990591_t 12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c1.scope,10:memory:/user.slice/user-54321.slice/session-c1.scope,1:name=systemd:/user.slice/user-54321.slice/session-c1.scope
+ 991393       2 root     root      991393    1 19:50 kworker/6:1-rcu -
+ 991394       2 root     root      991394    1 19:50 kworker/16:1-cg -
+ 991395       2 root     root      991395    1 19:50 kworker/16:3-cg -
+ 991959       2 root     root      991959    1 19:50 kworker/4:0-eve -
+ 991964       2 root     root      991964    1 19:50 kworker/22:0-ev -
+ 992575       1 oracle   oinstall  992575    1 19:51 oracle_992575_t 12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c1.scope,10:memory:/user.slice/user-54321.slice/session-c1.scope,1:name=systemd:/user.slice/user-54321.slice/session-c1.scope
+ 993227       2 root     root      993227    1 19:52 kworker/23:1-mm -
+ 993277       1 root     root      993277    1 19:52 samba-dcerpcd   12:devices:/system.slice/winbind.service,11:pids:/system.slice/winbind.service,10:memory:/system.slice/winbind.service,9:blkio:/system.slice/winbind.service,1:name=systemd:/system.slice/winbind.service
+ 993286  993277 root     root      993286    1 19:52 rpcd_lsad       12:devices:/system.slice/winbind.service,11:pids:/system.slice/winbind.service,10:memory:/system.slice/winbind.service,9:blkio:/system.slice/winbind.service,1:name=systemd:/system.slice/winbind.service
+ 993288  993277 root     root      993288    1 19:52 rpcd_lsad       12:devices:/system.slice/winbind.service,11:pids:/system.slice/winbind.service,10:memory:/system.slice/winbind.service,9:blkio:/system.slice/winbind.service,1:name=systemd:/system.slice/winbind.service
+ 993341    1492 root     root      993341    1 19:52 sshd            12:devices:/user.slice,11:pids:/user.slice/user-932044302.slice/session-4354.scope,10:memory:/user.slice/user-932044302.slice/session-4354.scope,1:name=systemd:/user.slice/user-932044302.slice/session-4354.scope
+ 993346       1 vaske.e+ domain +  993346    1 19:52 systemd         12:devices:/user.slice,11:pids:/user.slice/user-932044302.slice/user@932044302.service,10:memory:/user.slice/user-932044302.slice/user@932044302.service,1:name=systemd:/user.slice/user-932044302.slice/user@932044302.service/init.scope
+ 993348  993346 vaske.e+ domain +  993348    1 19:52 (sd-pam)        12:devices:/user.slice,11:pids:/user.slice/user-932044302.slice/user@932044302.service,10:memory:/user.slice/user-932044302.slice/user@932044302.service,1:name=systemd:/user.slice/user-932044302.slice/user@932044302.service/init.scope
+ 993352       2 root     root      993352    1 19:52 kworker/22:3-rc -
+ 993355  993341 vaske.e+ domain +  993355    1 19:52 sshd            12:devices:/user.slice,11:pids:/user.slice/user-932044302.slice/session-4354.scope,10:memory:/user.slice/user-932044302.slice/session-4354.scope,1:name=systemd:/user.slice/user-932044302.slice/session-4354.scope
+ 993356  993355 vaske.e+ domain +  993356    1 19:52 bash            12:devices:/user.slice,11:pids:/user.slice/user-932044302.slice/session-4354.scope,10:memory:/user.slice/user-932044302.slice/session-4354.scope,1:name=systemd:/user.slice/user-932044302.slice/session-4354.scope
+ 993385  993356 root     root      993385    1 19:52 sudo            12:devices:/user.slice,11:pids:/user.slice/user-932044302.slice/session-4354.scope,10:memory:/user.slice/user-932044302.slice/session-4354.scope,1:name=systemd:/user.slice/user-932044302.slice/session-4354.scope
+ 993386  993385 root     root      993386    1 19:52 su              12:devices:/user.slice,11:pids:/user.slice/user-932044302.slice/session-4354.scope,10:memory:/user.slice/user-932044302.slice/session-4354.scope,1:name=systemd:/user.slice/user-932044302.slice/session-4354.scope
+ 993387  993386 root     root      993387    1 19:52 bash            12:devices:/user.slice,11:pids:/user.slice/user-932044302.slice/session-4354.scope,10:memory:/user.slice/user-932044302.slice/session-4354.scope,1:name=systemd:/user.slice/user-932044302.slice/session-4354.scope
+ 993417       2 root     root      993417    1 19:52 kworker/u48:1-i -
+1013360       1 root     root     1013360    1 Oct30 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+1014555       2 root     root     1014555    1 19:53 kworker/12:0H-e -
+1014556       2 root     root     1014556    1 19:53 kworker/21:2H   -
+1014557  993387 root     root     1014557   12 19:53 sos             12:devices:/user.slice,11:pids:/user.slice/user-932044302.slice/session-4354.scope,10:memory:/user.slice/user-932044302.slice/session-4354.scope,1:name=systemd:/user.slice/user-932044302.slice/session-4354.scope
+1014767    3928 root     root     1014767    1 19:53 sleep           12:devices:/system.slice/oracle-tfa.service,11:pids:/system.slice/oracle-tfa.service,10:memory:/system.slice/oracle-tfa.service,9:blkio:/system.slice/oracle-tfa.service,1:name=systemd:/system.slice/oracle-tfa.service
+1014891       1 root     root     1014891    1 19:53 sssd_ifp        12:devices:/system.slice/sssd-ifp.service,11:pids:/system.slice/sssd-ifp.service,10:memory:/system.slice/sssd-ifp.service,9:blkio:/system.slice,1:name=systemd:/system.slice/sssd-ifp.service
+1015081       2 root     root     1015081    1 19:53 kworker/17:1    -
+1019354       2 root     root     1019354    1 19:53 kworker/18:2-ev -
+1020609       2 root     root     1020609    1 19:53 kworker/15:0-rc -
+1020731       1 root     root     1020731    1 19:53 systemd-hostnam 12:devices:/system.slice/systemd-hostnamed.service,11:pids:/system.slice/systemd-hostnamed.service,10:memory:/system.slice/systemd-hostnamed.service,9:blkio:/system.slice,1:name=systemd:/system.slice/systemd-hostnamed.service
+1020738       2 root     root     1020738    1 19:53 kworker/19:1-ev -
+1020740       2 root     root     1020740    1 19:53 kworker/21:0    -
+1020746       2 root     root     1020746    1 19:53 kworker/20:1    -
+1020903       2 root     root     1020903    1 19:53 cnic_wq         -
+1020969       2 root     root     1020969    1 19:53 bnx2i_thread/0  -
+1020984       2 root     root     1020984    1 19:53 bnx2i_thread/1  -
+1020988       2 root     root     1020988    1 19:53 bnx2i_thread/2  -
+1020989       2 root     root     1020989    1 19:53 bnx2i_thread/3  -
+1020990       2 root     root     1020990    1 19:53 bnx2i_thread/4  -
+1020991       2 root     root     1020991    1 19:53 bnx2i_thread/5  -
+1020995       2 root     root     1020995    1 19:53 bnx2i_thread/6  -
+1020996       2 root     root     1020996    1 19:53 bnx2i_thread/7  -
+1020997       2 root     root     1020997    1 19:53 bnx2i_thread/8  -
+1020998       2 root     root     1020998    1 19:53 bnx2i_thread/9  -
+1020999       2 root     root     1020999    1 19:53 bnx2i_thread/10 -
+1021000       2 root     root     1021000    1 19:53 bnx2i_thread/11 -
+1021001       2 root     root     1021001    1 19:53 bnx2i_thread/12 -
+1021002       2 root     root     1021002    1 19:53 bnx2i_thread/13 -
+1021003       2 root     root     1021003    1 19:53 bnx2i_thread/14 -
+1021004       2 root     root     1021004    1 19:53 bnx2i_thread/15 -
+1021005       2 root     root     1021005    1 19:53 bnx2i_thread/16 -
+1021006       2 root     root     1021006    1 19:53 bnx2i_thread/17 -
+1021008       2 root     root     1021008    1 19:53 bnx2i_thread/18 -
+1021009       2 root     root     1021009    1 19:53 bnx2i_thread/19 -
+1021010       2 root     root     1021010    1 19:53 bnx2i_thread/20 -
+1021011       2 root     root     1021011    1 19:53 bnx2i_thread/21 -
+1021012       2 root     root     1021012    1 19:53 bnx2i_thread/22 -
+1021013       2 root     root     1021013    1 19:53 bnx2i_thread/23 -
+1021015       2 root     root     1021015    1 19:53 kworker/7:1-mm_ -
+1021222       2 root     root     1021222    1 19:53 kworker/0:0-eve -
+1021834 1014557 root     root     1021834    1 19:53 timeout         12:devices:/user.slice,11:pids:/user.slice/user-932044302.slice/session-4354.scope,10:memory:/user.slice/user-932044302.slice/session-4354.scope,1:name=systemd:/user.slice/user-932044302.slice/session-4354.scope
+1021836 1021834 root     root     1021836    1 19:53 journalctl      12:devices:/user.slice,11:pids:/user.slice/user-932044302.slice/session-4354.scope,10:memory:/user.slice/user-932044302.slice/session-4354.scope,1:name=systemd:/user.slice/user-932044302.slice/session-4354.scope
+1022194 1014557 root     root     1022194    1 19:53 timeout         12:devices:/user.slice,11:pids:/user.slice/user-932044302.slice/session-4354.scope,10:memory:/user.slice/user-932044302.slice/session-4354.scope,1:name=systemd:/user.slice/user-932044302.slice/session-4354.scope
+1022198 1022194 root     root     1022198    1 19:53 dnf             12:devices:/user.slice,11:pids:/user.slice/user-932044302.slice/session-4354.scope,10:memory:/user.slice/user-932044302.slice/session-4354.scope,1:name=systemd:/user.slice/user-932044302.slice/session-4354.scope
+1022358  266413 root     root     1022358    1 19:53 sleep           12:devices:/system.slice/oswatcher.service,11:pids:/system.slice/oswatcher.service,10:memory:/system.slice/oswatcher.service,9:blkio:/system.slice/oswatcher.service,1:name=systemd:/system.slice/oswatcher.service
+1022525    2293 postfix  postfix  1022525    1 19:53 showq           12:devices:/system.slice/postfix.service,11:pids:/system.slice/postfix.service,10:memory:/system.slice/postfix.service,9:blkio:/system.slice/postfix.service,1:name=systemd:/system.slice/postfix.service
+1023058 1014557 root     root     1023058    1 19:53 timeout         12:devices:/user.slice,11:pids:/user.slice/user-932044302.slice/session-4354.scope,10:memory:/user.slice/user-932044302.slice/session-4354.scope,1:name=systemd:/user.slice/user-932044302.slice/session-4354.scope
+1023060 1023058 root     root     1023060    1 19:53 ps              12:devices:/user.slice,11:pids:/user.slice/user-932044302.slice/session-4354.scope,10:memory:/user.slice/user-932044302.slice/session-4354.scope,1:name=systemd:/user.slice/user-932044302.slice/session-4354.scope
+1023876       1 oracle   oinstall 1023876    1 Oct22 ora_m001_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+1244865       1 root     root     1244865    1 Nov27 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+1401192    2866 root     root     1401192    1 Oct22 smbd[120.0.0.73 12:devices:/system.slice/smb.service,11:pids:/system.slice/smb.service,10:memory:/system.slice/smb.service,9:blkio:/system.slice/smb.service,1:name=systemd:/system.slice/smb.service
+1688787       1 root     root     1688787    1 Nov07 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+1978780       1 root     root     1978780    1 Oct18 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+2066976       1 root     root     2066976    1 Oct23 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+2293178       1 root     root     2293178    1 Oct23 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+2488574       1 root     root     2488574    1 Oct31 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+2711005       1 root     root     2711005    1 Oct19 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+2754440       1 oracle   oinstall 2754440    1 Nov28 ora_w00m_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+2975229       1 oracle   oinstall 2975229    1 Nov28 ora_w00a_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+3022779       1 oracle   oinstall 3022779    1 Nov09 ora_m000_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+3241787       2 root     root     3241787    1 Nov29 kworker/u49:2-x -
+3255423       1 oracle   oinstall 3255423    1 Nov29 ora_w00n_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+3364994       1 root     root     3364994    1 Nov09 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+3368559       1 root     root     3368559    1 Nov13 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+3520683       1 oracle   oinstall 3520683    1 Nov29 ora_w00x_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+3677880       1 root     root     3677880    1 Nov25 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+3786302       1 oracle   oinstall 3786302    1 Nov29 ora_w00s_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+3870011       1 root     root     3870011    1 Nov13 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+3912808    2866 root     root     3912808    1 Nov25 smbd[10.120.4.1 12:devices:/system.slice/smb.service,11:pids:/system.slice/smb.service,10:memory:/system.slice/smb.service,9:blkio:/system.slice/smb.service,1:name=systemd:/system.slice/smb.service
+3924078       1 oracle   oinstall 3924078    1 Nov29 ora_w00j_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+3967558       1 oracle   oinstall 3967558    1 Nov29 ora_w00r_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+3968449       1 oracle   oinstall 3968449    1 Nov29 ora_w00t_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+3995712       1 root     root     3995712    1 Nov06 mdadm           12:devices:/system.slice/steeleye-runit.service,11:pids:/system.slice/steeleye-runit.service,10:memory:/system.slice/steeleye-runit.service,9:blkio:/system.slice/steeleye-runit.service,1:name=systemd:/system.slice/steeleye-runit.service
+4044643       1 oracle   oinstall 4044643    1 Nov21 ora_m003_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+4056849       1 oracle   oinstall 4056849    1 Nov29 ora_m004_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope
+4117738       1 oracle   oinstall 4117738    1 Nov21 ora_m002_dpa    12:devices:/user.slice,11:pids:/user.slice/user-54321.slice/session-c2.scope,10:memory:/user.slice/user-54321.slice/session-c2.scope,1:name=systemd:/user.slice/user-54321.slice/session-c2.scope

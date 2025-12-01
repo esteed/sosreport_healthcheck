@@ -1,0 +1,8 @@
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+1: lo    inet6 ::1/128 scope host \       valid_lft forever preferred_lft forever
+3: eno5    inet 10.120.220.41/24 brd 10.120.220.255 scope global noprefixroute eno5\       valid_lft forever preferred_lft forever
+3: eno5    inet6 fe80::b67a:f1ff:fe47:3488/64 scope link \       valid_lft forever preferred_lft forever
+9: ens1f1    inet 10.120.221.41/24 brd 10.120.221.255 scope global noprefixroute ens1f1\       valid_lft forever preferred_lft forever
+9: ens1f1    inet6 fe80::d6f5:efff:fe35:2398/64 scope link \       valid_lft forever preferred_lft forever
+10: LAN-bond    inet 10.120.8.52/24 brd 10.120.8.255 scope global noprefixroute LAN-bond\       valid_lft forever preferred_lft forever
+10: LAN-bond    inet6 fe80::472d:573:b8b8:e3ec/64 scope link noprefixroute \       valid_lft forever preferred_lft forever

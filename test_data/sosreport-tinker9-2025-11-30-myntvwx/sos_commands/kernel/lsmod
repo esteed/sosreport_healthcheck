@@ -1,0 +1,57 @@
+Module                  Size  Used by
+nvmet                 188416  0
+nvme_core             212992  1 nvmet
+nvme_common            24576  2 nvmet,nvme_core
+binfmt_misc            28672  1
+tls                   126976  0
+rfkill                 36864  1
+vmwgfx                421888  1
+snd_intel8x0           57344  0
+snd_ac97_codec        180224  1 snd_intel8x0
+ttm                    90112  1 vmwgfx
+drm_kms_helper        339968  1 vmwgfx
+joydev                 28672  0
+snd_pcm               184320  2 snd_intel8x0,snd_ac97_codec
+vboxguest              53248  0
+snd_timer              49152  1 snd_pcm
+cec                    65536  1 drm_kms_helper
+intel_rapl_msr         20480  0
+syscopyarea            16384  1 drm_kms_helper
+sysfillrect            16384  1 drm_kms_helper
+sysimgblt              16384  1 drm_kms_helper
+fb_sys_fops            16384  1 drm_kms_helper
+intel_rapl_common      32768  1 intel_rapl_msr
+snd                   135168  4 snd_intel8x0,snd_timer,snd_ac97_codec,snd_pcm
+pcspkr                 16384  0
+soundcore              16384  1 snd
+ac97_bus               16384  1 snd_ac97_codec
+i2c_piix4              36864  0
+drm                   729088  4 vmwgfx,drm_kms_helper,ttm
+fuse                  188416  1
+xfs                  2174976  2
+crct10dif_pclmul       16384  1
+crc32_pclmul           16384  0
+sr_mod                 28672  0
+sd_mod                 69632  2
+cdrom                  81920  1 sr_mod
+t10_pi                 16384  3 nvmet,sd_mod,nvme_core
+sg                     53248  0
+ata_generic            16384  0
+ghash_clmulni_intel    16384  0
+pata_acpi              16384  0
+sha256_ssse3           36864  1
+sha1_ssse3             32768  0
+aesni_intel           380928  0
+ata_piix               40960  0
+ahci                   53248  2
+libahci                57344  1 ahci
+crypto_simd            16384  1 aesni_intel
+libata                364544  5 ata_piix,libahci,ahci,pata_acpi,ata_generic
+cryptd                 28672  2 crypto_simd,ghash_clmulni_intel
+e1000                 184320  0
+video                  65536  0
+serio_raw              20480  0
+dm_mirror              28672  0
+dm_region_hash         28672  1 dm_mirror
+dm_log                 24576  2 dm_region_hash,dm_mirror
+dm_mod                208896  5 dm_log,dm_mirror

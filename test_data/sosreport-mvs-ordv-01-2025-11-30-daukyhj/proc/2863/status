@@ -1,0 +1,56 @@
+Name:	iscsid
+Umask:	0077
+State:	S (sleeping)
+Tgid:	2863
+Ngid:	0
+Pid:	2863
+PPid:	1
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	128
+Groups:	 
+NStgid:	2863
+NSpid:	2863
+NSpgid:	2863
+NSsid:	2863
+VmPeak:	   70356 kB
+VmSize:	   68176 kB
+VmLck:	   68156 kB
+VmPin:	       0 kB
+VmHWM:	   23296 kB
+VmRSS:	   21128 kB
+RssAnon:	   10388 kB
+RssFile:	   10740 kB
+RssShmem:	       0 kB
+VmData:	    9876 kB
+VmStk:	     132 kB
+VmExe:	     380 kB
+VmLib:	   10348 kB
+VmPTE:	     180 kB
+VmSwap:	       0 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+Threads:	1
+SigQ:	10/1543438
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000002000
+SigIgn:	0000000000000000
+SigCgt:	0000000180005002
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	0
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	ffffff
+Cpus_allowed_list:	0-23
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	65
+nonvoluntary_ctxt_switches:	0

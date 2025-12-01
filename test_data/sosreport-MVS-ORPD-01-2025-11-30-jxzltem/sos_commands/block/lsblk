@@ -1,0 +1,42 @@
+NAME              MAJ:MIN RM   SIZE RO TYPE  MOUNTPOINT
+sda                 8:0    0 223.5G  0 disk  
+├─sda1              8:1    0   600M  0 part  /boot/efi
+├─sda2              8:2    0     2G  0 part  /boot
+└─sda3              8:3    0   170G  0 part  
+  ├─ol-root       252:0    0   100G  0 lvm   /
+  ├─ol-swap       252:1    0    40G  0 lvm   [SWAP]
+  └─ol-home       252:2    0    30G  0 lvm   /home
+sdc                 8:32   0   100G  0 disk  
+└─mpatha          252:4    0   100G  0 mpath 
+  └─VG_U01-LV_U01 252:5    0   100G  0 lvm   /u01
+sdd                 8:48   0   100G  0 disk  
+└─mpatha          252:4    0   100G  0 mpath 
+  └─VG_U01-LV_U01 252:5    0   100G  0 lvm   /u01
+sde                 8:64   0     3T  0 disk  
+└─mpathg          252:7    0     3T  0 mpath 
+  └─md0             9:0    0     3T  0 raid1 /u02/MMS_PROD
+sdf                 8:80   0     2G  0 disk  
+└─mpathe          252:3    0     2G  0 mpath 
+sdg                 8:96   0     3T  0 disk  
+└─mpathc          252:8    0     3T  0 mpath /u02/MMS_PILOT
+sdh                 8:112  0    50G  0 disk  
+└─mpathf          252:6    0    50G  0 mpath 
+  └─md1             9:1    0    50G  0 raid1 /u02/PPDM_PROD
+sdi                 8:128  0     2G  0 disk  
+└─mpathd          252:10   0     2G  0 mpath 
+sdj                 8:144  0     3T  0 disk  
+└─mpathb          252:9    0     3T  0 mpath /u02/MMS_QUAL
+sdk                 8:160  0     3T  0 disk  
+└─mpathg          252:7    0     3T  0 mpath 
+  └─md0             9:0    0     3T  0 raid1 /u02/MMS_PROD
+sdl                 8:176  0     2G  0 disk  
+└─mpathe          252:3    0     2G  0 mpath 
+sdm                 8:192  0     3T  0 disk  
+└─mpathc          252:8    0     3T  0 mpath /u02/MMS_PILOT
+sdn                 8:208  0    50G  0 disk  
+└─mpathf          252:6    0    50G  0 mpath 
+  └─md1             9:1    0    50G  0 raid1 /u02/PPDM_PROD
+sdo                 8:224  0     2G  0 disk  
+└─mpathd          252:10   0     2G  0 mpath 
+sdp                 8:240  0     3T  0 disk  
+└─mpathb          252:9    0     3T  0 mpath /u02/MMS_QUAL

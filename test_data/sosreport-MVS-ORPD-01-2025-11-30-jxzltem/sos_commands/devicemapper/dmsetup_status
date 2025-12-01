@@ -1,0 +1,11 @@
+mpathe: 0 4194304 multipath 2 0 1 0 1 1 A 0 2 2 8:80 A 0 0 1 8:176 A 0 0 1 
+mpathd: 0 4194304 multipath 2 0 1 0 1 1 A 0 2 2 8:128 A 0 0 1 8:224 A 0 0 1 
+mpathc: 0 6442450944 multipath 2 0 1 0 1 1 A 0 2 2 8:96 A 0 0 1 8:192 A 0 0 1 
+mpathb: 0 6442450944 multipath 2 0 1 0 1 1 A 0 2 2 8:144 A 0 0 1 8:240 A 0 0 1 
+VG_U01-LV_U01: 0 209707008 linear 
+mpatha: 0 209715200 multipath 2 0 1 0 1 1 A 0 2 2 8:48 A 0 0 1 8:32 A 0 0 1 
+ol-home: 0 62914560 linear 
+ol-swap: 0 83886080 linear 
+ol-root: 0 209715200 linear 
+mpathg: 0 6442450944 multipath 2 0 1 0 1 1 A 0 2 2 8:160 A 0 0 1 8:64 A 0 0 1 
+mpathf: 0 104857600 multipath 2 0 1 0 1 1 A 0 2 2 8:112 A 0 0 1 8:208 A 0 0 1 

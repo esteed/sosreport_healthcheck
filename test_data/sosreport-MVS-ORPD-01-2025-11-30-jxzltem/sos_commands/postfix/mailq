@@ -1,0 +1,5 @@
+mailq: warning: /etc/postfix/main.cf, line 742: overriding earlier entry: inet_interfaces=localhost
+mailq: warning: /etc/postfix/main.cf, line 743: overriding earlier entry: inet_protocols=all
+postqueue: warning: /etc/postfix/main.cf, line 742: overriding earlier entry: inet_interfaces=localhost
+postqueue: warning: /etc/postfix/main.cf, line 743: overriding earlier entry: inet_protocols=all
+Mail queue is empty

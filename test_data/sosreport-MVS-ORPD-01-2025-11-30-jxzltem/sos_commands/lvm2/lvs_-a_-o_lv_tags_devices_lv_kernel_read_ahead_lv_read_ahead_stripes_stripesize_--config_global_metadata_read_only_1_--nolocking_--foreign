@@ -1,0 +1,6 @@
+  WARNING: File locking is disabled.
+  LV     VG     Attr       LSize    Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert LV Tags Devices                                                                 KRahead Rahead #Str Stripe
+  LV_U01 VG_U01 -wi-ao---- <100.00g                                                             /dev/nimblestorage/ORPD-01-INSTALL-2a50ee239bdc452566c9ce900a0acdc80(0)   4.00m   auto    1     0 
+  home   ol     -wi-ao----   30.00g                                                             /dev/sda3(10240)                                                          4.00m   auto    1     0 
+  root   ol     -wi-ao----  100.00g                                                             /dev/sda3(17920)                                                          4.00m   auto    1     0 
+  swap   ol     -wi-ao----   40.00g                                                             /dev/sda3(0)                                                              4.00m   auto    1     0 

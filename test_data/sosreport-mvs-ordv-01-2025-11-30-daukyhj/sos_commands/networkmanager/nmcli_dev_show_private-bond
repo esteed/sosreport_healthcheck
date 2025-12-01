@@ -1,0 +1,13 @@
+GENERAL.DEVICE:                         private-bond
+GENERAL.TYPE:                           bond
+GENERAL.HWADDR:                         D4:F5:EF:54:1B:3C
+GENERAL.MTU:                            1500
+GENERAL.STATE:                          100 (connected)
+GENERAL.CONNECTION:                     private-bond
+GENERAL.CON-PATH:                       /org/freedesktop/NetworkManager/ActiveConnection/6
+IP4.ADDRESS[1]:                         192.168.8.54/24
+IP4.GATEWAY:                            --
+IP4.ROUTE[1]:                           dst = 192.168.8.0/24, nh = 0.0.0.0, mt = 301
+IP6.ADDRESS[1]:                         fe80::d6f5:efff:fe54:1b3c/64
+IP6.GATEWAY:                            --
+IP6.ROUTE[1]:                           dst = fe80::/64, nh = ::, mt = 256

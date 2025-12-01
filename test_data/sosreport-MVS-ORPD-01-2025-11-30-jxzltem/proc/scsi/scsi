@@ -1,0 +1,55 @@
+Attached devices:
+Host: scsi1 Channel: 00 Id: 00 Lun: 00
+  Vendor: HPE      Model: Smart Adapter    Rev: 3.53
+  Type:   Enclosure                        ANSI  SCSI revision: 05
+Host: scsi1 Channel: 01 Id: 00 Lun: 00
+  Vendor: HPE      Model: LOGICAL VOLUME   Rev: 3.53
+  Type:   Direct-Access                    ANSI  SCSI revision: 05
+Host: scsi1 Channel: 02 Id: 00 Lun: 00
+  Vendor: HPE      Model: P408i-a SR Gen10 Rev: 3.53
+  Type:   RAID                             ANSI  SCSI revision: 05
+Host: scsi0 Channel: 00 Id: 00 Lun: 00
+  Vendor: Generic- Model: SD/MMC CRW       Rev: 1.00
+  Type:   Direct-Access                    ANSI  SCSI revision: 06
+Host: scsi2 Channel: 00 Id: 00 Lun: 01
+  Vendor: Nimble   Model: Server           Rev: 1.0 
+  Type:   Direct-Access                    ANSI  SCSI revision: 05
+Host: scsi3 Channel: 00 Id: 00 Lun: 01
+  Vendor: Nimble   Model: Server           Rev: 1.0 
+  Type:   Direct-Access                    ANSI  SCSI revision: 05
+Host: scsi3 Channel: 00 Id: 00 Lun: 11
+  Vendor: Nimble   Model: Server           Rev: 1.0 
+  Type:   Direct-Access                    ANSI  SCSI revision: 05
+Host: scsi3 Channel: 00 Id: 00 Lun: 12
+  Vendor: Nimble   Model: Server           Rev: 1.0 
+  Type:   Direct-Access                    ANSI  SCSI revision: 05
+Host: scsi3 Channel: 00 Id: 00 Lun: 13
+  Vendor: Nimble   Model: Server           Rev: 1.0 
+  Type:   Direct-Access                    ANSI  SCSI revision: 05
+Host: scsi3 Channel: 00 Id: 00 Lun: 21
+  Vendor: Nimble   Model: Server           Rev: 1.0 
+  Type:   Direct-Access                    ANSI  SCSI revision: 05
+Host: scsi3 Channel: 00 Id: 00 Lun: 22
+  Vendor: Nimble   Model: Server           Rev: 1.0 
+  Type:   Direct-Access                    ANSI  SCSI revision: 05
+Host: scsi3 Channel: 00 Id: 00 Lun: 31
+  Vendor: Nimble   Model: Server           Rev: 1.0 
+  Type:   Direct-Access                    ANSI  SCSI revision: 05
+Host: scsi2 Channel: 00 Id: 00 Lun: 11
+  Vendor: Nimble   Model: Server           Rev: 1.0 
+  Type:   Direct-Access                    ANSI  SCSI revision: 05
+Host: scsi2 Channel: 00 Id: 00 Lun: 12
+  Vendor: Nimble   Model: Server           Rev: 1.0 
+  Type:   Direct-Access                    ANSI  SCSI revision: 05
+Host: scsi2 Channel: 00 Id: 00 Lun: 13
+  Vendor: Nimble   Model: Server           Rev: 1.0 
+  Type:   Direct-Access                    ANSI  SCSI revision: 05
+Host: scsi2 Channel: 00 Id: 00 Lun: 21
+  Vendor: Nimble   Model: Server           Rev: 1.0 
+  Type:   Direct-Access                    ANSI  SCSI revision: 05
+Host: scsi2 Channel: 00 Id: 00 Lun: 22
+  Vendor: Nimble   Model: Server           Rev: 1.0 
+  Type:   Direct-Access                    ANSI  SCSI revision: 05
+Host: scsi2 Channel: 00 Id: 00 Lun: 31
+  Vendor: Nimble   Model: Server           Rev: 1.0 
+  Type:   Direct-Access                    ANSI  SCSI revision: 05

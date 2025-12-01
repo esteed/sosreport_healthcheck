@@ -1,0 +1,53 @@
+/var/log/rubrik/*.log {
+        rotate 10
+        size=10M
+        missingok
+        copytruncate
+        compress
+        notifempty
+}
+
+/var/log/rubrik/managedvolume/*/*.log {
+        rotate 10
+        size=1M
+        missingok
+        copytruncate
+        compress
+        notifempty
+}
+
+/var/log/rubrik/vddk* {
+        rotate 10
+        size=10M
+        missingok
+        copytruncate
+        compress
+        notifempty
+}
+
+/var/log/rubrik/db2/script_logs/*/*.log {
+        rotate 10
+        size=1M
+        missingok
+        copytruncate
+        compress
+        notifempty
+}
+
+/var/log/rubrik/script_logs/*/LIBINJECT*.log {
+        rotate 10
+        size=10M
+        missingok
+        copytruncate
+        compress
+        notifempty
+}
+
+/var/log/rubrik/postgres/*.log {
+        rotate 10
+        size=1M
+        missingok
+        copytruncate
+        compress
+        notifempty
+}

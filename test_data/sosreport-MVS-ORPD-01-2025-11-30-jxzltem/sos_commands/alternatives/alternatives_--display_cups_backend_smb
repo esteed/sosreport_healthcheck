@@ -1,0 +1,4 @@
+cups_backend_smb - status is auto.
+ link currently points to /usr/bin/smbspool
+/usr/bin/smbspool - priority 10
+Current `best' version is /usr/bin/smbspool.

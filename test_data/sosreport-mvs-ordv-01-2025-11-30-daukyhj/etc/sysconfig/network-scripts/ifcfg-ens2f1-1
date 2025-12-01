@@ -1,0 +1,8 @@
+TYPE=Ethernet
+NAME=ens2f1
+UUID=f85229ed-81fd-4c0e-bf3b-6106057d394a
+DEVICE=ens2f1
+ONBOOT=yes
+MASTER=private-bond
+SLAVE=yes
+MASTER_UUID=7dc9d491-0dcf-49b3-b5cd-21d2e57466c5

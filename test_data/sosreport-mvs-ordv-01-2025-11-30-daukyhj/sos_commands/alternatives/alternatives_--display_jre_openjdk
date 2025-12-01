@@ -1,0 +1,4 @@
+jre_openjdk - status is auto.
+ link currently points to /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.462.b08-2.0.1.el8.x86_64/jre
+/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.462.b08-2.0.1.el8.x86_64/jre - family java-1.8.0-openjdk.x86_64 priority 1800462
+Current `best' version is /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.462.b08-2.0.1.el8.x86_64/jre.

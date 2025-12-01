@@ -1,0 +1,51 @@
+Ip6:
+    25398 total packets received
+    0 incoming packets discarded
+    25398 incoming packets delivered
+    0 forwarded
+    7642 requests sent out
+    885 dropped because of missing route
+    21478 incoming multicast packets
+    3722 outgoing multicast packets
+    Ip6InOctets: 1894036
+    Ip6OutOctets: 555652
+    Ip6InMcastOctets: 1619456
+    Ip6OutMcastOctets: 281072
+    Ip6InNoECTPkts: 25398
+Icmp6:
+    21481 ICMP messages received
+    0 input ICMP message failed
+    3725 ICMP messages sent
+    ICMP input histogram:
+        destination unreachable: 3
+        router advertisement: 1826
+        neighbour advertisement: 19652
+        ICMP output histogram:
+        destination unreachable: 3
+        router solicits: 64
+        neighbor solicits: 2
+        Icmp6OutMLDv2Reports: 3656
+        Icmp6InType1: 3
+        Icmp6InType134: 1826
+        Icmp6InType136: 19652
+        Icmp6OutType1: 3
+        Icmp6OutType133: 64
+        Icmp6OutType135: 2
+        Icmp6OutType143: 3656
+Udp6:
+    0 packets received
+    3 packets to unknown port received
+    0 packet receive errors
+    3 packets sent
+UdpLite6:
+Tcp:
+    4515 active connection openings
+    20 passive connection openings
+    3914 failed connection attempts
+    10 connection resets received
+    3 connections established
+    3679465 segments received
+    3676359 segments sent out
+    10 segments retransmitted
+    5 bad segments received
+    4103 resets sent

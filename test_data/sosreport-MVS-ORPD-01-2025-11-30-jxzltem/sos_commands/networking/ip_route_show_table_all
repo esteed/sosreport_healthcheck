@@ -1,0 +1,30 @@
+default via 10.120.8.1 dev LAN-bond proto static metric 300 
+10.120.8.0/24 dev LAN-bond proto kernel scope link src 10.120.8.52 metric 300 
+10.120.220.0/24 dev eno5 proto kernel scope link src 10.120.220.41 metric 100 
+10.120.221.0/24 dev ens1f1 proto kernel scope link src 10.120.221.41 metric 101 
+broadcast 10.120.8.0 dev LAN-bond table local proto kernel scope link src 10.120.8.52 
+local 10.120.8.52 dev LAN-bond table local proto kernel scope host src 10.120.8.52 
+broadcast 10.120.8.255 dev LAN-bond table local proto kernel scope link src 10.120.8.52 
+broadcast 10.120.220.0 dev eno5 table local proto kernel scope link src 10.120.220.41 
+local 10.120.220.41 dev eno5 table local proto kernel scope host src 10.120.220.41 
+broadcast 10.120.220.255 dev eno5 table local proto kernel scope link src 10.120.220.41 
+broadcast 10.120.221.0 dev ens1f1 table local proto kernel scope link src 10.120.221.41 
+local 10.120.221.41 dev ens1f1 table local proto kernel scope host src 10.120.221.41 
+broadcast 10.120.221.255 dev ens1f1 table local proto kernel scope link src 10.120.221.41 
+broadcast 127.0.0.0 dev lo table local proto kernel scope link src 127.0.0.1 
+local 127.0.0.0/8 dev lo table local proto kernel scope host src 127.0.0.1 
+local 127.0.0.1 dev lo table local proto kernel scope host src 127.0.0.1 
+broadcast 127.255.255.255 dev lo table local proto kernel scope link src 127.0.0.1 
+::1 dev lo proto kernel metric 256 pref medium
+fe80::/64 dev eno5 proto kernel metric 256 pref medium
+fe80::/64 dev ens1f1 proto kernel metric 256 pref medium
+fe80::/64 dev LAN-bond proto kernel metric 1024 pref medium
+local ::1 dev lo table local proto kernel metric 0 pref medium
+local fe80::472d:573:b8b8:e3ec dev LAN-bond table local proto kernel metric 0 pref medium
+local fe80::b67a:f1ff:fe47:3488 dev eno5 table local proto kernel metric 0 pref medium
+local fe80::d6f5:efff:fe35:2398 dev ens1f1 table local proto kernel metric 0 pref medium
+multicast ff00::/8 dev eno5 table local proto kernel metric 256 pref medium
+multicast ff00::/8 dev ens1f1 table local proto kernel metric 256 pref medium
+multicast ff00::/8 dev LAN-bond table local proto kernel metric 256 pref medium
+multicast ff00::/8 dev ens2f1 table local proto kernel metric 256 pref medium
+multicast ff00::/8 dev ens2f0 table local proto kernel metric 256 pref medium

@@ -1,0 +1,29 @@
+{
+  "json_format_version": [
+    1,
+    0
+  ],
+  "smartctl": {
+    "version": [
+      7,
+      1
+    ],
+    "svn_revision": "5022",
+    "platform_info": "x86_64-linux-5.4.17-2136.348.3.el8uek.x86_64",
+    "build_info": "(local build)",
+    "argv": [
+      "smartctl",
+      "-l",
+      "scterc",
+      "/dev/sdb",
+      "-j"
+    ],
+    "messages": [
+      {
+        "string": "/dev/sdb: Unknown USB bridge [0x0bda:0x0329 (0x2908)]",
+        "severity": "error"
+      }
+    ],
+    "exit_status": 1
+  }
+}

@@ -1,0 +1,16 @@
+# This is private data. Do not parse.
+UID=54321
+USER=oracle
+ACTIVE=1
+IS_DISPLAY=0
+STATE=closing
+REMOTE=0
+TYPE=unspecified
+CLASS=background
+SCOPE=session-c3.scope
+REMOTE_USER=root
+SERVICE=su
+POSITION=0
+LEADER=11180
+REALTIME=1763856070841737
+MONOTONIC=35257024

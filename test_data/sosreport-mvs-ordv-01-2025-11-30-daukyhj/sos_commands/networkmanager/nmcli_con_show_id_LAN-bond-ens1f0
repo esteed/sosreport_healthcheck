@@ -1,0 +1,57 @@
+connection.id:                          LAN-bond-ens1f0
+connection.uuid:                        dadc9350-8f0d-4cf2-a781-8c3151dc6be6
+connection.stable-id:                   --
+connection.type:                        802-3-ethernet
+connection.interface-name:              ens1f0
+connection.autoconnect:                 yes
+connection.autoconnect-priority:        0
+connection.autoconnect-retries:         -1 (default)
+connection.multi-connect:               0 (default)
+connection.auth-retries:                -1
+connection.timestamp:                   1760659282
+connection.read-only:                   no
+connection.permissions:                 --
+connection.zone:                        --
+connection.master:                      1461d59f-3580-4a04-b7ed-8f18ee7e7a94
+connection.slave-type:                  bond
+connection.autoconnect-slaves:          -1 (default)
+connection.secondaries:                 --
+connection.gateway-ping-timeout:        0
+connection.metered:                     unknown
+connection.lldp:                        default
+connection.mdns:                        -1 (default)
+connection.llmnr:                       -1 (default)
+connection.dns-over-tls:                -1 (default)
+connection.mptcp-flags:                 0x0 (default)
+connection.wait-device-timeout:         -1
+connection.wait-activation-delay:       -1
+802-3-ethernet.port:                    --
+802-3-ethernet.speed:                   0
+802-3-ethernet.duplex:                  --
+802-3-ethernet.auto-negotiate:          no
+802-3-ethernet.mac-address:             --
+802-3-ethernet.cloned-mac-address:      --
+802-3-ethernet.generate-mac-address-mask:--
+802-3-ethernet.mac-address-blacklist:   --
+802-3-ethernet.mtu:                     auto
+802-3-ethernet.s390-subchannels:        --
+802-3-ethernet.s390-nettype:            --
+802-3-ethernet.s390-options:            --
+802-3-ethernet.wake-on-lan:             default
+802-3-ethernet.wake-on-lan-password:    --
+802-3-ethernet.accept-all-mac-addresses:-1 (default)
+GENERAL.NAME:                           LAN-bond-ens1f0
+GENERAL.UUID:                           dadc9350-8f0d-4cf2-a781-8c3151dc6be6
+GENERAL.DEVICES:                        ens1f0
+GENERAL.IP-IFACE:                       ens1f0
+GENERAL.STATE:                          activated
+GENERAL.DEFAULT:                        no
+GENERAL.DEFAULT6:                       no
+GENERAL.SPEC-OBJECT:                    --
+GENERAL.VPN:                            no
+GENERAL.DBUS-PATH:                      /org/freedesktop/NetworkManager/ActiveConnection/3
+GENERAL.CON-PATH:                       /org/freedesktop/NetworkManager/Settings/11
+GENERAL.ZONE:                           --
+GENERAL.MASTER-PATH:                    /org/freedesktop/NetworkManager/Devices/10
+IP4.GATEWAY:                            --
+IP6.GATEWAY:                            --

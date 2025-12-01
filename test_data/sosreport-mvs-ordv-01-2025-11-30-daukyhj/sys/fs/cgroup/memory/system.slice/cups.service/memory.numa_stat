@@ -1,0 +1,8 @@
+total=600 N0=707
+file=264 N0=323
+anon=336 N0=384
+unevictable=0 N0=0
+hierarchical_total=600 N0=600
+hierarchical_file=264 N0=264
+hierarchical_anon=336 N0=336
+hierarchical_unevictable=0 N0=0

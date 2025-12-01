@@ -1,0 +1,9 @@
+Reserved crashkernel:    448M
+Recommended crashkernel: 448M
+
+Kernel image size:   56M
+Kernel modules size: 6M
+Initramfs size:      36M
+Runtime reservation: 64M
+Large modules:
+    xfs: 2174976

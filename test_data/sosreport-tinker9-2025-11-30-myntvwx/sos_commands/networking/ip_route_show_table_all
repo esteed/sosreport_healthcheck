@@ -1,0 +1,15 @@
+default via 192.168.1.1 dev enp0s3 proto dhcp src 192.168.1.177 metric 100 
+192.168.1.0/24 dev enp0s3 proto kernel scope link src 192.168.1.177 metric 100 
+local 127.0.0.0/8 dev lo table local proto kernel scope host src 127.0.0.1 
+local 127.0.0.1 dev lo table local proto kernel scope host src 127.0.0.1 
+broadcast 127.255.255.255 dev lo table local proto kernel scope link src 127.0.0.1 
+local 192.168.1.177 dev enp0s3 table local proto kernel scope host src 192.168.1.177 
+broadcast 192.168.1.255 dev enp0s3 table local proto kernel scope link src 192.168.1.177 
+::1 dev lo proto kernel metric 256 pref medium
+fd21:7013:b596:1::/64 via fe80::aaca:77ff:fe8d:c5da dev enp0s3 proto ra metric 100 pref medium
+fd7e:bfc8:f47c:1701::/64 dev enp0s3 proto ra metric 100 pref medium
+fe80::/64 dev enp0s3 proto kernel metric 1024 pref medium
+local ::1 dev lo table local proto kernel metric 0 pref medium
+local fd7e:bfc8:f47c:1701:a00:27ff:fec8:a721 dev enp0s3 table local proto kernel metric 0 pref medium
+local fe80::a00:27ff:fec8:a721 dev enp0s3 table local proto kernel metric 0 pref medium
+multicast ff00::/8 dev enp0s3 table local proto kernel metric 256 pref medium

@@ -1,0 +1,31 @@
+P: /devices/virtual/block/dm-0
+N: dm-0
+S: disk/by-id/dm-name-ol-root
+S: disk/by-id/dm-uuid-LVM-qOrBkuJi10w2TYMtUlZ7fOK7s0Y4oaOTh54RmzxdvOjmrUTKH0iqaJxHejbZlT7Q
+S: disk/by-uuid/87e515ba-d82a-47dc-8d36-769ab0aaabf4
+S: mapper/ol-root
+S: ol/root
+E: DEVLINKS=/dev/disk/by-uuid/87e515ba-d82a-47dc-8d36-769ab0aaabf4 /dev/ol/root /dev/disk/by-id/dm-uuid-LVM-qOrBkuJi10w2TYMtUlZ7fOK7s0Y4oaOTh54RmzxdvOjmrUTKH0iqaJxHejbZlT7Q /dev/mapper/ol-root /dev/disk/by-id/dm-name-ol-root
+E: DEVNAME=/dev/dm-0
+E: DEVPATH=/devices/virtual/block/dm-0
+E: DEVTYPE=disk
+E: DM_LV_NAME=root
+E: DM_NAME=ol-root
+E: DM_SUSPENDED=0
+E: DM_UDEV_DISABLE_LIBRARY_FALLBACK_FLAG=1
+E: DM_UDEV_PRIMARY_SOURCE_FLAG=1
+E: DM_UDEV_RULES_VSN=2
+E: DM_UUID=LVM-qOrBkuJi10w2TYMtUlZ7fOK7s0Y4oaOTh54RmzxdvOjmrUTKH0iqaJxHejbZlT7Q
+E: DM_VG_NAME=ol
+E: ID_FS_TYPE=xfs
+E: ID_FS_USAGE=filesystem
+E: ID_FS_UUID=87e515ba-d82a-47dc-8d36-769ab0aaabf4
+E: ID_FS_UUID_ENC=87e515ba-d82a-47dc-8d36-769ab0aaabf4
+E: MAJOR=252
+E: MINOR=0
+E: NIMBLE_DEVICE_TYPE=unknown
+E: NLT_HOME=/opt/NimbleStorage/
+E: SUBSYSTEM=block
+E: TAGS=:systemd:
+E: USEC_INITIALIZED=6143845
+

@@ -1,0 +1,13 @@
+/var/crash:
+total 4
+drwxr-xr-x.  3 root root system_u:object_r:kdump_crash_t:s0   43 Nov  6 11:02 .
+drwxr-xr-x. 22 root root system_u:object_r:var_t:s0         4096 Mar 14  2025 ..
+drwxr-xr-x   2 root root ?                                    67 Sep 20  2022 127.0.0.1-2022-09-20-17:07:51
+
+/var/crash/127.0.0.1-2022-09-20-17:07:51:
+total 4565728
+drwxr-xr-x  2 root root ?                                          67 Sep 20  2022 .
+drwxr-xr-x. 3 root root system_u:object_r:kdump_crash_t:s0         43 Nov  6 11:02 ..
+-rw-------  1 root root ?                                      112024 Sep 20  2022 kexec-dmesg.log
+-rw-------  1 root root ?                                  4675047671 Sep 20  2022 vmcore
+-rw-------  1 root root ?                                      136650 Sep 20  2022 vmcore-dmesg.txt

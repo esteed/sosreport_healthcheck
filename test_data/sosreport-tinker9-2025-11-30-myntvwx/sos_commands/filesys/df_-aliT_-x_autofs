@@ -1,0 +1,25 @@
+Filesystem               Type          Inodes IUsed    IFree IUse% Mounted on
+proc                     proc               0     0        0     - /proc
+sysfs                    sysfs              0     0        0     - /sys
+devtmpfs                 devtmpfs     1983017   408  1982609    1% /dev
+securityfs               securityfs         0     0        0     - /sys/kernel/security
+tmpfs                    tmpfs        1988574     1  1988573    1% /dev/shm
+devpts                   devpts             0     0        0     - /dev/pts
+tmpfs                    tmpfs         819200   634   818566    1% /run
+cgroup2                  cgroup2            0     0        0     - /sys/fs/cgroup
+pstore                   pstore             0     0        0     - /sys/fs/pstore
+bpf                      bpf                0     0        0     - /sys/fs/bpf
+configfs                 configfs           0     0        0     - /sys/kernel/config
+/dev/mapper/ol_vbox-root xfs         25688064 69314 25618750    1% /
+hugetlbfs                hugetlbfs          0     0        0     - /dev/hugepages
+mqueue                   mqueue             0     0        0     - /dev/mqueue
+tracefs                  tracefs            0     0        0     - /sys/kernel/tracing
+debugfs                  debugfs            0     0        0     - /sys/kernel/debug
+none                     ramfs              0     0        0     - /run/credentials/systemd-sysctl.service
+fusectl                  fusectl            0     0        0     - /sys/fs/fuse/connections
+none                     ramfs              0     0        0     - /run/credentials/systemd-tmpfiles-setup-dev.service
+/dev/sda1                xfs           524288   380   523908    1% /boot
+none                     ramfs              0     0        0     - /run/credentials/systemd-tmpfiles-setup.service
+tracefs                  tracefs            0     0        0     - /sys/kernel/debug/tracing
+binfmt_misc              binfmt_misc        0     0        0     - /proc/sys/fs/binfmt_misc
+tmpfs                    tmpfs         397714    14   397700    1% /run/user/1000

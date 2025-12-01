@@ -1,0 +1,40 @@
+handler:  handle_edge_irq
+device:   0000:b2:00.0
+status:   0x00004000
+istate:   0x00004000
+ddepth:   0
+wdepth:   0
+dstate:   0x25409200
+            IRQD_ACTIVATED
+            IRQD_IRQ_STARTED
+            IRQD_SINGLE_TARGET
+            IRQD_MOVE_PCNTXT
+            IRQD_AFFINITY_SET
+            IRQD_CAN_RESERVE
+node:     -1
+affinity: 6
+effectiv: 6
+pending:  
+domain:  INTEL-IR-MSI-2-3
+ hwirq:   0x5900004
+ chip:    IR-PCI-MSI
+  flags:   0x430
+             IRQCHIP_SKIP_SET_WAKE
+             IRQCHIP_ONESHOT_SAFE
+ parent:
+    domain:  INTEL-IR-2
+     hwirq:   0x200000
+     chip:    INTEL-IR
+      flags:   0x0
+     parent:
+        domain:  VECTOR
+         hwirq:   0x6c
+         chip:    APIC
+          flags:   0x0
+         Vector:    37
+         Target:     6
+         move_in_progress: 0
+         is_managed:       0
+         can_reserve:      1
+         has_reserved:     0
+         cleanup_pending:  0

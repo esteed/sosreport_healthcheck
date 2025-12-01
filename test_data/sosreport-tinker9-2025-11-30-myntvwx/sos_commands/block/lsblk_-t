@@ -1,0 +1,6 @@
+NAME             ALIGNMENT MIN-IO OPT-IO PHY-SEC LOG-SEC ROTA SCHED       RQ-SIZE  RA WSAME
+sda                      0    512      0     512     512    1 mq-deadline      64 128    0B
+├─sda1                   0    512      0     512     512    1 mq-deadline      64 128    0B
+└─sda2                   0    512      0     512     512    1 mq-deadline      64 128    0B
+  └─ol_vbox-root         0    512      0     512     512    1                 128 128    0B
+sr0                      0    512      0     512     512    1 mq-deadline       2 128    0B

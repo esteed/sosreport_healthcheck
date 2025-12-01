@@ -1,0 +1,84 @@
+  Reloading config files
+  Loading config file: /etc/lvm/lvm.conf
+  log/syslog not found in config: defaulting to 0
+  log/level not found in config: defaulting to 0
+  log/silent not found in config: defaulting to 0
+  log/verbose not found in config: defaulting to 0
+  activation/monitoring not found in config: defaulting to 1
+  global/locking_type not found in config: defaulting to 1
+  devices/md_component_detection not found in config: defaulting to 1
+  devices/md_component_checks not found in config: defaulting to "auto"
+  devices/multipath_wwids_file not found in config: defaulting to "/etc/multipath/wwids"
+  global/use_lvmlockd not found in config: defaulting to 0
+  Getting driver version
+  devices/use_devicesfile not found in config: defaulting to 1
+  devices/devicesfile not found in config: defaulting to "system.devices"
+  /dev/sda2: size is 102758400 sectors
+  devices/global_filter not found in config: defaulting to global_filter = [ "a|.*|" ]
+  devices/filter not found in config: defaulting to filter = [ "a|.*|" ]
+  devices/devicesfile not found in config: defaulting to "system.devices"
+  /dev/sda2: using cached size 102758400 sectors
+  /dev/sda2: using cached size 102758400 sectors
+  /dev/sda2: using cached size 102758400 sectors
+  Obtaining the complete list of VGs to process
+  report/output_format not found in config: defaulting to "basic"
+  log/report_command_log not found in config: defaulting to 0
+  Processing VG ol_vbox WGnY0r-d2fz-srwF-B6Sc-VxpN-3y81-8n6bt2
+  Getting driver version
+  metadata/lvs_history_retention_time not found in config: defaulting to 0
+  /dev/sda2: using cached size 102758400 sectors
+  Running command for VG ol_vbox WGnY0r-d2fz-srwF-B6Sc-VxpN-3y81-8n6bt2
+  --- Volume group ---
+  VG Name               ol_vbox
+  System ID             
+  Format                lvm2
+  Metadata Areas        1
+  Metadata Sequence No  2
+  VG Access             read/write
+  VG Status             resizable
+  MAX LV                0
+  Cur LV                1
+  Open LV               1
+  Max PV                0
+  Cur PV                1
+  Act PV                1
+  VG Size               <49.00 GiB
+  PE Size               4.00 MiB
+  Total PE              12543
+  Alloc PE / Size       12543 / <49.00 GiB
+  Free  PE / Size       0 / 0   
+  VG UUID               WGnY0r-d2fz-srwF-B6Sc-VxpN-3y81-8n6bt2
+   
+  Adding root to the list of LVs to be processed.
+  Processing LV root in VG ol_vbox.
+  --- Logical volume ---
+  global/lvdisplay_shows_full_device_path not found in config: defaulting to 0
+  LV Path                /dev/ol_vbox/root
+  LV Name                root
+  VG Name                ol_vbox
+  LV UUID                wlneTq-GcS5-jbPD-ReCd-LnO1-t4Ex-EXnFTI
+  LV Write Access        read/write
+  LV Creation host, time vbox, 2025-06-11 21:31:02 -0500
+  LV Status              available
+  # open                 1
+  LV Size                <49.00 GiB
+  Current LE             12543
+  Segments               1
+  Allocation             inherit
+  Read ahead sectors     auto
+  - currently set to     256
+  Block device           252:0
+   
+  --- Physical volumes ---
+  PV Name               /dev/sda2     
+  PV UUID               MfvpeX-tNB3-c9yo-llKS-JqoQ-XfOP-ZzUtzv
+  PV Status             allocatable
+  Total PE / Free PE    12543 / 0
+   
+  global/notify_dbus not found in config: defaulting to 1
+  Reloading config files
+  Loading config file: /etc/lvm/lvm.conf
+  log/syslog not found in config: defaulting to 0
+  log/level not found in config: defaulting to 0
+  log/silent not found in config: defaulting to 0
+  log/verbose not found in config: defaulting to 0

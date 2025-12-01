@@ -1,0 +1,10 @@
+GENERAL.DEVICE:                         ens2f0
+GENERAL.TYPE:                           ethernet
+GENERAL.HWADDR:                         D4:F5:EF:54:1B:3C
+GENERAL.MTU:                            1500
+GENERAL.STATE:                          100 (connected)
+GENERAL.CONNECTION:                     ens2f0
+GENERAL.CON-PATH:                       /org/freedesktop/NetworkManager/ActiveConnection/7
+WIRED-PROPERTIES.CARRIER:               on
+IP4.GATEWAY:                            --
+IP6.GATEWAY:                            --

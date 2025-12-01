@@ -1,0 +1,5 @@
+pax - status is auto.
+ link currently points to /usr/bin/spax
+/usr/bin/spax - priority 66
+ slave pax-man: /usr/share/man/man1/spax.1.gz
+Current `best' version is /usr/bin/spax.

@@ -1,0 +1,64 @@
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Starting Network Manager...
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.5300] NetworkManager (version 1.52.0-7.0.1.el9_6) is starting... (boot:dff7a598-b522-4847-a4f6-17897dd7ac50)
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.5301] Read config: /etc/NetworkManager/NetworkManager.conf, /usr/lib/NetworkManager/conf.d/{10-disable-mptcp.conf,99-nvme-nbft-no-ignore-carrier.conf}, /run/NetworkManager/conf.d/15-carrier-timeout.conf
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.5394] manager[0x564a58144090]: monitoring kernel firmware directory '/lib/firmware'.
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.5863] hostname: hostname: using hostnamed
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.5863] hostname: static hostname changed from (none) to "localhost.localdomain"
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.5867] dns-mgr: init: dns=default,systemd-resolved rc-manager=symlink (auto)
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.5878] policy: set-hostname: set hostname to 'localhost.localdomain' (no hostname found)
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.5938] manager[0x564a58144090]: rfkill: Wi-Fi hardware radio set enabled
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.5939] manager[0x564a58144090]: rfkill: WWAN hardware radio set enabled
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6071] Loaded device plugin: NMTeamFactory (/usr/lib64/NetworkManager/1.52.0-7.0.1.el9_6/libnm-device-plugin-team.so)
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6072] manager: rfkill: Wi-Fi enabled by radio killswitch; enabled by state file
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6073] manager: rfkill: WWAN enabled by radio killswitch; enabled by state file
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6073] manager: Networking is enabled by state file
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6077] settings: Loaded settings plugin: keyfile (internal)
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6091] settings: Loaded settings plugin: ifcfg-rh ("/usr/lib64/NetworkManager/1.52.0-7.0.1.el9_6/libnm-settings-plugin-ifcfg-rh.so")
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6120] dhcp: init: Using DHCP client 'internal'
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6124] manager: (lo): new Loopback device (/org/freedesktop/NetworkManager/Devices/1)
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6137] device (lo): state change: unmanaged -> unavailable (reason 'connection-assumed', managed-type: 'external')
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6145] device (lo): state change: unavailable -> disconnected (reason 'connection-assumed', managed-type: 'external')
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6155] device (lo): Activation: starting connection 'lo' (e864daee-5717-49ee-b563-d849b476138a)
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6163] manager: (enp0s3): new Ethernet device (/org/freedesktop/NetworkManager/Devices/2)
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6167] device (enp0s3): state change: unmanaged -> unavailable (reason 'managed', managed-type: 'external')
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Started Network Manager.
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6224] bus-manager: acquired D-Bus service "org.freedesktop.NetworkManager"
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6242] device (lo): state change: disconnected -> prepare (reason 'none', managed-type: 'external')
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6248] device (lo): state change: prepare -> config (reason 'none', managed-type: 'external')
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6251] device (lo): state change: config -> ip-config (reason 'none', managed-type: 'external')
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6272] device (enp0s3): carrier: link connected
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6275] device (lo): state change: ip-config -> ip-check (reason 'none', managed-type: 'external')
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6280] device (enp0s3): state change: unavailable -> disconnected (reason 'carrier-changed', managed-type: 'full')
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6292] policy: auto-activating connection 'enp0s3' (38dd714c-c61c-396f-a8dc-2d2f1a88a0e3)
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6298] device (enp0s3): Activation: starting connection 'enp0s3' (38dd714c-c61c-396f-a8dc-2d2f1a88a0e3)
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6300] device (enp0s3): state change: disconnected -> prepare (reason 'none', managed-type: 'full')
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6304] manager: NetworkManager state is now CONNECTING
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6306] device (enp0s3): state change: prepare -> config (reason 'none', managed-type: 'full')
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6322] device (enp0s3): state change: config -> ip-config (reason 'none', managed-type: 'full')
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6333] dhcp4 (enp0s3): activation: beginning transaction (timeout in 45 seconds)
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6360] dhcp4 (enp0s3): state changed new lease, address=192.168.1.177
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6368] policy: set 'enp0s3' (enp0s3) as default for IPv4 routing and DNS
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6544] device (enp0s3): state change: ip-config -> ip-check (reason 'none', managed-type: 'full')
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6619] device (lo): state change: ip-check -> secondaries (reason 'none', managed-type: 'external')
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6620] device (enp0s3): state change: ip-check -> secondaries (reason 'none', managed-type: 'full')
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6620] device (lo): state change: secondaries -> activated (reason 'none', managed-type: 'external')
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6623] device (lo): Activation: successful, device activated.
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6626] device (enp0s3): state change: secondaries -> activated (reason 'none', managed-type: 'full')
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6636] manager: NetworkManager state is now CONNECTED_SITE
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6638] device (enp0s3): Activation: successful, device activated.
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6661] manager: NetworkManager state is now CONNECTED_GLOBAL
+Nov 28 06:47:35 localhost.localdomain NetworkManager[694]: <info>  [1764334055.6668] manager: startup complete
+Nov 28 06:47:37 localhost.localdomain NetworkManager[694]: <info>  [1764334057.2291] policy: set-hostname: set hostname to 'localhost.localdomain' (no hostname found)
+Nov 28 06:47:37 localhost.localdomain NetworkManager[694]: <info>  [1764334057.5727] policy: set-hostname: set hostname to 'localhost.localdomain' (no hostname found)
+Nov 28 06:47:39 localhost.localdomain NetworkManager[694]: <info>  [1764334059.0509] policy: set-hostname: set hostname to 'localhost.localdomain' (no hostname found)
+Nov 28 06:48:07 localhost.localdomain NetworkManager[694]: <info>  [1764334087.1247] policy: set-hostname: set hostname to 'localhost.localdomain' (no hostname found)
+Nov 28 06:48:37 localhost.localdomain NetworkManager[694]: <info>  [1764334117.1168] policy: set-hostname: set hostname to 'localhost.localdomain' (no hostname found)
+Nov 28 06:49:01 localhost.localdomain NetworkManager[694]: <info>  [1764334141.9359] policy: set-hostname: set hostname to 'localhost.localdomain' (no hostname found)
+Nov 28 06:49:04 localhost.localdomain NetworkManager[694]: <info>  [1764334144.9366] policy: set-hostname: set hostname to 'localhost.localdomain' (no hostname found)
+Nov 28 13:47:54 localhost.localdomain NetworkManager[694]: <info>  [1764359274.2921] policy: set-hostname: set hostname to 'localhost.localdomain' (no hostname found)
+Nov 28 18:47:36 localhost.localdomain NetworkManager[694]: <info>  [1764377256.9488] dhcp4 (enp0s3): state changed new lease, address=192.168.1.177
+Nov 29 05:57:19 localhost.localdomain NetworkManager[694]: <info>  [1764417439.9538] dhcp4 (enp0s3): state changed new lease, address=192.168.1.177
+Nov 29 16:43:23 localhost.localdomain NetworkManager[694]: <info>  [1764456203.9541] dhcp4 (enp0s3): state changed new lease, address=192.168.1.177
+Nov 30 03:36:34 localhost.localdomain NetworkManager[694]: <info>  [1764495394.9551] dhcp4 (enp0s3): state changed new lease, address=192.168.1.177
+Nov 30 14:19:29 localhost.localdomain NetworkManager[694]: <info>  [1764533969.9560] dhcp4 (enp0s3): state changed new lease, address=192.168.1.177
+Nov 30 18:42:31 tinker9 NetworkManager[694]: <info>  [1764549751.1884] hostname: static hostname changed from "localhost.localdomain" to "tinker9"

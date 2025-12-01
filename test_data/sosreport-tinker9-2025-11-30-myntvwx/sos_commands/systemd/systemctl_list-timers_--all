@@ -1,0 +1,6 @@
+NEXT                        LEFT          LAST                        PASSED       UNIT                         ACTIVATES
+Sun 2025-11-30 19:22:02 CST 12min left    Sun 2025-11-30 17:33:12 CST 1h 36min ago dnf-makecache.timer          dnf-makecache.service
+Mon 2025-12-01 00:00:00 CST 4h 49min left Sun 2025-11-30 00:00:12 CST 19h ago      logrotate.timer              logrotate.service
+Mon 2025-12-01 07:03:12 CST 11h left      Sun 2025-11-30 07:03:12 CST 12h ago      systemd-tmpfiles-clean.timer systemd-tmpfiles-clean.service
+
+3 timers listed.

@@ -1,0 +1,21 @@
+# NetworkManager configuration: /etc/NetworkManager/NetworkManager.conf (lib: 10-disable-mptcp.conf) (run: 15-carrier-timeout.conf)
+
+[main]
+# plugins=ifcfg-rh
+# rc-manager=symlink
+# auth-polkit=true
+# dhcp=internal
+# iwd-config-path=
+configure-and-quit=no
+
+[logging]
+# backend=journal
+# audit=false
+
+[device]
+# wifi.backend=wpa_supplicant
+
+[connection.no-mptcp]
+connection.mptcp-flags=0x1
+
+# no-auto-default file "/var/lib/NetworkManager/no-auto-default.state"

@@ -1,0 +1,5 @@
+enabled
+interpreter /bin/ksh
+flags: 
+offset 0
+magic 0b1308

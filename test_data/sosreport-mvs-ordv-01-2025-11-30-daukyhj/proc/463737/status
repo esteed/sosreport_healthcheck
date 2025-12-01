@@ -1,0 +1,56 @@
+Name:	ora_mman_tor
+Umask:	0022
+State:	S (sleeping)
+Tgid:	463737
+Ngid:	0
+Pid:	463737
+PPid:	1
+TracerPid:	0
+Uid:	54321	54321	54321	54321
+Gid:	54321	54321	54321	54321
+FDSize:	64
+Groups:	54321 54322 54323 54324 54325 54326 54330 
+NStgid:	463737
+NSpid:	463737
+NSpgid:	463737
+NSsid:	463737
+VmPeak:	42419380 kB
+VmSize:	42419380 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   61620 kB
+VmRSS:	   61620 kB
+RssAnon:	    3116 kB
+RssFile:	   58504 kB
+RssShmem:	       0 kB
+VmData:	    4940 kB
+VmStk:	     140 kB
+VmExe:	  385140 kB
+VmLib:	   26972 kB
+VmPTE:	     644 kB
+VmSwap:	       0 kB
+HugetlbPages:	 1579008 kB
+CoreDumping:	0
+THP_enabled:	1
+Threads:	1
+SigQ:	0/1543438
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000016400207
+SigCgt:	00000003c9887cf8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	0
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	ffffff
+Cpus_allowed_list:	0-23
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	14421
+nonvoluntary_ctxt_switches:	43

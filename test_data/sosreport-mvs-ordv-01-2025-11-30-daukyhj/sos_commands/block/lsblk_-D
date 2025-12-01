@@ -1,0 +1,28 @@
+NAME                      DISC-ALN DISC-GRAN DISC-MAX DISC-ZERO
+sda                              0        0B       0B         0
+├─sda1                           0        0B       0B         0
+├─sda2                           0        0B       0B         0
+└─sda3                           0        0B       0B         0
+  ├─ol_mvs--orpd--02-root        0        0B       0B         0
+  ├─ol_mvs--orpd--02-swap        0        0B       0B         0
+  └─ol_mvs--orpd--02-home        0        0B       0B         0
+sdc                              0        4K       1G         0
+└─mpathh                         0        4K       1G         0
+sdd                              0        4K       1G         0
+└─mpathh                         0        4K       1G         0
+sde                              0      512B       1G         0
+└─mpatho                         0      512B       1G         0
+  └─md0                          0      512B       1G         0
+sdf                              0      512B       1G         0
+└─mpatho                         0      512B       1G         0
+  └─md0                          0      512B       1G         0
+sdg                              0      512B       1G         0
+└─mpathn                         0      512B       1G         0
+sdh                              0        4K       1G         0
+└─mpathm                         0        4K       1G         0
+sdi                              0      512B       1G         0
+└─mpathn                         0      512B       1G         0
+sdj                              0        4K       1G         0
+└─mpathm                         0        4K       1G         0
+nbd1                             0        0B       2T         0
+└─md0                            0      512B       1G         0

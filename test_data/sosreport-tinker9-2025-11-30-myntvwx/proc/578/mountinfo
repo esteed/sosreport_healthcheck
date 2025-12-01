@@ -1,0 +1,27 @@
+59 37 252:0 / / rw,relatime shared:21 master:1 - xfs /dev/mapper/ol_vbox-root rw,attr2,inode64,logbufs=8,logbsize=32k,noquota
+60 59 0:20 / /sys rw,nosuid,nodev,noexec,relatime shared:22 master:2 - sysfs sysfs rw
+61 60 0:6 / /sys/kernel/security rw,nosuid,nodev,noexec,relatime shared:23 master:3 - securityfs securityfs rw
+63 60 0:24 / /sys/fs/cgroup rw,nosuid,nodev,noexec,relatime shared:24 master:4 - cgroup2 cgroup2 rw,nsdelegate,memory_recursiveprot
+64 60 0:25 / /sys/fs/pstore rw,nosuid,nodev,noexec,relatime shared:25 master:5 - pstore pstore rw
+65 60 0:26 / /sys/fs/bpf rw,nosuid,nodev,noexec,relatime shared:26 master:6 - bpf bpf rw,mode=700
+66 60 0:31 / /sys/kernel/config rw,nosuid,nodev,noexec,relatime shared:27 master:7 - configfs configfs rw
+68 60 0:12 / /sys/kernel/tracing rw,nosuid,nodev,noexec,relatime shared:28 master:16 - tracefs tracefs rw
+69 60 0:7 / /sys/kernel/debug rw,nosuid,nodev,noexec,relatime shared:29 master:17 - debugfs debugfs rw
+70 60 0:30 / /sys/fs/fuse/connections rw,nosuid,nodev,noexec,relatime shared:30 master:19 - fusectl fusectl rw
+71 59 0:5 / /dev rw,nosuid shared:31 master:8 - devtmpfs devtmpfs rw,size=4096k,nr_inodes=1983017,mode=755,inode64
+72 71 0:21 / /dev/shm rw,nosuid,nodev shared:32 master:9 - tmpfs tmpfs rw,inode64
+73 71 0:22 / /dev/pts rw,nosuid,noexec,relatime shared:33 master:10 - devpts devpts rw,gid=5,mode=620,ptmxmode=000
+74 71 0:28 / /dev/hugepages rw,relatime shared:34 master:14 - hugetlbfs hugetlbfs rw,pagesize=2M
+75 71 0:18 / /dev/mqueue rw,nosuid,nodev,noexec,relatime shared:35 master:15 - mqueue mqueue rw
+76 59 0:23 / /run rw,nosuid,nodev shared:36 master:11 - tmpfs tmpfs rw,size=3181720k,nr_inodes=819200,mode=755,inode64
+79 59 0:19 / /proc rw,nosuid,nodev,noexec,relatime shared:39 master:12 - proc proc rw
+80 79 0:27 / /proc/sys/fs/binfmt_misc rw,relatime shared:40 master:13 - autofs systemd-1 rw,fd=29,pgrp=1,timeout=0,minproto=5,maxproto=5,direct,pipe_ino=18603
+81 79 0:19 /sys/kernel/domainname /proc/sys/kernel/domainname ro,nosuid,nodev,noexec,relatime shared:41 master:12 - proc proc rw
+82 79 0:19 /sys/kernel/hostname /proc/sys/kernel/hostname ro,nosuid,nodev,noexec,relatime shared:42 master:12 - proc proc rw
+77 76 0:23 /systemd/inaccessible/dir /run/credentials ro,nosuid,nodev,noexec shared:37 master:11 - tmpfs tmpfs rw,size=3181720k,nr_inodes=819200,mode=755,inode64
+78 76 0:23 /systemd/propagate/systemd-udevd.service /run/systemd/incoming ro,nosuid,nodev master:11 - tmpfs tmpfs rw,size=3181720k,nr_inodes=819200,mode=755,inode64
+86 59 8:1 / /boot rw,relatime shared:43 master:38 - xfs /dev/sda1 rw,attr2,inode64,logbufs=8,logbsize=32k,noquota
+112 76 0:34 / /run/credentials/systemd-tmpfiles-setup.service ro,nosuid,nodev,noexec,relatime shared:45 master:44 - ramfs none rw,mode=700
+306 69 0:12 / /sys/kernel/debug/tracing rw,nosuid,nodev,noexec,relatime shared:159 master:134 - tracefs tracefs rw
+357 80 0:37 / /proc/sys/fs/binfmt_misc rw,nosuid,nodev,noexec,relatime shared:164 master:160 - binfmt_misc binfmt_misc rw
+374 76 0:40 / /run/user/1000 rw,nosuid,nodev,relatime shared:174 master:165 - tmpfs tmpfs rw,size=1590856k,nr_inodes=397714,mode=700,uid=1000,gid=1000,inode64

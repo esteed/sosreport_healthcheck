@@ -1,0 +1,1006 @@
+#!/bin/sh
+# Copyright (c) 2014, 2023, Oracle and/or its affiliates. 
+#
+# Oracle TFA startup
+#
+#
+# init.tfa - Control script for the tfa
+#
+#
+# Supported options:
+#    init.tfa start          Starts the tfa, and inittab starts   monitoring it
+#    init.tfa stop           stops the tfa, but 'init.tfa tfa'  is in sleep state
+#    init.tfa restart        restarts the TFAMain process if 'init.tfa'    is running.
+#    init.tfa shutdown       shutdown the TFAMain. No monitoring from  inittab
+#    init.tfa disable        Remove inittab entries 
+#    init.tfa enable         Add inittab entries
+#
+
+#SUSE_TAGS
+
+AWK=/bin/awk
+CP=/bin/cp
+MV=/bin/mv
+RMF="/bin/rm -f"
+RPM=/bin/rpm
+START=/sbin/start
+STOP=/sbin/stop
+CHMOD=/bin/chmod
+ECHO=/bin/echo
+CAT=/bin/cat
+CUT=/bin/cut
+GREP=/bin/grep
+SLEEP=/bin/sleep
+MODPROBE=/sbin/modprobe
+PERL=/usr/bin/perl
+ID=/usr/bin/id
+EXPRN=/usr/bin/expr
+SED=/bin/sed
+TOUCH=/bin/touch
+LN=/bin/ln
+LS=/bin/ls
+TAIL=/usr/bin/tail
+SH=/bin/sh
+
+# Function to get the location of commands
+getCommandLocation() {
+
+        COMMAND=$1;
+
+        if [ -f "/bin/$COMMAND" ]
+        then
+                CMDLOC="/bin/$COMMAND";
+        elif [ -f "/usr/bin/$COMMAND" ]
+        then
+                CMDLOC="/usr/bin/$COMMAND";
+        elif [ -f "/usr/local/bin/$COMMAND" ]
+        then
+                CMDLOC="/usr/local/bin/$COMMAND";
+        else
+                CMDLOC="$COMMAND";
+        fi
+
+        echo "$CMDLOC";
+}
+
+DATE=`getCommandLocation "date"`;
+DF=`getCommandLocation "df"`;
+
+debug() {
+	msg=$1;
+
+	DATE_OPT="+%Y-%m-%d %H:%M:%S.%3N %Z";
+	DATE_VALUE=`$DATE "$DATE_OPT"`;
+
+	# Write to Log file
+	$ECHO "[$DATE_VALUE] $msg" >> $INITLOGFILE;
+
+	if [ -f "$INITLOGFILE" ]
+	then
+		SIZE=`$LS -l $INITLOGFILE | $AWK '{print $5}'`
+		if [ -n "$SIZE" ]
+		then
+			if [ $SIZE -ge 5242880 ]
+			then
+				$MV -f $INITLOGFILE "$INITLOGFILE.old";
+				$ECHO "[$DATE_VALUE] Creating new trace log" > $INITLOGFILE;
+				$CHMOD 600 $INITLOGFILE;
+			fi
+		fi
+	fi
+}
+
+log() {
+	msg=$1;
+
+	debug "$msg";
+
+	# Print on console
+	$ECHO "$msg";
+}
+
+runTFAInitRestart() {
+   if [ $UPSTART_USED -gt 0 ]; then
+       # Copying upstart file to upstart config directory
+       debug "Writing upstart config file"
+       $CP -f $CH/install/oracle-tfa.conf $UC
+       # start the job
+       debug "Starting upstart oracle-tfa service"
+       $START oracle-tfa
+   elif [ $SYSTEMD_USED -gt 0 ]; then
+       debug "Writing oracle-tfa.service SystemD Unit file and setting permissions."
+       $CP -f $CH/install/oracle-tfa.service $SYSTEMD_SYSTEM_DIR
+       $CHMOD 644 $SYSTEMD_SYSTEM_DIR/oracle-tfa.service
+       #start the service
+       debug "Reloading SystemD and starting oracle-tfa.service."
+       $SYSTEMCTL daemon-reload
+       $SYSTEMCTL enable oracle-tfa
+       $SYSTEMCTL start oracle-tfa
+   else
+     # add the entries back and start the tfa
+     debug "Refreshing inittab and starting tfa."
+     eval $ADDITAB
+     $INIT q
+   fi
+}
+
+# Check root access
+USERID=`$ID | $AWK -F\( '{print $1}' | $AWK -F= '{print $2}'`
+if [ $USERID -ne 0 ]
+then
+   $ECHO "ERROR: TFA-00013: init.tfa of Oracle Trace File Analyzer (TFA) must be run as the root user"
+   exit 1;
+fi
+
+TFA_HOME=/opt/oracle.ahf/tfa
+export TFA_HOME
+
+if [ -z $TFA_HOME ]; then
+   $ECHO "ERROR: TFA_HOME is not set correctly in this script"
+   $ECHO "This is likely due to an initial setup error"
+   exit;
+fi
+
+# Execute tfaclonewrapper.sh if host name is oak on ODA
+if [ "$1" = "run" ] && [ -f "/opt/oracle/oak/install/inittab" ]
+then
+	HOSTNAME=`hostname | $CUT -d. -f1 | $PERL -ne 'print lc'`;
+
+	# Verify Hostname
+	if [ "$HOSTNAME" = "localhost" ] || [ `$ECHO $HOSTNAME | $GREP -c "^oak[0-9]*$"` -ge 1 ]
+	then
+		# Start tfaclonewrapper.sh
+		if [ -f "$TFA_HOME/bin/tfaclonewrapper.sh" ]
+		then
+			$TFA_HOME/bin/tfaclonewrapper.sh
+		fi
+	fi
+fi
+
+INSTALL_PROP="$TFA_HOME/tfa.install.properties";
+AHF_HOME=`$GREP "^AHF_HOME=" $INSTALL_PROP | $AWK -F= '{print $2}'`;
+DATA_DIR=`$GREP "^DATA_DIR=" $INSTALL_PROP | $AWK -F= '{print $2}'`;
+DIAG_DIR=`$GREP "^DIAG_DIR=" $INSTALL_PROP | $AWK -F= '{print $2}'`;
+TFA_SETUP="$DATA_DIR/tfa_setup.txt";
+INTERNAL_DIR="$DATA_DIR/internal";
+PIDFILE=$INTERNAL_DIR/.pidfile
+CH=$TFA_HOME
+UPSTART_USED=0
+SYSTEMD_USED=0
+SYSTEMCTL=/usr/bin/systemctl
+SYSTEMD_SYSTEM_DIR=/etc/systemd/system
+UNAME=/bin/uname
+PLATFORM=`$UNAME`
+CONFIG_PROP="$INTERNAL_DIR/config.properties"
+DEFAULT_MIN_SPACE_TO_RUN_TFA=20
+
+startlog() {
+  	if [ -n "$DIAG_DIR" ]
+  	then
+    	  INITLOGFILE="${DIAG_DIR}/init.tfa.trc"
+	else
+  	  INITLOGFILE="${TFA_HOME}/init.tfa.trc"
+	fi
+	
+	$ECHO "StartLog" >> $INITLOGFILE;
+	$CHMOD 600 $INITLOGFILE;
+}
+startlog;
+
+debug "INSTALL_PROP 	  : $INSTALL_PROP"
+debug "DATA_DIR    	  : $DATA_DIR"
+debug "TFA_SETUP          : $TFA_SETUP"
+debug "INTERNAL_DIR       : $INTERNAL_DIR"
+debug "PIDFILE 		  : $PIDFILE"
+debug "CH   		  : $CH"
+debug "SYSTEMCTL 	  : $SYSTEMCTL"
+debug "SYSTEMD_SYSTEM_DIR : $SYSTEMD_SYSTEM_DIR"
+debug "UNAME              : $UNAME"
+debug "PLATFORM 	  : $PLATFORM"
+
+if [ ! -s $CH/install/inittab ]
+then
+	if [ `$CAT $CH/install/inittab_master | $GREP -c "$PLATFORM="` -eq 1 ]
+	then
+		$CAT $CH/install/inittab_master | $GREP "$PLATFORM=" | $AWK -F= '{print $2}' > $CH/install/inittab
+	else
+		log "ERROR: Unable to find inittab entries for $PLATFORM";
+		exit -1;
+	fi
+fi
+
+if [ -s $CH/install/inittab ]
+then
+	NIT=$CH/install/inittab
+fi
+
+case $PLATFORM in
+Linux) 
+	UC=/etc/init
+	ID=/etc/init.d
+	IT=/etc/inittab
+	INIT=/sbin/init
+	#check to see if we are using upstart (OL6) or systemd (ol7 up)
+	SYSTEMD_USED=`$RPM -qf /sbin/init | $GREP -i '^systemd-'| wc -l`
+        # only check for upstart if we do not find systemd - we have seen both installed.
+	if [ $SYSTEMD_USED -eq 0 ]
+	then
+		UPSTART_USED=`$RPM -qf /sbin/init | $GREP -i '^upstart-'| wc -l`
+        fi
+        SUBSYSFILE="/var/lock/subsys/init.tfa"
+        RCKDIR="/etc/rc.d/rc0.d /etc/rc.d/rc1.d /etc/rc.d/rc2.d /etc/rc.d/rc4.d /etc/rc.d/rc6.d"
+        RC_KILL=K17
+        debug "UPSTART_USED       : $UPSTART_USED"
+        debug "SYSTEMD_USED       : $SYSTEMD_USED"
+;;
+AIX) 
+	ID=/etc
+	IT=/etc/inittab
+	INIT=/etc/init
+        RCKDIR="/etc/rc.d/rc2.d"
+        RC_KILL=K17
+	;;
+SunOS) 
+	ID=/etc/init.d
+	IT=/etc/inittab
+	INIT=/usr/sbin/init
+        RCKDIR="/etc/rc0.d /etc/rc1.d /etc/rc2.d /etc/rcS.d"
+        RC_KILL=K17
+	;;
+HP-UX) 
+	ID=/sbin/init.d
+	IT=/etc/inittab
+	INIT=/sbin/init
+        RCKDIR="/sbin/rc2.d"
+        RC_KILL=K170
+	;;
+*)     /bin/echo "ERROR: Unknown Operating System"
+       exit -1
+       ;;
+esac
+
+# Definitions to Add/Remove inittab entries
+ADDITAB="$CAT \$IT | $GREP -v init.tfa > \$IT.no_tfa || { exit 1; } ; \
+        $CAT \$IT.no_tfa $NIT > \$IT.tmp || { exit 1; }; \
+        $CP \$IT.tmp \$IT.tfa || { exit 1; }; \
+        $MV \$IT.tmp \$IT || { exit 1; }; "
+RMITAB="$CAT \$IT | $GREP -v init.tfa > \$IT.tmp || { exit 1; } ; \
+        $CP \$IT.tmp \$IT.no_tfa || { exit 1; }; \
+        $MV \$IT.tmp \$IT || { exit 1; }; "
+
+# Variables which control the TFAMain restart attempts..
+PREV_RESTART_TIME=0
+RESTART_ATTEMPTS=3
+FAILED_ATTEMPTS=0
+RESTART_TIME_WINDOW=120
+CHECK_TIME=30
+TIME_ELAPSED=0
+TIME_OUT_WINDOW=86400
+TIME_COUNTER=0
+PRINT_FREE_SPACE=300
+ 
+# init.tfa TFA Home Startup Check Time Out Settings
+TFAHOME_CHECK_INTERVAL=10
+TFAHOME_CHECK_COUNT=30
+
+
+#This contains the required flag for the init.tfa
+AUTORUNFILE=$TFA_HOME/install/TFAMainrun
+AUTOSTARTFILE=$TFA_HOME/install/TFAAutoStart
+
+debug "AUTORUNFILE   : $AUTORUNFILE"
+debug "AUTOSTARTFILE : $AUTOSTARTFILE"
+
+remove_subsys()
+{
+    if [ -f "$SUBSYSFILE" ] && [ "$PLATFORM" = "Linux" ]
+    then
+	    debug "Removing Subsys file";
+            $RMF $SUBSYSFILE
+    fi
+}
+
+cleanup_init()
+{
+# TFA_HOME is gone - do what is needed to clean up
+for rc in $RCKDIR
+do
+  rclink=$rc/"$RC_KILL"init.tfa
+  if [ -L "$rclink" ]
+  then
+        log "Removing Sym Link $rclink to $ID/init.tfa"
+        $RMF $rclink
+  fi
+done
+
+if [ -f $ID/init.tfa ]
+then
+    $RMF $ID/init.tfa
+fi
+
+if [ $UPSTART_USED -gt 0 ]; then
+     if [ -f /etc/init/oracle-tfa.conf ]; then
+        $STOP oracle-tfa
+        $RMF $UC/oracle-tfa.conf
+     fi
+  elif [ $SYSTEMD_USED -gt 0 ]; then
+     if [ -f $SYSTEMD_SYSTEM_DIR/oracle-tfa.service ]; then
+        $SYSTEMCTL stop  oracle-tfa
+        $RMF $SYSTEMD_SYSTEM_DIR/oracle-tfa.service
+     fi
+  else
+     # if not upstart (SYSv) or sysmtemd then remove inittab entry before stop
+     eval $RMITAB
+     # Stop TFA cleanly
+     $INIT q
+fi
+
+}
+
+create_rc_links() 
+{
+for rc in $RCKDIR
+do
+  rclink=$rc/"$RC_KILL"init.tfa
+  if [ ! -L "$rclink" ]
+  then
+        log "Creating Sym Link $rclink to $ID/init.tfa"
+  	$LN -s $ID/init.tfa $rclink
+  fi
+done
+}
+
+
+isenabled()
+{
+  if [ -r $AUTOSTARTFILE ]; then 
+     TFAENABLED=`$CAT $AUTOSTARTFILE`
+  else
+     TFAENABLED="enabled"
+  fi
+}
+
+checkrunning() 
+{
+  tfapid=0
+  getpid
+  if [ $tfapid -gt 0 ]; then
+        tfarunning=1
+  else
+        tfarunning=0
+  fi
+}
+
+getpid ()
+{
+  if [ -r "$PIDFILE" ]; then
+    tfapidfromfile=`cat $PIDFILE`
+    if [ ! -z "$tfapidfromfile" ]; then
+      tfapid=`ps -p $tfapidfromfile | grep -v PID | grep java | $AWK '{print $1}'`
+      if [ -z "$tfapid" ]; then
+          $RMF $PIDFILE
+          tfapid=0
+      fi
+    fi
+  fi
+}
+
+stoppid ()
+{
+    tfapid=0
+    getpid
+    if [ $tfapid -gt 0 ]; then
+      $ECHO "Killing TFA running with pid $tfapid gracefully"
+      kill -15 $tfapid > /dev/null 2>&1
+    fi
+}
+
+killpid ()
+{
+    tfapid=0
+    getpid
+    if [ $tfapid -gt 0 ]; then
+      log "Killing TFA running with pid $tfapid"
+      kill -9 $tfapid > /dev/null 2>&1
+    fi
+}
+
+waitforstop ()
+{
+  waittime=$1
+  waitcount=0
+  while [ $waitcount -lt $waittime ]
+   do
+   checkrunning
+   if [ $tfarunning -eq 1 ]
+   then 
+      log "TFA Daemon is running waiting 5 seconds"
+      sleepdots 5
+      waitcount=`$EXPRN $waitcount + 5`
+   else
+        return
+   fi
+   done
+}
+
+sleepdots ()
+{
+sleeptime=$1
+count=0
+while [ $count -lt $sleeptime ] 
+do
+      printf ". "
+      $SLEEP 1
+      count=`$EXPRN $count + 1`
+done
+printf "\n"
+}
+
+start_stack() {
+    log "Starting TFA.."
+ 
+    if [ "$PLATFORM" = "Linux" ]
+    then
+       # touch /var/lock/subsys/tfa so that the shutdown
+       $TOUCH $SUBSYSFILE
+    fi
+   
+   # If it is already started then shutdown first 
+   checkrunning
+   if [ $tfarunning -eq 1 ]
+    then 
+      log "TFA is already running, so will be restarted"
+      debug "Changing state to start" 
+      $ECHO "start" > $AUTORUNFILE
+      if [ $UPSTART_USED -gt 0 ]; then 
+         if [ -f /etc/init/oracle-tfa.conf ]; then
+            $STOP oracle-tfa
+            # Wait for it to go - upstart will kill it after 20 seconds
+            waitforstop 20
+         fi
+      elif [ $SYSTEMD_USED -gt 0 ]; then
+         if [ -f $SYSTEMD_SYSTEM_DIR/oracle-tfa.service ]; then
+            $SYSTEMCTL stop  oracle-tfa
+            waitforstop 20
+         fi
+      else
+         # if not upstart (SYSv) or sysmtemd then remove inittab entry before stop
+         eval $RMITAB
+         $INIT q
+      fi
+      # Stop TFA cleanly
+      log "Stopping tfa with $TFA_HOME/bin/tfactl.tfa -initstop"
+      if [ -f "$TFA_HOME/bin/tfactl.tfa" ]
+      then
+         $TFA_HOME/bin/tfactl.tfa -initstop
+      else 
+         $TFA_HOME/bin/tfactl -initstop
+      fi
+      debug "Exit Status $?"
+   fi
+   # set the flag in TFAMainrun
+   debug "Changing state to start" 
+   $ECHO "start" > $AUTORUNFILE
+   runTFAInitRestart
+   log "Waiting up to 100 seconds for TFA to be started.."
+   counter=0
+   while [ $counter -lt 20 ]
+   do
+     sleepdots 5 
+     checkrunning
+     if [ $tfarunning -eq 1 ]
+       then 
+       log "Successfully started TFA Process.."
+       sleepdots 5
+       if [ -f "$TFA_HOME/bin/tfactl.tfa" ]
+       then
+          $TFA_HOME/bin/tfactl.tfa -check
+       else 
+          $TFA_HOME/bin/tfactl -check
+       fi
+       if [ $? -ne 0 ]; then
+          log "ERROR: TFA Failed to start listening for commands"
+       else
+          log "TFA Started and listening for commands"
+          exit 1
+       fi
+     fi
+     counter=`$EXPRN $counter + 1`
+   done
+
+}
+
+get_min_space_to_run_tfa(){
+  if [ -f "$CONFIG_PROP" ]; then
+    MIN_SPACE_TO_RUN_TFA=`$GREP "^minSpaceToRunTFA=" "$CONFIG_PROP" | $AWK -F= '{print $2}'`
+    debug "Minimum free space to run TFA: $MIN_SPACE_TO_RUN_TFA MB"
+  else
+    MIN_SPACE_TO_RUN_TFA=$DEFAULT_MIN_SPACE_TO_RUN_TFA
+    debug "config.properties not exist. MIN_SPACE_TO_RUN_TFA set to default value"
+  fi
+  if [ -z "$MIN_SPACE_TO_RUN_TFA" ]; then
+    MIN_SPACE_TO_RUN_TFA=$DEFAULT_MIN_SPACE_TO_RUN_TFA
+    debug "MIN_SPACE_TO_RUN_TFA not set properly in config.properties. Set to default value"
+  fi
+}
+
+get_free_space(){
+  AHF_DATA_DIR=`$GREP "^DATA_DIR=" "$AHF_HOME/install.properties" | $AWK -F= '{print $2}'`
+  RUN_CMD_WITH_TIMEOUT="$TFA_HOME/bin/scripts/run_cmd_with_timeout.sh" 
+  if [ -d "$AHF_DATA_DIR" ] && [ -f "$RUN_CMD_WITH_TIMEOUT" ] ; then
+    if [ "$PLATFORM" = "SunOS" ]; then
+      FREE_SPACE="$DF -k $AHF_DATA_DIR"
+    else
+      FREE_SPACE="$DF -Pk $AHF_DATA_DIR"
+    fi
+    FREE_SPACE=`$SH $RUN_CMD_WITH_TIMEOUT 10 $FREE_SPACE` 2>/dev/null
+    if [ "$?" = "0" ]; then
+      FREE_SPACE=`$ECHO "$FREE_SPACE" | $TAIL -1 | $AWK '{ print $4 }'`
+      FREE_SPACE_MB=`$EXPRN $FREE_SPACE / 1024`
+    else
+      debug "Unable to get free space for ahf data dir"
+      FREE_SPACE_MB=$MIN_SPACE_TO_RUN_TFA
+    fi
+  else
+    debug "Unable to get free space for ahf data dir. $AHF_DATA_DIR or $RUN_CMD_WITH_TIMEOUT not found"
+    FREE_SPACE_MB=$MIN_SPACE_TO_RUN_TFA
+  fi
+  if [ -z "$FREE_SPACE_MB" ]; then
+    debug "Failed to get free space for ahf data dir. Free space from df cmd: $FREE_SPACE"
+    FREE_SPACE_MB=$MIN_SPACE_TO_RUN_TFA
+  fi
+}
+
+stop_tfa(){
+  # Stop TFA cleanly first 
+  if [ -f "$TFA_HOME/bin/tfactl.tfa" ]
+  then
+    $TFA_HOME/bin/tfactl.tfa -initstop
+  else 
+    $TFA_HOME/bin/tfactl -initstop
+  fi
+
+  checkrunning
+  if [ $tfarunning -eq 1 ]
+  then
+    stoppid
+    sleepdots 5
+    killpid
+    sleepdots 3
+    checkrunning
+  fi
+
+  if [ $tfarunning -eq 0 ]
+  then
+    log "Successfully stopped TFA.."
+  else 
+    log "ERROR: Failed to stop TFA.."
+  fi
+}
+
+load_init_vars(){
+  get_min_space_to_run_tfa
+}
+# Main loop
+
+load_init_vars
+
+case $1 in
+'run')
+
+  # see if there is any init.tfa running
+  # there might be some stale init.tfa running , if so remove it
+  RESTART_CHECKED="false"
+  START_LOOP="true"
+  while ($START_LOOP)
+  do
+    # Make sure the tfa_home file system is available and Wait in case it is on NFS.
+    waitcount=0
+    while [ ! -r $TFA_HOME/bin/tfactl ]
+    do
+      log "init.tfa waiting for filesystem containing TFA_HOME to be mounted.."
+      # If we don't find tfactl within specified count, check tfa home
+      if [ $waitcount -eq $TFAHOME_CHECK_COUNT ]
+      then
+        # If TFA_HOME is gone then we have no point in life
+        #  remove init.tfa and inittab etc entries.
+        if [ ! -d $TFA_HOME ]
+        then
+          log "TFA_HOME directory does not exist - removing init.tfa from system"
+          cleanup_init
+          exit 1
+        fi
+      fi
+      waitcount=`$EXPRN $waitcount + 1`
+      $SLEEP $TFAHOME_CHECK_INTERVAL
+    done
+     
+    if [ -f "$TFA_HOME/bin/tfactl.tfa" ]
+    then
+      TFACTLEXE=$TFA_HOME/bin/tfactl.tfa
+    else 
+      TFACTLEXE=$TFA_HOME/bin/tfactl
+    fi
+
+    if [ -f "$INTERNAL_DIR/.initPatchTFA" ]
+    then
+      $RMF $INTERNAL_DIR/.initPatchTFA
+      $ID/init.tfa stop cmdline
+      $INTERNAL_DIR/patchScript.sh
+      debug "Changing state to start"
+      $ECHO "start" > $AUTORUNFILE
+    fi  
+    if [ -f "$INTERNAL_DIR/.initRestartTFA" ]
+    then
+      log "Restarting TFA at Request of TFAMain (Found $INTERNAL_DIR/.initRestartTFA)"
+      $RMF $INTERNAL_DIR/.initRestartTFA
+      if [ $SYSTEMD_USED -gt 0 ]; then
+        # Relaod systemd service to pickup any config changes e.g. cgroups
+        #  Have to stop via commandline, set the autorunfile state to start and restart systemd service
+        #  Otherwise the autorun flag gets reset to stop resulting in TFAMain not starting
+        $CP -f $CH/install/oracle-tfa.service $SYSTEMD_SYSTEM_DIR
+        $CHMOD 644 $SYSTEMD_SYSTEM_DIR/oracle-tfa.service
+        log "Stopping TFA using $ID/init.tfa stop cmdline"
+        $ID/init.tfa stop cmdline
+        log "Reloading and Restarting oracle-tfa SystemD Service"
+        $SYSTEMCTL daemon-reload
+        $SYSTEMCTL enable oracle-tfa
+        $ECHO "start" > $AUTORUNFILE
+        $SYSTEMCTL restart oracle-tfa
+      else
+        $ID/init.tfa stop cmdline
+        log "Starting TFA"
+        $ECHO "start" > $AUTORUNFILE
+      fi
+    fi  
+    if [ -f "$INTERNAL_DIR/.startosw" ]
+    then
+      $RMF $INTERNAL_DIR/.startosw
+      $TFACTLEXE start oswbb >> /tmp/ahf_clone_support.log;
+    fi
+
+    if [ -f "$TFA_HOME/.ahf.auto.upgrade.loc" ]
+    then
+      debug "Found AHF Auto Upgrade Loc : $TFA_HOME/.ahf.auto.upgrade.loc";
+      AUTO_UPGRADE_SCRIPT="$AHF_HOME/ahf/bin/ahfupgradewrapper.sh";
+
+      if [ -f "$AUTO_UPGRADE_SCRIPT" ]
+      then
+        debug "Calling AHF Auto Upgrade Script : $AUTO_UPGRADE_SCRIPT";
+        $AUTO_UPGRADE_SCRIPT
+      fi
+      $RMF $TFA_HOME/.ahf.auto.upgrade.loc;
+    fi
+
+    if [ -r $AUTOSTARTFILE ]
+    then
+      content=`$CAT $AUTOSTARTFILE`
+      if [ "$content" = "restart" ] && [ "$RESTART_CHECKED" = "false" ]
+      then
+        debug "Changing state to start"
+        $ECHO "start" > $AUTORUNFILE
+        debug "Setting enabled in autostart file"
+        $ECHO "enabled" > $AUTOSTARTFILE
+      fi
+    fi
+    
+    if [ -f "$INTERNAL_DIR/.refresh_init_vars" ]; then
+      debug "Load/Re-load init variables.."
+      load_init_vars
+      $RMF $INTERNAL_DIR/.refresh_init_vars
+    fi
+
+    if [ "$PLATFORM" = "HP-UX" ] && [ -f "/etc/TIMEZONE" ]
+    then
+      debug "found /etc/TIMEZONE file on HP-UX";
+      TIMEZONE=`$GREP "^TZ=" /etc/TIMEZONE | $AWK -F= '{print $2}'`;
+      export TZ=$TIMEZONE;
+      debug "System TimeZone on HP-UX : $TZ"
+    fi 
+
+    RESTART_CHECKED="true"
+    if [ -r $AUTORUNFILE ]
+    then
+      case `$CAT $AUTORUNFILE` in
+        reboot*|start*)
+          isenabled
+          create_rc_links
+          if [ "$TFAENABLED" = "disabled" ]; then 
+            log "TFA autostart is disabled.."
+          else
+            #$ECHO "Checking/Starting TFA.." #temporary removal as it writes this every 30 seconds to syslog : New log writing in progress
+            #Free space calculation is not accurate. Substract 10MB
+            #to void any looseness with the autostop for space issue
+            MIN_SPACE=`$EXPRN $MIN_SPACE_TO_RUN_TFA - 10`
+            get_free_space
+            TIME_COUNTER=`$EXPRN $TIME_COUNTER + $CHECK_TIME`
+            if [ "$TIME_COUNTER" -ge "$PRINT_FREE_SPACE" ]; then
+              TIME_COUNTER=0
+              debug "Free Space in ahf data dir: $FREE_SPACE_MB MB"
+            fi
+            if [ "$FREE_SPACE_MB" -ge "$MIN_SPACE_TO_RUN_TFA" ]; then
+              checkrunning 
+              if [ $tfarunning -eq 0 ]; then
+                # failed or not started .
+                # We will start it ..
+                log "Starting TFA.."
+                if [ "$PLATFORM" = "Linux" ]
+                then
+                  # touch /var/lock/subsys/tfa so that the shutdown
+                  $TOUCH $SUBSYSFILE
+                fi
+                
+                $TFACTLEXE -initstart
+                #tfactl - initstart returns 0 if succeded
+                if [ $? -ne 0 ]; then 
+                  # failed to start this time  - up the failed attempts
+                  FAILED_ATTEMPTS=`$EXPRN $FAILED_ATTEMPTS + 1`
+                  debug "initstart exit code != 0, FAILED_ATTEMPTS = $FAILED_ATTEMPTS"
+                else
+                  #There is a problem with restart if we have continuos 
+                  #100sec+30sec(CHECKTIME) sleep bcz start wait for 100sec and says 
+                  #TFA not started though it starts after 
+                  #So, First immediately do tfactl check to avoid delay in 
+                  #re/starting TFA. After that check in 20sec intervals for 100sec
+                  sleep_counter=0
+                  failed=0
+                  while [ $sleep_counter -lt 100 ]; do
+                    $TFACTLEXE -check
+                    failed=0
+                    if [ $? -ne 0 ]; then 
+                      failed=1
+                    else 
+                      break
+                    fi
+                    $SLEEP 20
+                    sleep_counter=`$EXPRN $sleep_counter + 20`
+                  done
+                  if [ $failed -eq 1 ]; then
+                    #Increase the failed attempts
+                    FAILED_ATTEMPTS=`$EXPRN $FAILED_ATTEMPTS + 1`
+                    debug "FAILED_ATTEMPTS = $FAILED_ATTEMPTS"
+                  else
+                    #It's fine so we can reset failed attempts
+                    FAILED_ATTEMPTS=0
+                  fi
+                fi
+              fi
+              
+              if [ $FAILED_ATTEMPTS -gt $RESTART_ATTEMPTS ]; then
+
+                CT=`date`;
+
+                # Check Backup Network Status on ATP
+                if [ `$GREP -c "^ENV_TYPE=ATP" $TFA_SETUP` -eq 1 ]
+                then
+                  /bin/ping -w 5 -c 1 $HOSTNAME-backup > /dev/null 2>&1;
+                  # If ATP Backup Network is DOWN then stop TFA
+                  if [ $? -ne 0 ]
+                  then
+                    log "ERROR : ATP Backup Network is DOWN"
+                    $TOUCH $INTERNAL_DIR/.atpnetwork
+                  fi
+                fi
+
+                # Do not try to start it again
+                log "ERROR: TFAMain is spawning too fast, Human intervention required!!!" 
+                log "Disabling TFA at : $CT "
+                debug "Changing state to stop in autorun file and setting restart in autostart file"		  
+                $ECHO "stop" > $AUTORUNFILE
+                $ECHO "restart" > $AUTOSTARTFILE
+                continue
+              fi
+            elif [ "$FREE_SPACE_MB" -lt "$MIN_SPACE" ]; then
+              #Free space calculation is not accurate. Substract 10MB
+              #to void any looseness with the autostop for space issue
+              checkrunning 
+              if [ $tfarunning -eq 1 ]; then
+                debug "Stop TFA.."
+                debug "Not enough space to run TFA. Free space: $FREE_SPACE_MB MB, Min space required: $MIN_SPACE MB"
+                remove_subsys
+                stop_tfa
+              fi
+            fi
+          fi
+        ;;
+
+        stop*)
+          # Check ATP Backup Network Status
+          if [ -f $INTERNAL_DIR/.atpnetwork ]
+          then
+            /bin/ping -w 5 -c 1 $HOSTNAME-backup > /dev/null 2>&1;
+            # Start TFA if ATP Backup Network is UP
+            if [ $? -eq 0 ]
+            then
+              debug "Changing state to start"
+              $ECHO "start" > $AUTORUNFILE
+              $RMF $INTERNAL_DIR/.atpnetwork
+            fi
+          fi
+          $SLEEP 10
+        ;;
+            
+        *)
+          log "Unknown entry in $AUTORUNFILE"	
+          START_LOOP="false"
+        ;;
+      esac
+    fi
+    $SLEEP $CHECK_TIME
+  done
+;;
+
+
+#These entries are for direct user control
+
+'enable')
+   debug "In enable.."
+   isenabled
+   if [ "$TFAENABLED" = "enabled" ]; then 
+      log "TFA autostart is already enabled.."
+   else 
+      debug "Changing state to enabled"
+      $ECHO "enabled" > $AUTOSTARTFILE
+      log "TFA autostart has been enabled .."
+   fi
+   ;;
+
+'disable')
+   debug "In disable.."
+   isenabled
+   if [ "$TFAENABLED" = "disabled" ]; then 
+      log "TFA autostart is already disabled.."
+   else
+      debug "Changing state to disabled"
+      $ECHO "disabled" > $AUTOSTARTFILE
+      log "TFA autostart has been disabled .."
+   fi
+   ;;
+
+'start')
+   debug "In start.."
+   $TOUCH $INTERNAL_DIR/.refresh_init_vars > /dev/null 2>&1
+   isenabled
+   if [ "$TFAENABLED" = "disabled" ]; then 
+      log "TFA autostart is disabled .."
+   else
+     get_free_space
+     if [ "$FREE_SPACE_MB" -ge "$MIN_SPACE_TO_RUN_TFA" ]; then
+       create_rc_links
+       start_stack
+     else
+       log "Not enough free space to run TFA. Free space: $FREE_SPACE_MB MB, Min space required: $MIN_SPACE_TO_RUN_TFA MB"
+     fi
+   fi
+;;
+
+'restart')
+   # see if init.tfa is running
+   debug "In restart.."
+   $TOUCH $INTERNAL_DIR/.refresh_init_vars > /dev/null 2>&1
+   inittfapid=`ps -ef | $GREP "init.tfa run"| $GREP -v grep | $AWK '{print $2}'`
+   if [ ! -z "$inittfapid" ]
+   then
+     # Auto Upgrade runs from init, restart needs to be performed after auto upgrade completion
+     #  to reload the init service.  Autoupgrade will call init.tfa restart from ahf_setup
+     #  using the disown functionality to disassociate the call from the ahf_setup process
+     counter=0
+     while [ $counter -lt 6 ]
+     do
+       ahfsetuppid=`ps -ef | $GREP "ahf_setup"| $GREP -v grep | $AWK '{print $2}'`
+       if [ ! -z "$ahfsetuppid" ]
+       then
+         log "Waiting for ahf_setup to complete before restarting TFA init services";
+         sleepdots 5
+         counter=`$EXPRN $counter + 1`
+       else
+         break;
+       fi
+     done
+     if [ $counter -ge 6 ]
+     then
+       log "Timeout waiting for ahf_setup to terminate.";
+     fi
+     log "Restarting TFA.."
+     kill -9 $inittfapid > /dev/null 2>&1
+     killpid
+     debug "Changing state to start"
+     $ECHO "start" > $AUTORUNFILE
+   else
+     log "ERROR: init.tfa is not running to start TFA.."
+     log "Run: 'init.tfa start' to start TFA"
+   fi
+   log "Waiting up to 120 seconds for TFA to be re-started.."
+   counter=0
+   while [ $counter -lt 12 ]
+   do
+     sleepdots 10
+     checkrunning
+     if [ $tfarunning -eq 1 ]
+       then
+	 log "Successfully re-started TFA.."
+         exit 1
+     fi
+     counter=`$EXPRN $counter + 1`
+   done
+
+   log "ERROR: Failed to  re-start TFA.."
+   ;;
+
+'stop')
+    debug "In stop.."
+    if [ "$2" = "cmdline" ]
+    then
+	log "Stopping TFA from the Command Line"
+        # set the flags in TFAMainrun file.
+	debug "Changing state to stop"
+        $ECHO "stop" > $AUTORUNFILE
+        remove_subsys
+    else
+	log "Stopping TFA from init for shutdown/reboot"
+        if [ -f /etc/init/oracle-tfa.conf ]; then
+            $STOP oracle-tfa
+        elif [ -f $SYSTEMD_SYSTEM_DIR/oracle-tfa.service ]; then
+            $SYSTEMCTL stop oracle-tfa
+        fi
+	debug "Changing state to reboot"
+        $ECHO "reboot" > $AUTORUNFILE
+        remove_subsys
+    fi
+
+    stop_tfa
+    ;;
+
+'shutdown')
+    log "Shutting down TFA"
+    debug "Changing state to stop"
+    $ECHO "stop" > $AUTORUNFILE
+    remove_subsys
+    # remove the entries from inittab
+    # if upstart then remove the config file
+    if [ -f /etc/init/oracle-tfa.conf ]; then
+       $STOP oracle-tfa
+    elif [ -f $SYSTEMD_SYSTEM_DIR/oracle-tfa.service ]; then 
+       $SYSTEMCTL stop oracle-tfa
+       $SYSTEMCTL disable oracle-tfa
+    else
+       # if not upstart (SYSv) then remove inittab entry before stop
+       eval $RMITAB
+       # Stop TFA cleanly
+       if [ -f "$TFA_HOME/bin/tfactl.tfa" ]
+       then
+          $TFA_HOME/bin/tfactl.tfa -initstop
+       else 
+          $TFA_HOME/bin/tfactl -initstop
+       fi
+       $INIT q
+    fi
+
+    checkrunning
+    if [ $tfarunning -eq 1 ]
+    then
+      stoppid
+      sleepdots 5
+      killpid
+      sleepdots 3
+      checkrunning
+    fi
+
+    if [ $tfarunning -eq 0 ]
+    then
+      log "Successfully shutdown TFA.."
+    else 
+      log "ERROR: Failed to shutdown TFA.."
+    fi
+   ;;
+patchrestart)
+      debug "In patchrestart.."
+      $TOUCH $INTERNAL_DIR/.initPatchTFA
+   ;;
+
+*)
+    log "Usage: $0 {stop|start|shutdown|restart}"
+    exit 1;
+    ;;
+esac
+ 

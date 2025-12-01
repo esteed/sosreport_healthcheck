@@ -1,0 +1,111 @@
+Active Internet connections (servers and established)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       User       Inode      PID/Program name     Timer
+tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      0          19816      714/sshd: /usr/sbin  off (0.00/0/0)
+tcp        0      0 192.168.1.177:22        192.168.1.12:5594       ESTABLISHED 0          99166      21771/sshd: esteed   keepalive (6187.03/0/0)
+tcp        0      0 192.168.1.177:22        192.168.1.12:64863      ESTABLISHED 0          110255     25363/sshd: esteed   keepalive (6692.58/0/0)
+tcp        0      0 192.168.1.177:39460     160.79.104.10:443       TIME_WAIT   0          0          -                    timewait (56.26/0/0)
+tcp        0      0 192.168.1.177:22        192.168.1.12:42201      ESTABLISHED 0          97866      21016/sshd: esteed   keepalive (5557.00/0/0)
+tcp6       0      0 :::33060                :::*                    LISTEN      27         20181      797/mysqld           off (0.00/0/0)
+tcp6       0      0 :::22                   :::*                    LISTEN      0          19818      714/sshd: /usr/sbin  off (0.00/0/0)
+tcp6       0      0 :::3306                 :::*                    LISTEN      27         20192      797/mysqld           off (0.00/0/0)
+udp        0      0 192.168.1.177:68        192.168.1.1:67          ESTABLISHED 0          19282      694/NetworkManager   off (0.00/0/0)
+udp        0      0 127.0.0.1:323           0.0.0.0:*                           0          19435      748/chronyd          off (0.00/0/0)
+udp6       0      0 ::1:323                 :::*                                0          19436      748/chronyd          off (0.00/0/0)
+raw6       0      0 :::58                   :::*                    7           0          20822      694/NetworkManager   off (0.00/0/0)
+Active UNIX domain sockets (servers and established)
+Proto RefCnt Flags       Type       State         I-Node   PID/Program name     Path
+unix  2      [ ]         DGRAM      CONNECTED     19439    748/chronyd          /run/chrony/chronyd.sock
+unix  2      [ ]         DGRAM                    98319    20971/systemd        /run/user/1000/systemd/notify
+unix  2      [ ACC ]     STREAM     LISTENING     98322    20971/systemd        /run/user/1000/systemd/private
+unix  2      [ ACC ]     STREAM     LISTENING     98330    20971/systemd        /run/user/1000/bus
+unix  2      [ ACC ]     STREAM     LISTENING     20182    797/mysqld           /var/run/mysqld/mysqlx.sock
+unix  4      [ ]         DGRAM      CONNECTED     13389    1/systemd            /run/systemd/notify
+unix  2      [ ACC ]     STREAM     LISTENING     13394    1/systemd            /run/systemd/userdb/io.systemd.DynamicUser
+unix  2      [ ACC ]     STREAM     LISTENING     13395    1/systemd            /run/systemd/io.system.ManagedOOM
+unix  11     [ ]         DGRAM      CONNECTED     13402    1/systemd            /run/systemd/journal/dev-log
+unix  8      [ ]         DGRAM      CONNECTED     13404    1/systemd            /run/systemd/journal/socket
+unix  2      [ ACC ]     STREAM     LISTENING     13406    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     19134    1/systemd            @f0a5327d5cdedfc7/bus/systemd/bus-api-system
+unix  2      [ ACC ]     STREAM     LISTENING     19611    1/systemd            /run/dbus/system_bus_socket
+unix  2      [ ACC ]     STREAM     LISTENING     19612    1/systemd            /run/.heim_org.h5l.kcm-socket
+unix  2      [ ACC ]     STREAM     LISTENING     18591    1/systemd            /run/systemd/private
+unix  2      [ ACC ]     STREAM     LISTENING     18605    1/systemd            /run/lvm/lvmpolld.socket
+unix  2      [ ACC ]     SEQPACKET  LISTENING     18607    1/systemd            /run/systemd/coredump
+unix  2      [ ACC ]     SEQPACKET  LISTENING     18609    1/systemd            /run/udev/control
+unix  2      [ ACC ]     STREAM     LISTENING     20193    797/mysqld           /var/lib/mysql/mysql.sock
+unix  2      [ ACC ]     STREAM     LISTENING     19167    696/irqbalance       /run/irqbalance/irqbalance696.sock
+unix  2      [ ACC ]     STREAM     LISTENING     14116    566/systemd-journal  /run/systemd/journal/io.systemd.journal
+unix  3      [ ]         STREAM     CONNECTED     98324    20971/systemd        @82c2e416f44de432/bus/systemd/bus-system
+unix  3      [ ]         STREAM     CONNECTED     19193    697/systemd-logind   @307e2da52b43b06d/bus/systemd-logind/
+unix  3      [ ]         STREAM     CONNECTED     19629    692/dbus-broker-lau  @5785b6038d8d7baf/bus/dbus-broker-lau/
+unix  3      [ ]         STREAM     CONNECTED     110991   25363/sshd: esteed   
+unix  3      [ ]         STREAM     CONNECTED     19252    710/nm-dispatcher    
+unix  3      [ ]         STREAM     CONNECTED     19616    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     97753    693/dbus-broker      /run/dbus/system_bus_socket
+unix  2      [ ]         DGRAM      CONNECTED     19301    722/crond            
+unix  2      [ ]         DGRAM      CONNECTED     110985   25363/sshd: esteed   
+unix  3      [ ]         STREAM     CONNECTED     99223    21775/sshd: esteed@  
+unix  2      [ ]         DGRAM      CONNECTED     19622    692/dbus-broker-lau  
+unix  3      [ ]         STREAM     CONNECTED     99224    21771/sshd: esteed   
+unix  3      [ ]         STREAM     CONNECTED     98511    21020/sshd: esteed@  
+unix  3      [ ]         STREAM     CONNECTED     19194    693/dbus-broker      /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     18789    1/systemd            /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM      CONNECTED     121876   27848/sudo           
+unix  2      [ ]         STREAM     CONNECTED     100025   21771/sshd: esteed   
+unix  2      [ ]         DGRAM      CONNECTED     19870    731/rsyslogd         
+unix  3      [ ]         STREAM     CONNECTED     19197    693/dbus-broker      /run/dbus/system_bus_socket
+unix  3      [ ]         DGRAM      CONNECTED     98320    20971/systemd        
+unix  3      [ ]         STREAM     CONNECTED     19273    710/nm-dispatcher    
+unix  3      [ ]         STREAM     CONNECTED     19639    693/dbus-broker      /run/dbus/system_bus_socket
+unix  3      [ ]         STREAM     CONNECTED     97718    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     19742    694/NetworkManager   
+unix  3      [ ]         DGRAM      CONNECTED     128024   1/systemd            
+unix  3      [ ]         STREAM     CONNECTED     19265    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     97717    20971/systemd        
+unix  3      [ ]         DGRAM      CONNECTED     13391    1/systemd            
+unix  2      [ ]         DGRAM      CONNECTED     96256    20971/systemd        
+unix  3      [ ]         STREAM     CONNECTED     19154    696/irqbalance       
+unix  3      [ ]         STREAM     CONNECTED     19289    722/crond            
+unix  3      [ ]         STREAM     CONNECTED     19647    697/systemd-logind   
+unix  3      [ ]         STREAM     CONNECTED     19638    693/dbus-broker      /run/dbus/system_bus_socket
+unix  2      [ ]         STREAM     CONNECTED     98480    21016/sshd: esteed   
+unix  2      [ ]         DGRAM      CONNECTED     99218    21771/sshd: esteed   
+unix  2      [ ]         DGRAM      CONNECTED     19404    748/chronyd          
+unix  2      [ ]         DGRAM      CONNECTED     14117    566/systemd-journal  
+unix  2      [ ]         DGRAM      CONNECTED     98506    21016/sshd: esteed   
+unix  3      [ ]         STREAM     CONNECTED     19615    692/dbus-broker-lau  
+unix  3      [ ]         STREAM     CONNECTED     127269   29713/systemd-hostn  
+unix  3      [ ]         STREAM     CONNECTED     110990   25368/sshd: esteed@  
+unix  3      [ ]         STREAM     CONNECTED     19568    661/auditd           
+unix  2      [ ]         DGRAM      CONNECTED     19556    661/auditd           
+unix  3      [ ]         STREAM     CONNECTED     98512    21016/sshd: esteed   
+unix  3      [ ]         STREAM     CONNECTED     19748    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     19567    661/auditd           
+unix  3      [ ]         STREAM     CONNECTED     128028   1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     19648    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     19743    693/dbus-broker      /run/dbus/system_bus_socket
+unix  2      [ ]         DGRAM      CONNECTED     18797    578/systemd-udevd    
+unix  2      [ ]         DGRAM      CONNECTED     18703    1/systemd            
+unix  3      [ ]         DGRAM      CONNECTED     128025   1/systemd            
+unix  3      [ ]         STREAM     CONNECTED     19261    714/sshd: /usr/sbin  
+unix  3      [ ]         STREAM     CONNECTED     19698    694/NetworkManager   
+unix  3      [ ]         STREAM     CONNECTED     19155    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         DGRAM      CONNECTED     18802    578/systemd-udevd    
+unix  3      [ ]         STREAM     CONNECTED     19641    694/NetworkManager   
+unix  3      [ ]         STREAM     CONNECTED     18788    578/systemd-udevd    
+unix  3      [ ]         STREAM     CONNECTED     19624    692/dbus-broker-lau  
+unix  2      [ ]         STREAM     CONNECTED     110273   25363/sshd: esteed   
+unix  3      [ ]         DGRAM      CONNECTED     98321    20971/systemd        
+unix  3      [ ]         DGRAM      CONNECTED     13390    1/systemd            
+unix  2      [ ]         DGRAM      CONNECTED     19965    797/mysqld           
+unix  3      [ ]         STREAM     CONNECTED     19642    1/systemd            /run/systemd/journal/stdout
+unix  3      [ ]         STREAM     CONNECTED     19625    693/dbus-broker      
+unix  3      [ ]         DGRAM      CONNECTED     18801    578/systemd-udevd    
+unix  2      [ ]         DGRAM      CONNECTED     97749    20975/(sd-pam)       
+unix  3      [ ]         STREAM     CONNECTED     19290    1/systemd            /run/systemd/journal/stdout
+unix  2      [ ]         DGRAM      CONNECTED     19181    697/systemd-logind   
+unix  3      [ ]         STREAM     CONNECTED     19274    693/dbus-broker      /run/dbus/system_bus_socket
+unix  2      [ ]         DGRAM                    19688    694/NetworkManager   
+Active Bluetooth connections (servers and established)
+Proto  Destination       Source            State         PSM DCID   SCID      IMTU    OMTU Security
+Proto  Destination       Source            State     Channel

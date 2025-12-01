@@ -1,0 +1,56 @@
+Name:	java
+Umask:	0022
+State:	S (sleeping)
+Tgid:	920
+Ngid:	0
+Pid:	920
+PPid:	1
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	256
+Groups:	 
+NStgid:	920
+NSpid:	920
+NSpgid:	913
+NSsid:	913
+VmPeak:	37535868 kB
+VmSize:	37535868 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  748012 kB
+VmRSS:	  146464 kB
+RssAnon:	  140172 kB
+RssFile:	    6292 kB
+RssShmem:	       0 kB
+VmData:	 2002032 kB
+VmStk:	     132 kB
+VmExe:	       4 kB
+VmLib:	   17756 kB
+VmPTE:	    1884 kB
+VmSwap:	  143184 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+Threads:	49
+SigQ:	10/1543438
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000000003
+SigCgt:	2000000181005ccc
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	0
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	ffffff
+Cpus_allowed_list:	0-23
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	94
+nonvoluntary_ctxt_switches:	2

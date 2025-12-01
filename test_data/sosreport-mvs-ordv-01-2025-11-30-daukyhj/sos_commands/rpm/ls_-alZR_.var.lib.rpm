@@ -1,0 +1,28 @@
+/var/lib/rpm:
+total 312068
+drwxr-xr-x.  2 root root system_u:object_r:rpm_var_lib_t:s0      4096 Oct 16 19:01 .
+drwxr-xr-x. 40 root root system_u:object_r:var_lib_t:s0          4096 Nov  5 11:33 ..
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0         0 Oct 22  2021 .dbenv.lock
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0         0 Oct 22  2021 .rpm.lock
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0   4493312 Nov 30 19:52 Basenames
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0     16384 Nov 30 19:52 Conflictname
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0   1929216 Nov 30 19:52 Dirnames
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0      8192 Oct 22  2021 Enhancename
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0      8192 Aug  1 16:18 Filetriggername
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0     20480 Nov 30 19:52 Group
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0     32768 Nov 30 19:52 Installtid
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0     57344 Nov 30 19:52 Name
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0     28672 Nov 30 19:52 Obsoletename
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0 304615424 Nov 30 19:52 Packages
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0   5623808 Nov 30 19:52 Providename
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0      8192 Nov 30 19:52 Recommendname
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0    483328 Nov 30 19:52 Requirename
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0    131072 Nov 30 19:52 Sha1header
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0     77824 Nov 30 19:52 Sigmd5
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0      8192 Oct 16 18:54 Suggestname
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0      8192 Oct 22  2021 Supplementname
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0      8192 Oct 16 18:54 Transfiletriggername
+-rw-r--r--.  1 root root system_u:object_r:rpm_var_lib_t:s0      8192 Oct 16 18:54 Triggername
+-rw-r-----   1 root root ?                                     737280 Nov 30 19:53 __db.001
+-rw-r-----   1 root root ?                                     122880 Nov 30 19:53 __db.002
+-rw-r-----   1 root root ?                                    1318912 Nov 30 19:53 __db.003

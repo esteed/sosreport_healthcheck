@@ -1,0 +1,1 @@
+BOOT_IMAGE=(hd0,gpt2)/vmlinuz-5.4.17-2136.348.3.el8uek.x86_64 root=/dev/mapper/ol_mvs--orpd--02-root ro crashkernel=auto resume=/dev/mapper/ol_mvs--orpd--02-swap rd.lvm.lv=ol_mvs-orpd-02/root rd.lvm.lv=ol_mvs-orpd-02/swap numa=off transparent_hugepage=never

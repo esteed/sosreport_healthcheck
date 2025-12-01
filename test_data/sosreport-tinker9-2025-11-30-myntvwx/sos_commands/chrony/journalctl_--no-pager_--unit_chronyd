@@ -1,0 +1,12 @@
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Starting NTP client/server...
+Nov 28 06:47:35 localhost.localdomain chronyd[748]: chronyd version 4.6.1 starting (+CMDMON +NTP +REFCLOCK +RTC +PRIVDROP +SCFILTER +SIGND +ASYNCDNS +NTS +SECHASH +IPV6 +DEBUG)
+Nov 28 06:47:35 localhost.localdomain chronyd[748]: Loaded 0 symmetric keys
+Nov 28 06:47:35 localhost.localdomain chronyd[748]: Using right/UTC timezone to obtain leap second data
+Nov 28 06:47:35 localhost.localdomain chronyd[748]: Frequency -25.730 +/- 0.016 ppm read from /var/lib/chrony/drift
+Nov 28 06:47:35 localhost.localdomain chronyd[748]: Loaded seccomp filter (level 2)
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Started NTP client/server.
+Nov 28 06:47:40 localhost.localdomain chronyd[748]: Selected source 149.248.12.167 (2.pool.ntp.org)
+Nov 28 06:47:40 localhost.localdomain chronyd[748]: System clock wrong by 1.215808 seconds
+Nov 28 06:47:41 localhost.localdomain chronyd[748]: System clock was stepped by 1.215808 seconds
+Nov 28 06:47:41 localhost.localdomain chronyd[748]: System clock TAI offset set to 37 seconds
+Nov 28 06:54:11 localhost.localdomain chronyd[748]: Selected source 144.202.0.197 (2.pool.ntp.org)

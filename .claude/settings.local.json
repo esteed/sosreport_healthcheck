@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(chmod:*)",
+      "Bash(tree:*)",
+      "Bash(sha256sum:*)",
+      "Bash(tar:*)",
+      "Bash(python3:*)",
+      "Bash(find:*)",
+      "Bash(python main.py:*)",
+      "Bash(xargs cat:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

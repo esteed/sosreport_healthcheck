@@ -1,0 +1,7 @@
+name:           nfnetlink
+filename:       (builtin)
+description:    Netfilter messages via netlink socket
+alias:          net-pf-16-proto-12
+author:         Harald Welte <laforge@netfilter.org>
+license:        GPL
+file:           net/netfilter/nfnetlink

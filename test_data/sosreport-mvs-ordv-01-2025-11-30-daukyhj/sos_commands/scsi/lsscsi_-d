@@ -1,0 +1,12 @@
+[0:0:0:0]    disk    Generic- SD/MMC CRW       1.00  /dev/sdb [8:16]
+[1:0:0:0]    enclosu HPE      Smart Adapter    3.53  -        
+[1:1:0:0]    disk    HPE      LOGICAL VOLUME   3.53  /dev/sda [8:0]
+[1:2:0:0]    storage HPE      P408i-a SR Gen10 3.53  -        
+[2:0:0:1]    disk    Nimble   Server           1.0   /dev/sdc [8:32]
+[2:0:0:10]   disk    Nimble   Server           1.0   /dev/sde [8:64]
+[2:0:0:20]   disk    Nimble   Server           1.0   /dev/sdg [8:96]
+[2:0:0:31]   disk    Nimble   Server           1.0   /dev/sdh [8:112]
+[3:0:0:1]    disk    Nimble   Server           1.0   /dev/sdd [8:48]
+[3:0:0:10]   disk    Nimble   Server           1.0   /dev/sdf [8:80]
+[3:0:0:20]   disk    Nimble   Server           1.0   /dev/sdi [8:128]
+[3:0:0:31]   disk    Nimble   Server           1.0   /dev/sdj [8:144]

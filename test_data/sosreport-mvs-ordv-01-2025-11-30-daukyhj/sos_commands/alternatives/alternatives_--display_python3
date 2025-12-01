@@ -1,0 +1,11 @@
+python3 - status is auto.
+ link currently points to /usr/bin/python3.6
+/usr/bin/python3.6 - priority 1000000
+ slave python3-man: /usr/share/man/man1/python3.6.1.gz
+ slave pip3: /usr/bin/pip3.6
+ slave pip-3: /usr/bin/pip-3.6
+ slave easy_install-3: /usr/bin/easy_install-3.6
+ slave pydoc3: /usr/bin/pydoc3.6
+ slave pydoc-3: /usr/bin/pydoc3.6
+ slave pyvenv-3: /usr/bin/pyvenv-3.6
+Current `best' version is /usr/bin/python3.6.

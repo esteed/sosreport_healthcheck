@@ -1,0 +1,9 @@
+python - status is auto.
+ link currently points to /usr/libexec/no-python
+/usr/libexec/no-python - priority 404
+ slave unversioned-python: (null)
+ slave unversioned-python-man: /usr/share/man/man1/unversioned-python.1.gz
+/usr/bin/python3 - priority 300
+ slave unversioned-python: /usr/bin/python3
+ slave unversioned-python-man: /usr/share/man/man1/python3.1.gz
+Current `best' version is /usr/libexec/no-python.

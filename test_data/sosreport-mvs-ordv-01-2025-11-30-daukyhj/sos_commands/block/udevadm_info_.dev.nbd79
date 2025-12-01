@@ -1,0 +1,12 @@
+P: /devices/virtual/block/nbd79
+N: nbd79
+E: DEVNAME=/dev/nbd79
+E: DEVPATH=/devices/virtual/block/nbd79
+E: DEVTYPE=disk
+E: MAJOR=43
+E: MINOR=79
+E: SUBSYSTEM=block
+E: SYSTEMD_READY=0
+E: TAGS=:systemd:
+E: USEC_INITIALIZED=44206534
+

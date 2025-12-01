@@ -1,0 +1,312 @@
+/sys/firmware/:
+total 0
+drwxr-xr-x  5 root root ? 0 Nov 28 06:47 .
+dr-xr-xr-x 13 root root ? 0 Nov 28 06:47 ..
+drwxr-xr-x  5 root root ? 0 Nov 28 06:47 acpi
+drwxr-xr-x  4 root root ? 0 Nov 28 06:47 dmi
+drwxr-xr-x 11 root root ? 0 Nov 28 13:42 memmap
+
+/sys/firmware/acpi:
+total 0
+drwxr-xr-x 5 root root ?    0 Nov 28 06:47 .
+drwxr-xr-x 5 root root ?    0 Nov 28 06:47 ..
+drwxr-xr-x 5 root root ?    0 Nov 28 13:42 hotplug
+drwxr-xr-x 2 root root ?    0 Nov 28 13:42 interrupts
+-r--r--r-- 1 root root ? 4096 Nov 28 13:42 pm_profile
+drwxr-xr-x 4 root root ?    0 Nov 28 06:47 tables
+
+/sys/firmware/acpi/hotplug:
+total 0
+drwxr-xr-x 5 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 5 root root ?    0 Nov 28 06:47 ..
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 force_remove
+drwxr-xr-x 2 root root ?    0 Nov 28 13:42 memory
+drwxr-xr-x 2 root root ?    0 Nov 28 13:42 pci_root
+drwxr-xr-x 2 root root ?    0 Nov 28 13:42 processor
+
+/sys/firmware/acpi/hotplug/memory:
+total 0
+drwxr-xr-x 2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 5 root root ?    0 Nov 28 13:42 ..
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 enabled
+
+/sys/firmware/acpi/hotplug/pci_root:
+total 0
+drwxr-xr-x 2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 5 root root ?    0 Nov 28 13:42 ..
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 enabled
+
+/sys/firmware/acpi/hotplug/processor:
+total 0
+drwxr-xr-x 2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 5 root root ?    0 Nov 28 13:42 ..
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 enabled
+
+/sys/firmware/acpi/interrupts:
+total 0
+drwxr-xr-x 2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 5 root root ?    0 Nov 28 06:47 ..
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 error
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 ff_gbl_lock
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 ff_pmtimer
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 ff_pwr_btn
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 ff_rt_clk
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 ff_slp_btn
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 gpe00
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 gpe01
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 gpe02
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 gpe03
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 gpe04
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 gpe05
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 gpe06
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 gpe07
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 gpe_all
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 sci
+-rw-r--r-- 1 root root ? 4096 Nov 28 13:42 sci_not
+
+/sys/firmware/acpi/tables:
+total 0
+drwxr-xr-x 4 root root ?    0 Nov 28 06:47 .
+drwxr-xr-x 5 root root ?    0 Nov 28 06:47 ..
+-r-------- 1 root root ?   92 Nov 28 13:42 APIC
+-r-------- 1 root root ? 9043 Nov 28 13:42 DSDT
+-r-------- 1 root root ?  244 Nov 28 13:42 FACP
+-r-------- 1 root root ?   64 Nov 28 13:42 FACS
+-r-------- 1 root root ?  876 Nov 28 13:42 SSDT
+drwxr-xr-x 2 root root ?    0 Nov 28 13:42 data
+drwxr-xr-x 2 root root ?    0 Nov 28 13:42 dynamic
+
+/sys/firmware/acpi/tables/data:
+total 0
+drwxr-xr-x 2 root root ? 0 Nov 28 13:42 .
+drwxr-xr-x 4 root root ? 0 Nov 28 06:47 ..
+
+/sys/firmware/acpi/tables/dynamic:
+total 0
+drwxr-xr-x 2 root root ? 0 Nov 28 13:42 .
+drwxr-xr-x 4 root root ? 0 Nov 28 06:47 ..
+
+/sys/firmware/dmi:
+total 0
+drwxr-xr-x  4 root root ? 0 Nov 28 06:47 .
+drwxr-xr-x  5 root root ? 0 Nov 28 06:47 ..
+drwxr-xr-x 12 root root ? 0 Nov 28 06:47 entries
+drwxr-xr-x  2 root root ? 0 Nov 28 06:47 tables
+
+/sys/firmware/dmi/entries:
+total 0
+drwxr-xr-x 12 root root ? 0 Nov 28 06:47 .
+drwxr-xr-x  4 root root ? 0 Nov 28 06:47 ..
+drwxr-xr-x  2 root root ? 0 Nov 28 13:42 0-0
+drwxr-xr-x  2 root root ? 0 Nov 28 13:42 1-0
+drwxr-xr-x  2 root root ? 0 Nov 28 06:47 11-0
+drwxr-xr-x  2 root root ? 0 Nov 28 13:42 126-0
+drwxr-xr-x  2 root root ? 0 Nov 28 13:42 126-1
+drwxr-xr-x  2 root root ? 0 Nov 28 13:42 126-2
+drwxr-xr-x  2 root root ? 0 Nov 28 13:42 127-0
+drwxr-xr-x  2 root root ? 0 Nov 28 13:42 128-0
+drwxr-xr-x  2 root root ? 0 Nov 28 13:42 2-0
+drwxr-xr-x  2 root root ? 0 Nov 28 13:42 3-0
+
+/sys/firmware/dmi/entries/0-0:
+total 0
+drwxr-xr-x  2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 12 root root ?    0 Nov 28 06:47 ..
+-r--------  1 root root ? 4096 Nov 28 13:42 handle
+-r--------  1 root root ? 4096 Nov 28 13:42 instance
+-r--------  1 root root ? 4096 Nov 28 13:42 length
+-r--------  1 root root ? 4096 Nov 28 13:42 position
+-r--------  1 root root ?    0 Nov 28 13:42 raw
+-r--------  1 root root ? 4096 Nov 28 13:42 type
+
+/sys/firmware/dmi/entries/1-0:
+total 0
+drwxr-xr-x  2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 12 root root ?    0 Nov 28 06:47 ..
+-r--------  1 root root ? 4096 Nov 28 13:42 handle
+-r--------  1 root root ? 4096 Nov 28 13:42 instance
+-r--------  1 root root ? 4096 Nov 28 13:42 length
+-r--------  1 root root ? 4096 Nov 28 13:42 position
+-r--------  1 root root ?    0 Nov 28 13:42 raw
+-r--------  1 root root ? 4096 Nov 28 13:42 type
+
+/sys/firmware/dmi/entries/11-0:
+total 0
+drwxr-xr-x  2 root root ?    0 Nov 28 06:47 .
+drwxr-xr-x 12 root root ?    0 Nov 28 06:47 ..
+-r--------  1 root root ? 4096 Nov 28 13:42 handle
+-r--------  1 root root ? 4096 Nov 28 13:42 instance
+-r--------  1 root root ? 4096 Nov 28 13:42 length
+-r--------  1 root root ? 4096 Nov 28 13:42 position
+-r--------  1 root root ?    0 Nov 28 06:47 raw
+-r--------  1 root root ? 4096 Nov 28 13:42 type
+
+/sys/firmware/dmi/entries/126-0:
+total 0
+drwxr-xr-x  2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 12 root root ?    0 Nov 28 06:47 ..
+-r--------  1 root root ? 4096 Nov 28 13:42 handle
+-r--------  1 root root ? 4096 Nov 28 13:42 instance
+-r--------  1 root root ? 4096 Nov 28 13:42 length
+-r--------  1 root root ? 4096 Nov 28 13:42 position
+-r--------  1 root root ?    0 Nov 28 13:42 raw
+-r--------  1 root root ? 4096 Nov 28 13:42 type
+
+/sys/firmware/dmi/entries/126-1:
+total 0
+drwxr-xr-x  2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 12 root root ?    0 Nov 28 06:47 ..
+-r--------  1 root root ? 4096 Nov 28 13:42 handle
+-r--------  1 root root ? 4096 Nov 28 13:42 instance
+-r--------  1 root root ? 4096 Nov 28 13:42 length
+-r--------  1 root root ? 4096 Nov 28 13:42 position
+-r--------  1 root root ?    0 Nov 28 13:42 raw
+-r--------  1 root root ? 4096 Nov 28 13:42 type
+
+/sys/firmware/dmi/entries/126-2:
+total 0
+drwxr-xr-x  2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 12 root root ?    0 Nov 28 06:47 ..
+-r--------  1 root root ? 4096 Nov 28 13:42 handle
+-r--------  1 root root ? 4096 Nov 28 13:42 instance
+-r--------  1 root root ? 4096 Nov 28 13:42 length
+-r--------  1 root root ? 4096 Nov 28 13:42 position
+-r--------  1 root root ?    0 Nov 28 13:42 raw
+-r--------  1 root root ? 4096 Nov 28 13:42 type
+
+/sys/firmware/dmi/entries/127-0:
+total 0
+drwxr-xr-x  2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 12 root root ?    0 Nov 28 06:47 ..
+-r--------  1 root root ? 4096 Nov 28 13:42 handle
+-r--------  1 root root ? 4096 Nov 28 13:42 instance
+-r--------  1 root root ? 4096 Nov 28 13:42 length
+-r--------  1 root root ? 4096 Nov 28 13:42 position
+-r--------  1 root root ?    0 Nov 28 13:42 raw
+-r--------  1 root root ? 4096 Nov 28 13:42 type
+
+/sys/firmware/dmi/entries/128-0:
+total 0
+drwxr-xr-x  2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 12 root root ?    0 Nov 28 06:47 ..
+-r--------  1 root root ? 4096 Nov 28 13:42 handle
+-r--------  1 root root ? 4096 Nov 28 13:42 instance
+-r--------  1 root root ? 4096 Nov 28 13:42 length
+-r--------  1 root root ? 4096 Nov 28 13:42 position
+-r--------  1 root root ?    0 Nov 28 13:42 raw
+-r--------  1 root root ? 4096 Nov 28 13:42 type
+
+/sys/firmware/dmi/entries/2-0:
+total 0
+drwxr-xr-x  2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 12 root root ?    0 Nov 28 06:47 ..
+-r--------  1 root root ? 4096 Nov 28 13:42 handle
+-r--------  1 root root ? 4096 Nov 28 13:42 instance
+-r--------  1 root root ? 4096 Nov 28 13:42 length
+-r--------  1 root root ? 4096 Nov 28 13:42 position
+-r--------  1 root root ?    0 Nov 28 13:42 raw
+-r--------  1 root root ? 4096 Nov 28 13:42 type
+
+/sys/firmware/dmi/entries/3-0:
+total 0
+drwxr-xr-x  2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 12 root root ?    0 Nov 28 06:47 ..
+-r--------  1 root root ? 4096 Nov 28 13:42 handle
+-r--------  1 root root ? 4096 Nov 28 13:42 instance
+-r--------  1 root root ? 4096 Nov 28 13:42 length
+-r--------  1 root root ? 4096 Nov 28 13:42 position
+-r--------  1 root root ?    0 Nov 28 13:42 raw
+-r--------  1 root root ? 4096 Nov 28 13:42 type
+
+/sys/firmware/dmi/tables:
+total 0
+drwxr-xr-x 2 root root ?   0 Nov 28 06:47 .
+drwxr-xr-x 4 root root ?   0 Nov 28 06:47 ..
+-r-------- 1 root root ? 501 Nov 28 06:47 DMI
+-r-------- 1 root root ?  31 Nov 28 06:47 smbios_entry_point
+
+/sys/firmware/memmap:
+total 0
+drwxr-xr-x 11 root root ? 0 Nov 28 13:42 .
+drwxr-xr-x  5 root root ? 0 Nov 28 06:47 ..
+drwxr-xr-x  2 root root ? 0 Nov 28 13:42 0
+drwxr-xr-x  2 root root ? 0 Nov 28 13:42 1
+drwxr-xr-x  2 root root ? 0 Nov 28 13:42 2
+drwxr-xr-x  2 root root ? 0 Nov 28 13:42 3
+drwxr-xr-x  2 root root ? 0 Nov 28 13:42 4
+drwxr-xr-x  2 root root ? 0 Nov 28 13:42 5
+drwxr-xr-x  2 root root ? 0 Nov 28 13:42 6
+drwxr-xr-x  2 root root ? 0 Nov 28 13:42 7
+drwxr-xr-x  2 root root ? 0 Nov 28 13:42 8
+
+/sys/firmware/memmap/0:
+total 0
+drwxr-xr-x  2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 11 root root ?    0 Nov 28 13:42 ..
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 end
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 start
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 type
+
+/sys/firmware/memmap/1:
+total 0
+drwxr-xr-x  2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 11 root root ?    0 Nov 28 13:42 ..
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 end
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 start
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 type
+
+/sys/firmware/memmap/2:
+total 0
+drwxr-xr-x  2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 11 root root ?    0 Nov 28 13:42 ..
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 end
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 start
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 type
+
+/sys/firmware/memmap/3:
+total 0
+drwxr-xr-x  2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 11 root root ?    0 Nov 28 13:42 ..
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 end
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 start
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 type
+
+/sys/firmware/memmap/4:
+total 0
+drwxr-xr-x  2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 11 root root ?    0 Nov 28 13:42 ..
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 end
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 start
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 type
+
+/sys/firmware/memmap/5:
+total 0
+drwxr-xr-x  2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 11 root root ?    0 Nov 28 13:42 ..
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 end
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 start
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 type
+
+/sys/firmware/memmap/6:
+total 0
+drwxr-xr-x  2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 11 root root ?    0 Nov 28 13:42 ..
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 end
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 start
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 type
+
+/sys/firmware/memmap/7:
+total 0
+drwxr-xr-x  2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 11 root root ?    0 Nov 28 13:42 ..
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 end
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 start
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 type
+
+/sys/firmware/memmap/8:
+total 0
+drwxr-xr-x  2 root root ?    0 Nov 28 13:42 .
+drwxr-xr-x 11 root root ?    0 Nov 28 13:42 ..
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 end
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 start
+-r--r--r--  1 root root ? 4096 Nov 28 13:42 type

@@ -1,0 +1,4 @@
+PR in (Read keys): bad field in cdb or parameter list (perhaps unsupported service action)
+sg_persist failed: Illegal request
+  Generic-  SD/MMC CRW        1.00
+  Peripheral device type: disk

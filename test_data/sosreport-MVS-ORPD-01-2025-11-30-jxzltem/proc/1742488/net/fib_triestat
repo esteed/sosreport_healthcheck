@@ -1,0 +1,41 @@
+Basic info: size of leaf: 48 bytes, size of tnode: 40 bytes.
+Main:
+	Aver depth:     4.00
+	Max depth:      5
+	Leaves:         13
+	Prefixes:       17
+	Internal nodes: 10
+	  1: 1  2: 8  3: 1
+	Pointers: 42
+Null ptrs: 20
+Total size: 3  kB
+
+Counters:
+---------
+gets = 17869291
+backtracks = 0
+semantic match passed = 17869254
+semantic match miss = 2
+null node hit= 5410634
+skipped node resize = 0
+
+Local:
+	Aver depth:     4.00
+	Max depth:      5
+	Leaves:         13
+	Prefixes:       17
+	Internal nodes: 10
+	  1: 1  2: 8  3: 1
+	Pointers: 42
+Null ptrs: 20
+Total size: 3  kB
+
+Counters:
+---------
+gets = 17869291
+backtracks = 0
+semantic match passed = 17869254
+semantic match miss = 2
+null node hit= 5410634
+skipped node resize = 0
+

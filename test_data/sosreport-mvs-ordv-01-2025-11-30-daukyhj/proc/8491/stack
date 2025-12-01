@@ -1,0 +1,4 @@
+[<0>] __ia32_sys_pause+0x44/0x5c
+[<0>] x64_sys_call+0x140c/0x1d2e
+[<0>] do_syscall_64+0x58/0x21c
+[<0>] entry_SYSCALL_64_after_hwframe+0x17b/0x0

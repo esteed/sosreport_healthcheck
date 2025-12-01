@@ -1,0 +1,3 @@
+# Created by anaconda
+# oracle-database-preinstall-19c : Add NOZEROCONF=yes
+NOZEROCONF=yes

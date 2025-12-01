@@ -1,0 +1,81 @@
+Loaded plugins: builddep, changelog, config-manager, copr, debug, debuginfo-install, download, generate_completion_cache, groups-manager, needs-restarting, playground, repoclosure, repodiff, repograph, repomanage, reposync, system-upgrade, ulninfo
+DNF version: 4.14.0
+cachedir: /var/cache/dnf
+Last metadata expiration check: 1:36:46 ago on Sun Nov 30 17:33:13 2025.
+Repo-id            : elastic-9.x
+Repo-name          : Elastic repository for 9.x packages
+Repo-revision      : 1762868698
+Repo-updated       : Tue Nov 11 07:44:58 2025
+Repo-pkgs          : 494
+Repo-available-pkgs: 494
+Repo-size          : 75 G
+Repo-baseurl       : https://artifacts.elastic.co/packages/9.x/yum
+Repo-expire        : 172800 second(s) (last: Sun Nov 30 17:33:13 2025)
+Repo-filename      : /etc/yum.repos.d/filebeat.repo
+
+Repo-id            : mysql-connectors-community
+Repo-name          : MySQL Connectors Community
+Repo-revision      : 1760717082
+Repo-updated       : Fri Oct 17 11:04:42 2025
+Repo-pkgs          : 130
+Repo-available-pkgs: 130
+Repo-size          : 281 M
+Repo-baseurl       : http://repo.mysql.com/yum/mysql-connectors-community/el/9/x86_64/
+Repo-expire        : 172800 second(s) (last: Sun Nov 30 17:33:13 2025)
+Repo-filename      : /etc/yum.repos.d/mysql-community.repo
+
+Repo-id            : mysql-tools-community
+Repo-name          : MySQL Tools Community
+Repo-revision      : 1764089312
+Repo-updated       : Tue Nov 25 10:48:32 2025
+Repo-pkgs          : 54
+Repo-available-pkgs: 54
+Repo-size          : 1.1 G
+Repo-baseurl       : http://repo.mysql.com/yum/mysql-tools-community/el/9/x86_64/
+Repo-expire        : 172800 second(s) (last: Sun Nov 30 17:33:13 2025)
+Repo-filename      : /etc/yum.repos.d/mysql-community.repo
+
+Repo-id            : mysql80-community
+Repo-name          : MySQL 8.0 Community Server
+Repo-revision      : 1760826947
+Repo-updated       : Sat Oct 18 17:35:47 2025
+Repo-pkgs          : 148
+Repo-available-pkgs: 148
+Repo-size          : 6.3 G
+Repo-baseurl       : http://repo.mysql.com/yum/mysql-8.0-community/el/9/x86_64/
+Repo-expire        : 172800 second(s) (last: Sun Nov 30 17:33:13 2025)
+Repo-filename      : /etc/yum.repos.d/mysql-community.repo
+
+Repo-id            : ol9_UEKR7
+Repo-name          : Oracle Linux 9 UEK Release 7 (x86_64)
+Repo-revision      : 1763131422
+Repo-updated       : Fri Nov 14 08:43:46 2025
+Repo-pkgs          : 1342
+Repo-available-pkgs: 1342
+Repo-size          : 38 G
+Repo-baseurl       : https://yum.oracle.com/repo/OracleLinux/OL9/UEKR7/x86_64/
+Repo-expire        : 172800 second(s) (last: Sun Nov 30 17:33:13 2025)
+Repo-filename      : /etc/yum.repos.d/uek-ol9.repo
+
+Repo-id            : ol9_appstream
+Repo-name          : Oracle Linux 9 Application Stream Packages (x86_64)
+Repo-revision      : 1764279936
+Repo-updated       : Thu Nov 27 15:54:35 2025
+Repo-pkgs          : 36990
+Repo-available-pkgs: 35528
+Repo-size          : 341 G
+Repo-baseurl       : https://yum.oracle.com/repo/OracleLinux/OL9/appstream/x86_64/
+Repo-expire        : 172800 second(s) (last: Sun Nov 30 17:33:13 2025)
+Repo-filename      : /etc/yum.repos.d/oracle-linux-ol9.repo
+
+Repo-id            : ol9_baseos_latest
+Repo-name          : Oracle Linux 9 BaseOS Latest (x86_64)
+Repo-revision      : 1764279855
+Repo-updated       : Thu Nov 27 15:44:19 2025
+Repo-pkgs          : 15955
+Repo-available-pkgs: 15955
+Repo-size          : 84 G
+Repo-baseurl       : https://yum.oracle.com/repo/OracleLinux/OL9/baseos/latest/x86_64/
+Repo-expire        : 172800 second(s) (last: Sun Nov 30 17:33:13 2025)
+Repo-filename      : /etc/yum.repos.d/oracle-linux-ol9.repo
+Total packages: 55113

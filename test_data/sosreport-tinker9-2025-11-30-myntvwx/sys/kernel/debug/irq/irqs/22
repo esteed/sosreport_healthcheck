@@ -1,0 +1,37 @@
+handler:  handle_fasteoi_irq
+device:   (null)
+status:   0x00000100
+istate:   0x00004000
+ddepth:   0
+wdepth:   0
+dstate:   0x1d403300
+            IRQD_LEVEL
+            IRQD_ACTIVATED
+            IRQD_IRQ_STARTED
+            IRQD_SINGLE_TARGET
+            IRQD_AFFINITY_SET
+            IRQD_SETAFFINITY_PENDING
+            IRQD_AFFINITY_ON_ACTIVATE
+            IRQD_CAN_RESERVE
+            IRQD_HANDLE_ENFORCE_IRQCTX
+node:     -1
+affinity: 0-1
+effectiv: 1
+pending:  0
+domain:  IO-APIC-2
+ hwirq:   0x16
+ chip:    IO-APIC
+  flags:   0x410
+             IRQCHIP_SKIP_SET_WAKE
+ parent:
+    domain:  VECTOR
+     hwirq:   0x16
+     chip:    APIC
+      flags:   0x0
+     Vector:    34
+     Target:     1
+     move_in_progress: 0
+     is_managed:       0
+     can_reserve:      1
+     has_reserved:     0
+     cleanup_pending:  0

@@ -1,0 +1,739 @@
+/lib/systemd:
+total 2012
+drwxr-xr-x. 15 root root system_u:object_r:lib_t:s0                              4096 Oct 27 17:28 .
+dr-xr-xr-x. 31 root root system_u:object_r:lib_t:s0                              4096 Nov 30 18:49 ..
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0                                 6 Oct 10 17:13 boot
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0                              4096 Oct 27 17:27 catalog
+-rw-r--r--.  1 root root system_u:object_r:init_exec_t:s0                         100 Oct 10 17:13 libsystemd-shared.abignore
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0                                29 Oct 27 17:27 network
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0                                29 Oct 27 17:28 ntp-units.d
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                        2355 Oct 10 17:13 purge-nobody-user
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0                               710 Oct 31  2022 resolv.conf
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0               12288 Oct 27 20:20 system
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0                              4096 Oct 27 17:28 system-generators
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0                               122 Oct 27 17:27 system-preset
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0                                 6 Oct 10 17:13 system-shutdown
+drwxr-xr-x.  2 root root system_u:object_r:bin_t:s0                                 6 Oct 10 17:13 system-sleep
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       98040 Oct 10 17:13 systemd
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       15392 Oct 10 17:13 systemd-ac-power
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       36216 Oct 10 17:13 systemd-backlight
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       23872 Oct 10 17:13 systemd-binfmt
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       32360 Oct 10 17:13 systemd-bless-boot
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       15664 Oct 10 17:13 systemd-boot-check-no-failures
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       15600 Oct 10 17:13 systemd-cgroups-agent
+-rwxr-xr-x.  1 root root system_u:object_r:systemd_coredump_exec_t:s0           73440 Oct 10 17:13 systemd-coredump
+-rwxr-xr-x.  1 root root system_u:object_r:lvm_exec_t:s0                        94560 Oct 10 17:13 systemd-cryptsetup
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       44600 Oct 10 17:13 systemd-export
+-rwxr-xr-x.  1 root root system_u:object_r:fsadm_exec_t:s0                      32064 Oct 10 17:13 systemd-fsck
+-rwxr-xr-x.  1 root root system_u:object_r:fsadm_exec_t:s0                      23816 Oct 10 17:13 systemd-growfs
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       15416 Oct 10 17:13 systemd-hibernate-resume
+-rwxr-xr-x.  1 root root system_u:object_r:systemd_hostnamed_exec_t:s0          53152 Oct 10 17:13 systemd-hostnamed
+-rwxr-xr-x.  1 root root system_u:object_r:systemd_initctl_exec_t:s0            23888 Oct 10 17:13 systemd-initctl
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       24072 Oct 10 17:13 systemd-integritysetup
+-rwxr-xr-x.  1 root root system_u:object_r:syslogd_exec_t:s0                   189608 Oct 10 17:13 systemd-journald
+-rwxr-xr-x.  1 root root system_u:object_r:systemd_localed_exec_t:s0            52880 Oct 10 17:13 systemd-localed
+-rwxr-xr-x.  1 root root system_u:object_r:systemd_logind_exec_t:s0            306928 Oct 10 17:13 systemd-logind
+-rwxr-xr-x.  1 root root system_u:object_r:fsadm_exec_t:s0                      15608 Oct 10 17:13 systemd-makefs
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       53168 Oct 10 17:13 systemd-measure
+-rwxr-xr-x.  1 root root system_u:object_r:systemd_modules_load_exec_t:s0       24104 Oct 10 17:13 systemd-modules-load
+-rwxr-xr-x.  1 root root system_u:object_r:systemd_network_generator_exec_t:s0  44712 Oct 10 17:13 systemd-network-generator
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       32296 Oct 10 17:13 systemd-pcrphase
+-rwxr-xr-x.  1 root root system_u:object_r:systemd_pstore_exec_t:s0             23968 Oct 10 17:13 systemd-pstore
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       15440 Oct 10 17:13 systemd-quotacheck
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       27944 Oct 10 17:13 systemd-random-seed
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       19744 Oct 10 17:13 systemd-remount-fs
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       15640 Oct 10 17:13 systemd-reply-password
+-rwxr-xr-x.  1 root root system_u:object_r:systemd_rfkill_exec_t:s0             23904 Oct 10 17:13 systemd-rfkill
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       52752 Oct 10 17:13 systemd-shutdown
+-rwxr-xr-x.  1 root root system_u:object_r:systemd_sleep_exec_t:s0              32120 Oct 10 17:13 systemd-sleep
+-rwxr-xr-x.  1 root root system_u:object_r:systemd_socket_proxyd_exec_t:s0      32240 Oct 10 17:13 systemd-socket-proxyd
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       19808 Oct 10 17:13 systemd-sulogin-shell
+-rwxr-xr-x.  1 root root system_u:object_r:systemd_sysctl_exec_t:s0             28208 Oct 10 17:13 systemd-sysctl
+lrwxrwxrwx.  1 root root system_u:object_r:lib_t:s0                                41 Oct 10 17:13 systemd-sysroot-fstab-check -> system-generators/systemd-fstab-generator
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                      127688 Oct 10 17:13 systemd-sysupdate
+lrwxrwxrwx.  1 root root system_u:object_r:lib_t:s0                                27 Mar 10  2025 systemd-sysv-install -> ../../../usr/sbin/chkconfig
+-rwxr-xr-x.  1 root root system_u:object_r:systemd_timedated_exec_t:s0          48768 Oct 10 17:13 systemd-timedated
+lrwxrwxrwx.  1 root root system_u:object_r:lib_t:s0                                17 Oct 10 17:13 systemd-udevd -> ../../bin/udevadm
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       15632 Oct 10 17:13 systemd-update-done
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                        3853 Oct 10 17:13 systemd-update-helper
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       23912 Oct 10 17:13 systemd-update-utmp
+-rwxr-xr-x.  1 root root system_u:object_r:systemd_logind_exec_t:s0             23864 Oct 10 17:13 systemd-user-runtime-dir
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       15416 Oct 10 17:13 systemd-user-sessions
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       19776 Oct 10 17:13 systemd-vconsole-setup
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       24032 Oct 10 17:13 systemd-veritysetup
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       23848 Oct 10 17:13 systemd-volatile-root
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                       15664 Oct 10 17:13 systemd-xdg-autostart-condition
+drwxr-xr-x.  3 root root system_u:object_r:systemd_unit_file_t:s0                4096 Oct 27 17:28 user
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0                                48 Oct 27 17:27 user-environment-generators
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0                                45 Oct 27 17:27 user-generators
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0                                94 Oct 27 17:27 user-preset
+
+/lib/systemd/boot:
+total 4
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0    6 Oct 10 17:13 .
+drwxr-xr-x. 15 root root system_u:object_r:lib_t:s0 4096 Oct 27 17:28 ..
+
+/lib/systemd/catalog:
+total 204
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0  4096 Oct 27 17:27 .
+drwxr-xr-x. 15 root root system_u:object_r:lib_t:s0  4096 Oct 27 17:28 ..
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0  4246 Mar 17  2021 dbus-broker-launch.catalog
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0  2355 Mar 17  2021 dbus-broker.catalog
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0 12671 Oct 10 17:12 systemd.be.catalog
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0  9680 Oct 10 17:12 systemd.be@latin.catalog
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0 28721 Oct 10 17:12 systemd.bg.catalog
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0 19875 Oct 10 17:12 systemd.catalog
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0   680 Oct 10 17:12 systemd.de.catalog
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0 12941 Oct 10 17:12 systemd.fr.catalog
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0 15536 Oct 10 17:12 systemd.it.catalog
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0 21368 Oct 10 17:12 systemd.pl.catalog
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0  8015 Oct 10 17:12 systemd.pt_BR.catalog
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0 20047 Oct 10 17:12 systemd.ru.catalog
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0  6999 Oct 10 17:12 systemd.zh_CN.catalog
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0  6958 Oct 10 17:12 systemd.zh_TW.catalog
+
+/lib/systemd/network:
+total 8
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0   29 Oct 27 17:27 .
+drwxr-xr-x. 15 root root system_u:object_r:lib_t:s0 4096 Oct 27 17:28 ..
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0  763 Oct 10 17:10 99-default.link
+
+/lib/systemd/ntp-units.d:
+total 8
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0   29 Oct 27 17:28 .
+drwxr-xr-x. 15 root root system_u:object_r:lib_t:s0 4096 Oct 27 17:28 ..
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0   16 Feb 21  2025 50-chronyd.list
+
+/lib/systemd/system:
+total 1060
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                  6 Oct 10 17:13 -.slice.d
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0              12288 Oct 27 20:20 .
+drwxr-xr-x. 15 root root system_u:object_r:lib_t:s0                             4096 Oct 27 17:28 ..
+-rw-r--r--.  1 root root system_u:object_r:NetworkManager_unit_file_t:s0         696 Sep 16 07:50 NetworkManager-dispatcher.service
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                 29 Oct 27 17:27 NetworkManager-dispatcher.service.d
+-rw-r--r--.  1 root root system_u:object_r:NetworkManager_unit_file_t:s0        1173 Sep 16 07:50 NetworkManager-wait-online.service
+-rw-r--r--.  1 root root system_u:object_r:NetworkManager_unit_file_t:s0        1390 Sep 16 07:50 NetworkManager.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                275 Oct 26  2024 arp-ethers.service
+-rw-r--r--.  1 root root system_u:object_r:auditd_unit_file_t:s0                2030 Mar 10  2025 auditd.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 14 Oct 10 17:13 autovt@.service -> getty@.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                964 Oct 10 17:10 basic.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                  6 Oct 10 17:13 basic.target.wants
+-r--r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                384 Mar  7  2025 blk-availability.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                449 Oct 31  2022 blockdev@.target
+-rw-r--r--.  1 root root system_u:object_r:bluetooth_unit_file_t:s0              435 Oct 31  2022 bluetooth.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                463 Oct 31  2022 boot-complete.target
+-rw-r--r--.  1 root root system_u:object_r:chronyd_unit_file_t:s0               1082 Feb 21  2025 chrony-wait.service
+-rw-r--r--.  1 root root system_u:object_r:chronyd_unit_file_t:s0               1811 Feb 21  2025 chronyd-restricted.service
+-rw-r--r--.  1 root root system_u:object_r:chronyd_unit_file_t:s0               1435 Feb 21  2025 chronyd.service
+-rw-r--r--.  1 root root system_u:object_r:getty_unit_file_t:s0                 1102 Oct 10 17:13 console-getty.service
+-rw-r--r--.  1 root root system_u:object_r:getty_unit_file_t:s0                 1254 Oct 10 17:13 container-getty@.service
+-rw-r--r--.  1 root root system_u:object_r:power_unit_file_t:s0                  294 Oct 20 05:53 cpupower.service
+-rw-r--r--.  1 root root system_u:object_r:crond_unit_file_t:s0                  371 Aug  5 03:49 crond.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                473 Oct 31  2022 cryptsetup-pre.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                420 Oct 31  2022 cryptsetup.target
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 13 Oct 10 17:13 ctrl-alt-del.target -> reboot.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                529 Oct 11  2022 dbus-broker.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 25 Oct 10 17:13 dbus-org.freedesktop.hostname1.service -> systemd-hostnamed.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 23 Oct 10 17:13 dbus-org.freedesktop.locale1.service -> systemd-localed.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 22 Oct 10 17:13 dbus-org.freedesktop.login1.service -> systemd-logind.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 25 Oct 10 17:13 dbus-org.freedesktop.timedate1.service -> systemd-timedated.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                137 Oct 24  2023 dbus.socket
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                  6 Oct 10 17:13 dbus.target.wants
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1063 Oct 10 17:13 debug-shell.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 16 Oct 10 17:13 default.target -> graphical.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                  6 Oct 10 17:13 default.target.wants
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                754 Oct 31  2022 dev-hugepages.mount
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                701 Oct 31  2022 dev-mqueue.mount
+-r--r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                345 Mar  7  2025 dm-event.service
+-r--r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                248 Mar  7  2025 dm-event.socket
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                457 Sep  9  2022 dnf-makecache.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                320 Sep  9  2022 dnf-makecache.timer
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                322 Feb 21  2025 dnf-system-upgrade-cleanup.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                632 Feb 21  2025 dnf-system-upgrade.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 62 Jun 11 13:43 dracut-cmdline.service -> ../../dracut/modules.d/98dracut-systemd/dracut-cmdline.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 64 Jun 11 13:43 dracut-initqueue.service -> ../../dracut/modules.d/98dracut-systemd/dracut-initqueue.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 60 Jun 11 13:43 dracut-mount.service -> ../../dracut/modules.d/98dracut-systemd/dracut-mount.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 64 Jun 11 13:43 dracut-pre-mount.service -> ../../dracut/modules.d/98dracut-systemd/dracut-pre-mount.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 64 Jun 11 13:43 dracut-pre-pivot.service -> ../../dracut/modules.d/98dracut-systemd/dracut-pre-pivot.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 66 Jun 11 13:43 dracut-pre-trigger.service -> ../../dracut/modules.d/98dracut-systemd/dracut-pre-trigger.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 63 Jun 11 13:43 dracut-pre-udev.service -> ../../dracut/modules.d/98dracut-systemd/dracut-pre-udev.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 73 Jun 11 13:43 dracut-shutdown-onfailure.service -> ../../dracut/modules.d/98dracut-systemd/dracut-shutdown-onfailure.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 63 Jun 11 13:43 dracut-shutdown.service -> ../../dracut/modules.d/98dracut-systemd/dracut-shutdown.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                813 Oct 10 17:13 emergency.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                479 Oct 31  2022 emergency.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                549 Oct 31  2022 exit.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                410 Oct 31  2022 factory-reset.target
+-rw-r--r--   1 root root ?                                                       662 Oct 20 14:50 filebeat.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                500 Oct 31  2022 final.target
+-rw-r--r--.  1 root root system_u:object_r:firewalld_unit_file_t:s0              657 Feb  4  2025 firewalld.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                461 Oct 31  2022 first-boot-complete.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                481 Mar 10  2025 fstrim.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                270 Jan  6  2022 fstrim.timer
+-rw-r--r--.  1 root root system_u:object_r:getty_unit_file_t:s0                  517 Oct 31  2022 getty-pre.target
+-rw-r--r--.  1 root root system_u:object_r:getty_unit_file_t:s0                  508 Oct 31  2022 getty.target
+-rw-r--r--.  1 root root system_u:object_r:getty_unit_file_t:s0                 2002 Oct 10 17:13 getty@.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                606 Oct 31  2022 graphical.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                 50 Oct 27 17:27 graphical.target.wants
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                263 May 13  2025 grub-boot-indeterminate.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                263 May 13  2025 grub2-systemd-integration.service
+-rw-r--r--.  1 root root system_u:object_r:power_unit_file_t:s0                  542 Oct 31  2022 halt.target
+-rw-r--r--.  1 root root system_u:object_r:power_unit_file_t:s0                  526 Oct 31  2022 hibernate.target
+-rw-r--r--.  1 root root system_u:object_r:power_unit_file_t:s0                  538 Oct 31  2022 hybrid-sleep.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                670 Oct 31  2022 initrd-cleanup.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                598 Oct 31  2022 initrd-fs.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1255 Oct 10 17:13 initrd-parse-etc.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                566 Oct 31  2022 initrd-root-device.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                 71 Oct 27 17:27 initrd-root-device.target.wants
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                571 Oct 31  2022 initrd-root-fs.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                 36 Oct 27 17:27 initrd-root-fs.target.wants
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                623 Oct 31  2022 initrd-switch-root.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                779 Oct 31  2022 initrd-switch-root.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                823 Oct 31  2022 initrd-udevadm-cleanup-db.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                571 Oct 31  2022 initrd-usr-fs.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                810 Oct 31  2022 initrd.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0               4096 Oct 27 17:27 initrd.target.wants
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                487 Oct 31  2022 integritysetup-pre.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                430 Oct 31  2022 integritysetup.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                429 Sep 25 02:41 irqbalance.service
+-rw-r--r--.  1 root root system_u:object_r:kdump_unit_file_t:s0                  442 Oct 10 08:11 kdump.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                549 Oct 31  2022 kexec.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                705 Oct 10 17:13 kmod-static-nodes.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                368 Oct 20 05:53 kvm_stat.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                756 Oct 31  2022 ldconfig.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                453 Oct 31  2022 local-fs-pre.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                555 Oct 31  2022 local-fs.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                870 Aug 21  2020 logrotate.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                191 Oct 14  2019 logrotate.timer
+-r--r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                298 Nov  4  2024 lvm-devices-import.path
+-r--r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                232 Nov  4  2024 lvm-devices-import.service
+-r--r--r--.  1 root root system_u:object_r:lvm_unit_file_t:s0                    327 Mar  7  2025 lvm2-lvmpolld.service
+-r--r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                239 Mar  7  2025 lvm2-lvmpolld.socket
+-r--r--r--.  1 root root system_u:object_r:lvm_unit_file_t:s0                    551 Mar  7  2025 lvm2-monitor.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                358 Mar 31  2023 man-db-cache-update.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                301 Mar 31  2023 man-db-restart-cache-update.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                284 Sep 10 10:14 microcode.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                573 Oct 31  2022 modprobe@.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                540 Oct 31  2022 multi-user.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                175 Oct 27 17:27 multi-user.target.wants
+-rw-r--r--.  1 root root system_u:object_r:mysqld_unit_file_t:s0                2120 Sep 24 09:05 mysqld.service
+-rw-r--r--.  1 root root system_u:object_r:mysqld_unit_file_t:s0                2151 Sep 24 09:05 mysqld@.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                483 Oct 31  2022 network-online.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                490 Oct 31  2022 network-pre.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                499 Oct 31  2022 network.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                393 Oct 26  2024 nftables.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                378 Jan 10  2022 nis-domainname.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               2119 Sep 16 07:50 nm-priv-helper.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                562 Oct 31  2022 nss-lookup.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                521 Oct 31  2022 nss-user-lookup.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                628 Aug  5 04:13 nvmefc-boot-connections.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                369 Feb 21  2025 nvmet.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                685 Aug  5 04:13 nvmf-autoconnect.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                778 Aug  5 04:13 nvmf-connect-nbft.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                 60 Aug  5 04:13 nvmf-connect.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                710 Aug  5 04:13 nvmf-connect@.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                331 Sep  3 13:09 pam_namespace.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                407 Oct 31  2022 paths.target
+-rw-r--r--.  1 root root system_u:object_r:power_unit_file_t:s0                  607 Oct 31  2022 poweroff.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                433 Oct 31  2022 printer.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                764 Oct 31  2022 proc-sys-fs-binfmt_misc.automount
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                711 Oct 31  2022 proc-sys-fs-binfmt_misc.mount
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                625 Oct 10 17:13 quotaon.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                786 Oct 10 17:13 rc-local.service
+-rw-r--r--.  1 root root system_u:object_r:rdisc_unit_file_t:s0                  602 Oct  8 10:16 rdisc.service
+-rw-r--r--.  1 root root system_u:object_r:power_unit_file_t:s0                  598 Oct 31  2022 reboot.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                 47 Oct 27 17:27 reboot.target.wants
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                557 Oct 31  2022 remote-cryptsetup.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                454 Oct 31  2022 remote-fs-pre.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                530 Oct 31  2022 remote-fs.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                  6 Oct 10 17:13 remote-fs.target.wants
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                565 Oct 31  2022 remote-veritysetup.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                804 Oct 10 17:13 rescue.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                500 Oct 31  2022 rescue.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                 50 Oct 27 17:27 rescue.target.wants
+-rw-r--r--.  1 root root system_u:object_r:rhnsd_unit_file_t:s0                  260 May  3  2022 rhnsd.service
+-rw-r--r--.  1 root root system_u:object_r:rpcd_unit_file_t:s0                   548 Oct 31  2022 rpcbind.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                446 Mar  7  2025 rpmdb-rebuild.service
+-rw-r--r--.  1 root root system_u:object_r:syslogd_unit_file_t:s0                999 May 23  2025 rsyslog.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 15 Oct 10 17:13 runlevel0.target -> poweroff.target
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 13 Oct 10 17:13 runlevel1.target -> rescue.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                  6 Oct 10 17:13 runlevel1.target.wants
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 17 Oct 10 17:13 runlevel2.target -> multi-user.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                  6 Oct 10 17:13 runlevel2.target.wants
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 17 Oct 10 17:13 runlevel3.target -> multi-user.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                  6 Oct 10 17:13 runlevel3.target.wants
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 17 Oct 10 17:13 runlevel4.target -> multi-user.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                  6 Oct 10 17:13 runlevel4.target.wants
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 16 Oct 10 17:13 runlevel5.target -> graphical.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                  6 Oct 10 17:13 runlevel5.target.wants
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0                 13 Oct 10 17:13 runlevel6.target -> reboot.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                406 Apr  9  2024 selinux-autorelabel-mark.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                301 Apr  9  2024 selinux-autorelabel.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                230 Apr  9  2024 selinux-autorelabel.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                538 May 21  2025 selinux-check-proper-disable.service
+-rw-r--r--.  1 root root system_u:object_r:getty_unit_file_t:s0                 1519 Oct 10 17:13 serial-getty@.service
+-rw-r--r--.  1 root root system_u:object_r:power_unit_file_t:s0                  457 Oct 31  2022 shutdown.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                410 Oct 31  2022 sigpwr.target
+-rw-r--r--.  1 root root system_u:object_r:power_unit_file_t:s0                  468 Oct 31  2022 sleep.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                462 Oct 31  2022 slices.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                428 Oct 31  2022 smartcard.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                409 Oct 31  2022 sockets.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0               4096 Oct 27 17:27 sockets.target.wants
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                428 Oct 31  2022 sound.target
+-rw-r--r--.  1 root root system_u:object_r:sshd_keygen_unit_file_t:s0            123 Apr 15  2025 sshd-keygen.target
+-rw-r--r--.  1 root root system_u:object_r:sshd_keygen_unit_file_t:s0            247 Apr 15  2025 sshd-keygen@.service
+-rw-r--r--.  1 root root system_u:object_r:sshd_unit_file_t:s0                   372 Apr 15  2025 sshd.service
+-rw-r--r--.  1 root root system_u:object_r:sshd_unit_file_t:s0                   181 Apr 15  2025 sshd.socket
+-rw-r--r--.  1 root root system_u:object_r:sshd_unit_file_t:s0                   258 Apr 15  2025 sshd@.service
+-rw-r--r--.  1 root root system_u:object_r:sssd_unit_file_t:s0                   472 May 19  2025 sssd-autofs.service
+-rw-r--r--.  1 root root system_u:object_r:sssd_unit_file_t:s0                   371 May 19  2025 sssd-autofs.socket
+-rw-r--r--.  1 root root system_u:object_r:sssd_unit_file_t:s0                   443 May 19  2025 sssd-kcm.service
+-rw-r--r--.  1 root root system_u:object_r:sssd_unit_file_t:s0                   182 May 19  2025 sssd-kcm.socket
+-rw-r--r--.  1 root root system_u:object_r:sssd_unit_file_t:s0                   351 May 19  2025 sssd-nss.service
+-rw-r--r--.  1 root root system_u:object_r:sssd_unit_file_t:s0                   420 May 19  2025 sssd-nss.socket
+-rw-r--r--.  1 root root system_u:object_r:sssd_unit_file_t:s0                   460 May 19  2025 sssd-pac.service
+-rw-r--r--.  1 root root system_u:object_r:sssd_unit_file_t:s0                   362 May 19  2025 sssd-pac.socket
+-rw-r--r--.  1 root root system_u:object_r:sssd_unit_file_t:s0                   443 May 19  2025 sssd-pam-priv.socket
+-rw-r--r--.  1 root root system_u:object_r:sssd_unit_file_t:s0                   481 May 19  2025 sssd-pam.service
+-rw-r--r--.  1 root root system_u:object_r:sssd_unit_file_t:s0                   391 May 19  2025 sssd-pam.socket
+-rw-r--r--.  1 root root system_u:object_r:sssd_unit_file_t:s0                   460 May 19  2025 sssd-ssh.service
+-rw-r--r--.  1 root root system_u:object_r:sssd_unit_file_t:s0                   362 May 19  2025 sssd-ssh.socket
+-rw-r--r--.  1 root root system_u:object_r:sssd_unit_file_t:s0                   481 May 19  2025 sssd-sudo.service
+-rw-r--r--.  1 root root system_u:object_r:sssd_unit_file_t:s0                   364 May 19  2025 sssd-sudo.socket
+-rw-r--r--.  1 root root system_u:object_r:sssd_unit_file_t:s0                   768 May 19  2025 sssd.service
+-rw-r--r--.  1 root root system_u:object_r:power_unit_file_t:s0                  585 Oct 31  2022 suspend-then-hibernate.target
+-rw-r--r--.  1 root root system_u:object_r:power_unit_file_t:s0                  511 Oct 31  2022 suspend.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                402 Oct 31  2022 swap.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1146 Oct 31  2022 sys-fs-fuse-connections.mount
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1111 Oct 31  2022 sys-kernel-config.mount
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                730 Oct 31  2022 sys-kernel-debug.mount
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                756 Oct 31  2022 sys-kernel-tracing.mount
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                574 Oct 31  2022 sysinit.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0               4096 Oct 27 17:27 sysinit.target.wants
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1415 Oct 31  2022 syslog.socket
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                  6 Oct 10 17:13 syslog.target.wants
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                454 Oct 31  2022 system-systemd\x2dcryptsetup.slice
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1525 Oct 10 17:10 system-update-cleanup.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                551 Oct 31  2022 system-update-pre.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                625 Oct 31  2022 system-update.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                 79 Oct 27 17:28 system-update.target.wants
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1205 Apr 25  2025 system-xfs_scrub.slice
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                771 Oct 31  2022 systemd-ask-password-console.path
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                834 Oct 31  2022 systemd-ask-password-console.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                695 Oct 31  2022 systemd-ask-password-wall.path
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                747 Oct 31  2022 systemd-ask-password-wall.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                735 Oct 10 17:13 systemd-backlight@.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1198 Oct 10 17:13 systemd-binfmt.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                690 Oct 10 17:13 systemd-bless-boot.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                730 Oct 10 17:13 systemd-boot-check-no-failures.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1029 Oct 10 17:10 systemd-boot-random-seed.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                685 Oct 10 17:10 systemd-boot-update.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                594 Oct 31  2022 systemd-coredump.socket
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1149 Oct 10 17:13 systemd-coredump@.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                564 Oct 31  2022 systemd-exit.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1317 Oct 31  2022 systemd-firstboot.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                724 Oct 10 17:13 systemd-fsck-root.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                712 Oct 10 17:13 systemd-fsck@.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                666 Oct 10 17:13 systemd-growfs-root.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                663 Oct 10 17:13 systemd-growfs@.service
+-rw-r--r--.  1 root root system_u:object_r:power_unit_file_t:s0                  594 Oct 31  2022 systemd-halt.service
+-rw-r--r--.  1 root root system_u:object_r:power_unit_file_t:s0                  680 Oct 10 17:13 systemd-hibernate-resume@.service
+-rw-r--r--.  1 root root system_u:object_r:power_unit_file_t:s0                  555 Oct 10 17:13 systemd-hibernate.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1205 Oct 10 17:13 systemd-hostnamed.service
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                 41 Oct 27 17:27 systemd-hostnamed.service.d
+-rw-r--r--.  1 root root system_u:object_r:systemd_hwdb_unit_file_t:s0           825 Oct 10 17:13 systemd-hwdb-update.service
+-rw-r--r--.  1 root root system_u:object_r:power_unit_file_t:s0                  576 Oct 10 17:13 systemd-hybrid-sleep.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                578 Oct 10 17:13 systemd-initctl.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                553 Oct 31  2022 systemd-initctl.socket
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                741 Oct 31  2022 systemd-journal-catalog-update.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                819 Oct 31  2022 systemd-journal-flush.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                655 Oct 31  2022 systemd-journald-audit.socket
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1182 Oct 31  2022 systemd-journald-dev-log.socket
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                605 Oct 31  2022 systemd-journald-varlink@.socket
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               2001 Oct 10 17:13 systemd-journald.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                934 Oct 31  2022 systemd-journald.socket
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1458 Oct 10 17:13 systemd-journald@.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                746 Oct 31  2022 systemd-journald@.socket
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                601 Oct 31  2022 systemd-kexec.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1182 Oct 10 17:13 systemd-localed.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               2037 Oct 10 17:13 systemd-logind.service
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                 42 Oct 27 17:27 systemd-logind.service.d
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                748 Oct 31  2022 systemd-machine-id-commit.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_modules_load_unit_file_t:s0  1019 Oct 10 17:13 systemd-modules-load.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                792 Oct 10 17:13 systemd-network-generator.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                820 Oct 10 17:13 systemd-pcrfs-root.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                844 Oct 10 17:13 systemd-pcrfs@.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                793 Oct 10 17:13 systemd-pcrmachine.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                984 Oct 10 17:13 systemd-pcrphase-initrd.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                886 Oct 10 17:13 systemd-pcrphase-sysinit.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                848 Oct 10 17:13 systemd-pcrphase.service
+-rw-r--r--.  1 root root system_u:object_r:power_unit_file_t:s0                  575 Oct 31  2022 systemd-poweroff.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                815 Oct 10 17:13 systemd-pstore.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                678 Oct 10 17:13 systemd-quotacheck.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1180 Oct 10 17:13 systemd-random-seed.service
+-rw-r--r--.  1 root root system_u:object_r:power_unit_file_t:s0                  568 Oct 31  2022 systemd-reboot.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                779 Oct 10 17:13 systemd-remount-fs.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1217 Oct 10 17:13 systemd-repart.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_rfkill_unit_file_t:s0         729 Oct 10 17:13 systemd-rfkill.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                734 Oct 31  2022 systemd-rfkill.socket
+-rw-r--r--.  1 root root system_u:object_r:power_unit_file_t:s0                  623 Oct 10 17:13 systemd-suspend-then-hibernate.service
+-rw-r--r--.  1 root root system_u:object_r:power_unit_file_t:s0                  556 Oct 10 17:13 systemd-suspend.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                733 Oct 10 17:13 systemd-sysctl.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1063 Oct 31  2022 systemd-sysext.service
+-rw-r--r--.  1 root root system_u:object_r:power_unit_file_t:s0                  612 Oct 10 17:13 systemd-sysupdate-reboot.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                573 Oct 31  2022 systemd-sysupdate-reboot.timer
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1072 Oct 10 17:13 systemd-sysupdate.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1025 Oct 31  2022 systemd-sysupdate.timer
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1217 Oct 31  2022 systemd-sysusers.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_timedated_unit_file_t:s0     1162 Oct 10 17:13 systemd-timedated.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                749 Oct 31  2022 systemd-tmpfiles-clean.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                539 Oct 31  2022 systemd-tmpfiles-clean.timer
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                837 Oct 31  2022 systemd-tmpfiles-setup-dev.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                999 Oct 31  2022 systemd-tmpfiles-setup.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                863 Oct 31  2022 systemd-udev-settle.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                758 Oct 31  2022 systemd-udev-trigger.service
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                 49 Oct 27 17:27 systemd-udev-trigger.service.d
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                650 Oct 31  2022 systemd-udevd-control.socket
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                624 Oct 31  2022 systemd-udevd-kernel.socket
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0               1351 Oct 10 17:13 systemd-udevd.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                682 Oct 10 17:13 systemd-update-done.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                807 Oct 10 17:13 systemd-update-utmp-runlevel.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                807 Oct 10 17:13 systemd-update-utmp.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                655 Oct 10 17:13 systemd-user-sessions.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_vconsole_unit_file_t:s0       650 Oct 10 17:13 systemd-vconsole-setup.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                743 Oct 10 17:13 systemd-volatile-root.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                244 Jan  9  2020 teamd@.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                434 Oct 31  2022 time-set.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                487 Oct 31  2022 time-sync.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                458 Oct 31  2022 timers.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                 42 Oct 27 17:27 timers.target.wants
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                876 Oct 10 17:10 tmp.mount
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                465 Oct 31  2022 umount.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                426 Oct 31  2022 usb-gadget.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                 30 Oct 27 17:27 user-.slice.d
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                674 Oct 10 17:13 user-runtime-dir@.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                440 Oct 31  2022 user.slice
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                756 Oct 10 17:13 user@.service
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                 35 Oct 27 17:27 user@.service.d
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0                 35 Oct 27 17:27 user@0.service.d
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                481 Oct 31  2022 veritysetup-pre.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0                427 Oct 31  2022 veritysetup.target
+
+/lib/systemd/system/-.slice.d:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0     6 Oct 10 17:13 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+
+/lib/systemd/system/NetworkManager-dispatcher.service.d:
+total 20
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0           29 Oct 27 17:27 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0        12288 Oct 27 20:20 ..
+-rw-r--r--.  1 root root system_u:object_r:NetworkManager_unit_file_t:s0   106 Sep 16 07:58 10-persist.conf
+
+/lib/systemd/system/basic.target.wants:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0     6 Oct 10 17:13 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+
+/lib/systemd/system/dbus.target.wants:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0     6 Oct 10 17:13 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+
+/lib/systemd/system/default.target.wants:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0     6 Oct 10 17:13 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+
+/lib/systemd/system/graphical.target.wants:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0    50 Oct 27 17:27 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    39 Oct 10 17:13 systemd-update-utmp-runlevel.service -> ../systemd-update-utmp-runlevel.service
+
+/lib/systemd/system/initrd-root-device.target.wants:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0    71 Oct 27 17:27 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    27 Oct 10 17:13 remote-cryptsetup.target -> ../remote-cryptsetup.target
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    28 Oct 10 17:13 remote-veritysetup.target -> ../remote-veritysetup.target
+
+/lib/systemd/system/initrd-root-fs.target.wants:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0    36 Oct 27 17:27 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    25 Oct 10 17:13 systemd-repart.service -> ../systemd-repart.service
+
+/lib/systemd/system/initrd.target.wants:
+total 20
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0  4096 Oct 27 17:27 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    25 Jun 11 13:43 dracut-cmdline.service -> ../dracut-cmdline.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    27 Jun 11 13:43 dracut-initqueue.service -> ../dracut-initqueue.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    23 Jun 11 13:43 dracut-mount.service -> ../dracut-mount.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    27 Jun 11 13:43 dracut-pre-mount.service -> ../dracut-pre-mount.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    27 Jun 11 13:43 dracut-pre-pivot.service -> ../dracut-pre-pivot.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    29 Jun 11 13:43 dracut-pre-trigger.service -> ../dracut-pre-trigger.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    26 Jun 11 13:43 dracut-pre-udev.service -> ../dracut-pre-udev.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    34 Oct 10 17:13 systemd-pcrphase-initrd.service -> ../systemd-pcrphase-initrd.service
+
+/lib/systemd/system/multi-user.target.wants:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0   175 Oct 27 17:27 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    15 Oct 10 17:13 getty.target -> ../getty.target
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    33 Oct 10 17:13 systemd-ask-password-wall.path -> ../systemd-ask-password-wall.path
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    25 Oct 10 17:13 systemd-logind.service -> ../systemd-logind.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    39 Oct 10 17:13 systemd-update-utmp-runlevel.service -> ../systemd-update-utmp-runlevel.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    32 Oct 10 17:13 systemd-user-sessions.service -> ../systemd-user-sessions.service
+
+/lib/systemd/system/reboot.target.wants:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0    47 Oct 27 17:27 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    36 May 13  2025 grub2-systemd-integration.service -> ../grub2-systemd-integration.service
+
+/lib/systemd/system/remote-fs.target.wants:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0     6 Oct 10 17:13 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+
+/lib/systemd/system/rescue.target.wants:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0    50 Oct 27 17:27 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    39 Oct 10 17:13 systemd-update-utmp-runlevel.service -> ../systemd-update-utmp-runlevel.service
+
+/lib/systemd/system/runlevel1.target.wants:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0     6 Oct 10 17:13 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+
+/lib/systemd/system/runlevel2.target.wants:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0     6 Oct 10 17:13 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+
+/lib/systemd/system/runlevel3.target.wants:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0     6 Oct 10 17:13 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+
+/lib/systemd/system/runlevel4.target.wants:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0     6 Oct 10 17:13 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+
+/lib/systemd/system/runlevel5.target.wants:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0     6 Oct 10 17:13 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+
+/lib/systemd/system/sockets.target.wants:
+total 20
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0  4096 Oct 27 17:27 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    26 Oct 10 17:13 systemd-coredump.socket -> ../systemd-coredump.socket
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    25 Oct 10 17:13 systemd-initctl.socket -> ../systemd-initctl.socket
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    34 Oct 10 17:13 systemd-journald-dev-log.socket -> ../systemd-journald-dev-log.socket
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    26 Oct 10 17:13 systemd-journald.socket -> ../systemd-journald.socket
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    31 Oct 10 17:13 systemd-udevd-control.socket -> ../systemd-udevd-control.socket
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    30 Oct 10 17:13 systemd-udevd-kernel.socket -> ../systemd-udevd-kernel.socket
+
+/lib/systemd/system/sysinit.target.wants:
+total 20
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0  4096 Oct 27 17:27 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    20 Oct 10 17:13 cryptsetup.target -> ../cryptsetup.target
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    22 Oct 10 17:13 dev-hugepages.mount -> ../dev-hugepages.mount
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    19 Oct 10 17:13 dev-mqueue.mount -> ../dev-mqueue.mount
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    26 Jun 11 13:43 dracut-shutdown.service -> ../dracut-shutdown.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    24 Oct 10 17:13 integritysetup.target -> ../integritysetup.target
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    28 Oct 10 17:13 kmod-static-nodes.service -> ../kmod-static-nodes.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    19 Oct 10 17:13 ldconfig.service -> ../ldconfig.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    36 Oct 10 17:13 proc-sys-fs-binfmt_misc.automount -> ../proc-sys-fs-binfmt_misc.automount
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    32 Oct 10 17:13 sys-fs-fuse-connections.mount -> ../sys-fs-fuse-connections.mount
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    26 Oct 10 17:13 sys-kernel-config.mount -> ../sys-kernel-config.mount
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    25 Oct 10 17:13 sys-kernel-debug.mount -> ../sys-kernel-debug.mount
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    27 Oct 10 17:13 sys-kernel-tracing.mount -> ../sys-kernel-tracing.mount
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    36 Oct 10 17:13 systemd-ask-password-console.path -> ../systemd-ask-password-console.path
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    25 Oct 10 17:13 systemd-binfmt.service -> ../systemd-binfmt.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    35 Oct 10 17:13 systemd-boot-random-seed.service -> ../systemd-boot-random-seed.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    28 Oct 10 17:13 systemd-firstboot.service -> ../systemd-firstboot.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    30 Oct 10 17:13 systemd-hwdb-update.service -> ../systemd-hwdb-update.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    41 Oct 10 17:13 systemd-journal-catalog-update.service -> ../systemd-journal-catalog-update.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    32 Oct 10 17:13 systemd-journal-flush.service -> ../systemd-journal-flush.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    27 Oct 10 17:13 systemd-journald.service -> ../systemd-journald.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    36 Oct 10 17:13 systemd-machine-id-commit.service -> ../systemd-machine-id-commit.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    31 Oct 10 17:13 systemd-modules-load.service -> ../systemd-modules-load.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    29 Oct 10 17:13 systemd-pcrmachine.service -> ../systemd-pcrmachine.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    35 Oct 10 17:13 systemd-pcrphase-sysinit.service -> ../systemd-pcrphase-sysinit.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    27 Oct 10 17:13 systemd-pcrphase.service -> ../systemd-pcrphase.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    30 Oct 10 17:13 systemd-random-seed.service -> ../systemd-random-seed.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    25 Oct 10 17:13 systemd-repart.service -> ../systemd-repart.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    25 Oct 10 17:13 systemd-sysctl.service -> ../systemd-sysctl.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    27 Oct 10 17:13 systemd-sysusers.service -> ../systemd-sysusers.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    37 Oct 10 17:13 systemd-tmpfiles-setup-dev.service -> ../systemd-tmpfiles-setup-dev.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    33 Oct 10 17:13 systemd-tmpfiles-setup.service -> ../systemd-tmpfiles-setup.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    31 Oct 10 17:13 systemd-udev-trigger.service -> ../systemd-udev-trigger.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    24 Oct 10 17:13 systemd-udevd.service -> ../systemd-udevd.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    30 Oct 10 17:13 systemd-update-done.service -> ../systemd-update-done.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    30 Oct 10 17:13 systemd-update-utmp.service -> ../systemd-update-utmp.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    21 Oct 10 17:13 veritysetup.target -> ../veritysetup.target
+
+/lib/systemd/system/syslog.target.wants:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0     6 Oct 10 17:13 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+
+/lib/systemd/system/system-update.target.wants:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0    79 Oct 27 17:28 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    29 Feb 21  2025 dnf-system-upgrade.service -> ../dnf-system-upgrade.service
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    34 May 13  2025 grub-boot-indeterminate.service -> ../grub-boot-indeterminate.service
+
+/lib/systemd/system/systemd-hostnamed.service.d:
+total 20
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0    41 Oct 27 17:27 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0    28 Oct 10 17:13 disable-privatedevices.conf
+
+/lib/systemd/system/systemd-logind.service.d:
+total 20
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0    42 Oct 27 17:27 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0    62 May 13  2025 10-grub2-logind-service.conf
+
+/lib/systemd/system/systemd-udev-trigger.service.d:
+total 20
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0    49 Oct 27 17:27 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0    87 Oct 10 17:13 systemd-udev-trigger-no-reload.conf
+
+/lib/systemd/system/timers.target.wants:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0    42 Oct 27 17:27 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+lrwxrwxrwx.  1 root root system_u:object_r:systemd_unit_file_t:s0    31 Oct 10 17:13 systemd-tmpfiles-clean.timer -> ../systemd-tmpfiles-clean.timer
+
+/lib/systemd/system/user-.slice.d:
+total 20
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0    30 Oct 27 17:27 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0   458 Oct 31  2022 10-defaults.conf
+
+/lib/systemd/system/user@.service.d:
+total 20
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0    35 Oct 27 17:27 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0   605 Oct 31  2022 10-login-barrier.conf
+
+/lib/systemd/system/user@0.service.d:
+total 20
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0    35 Oct 27 17:27 .
+drwxr-xr-x. 31 root root system_u:object_r:systemd_unit_file_t:s0 12288 Oct 27 20:20 ..
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0   548 Oct 31  2022 10-login-barrier.conf
+
+/lib/systemd/system-generators:
+total 384
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0                         4096 Oct 27 17:28 .
+drwxr-xr-x. 15 root root system_u:object_r:lib_t:s0                         4096 Oct 27 17:28 ..
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                    541 Oct 10 08:11 kdump-dep-generator.sh
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                   1005 Apr  9  2024 selinux-autorelabel-generator.sh
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                  15448 Oct 10 17:13 systemd-bless-boot-generator
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                  40728 Oct 10 17:13 systemd-cryptsetup-generator
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                  24136 Oct 10 17:13 systemd-debug-generator
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                  57544 Oct 10 17:13 systemd-fstab-generator
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                  23912 Oct 10 17:13 systemd-getty-generator
+-rwxr-xr-x.  1 root root system_u:object_r:systemd_gpt_generator_exec_t:s0 36312 Oct 10 17:13 systemd-gpt-auto-generator
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                  15912 Oct 10 17:13 systemd-hibernate-resume-generator
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                  24056 Oct 10 17:13 systemd-integritysetup-generator
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                  15456 Oct 10 17:13 systemd-rc-local-generator
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                  24112 Oct 10 17:13 systemd-run-generator
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                  15648 Oct 10 17:13 systemd-system-update-generator
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                  36248 Oct 10 17:13 systemd-sysv-generator
+-rwxr-xr-x.  1 root root system_u:object_r:init_exec_t:s0                  36688 Oct 10 17:13 systemd-veritysetup-generator
+
+/lib/systemd/system-preset:
+total 24
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0  122 Oct 27 17:27 .
+drwxr-xr-x. 15 root root system_u:object_r:lib_t:s0 4096 Oct 27 17:28 ..
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0  284 May 14  2025 85-display-manager.preset
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0 6120 May 14  2025 90-default.preset
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0 1361 Oct 31  2022 90-systemd.preset
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0   10 May 14  2025 99-default-disable.preset
+
+/lib/systemd/system-shutdown:
+total 4
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0    6 Oct 10 17:13 .
+drwxr-xr-x. 15 root root system_u:object_r:lib_t:s0 4096 Oct 27 17:28 ..
+
+/lib/systemd/system-sleep:
+total 4
+drwxr-xr-x.  2 root root system_u:object_r:bin_t:s0    6 Oct 10 17:13 .
+drwxr-xr-x. 15 root root system_u:object_r:lib_t:s0 4096 Oct 27 17:28 ..
+
+/lib/systemd/user:
+total 140
+drwxr-xr-x.  3 root root system_u:object_r:systemd_unit_file_t:s0 4096 Oct 27 17:28 .
+drwxr-xr-x. 15 root root system_u:object_r:lib_t:s0               4096 Oct 27 17:28 ..
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  419 Oct 10 17:10 app.slice
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  424 Oct 10 17:10 background.slice
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  505 Oct 31  2022 basic.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  427 Oct 31  2022 bluetooth.target
+-rw-r--r--.  1 root root system_u:object_r:dbusd_unit_file_t:s0    431 Oct 11  2022 dbus-broker.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  213 Oct 24  2023 dbus.socket
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  471 Oct 31  2022 default.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  212 Nov 15  2017 dirmngr.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  204 Mar 17  2017 dirmngr.socket
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  510 Oct 31  2022 exit.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  298 Mar 17  2017 gpg-agent-browser.socket
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  281 Mar 17  2017 gpg-agent-extra.socket
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  308 Mar 17  2017 gpg-agent-ssh.socket
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  223 Nov 15  2017 gpg-agent.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  234 Mar 17  2017 gpg-agent.socket
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  576 Oct 31  2022 graphical-session-pre.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  492 Oct 31  2022 graphical-session.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  119 May 13  2025 grub-boot-success.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  168 May 13  2025 grub-boot-success.timer
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  402 Oct 31  2022 paths.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  425 Oct 31  2022 printer.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  420 Oct 10 17:10 session.slice
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  450 Oct 31  2022 shutdown.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  428 Oct 31  2022 smartcard.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  404 Oct 31  2022 sockets.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  428 Oct 31  2022 sound.target
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  459 Apr 15  2025 ssh-agent.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  598 Oct 31  2022 systemd-exit.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  688 Oct 31  2022 systemd-tmpfiles-clean.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  541 Oct 31  2022 systemd-tmpfiles-clean.timer
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  728 Oct 31  2022 systemd-tmpfiles-setup.service
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  453 Oct 31  2022 timers.target
+drwxr-xr-x.  2 root root system_u:object_r:systemd_unit_file_t:s0   37 Oct 27 17:27 timers.target.wants
+-rw-r--r--.  1 root root system_u:object_r:systemd_unit_file_t:s0  477 Oct 31  2022 xdg-desktop-autostart.target
+
+/lib/systemd/user/timers.target.wants:
+total 4
+drwxr-xr-x. 2 root root system_u:object_r:systemd_unit_file_t:s0   37 Oct 27 17:27 .
+drwxr-xr-x. 3 root root system_u:object_r:systemd_unit_file_t:s0 4096 Oct 27 17:28 ..
+lrwxrwxrwx. 1 root root system_u:object_r:systemd_unit_file_t:s0   26 May 13  2025 grub-boot-success.timer -> ../grub-boot-success.timer
+
+/lib/systemd/user-environment-generators:
+total 20
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0    48 Oct 27 17:27 .
+drwxr-xr-x. 15 root root system_u:object_r:lib_t:s0  4096 Oct 27 17:28 ..
+-rwxr-xr-x.  1 root root system_u:object_r:lib_t:s0 15640 Oct 10 17:13 30-systemd-environment-d-generator
+
+/lib/systemd/user-generators:
+total 40
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0    45 Oct 27 17:27 .
+drwxr-xr-x. 15 root root system_u:object_r:lib_t:s0  4096 Oct 27 17:28 ..
+-rwxr-xr-x.  1 root root system_u:object_r:lib_t:s0 36392 Oct 10 17:13 systemd-xdg-autostart-generator
+
+/lib/systemd/user-preset:
+total 16
+drwxr-xr-x.  2 root root system_u:object_r:lib_t:s0   94 Oct 27 17:27 .
+drwxr-xr-x. 15 root root system_u:object_r:lib_t:s0 4096 Oct 27 17:28 ..
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0  928 May 14  2025 90-default-user.preset
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0  580 Oct 31  2022 90-systemd.preset
+-rw-r--r--.  1 root root system_u:object_r:lib_t:s0   10 May 14  2025 99-default-disable.preset

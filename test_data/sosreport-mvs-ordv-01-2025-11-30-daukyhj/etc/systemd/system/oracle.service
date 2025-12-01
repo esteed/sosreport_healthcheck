@@ -1,0 +1,17 @@
+[Unit]
+Description=Oracle listener and auto start databases
+After=syslog.target network.target network-online.target remote-fs.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/home/oracle/bin/oracle-init start
+ExecStop=/home/oracle/bin/oracle-init stop
+#Enviroment=BOOTUP=serial
+#Enviroment=CONSOLETYPE=serial
+StandardOutput=syslog
+StandardError=syslog
+User=root
+Group=root
+[Install]
+WantedBy=multi-user.target

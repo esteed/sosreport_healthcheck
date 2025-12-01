@@ -1,0 +1,111 @@
+Control group /:
+-.slice
+├─user.slice (#919)
+│ → user.invocation_id: a1ddf0d78de44384990834a2ff7f6629
+│ → trusted.invocation_id: a1ddf0d78de44384990834a2ff7f6629
+│ └─user-1000.slice (#5476)
+│   → user.invocation_id: b30e135e7e68407e9694fdcfdd89999e
+│   → trusted.invocation_id: b30e135e7e68407e9694fdcfdd89999e
+│   ├─user@1000.service … (#5544)
+│   │ → user.delegate: 1
+│   │ → trusted.delegate: 1
+│   │ → user.invocation_id: 6f1a3e5952d84e9888068c341e99138b
+│   │ → trusted.invocation_id: 6f1a3e5952d84e9888068c341e99138b
+│   │ └─init.scope (#5578)
+│   │   ├─20971 /usr/lib/systemd/systemd --user
+│   │   └─20975 (sd-pam)
+│   ├─session-20.scope (#6144)
+│   │ ├─21771 sshd: esteed [priv]
+│   │ ├─21775 sshd: esteed@pts/1
+│   │ ├─21776 -bash
+│   │ └─23132 claude
+│   ├─session-18.scope (#5782)
+│   │ ├─21016 sshd: esteed [priv]
+│   │ ├─21020 sshd: esteed@pts/0
+│   │ └─21021 -bash
+│   └─session-21.scope (#6314)
+│     ├─25363 sshd: esteed [priv]
+│     ├─25368 sshd: esteed@pts/2
+│     ├─25370 -bash
+│     ├─27848 sudo sos report
+│     ├─27850 /usr/bin/python3 -s /sbin/sos report
+│     ├─28122 timeout 300s lsinitrd
+│     ├─28124 /usr/bin/bash /usr/bin/lsinitrd
+│     ├─28148 /usr/bin/bash /usr/bin/lsinitrd
+│     ├─28149 /usr/bin/bash /usr/bin/lsinitrd
+│     ├─28150 cpio --extract --verbose --quiet --to-stdout -- lib64/dracut/drac…
+│     ├─28153 /usr/lib/dracut/skipcpio /boot/initramfs-5.15.0-313.189.5.2.el9ue…
+│     ├─28154 gzip -cd --
+│     ├─28233 timeout 300s systemd-cgls
+│     ├─28234 timeout 300s parted -s /dev/sr0 unit s print
+│     ├─28236 systemd-cgls
+│     └─28237 parted -s /dev/sr0 unit s print
+├─init.scope (#19)
+│ └─1 /usr/lib/systemd/systemd --switched-root --system --deserialize 31
+└─system.slice (#53)
+  ├─irqbalance.service (#1989)
+  │ → user.invocation_id: 042f3ddfbfc94835917113c5182227b6
+  │ → trusted.invocation_id: 042f3ddfbfc94835917113c5182227b6
+  │ └─696 /usr/sbin/irqbalance
+  ├─NetworkManager-dispatcher.service (#2125)
+  │ → user.invocation_id: c39d3c90c21a43bca2fe32bbff6afb91
+  │ → trusted.invocation_id: c39d3c90c21a43bca2fe32bbff6afb91
+  │ └─710 /usr/libexec/nm-dispatcher --persist
+  ├─systemd-udevd.service … (#1599)
+  │ → user.delegate: 1
+  │ → trusted.delegate: 1
+  │ → user.invocation_id: 802e8a75cdcc4127b9f51a2153461f7b
+  │ → trusted.invocation_id: 802e8a75cdcc4127b9f51a2153461f7b
+  │ └─udev (#1633)
+  │   ├─  578 /usr/lib/systemd/systemd-udevd
+  │   ├─28213 /usr/lib/systemd/systemd-udevd
+  │   ├─28228 /usr/lib/systemd/systemd-udevd
+  │   └─28232 /usr/lib/systemd/systemd-udevd
+  ├─dbus-broker.service (#1887)
+  │ → user.invocation_id: ff67938e3a1f45b7a19bab7374fe23e6
+  │ → trusted.invocation_id: ff67938e3a1f45b7a19bab7374fe23e6
+  │ ├─692 /usr/bin/dbus-broker-launch --scope system --audit
+  │ └─693 dbus-broker --log 4 --controller 9 --machine-id f20e502270e94d1f9152a…
+  ├─chronyd.service (#2329)
+  │ → user.invocation_id: dd2110f6869a4be08fe8e7e16d059b46
+  │ → trusted.invocation_id: dd2110f6869a4be08fe8e7e16d059b46
+  │ └─748 /usr/sbin/chronyd -F 2
+  ├─auditd.service (#1819)
+  │ → user.invocation_id: 88024346820546829e618303674cf4e1
+  │ → trusted.invocation_id: 88024346820546829e618303674cf4e1
+  │ └─661 /sbin/auditd
+  ├─systemd-journald.service (#1293)
+  │ → user.invocation_id: b7849c48cecf4dd883488fb84520ea94
+  │ → trusted.invocation_id: b7849c48cecf4dd883488fb84520ea94
+  │ └─566 /usr/lib/systemd/systemd-journald
+  ├─sshd.service (#2193)
+  │ → user.invocation_id: c4526991aa7b45a3a1884821f9caa7ce
+  │ → trusted.invocation_id: c4526991aa7b45a3a1884821f9caa7ce
+  │ └─714 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+  ├─crond.service (#2261)
+  │ → user.invocation_id: ec6b766bab6e4283a98a819236b53bc8
+  │ → trusted.invocation_id: ec6b766bab6e4283a98a819236b53bc8
+  │ └─722 /usr/sbin/crond -n
+  ├─NetworkManager.service (#1921)
+  │ → user.invocation_id: 0da80f5aaf4d4b4aba7cdba880d3817a
+  │ → trusted.invocation_id: 0da80f5aaf4d4b4aba7cdba880d3817a
+  │ └─694 /usr/sbin/NetworkManager --no-daemon
+  ├─rsyslog.service (#2431)
+  │ → user.invocation_id: a3af6c28859440aab6e6af448026a9a8
+  │ → trusted.invocation_id: a3af6c28859440aab6e6af448026a9a8
+  │ └─731 /usr/sbin/rsyslogd -n
+  ├─mysqld.service (#2397)
+  │ → user.invocation_id: ba186de0308f4b8bb184fe0e24e298b1
+  │ → trusted.invocation_id: ba186de0308f4b8bb184fe0e24e298b1
+  │ └─797 /usr/sbin/mysqld
+  ├─system-getty.slice (#851)
+  │ → user.invocation_id: 1634eacd120849c8812d4fbbf52f646d
+  │ → trusted.invocation_id: 1634eacd120849c8812d4fbbf52f646d
+  │ └─getty@tty1.service (#2295)
+  │   → user.invocation_id: e2cbdcca898e4ee196ee0b011c75dcef
+  │   → trusted.invocation_id: e2cbdcca898e4ee196ee0b011c75dcef
+  │   └─723 /sbin/agetty -o -p -- \u --noclear - linux
+  └─systemd-logind.service (#2023)
+    → user.invocation_id: fda097ba5e654707ab5b6e432a93b79e
+    → trusted.invocation_id: fda097ba5e654707ab5b6e432a93b79e
+    └─697 /usr/lib/systemd/systemd-logind

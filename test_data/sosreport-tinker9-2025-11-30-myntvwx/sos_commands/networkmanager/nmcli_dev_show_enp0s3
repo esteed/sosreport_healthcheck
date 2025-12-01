@@ -1,0 +1,21 @@
+GENERAL.DEVICE:                         enp0s3
+GENERAL.TYPE:                           ethernet
+GENERAL.HWADDR:                         08:00:27:C8:A7:21
+GENERAL.MTU:                            1500
+GENERAL.STATE:                          100 (connected)
+GENERAL.CONNECTION:                     enp0s3
+GENERAL.CON-PATH:                       /org/freedesktop/NetworkManager/ActiveConnection/2
+WIRED-PROPERTIES.CARRIER:               on
+IP4.ADDRESS[1]:                         192.168.1.177/24
+IP4.GATEWAY:                            192.168.1.1
+IP4.ROUTE[1]:                           dst = 192.168.1.0/24, nh = 0.0.0.0, mt = 100
+IP4.ROUTE[2]:                           dst = 0.0.0.0/0, nh = 192.168.1.1, mt = 100
+IP4.DNS[1]:                             192.168.1.10
+IP4.DNS[2]:                             8.8.8.8
+IP4.DOMAIN[1]:                          localdomain
+IP6.ADDRESS[1]:                         fd7e:bfc8:f47c:1701:a00:27ff:fec8:a721/64
+IP6.ADDRESS[2]:                         fe80::a00:27ff:fec8:a721/64
+IP6.GATEWAY:                            --
+IP6.ROUTE[1]:                           dst = fe80::/64, nh = ::, mt = 1024
+IP6.ROUTE[2]:                           dst = fd7e:bfc8:f47c:1701::/64, nh = ::, mt = 100
+IP6.ROUTE[3]:                           dst = fd21:7013:b596:1::/64, nh = fe80::aaca:77ff:fe8d:c5da, mt = 100

@@ -1,0 +1,6 @@
+Name/IP Address            NP  NR  Span  Frequency  Freq Skew  Offset  Std Dev
+==============================================================================
+time.gslb.gravinoc.com      9   6  137m     -0.013      0.423  +3717us   720us
+ntp6.kernfusion.at         10   7  155m     +0.022      0.287  +5308us   397us
+nyc2.us.ntp.li              6   3   86m     +0.012      0.188  -1473us    82us
+x.ns.gin.ntt.net            6   3   86m     +0.106      0.584  -1200us   237us

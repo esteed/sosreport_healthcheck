@@ -1,0 +1,5 @@
+[device]
+managed=true
+connection-uuid=f85229ed-81fd-4c0e-bf3b-6106057d394a
+route-metric-default-effective=105
+route-metric-default-aspired=100

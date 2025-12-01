@@ -1,0 +1,28 @@
+java - status is auto.
+ link currently points to /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64/jre/bin/java
+/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64/jre/bin/java - family java-1.8.0-openjdk.x86_64 priority 1800472
+ slave jre: /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64/jre
+ slave alt-java: /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64/jre/bin/alt-java
+ slave jjs: /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64/jre/bin/jjs
+ slave keytool: /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64/jre/bin/keytool
+ slave orbd: /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64/jre/bin/orbd
+ slave pack200: /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64/jre/bin/pack200
+ slave rmid: /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64/jre/bin/rmid
+ slave rmiregistry: /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64/jre/bin/rmiregistry
+ slave servertool: /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64/jre/bin/servertool
+ slave tnameserv: /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64/jre/bin/tnameserv
+ slave policytool: /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64/jre/bin/policytool
+ slave unpack200: /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64/jre/bin/unpack200
+ slave java.1.gz: /usr/share/man/man1/java-java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64.1.gz
+ slave alt-java.1.gz: /usr/share/man/man1/alt-java-java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64.1.gz
+ slave jjs.1.gz: /usr/share/man/man1/jjs-java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64.1.gz
+ slave keytool.1.gz: /usr/share/man/man1/keytool-java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64.1.gz
+ slave orbd.1.gz: /usr/share/man/man1/orbd-java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64.1.gz
+ slave pack200.1.gz: /usr/share/man/man1/pack200-java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64.1.gz
+ slave rmid.1.gz: /usr/share/man/man1/rmid-java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64.1.gz
+ slave rmiregistry.1.gz: /usr/share/man/man1/rmiregistry-java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64.1.gz
+ slave servertool.1.gz: /usr/share/man/man1/servertool-java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64.1.gz
+ slave tnameserv.1.gz: /usr/share/man/man1/tnameserv-java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64.1.gz
+ slave policytool.1.gz: /usr/share/man/man1/policytool-java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64.1.gz
+ slave unpack200.1.gz: /usr/share/man/man1/unpack200-java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64.1.gz
+Current `best' version is /usr/lib/jvm/java-1.8.0-openjdk-1.8.0.472.b08-1.0.1.el8.x86_64/jre/bin/java.

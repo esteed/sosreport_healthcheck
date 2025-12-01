@@ -1,0 +1,102 @@
+Module                  Size  Used by
+bnx2i                  53248  0
+cnic                   61440  1 bnx2i
+uio                    24576  1 cnic
+nfsv3                  49152  1
+nfs                   319488  2 nfsv3
+fscache               376832  1 nfs
+raid1                  49152  2
+nbd                    49152  0
+ip6table_filter        16384  1
+ip6_tables             32768  1 ip6table_filter
+xt_owner               16384  2
+iptable_filter         16384  1
+ip_tables              32768  1 iptable_filter
+dm_service_time        16384  7
+iscsi_tcp              24576  30
+libiscsi_tcp           32768  1 iscsi_tcp
+libiscsi               61440  3 libiscsi_tcp,bnx2i,iscsi_tcp
+scsi_transport_iscsi   118784  5 libiscsi_tcp,bnx2i,iscsi_tcp,libiscsi
+bonding               176128  0
+rfkill                 28672  1
+cuse                   16384  1
+fuse                  122880  2 cuse
+vfat                   20480  1
+fat                    73728  1 vfat
+dm_multipath           32768  8 dm_service_time
+intel_rapl_msr         20480  0
+intel_rapl_common      28672  1 intel_rapl_msr
+ipmi_ssif              40960  0
+isst_if_common         16384  0
+skx_edac_common        20480  0
+nfit                   69632  1 skx_edac_common
+libnvdimm             172032  1 nfit
+x86_pkg_temp_thermal    20480  0
+intel_powerclamp       20480  0
+coretemp               20480  0
+mgag200                32768  0
+kvm_intel             286720  0
+i40iw                 192512  0
+drm_vram_helper        20480  1 mgag200
+ttm                   106496  1 drm_vram_helper
+drm_kms_helper        192512  3 mgag200
+ib_uverbs             135168  1 i40iw
+kvm                   720896  1 kvm_intel
+drm                   532480  5 drm_kms_helper,drm_vram_helper,mgag200,ttm
+mei_me                 40960  0
+ib_core               323584  2 i40iw,ib_uverbs
+ses                    20480  0
+syscopyarea            16384  1 drm_kms_helper
+irqbypass              16384  1 kvm
+sysfillrect            16384  1 drm_kms_helper
+ipmi_si                61440  0
+crc32_pclmul           16384  0
+pcspkr                 16384  0
+enclosure              16384  1 ses
+sysimgblt              16384  1 drm_kms_helper
+joydev                 28672  0
+mei                   110592  1 mei_me
+hpilo                  24576  0
+ipmi_devintf           20480  0
+fb_sys_fops            16384  1 drm_kms_helper
+hpwdt                  20480  0
+ioatdma                57344  0
+lpc_ich                24576  0
+intel_pch_thermal      16384  0
+ipmi_msghandler       106496  3 ipmi_devintf,ipmi_si,ipmi_ssif
+acpi_tad               16384  0
+acpi_power_meter       20480  0
+sch_fq_codel           20480  129
+binfmt_misc            24576  1
+nfsd                  434176  13
+nfs_acl                16384  2 nfsd,nfsv3
+lockd                 102400  3 nfsd,nfsv3,nfs
+auth_rpcgss            98304  1 nfsd
+grace                  16384  2 nfsd,lockd
+sunrpc                405504  27 nfsd,auth_rpcgss,lockd,nfsv3,nfs_acl,nfs
+nfs_ssc                16384  2 nfsd,nfs
+xfs                  1490944  8
+sd_mod                 53248  18
+crct10dif_pclmul       16384  1
+ghash_clmulni_intel    16384  0
+sg                     45056  0
+aesni_intel           372736  0
+glue_helper            16384  1 aesni_intel
+bnx2x                 757760  0
+crypto_simd            16384  1 aesni_intel
+igb                   225280  0
+uas                    28672  0
+smartpqi               86016  3
+i40e                  417792  1 i40iw
+mdio                   16384  1 bnx2x
+i2c_algo_bit           16384  2 igb,mgag200
+cryptd                 24576  2 crypto_simd,ghash_clmulni_intel
+scsi_transport_sas     40960  2 ses,smartpqi
+libcrc32c              16384  2 bnx2x,xfs
+usb_storage            77824  1 uas
+dca                    16384  2 igb,ioatdma
+wmi                    32768  0
+dm_mirror              24576  0
+dm_region_hash         20480  1 dm_mirror
+dm_log                 20480  2 dm_region_hash,dm_mirror
+dm_mod                135168  29 dm_multipath,dm_log,dm_mirror

@@ -1,0 +1,12 @@
+12:devices:/system.slice/nfsdcld.service
+11:pids:/system.slice/nfsdcld.service
+10:memory:/system.slice/nfsdcld.service
+9:blkio:/system.slice/nfsdcld.service
+8:freezer:/
+7:cpu,cpuacct:/
+6:net_cls,net_prio:/
+5:rdma:/
+4:hugetlb:/
+3:cpuset:/
+2:perf_event:/
+1:name=systemd:/system.slice/nfsdcld.service

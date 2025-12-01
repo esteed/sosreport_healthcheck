@@ -1,0 +1,56 @@
+Name:	oracle_3133740_
+Umask:	0022
+State:	S (sleeping)
+Tgid:	3133740
+Ngid:	0
+Pid:	3133740
+PPid:	1
+TracerPid:	0
+Uid:	54321	54321	54321	54321
+Gid:	54321	54321	54321	54321
+FDSize:	512
+Groups:	54321 54322 54323 54324 54325 54326 54330 
+NStgid:	3133740
+NSpid:	3133740
+NSpgid:	3133740
+NSsid:	3133740
+VmPeak:	21455668 kB
+VmSize:	21453620 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	   82708 kB
+VmRSS:	   79740 kB
+RssAnon:	    2244 kB
+RssFile:	   77496 kB
+RssShmem:	       0 kB
+VmData:	    6100 kB
+VmStk:	     264 kB
+VmExe:	  386560 kB
+VmLib:	   27336 kB
+VmPTE:	     668 kB
+VmSwap:	    2276 kB
+HugetlbPages:	  206848 kB
+CoreDumping:	0
+THP_enabled:	1
+Threads:	1
+SigQ:	1/1543438
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000016401207
+SigCgt:	00000003c9886cf8
+CapInh:	0000000000000000
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	0
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	ffffff
+Cpus_allowed_list:	0-23
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	62
+nonvoluntary_ctxt_switches:	0

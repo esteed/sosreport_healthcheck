@@ -1,0 +1,2519 @@
+Unit boot.automount could not be found.
+● tinker9
+    State: running
+    Units: 264 loaded (incl. loaded aliases)
+     Jobs: 0 queued
+   Failed: 0 units
+    Since: Fri 2025-11-28 06:47:34 CST; 2 days ago
+  systemd: 252-51.0.6.el9_6.2
+   CGroup: /
+           ├─init.scope
+           │ └─1 /usr/lib/systemd/systemd --switched-root --system --deserialize 31
+           ├─system.slice
+           │ ├─NetworkManager-dispatcher.service
+           │ │ └─710 /usr/libexec/nm-dispatcher --persist
+           │ ├─NetworkManager.service
+           │ │ └─694 /usr/sbin/NetworkManager --no-daemon
+           │ ├─auditd.service
+           │ │ └─661 /sbin/auditd
+           │ ├─chronyd.service
+           │ │ └─748 /usr/sbin/chronyd -F 2
+           │ ├─crond.service
+           │ │ └─722 /usr/sbin/crond -n
+           │ ├─dbus-broker.service
+           │ │ ├─692 /usr/bin/dbus-broker-launch --scope system --audit
+           │ │ └─693 dbus-broker --log 4 --controller 9 --machine-id f20e502270e94d1f9152a47b4f3194b7 --max-bytes 536870912 --max-fds 4096 --max-matches 131072 --audit
+           │ ├─irqbalance.service
+           │ │ └─696 /usr/sbin/irqbalance
+           │ ├─mysqld.service
+           │ │ └─797 /usr/sbin/mysqld
+           │ ├─rsyslog.service
+           │ │ └─731 /usr/sbin/rsyslogd -n
+           │ ├─sshd.service
+           │ │ └─714 "sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups"
+           │ ├─system-getty.slice
+           │ │ └─getty@tty1.service
+           │ │   └─723 /sbin/agetty -o "-p -- \\u" --noclear - linux
+           │ ├─systemd-hostnamed.service
+           │ │ └─29713 /usr/lib/systemd/systemd-hostnamed
+           │ ├─systemd-journald.service
+           │ │ └─566 /usr/lib/systemd/systemd-journald
+           │ ├─systemd-logind.service
+           │ │ └─697 /usr/lib/systemd/systemd-logind
+           │ └─systemd-udevd.service
+           │   └─udev
+           │     ├─  578 /usr/lib/systemd/systemd-udevd
+           │     ├─30972 /usr/lib/systemd/systemd-udevd
+           │     └─30985 /usr/lib/systemd/systemd-udevd
+           └─user.slice
+             └─user-1000.slice
+               ├─session-18.scope
+               │ ├─21016 "sshd: esteed [priv]"
+               │ ├─21020 "sshd: esteed@pts/0"
+               │ └─21021 -bash
+               ├─session-20.scope
+               │ ├─21771 "sshd: esteed [priv]"
+               │ ├─21775 "sshd: esteed@pts/1"
+               │ ├─21776 -bash
+               │ └─23132 claude
+               ├─session-21.scope
+               │ ├─25363 "sshd: esteed [priv]"
+               │ ├─25368 "sshd: esteed@pts/2"
+               │ ├─25370 -bash
+               │ ├─27848 sudo sos report
+               │ ├─27850 /usr/bin/python3 -s /sbin/sos report
+               │ ├─31056 timeout 180s rpm -qal
+               │ ├─31058 rpm -qal
+               │ ├─31158 timeout 300s systemctl status --all
+               │ └─31160 systemctl status --all
+               └─user@1000.service
+                 └─init.scope
+                   ├─20971 /usr/lib/systemd/systemd --user
+                   └─20975 "(sd-pam)"
+
+● proc-sys-fs-binfmt_misc.automount - Arbitrary Executable File Formats File System Automount Point
+     Loaded: loaded (/usr/lib/systemd/system/proc-sys-fs-binfmt_misc.automount; static)
+     Active: active (running) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+   Triggers: ● proc-sys-fs-binfmt_misc.mount
+      Where: /proc/sys/fs/binfmt_misc
+       Docs: https://docs.kernel.org/admin-guide/binfmt-misc.html
+             https://www.freedesktop.org/wiki/Software/systemd/APIFileSystems
+
+Nov 28 13:42:36 localhost.localdomain systemd[1]: proc-sys-fs-binfmt_misc.automount: Got automount request for /proc/sys/fs/binfmt_misc, triggered by 14138 (sos)
+
+● dev-cdrom.device - VBOX_CD-ROM
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:01.1-ata2-host2-target2:0:0-2:0:0:0-block-sr0.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:01.1/ata2/host2/target2:0:0/2:0:0:0/block/sr0
+
+● dev-disk-by\x2ddiskseq-1.device - VBOX_HARDDISK
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda
+
+● dev-disk-by\x2ddiskseq-3.device - VBOX_CD-ROM
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:01.1-ata2-host2-target2:0:0-2:0:0:0-block-sr0.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:01.1/ata2/host2/target2:0:0/2:0:0:0/block/sr0
+
+● dev-disk-by\x2did-ata\x2dVBOX_CD\x2dROM_VB2\x2d01700376.device - VBOX_CD-ROM
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:01.1-ata2-host2-target2:0:0-2:0:0:0-block-sr0.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:01.1/ata2/host2/target2:0:0/2:0:0:0/block/sr0
+
+● dev-disk-by\x2did-ata\x2dVBOX_HARDDISK_VB76152e8e\x2d9d60fee4.device - VBOX_HARDDISK
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda
+
+● dev-disk-by\x2did-ata\x2dVBOX_HARDDISK_VB76152e8e\x2d9d60fee4\x2dpart1.device - VBOX_HARDDISK 1
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda1.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda1
+
+● dev-disk-by\x2did-ata\x2dVBOX_HARDDISK_VB76152e8e\x2d9d60fee4\x2dpart2.device - VBOX_HARDDISK 2
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda2.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda2
+
+● dev-disk-by\x2did-dm\x2dname\x2dol_vbox\x2droot.device - /dev/disk/by-id/dm-name-ol_vbox-root
+    Follows: unit currently follows state of sys-devices-virtual-block-dm\x2d0.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+     Device: /sys/devices/virtual/block/dm-0
+
+● dev-disk-by\x2did-dm\x2duuid\x2dLVM\x2dWGnY0rd2fzsrwFB6ScVxpN3y818n6bt2wlneTqGcS5jbPDReCdLnO1t4ExEXnFTI.device - /dev/disk/by-id/dm-uuid-LVM-WGnY0rd2fzsrwFB6ScVxpN3y818n6bt2wlneTqGcS5jbPDReCdLnO1t4ExEXnFTI
+    Follows: unit currently follows state of sys-devices-virtual-block-dm\x2d0.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+     Device: /sys/devices/virtual/block/dm-0
+
+● dev-disk-by\x2did-lvm\x2dpv\x2duuid\x2dMfvpeX\x2dtNB3\x2dc9yo\x2dllKS\x2dJqoQ\x2dXfOP\x2dZzUtzv.device - VBOX_HARDDISK 2
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda2.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda2
+
+● dev-disk-by\x2did-scsi\x2d0ATA_VBOX_HARDDISK_VB76152e8e\x2d9d60fee4.device - VBOX_HARDDISK
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda
+
+● dev-disk-by\x2did-scsi\x2d0ATA_VBOX_HARDDISK_VB76152e8e\x2d9d60fee4\x2dpart1.device - VBOX_HARDDISK 1
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda1.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda1
+
+● dev-disk-by\x2did-scsi\x2d0ATA_VBOX_HARDDISK_VB76152e8e\x2d9d60fee4\x2dpart2.device - VBOX_HARDDISK 2
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda2.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda2
+
+● dev-disk-by\x2did-scsi\x2d1ATA_VBOX_HARDDISK_VB76152e8e\x2d9d60fee4.device - VBOX_HARDDISK
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda
+
+● dev-disk-by\x2did-scsi\x2d1ATA_VBOX_HARDDISK_VB76152e8e\x2d9d60fee4\x2dpart1.device - VBOX_HARDDISK 1
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda1.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda1
+
+● dev-disk-by\x2did-scsi\x2d1ATA_VBOX_HARDDISK_VB76152e8e\x2d9d60fee4\x2dpart2.device - VBOX_HARDDISK 2
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda2.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda2
+
+● dev-disk-by\x2did-scsi\x2dSATA_VBOX_HARDDISK_VB76152e8e\x2d9d60fee4.device - VBOX_HARDDISK
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda
+
+● dev-disk-by\x2did-scsi\x2dSATA_VBOX_HARDDISK_VB76152e8e\x2d9d60fee4\x2dpart1.device - VBOX_HARDDISK 1
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda1.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda1
+
+● dev-disk-by\x2did-scsi\x2dSATA_VBOX_HARDDISK_VB76152e8e\x2d9d60fee4\x2dpart2.device - VBOX_HARDDISK 2
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda2.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda2
+
+● dev-disk-by\x2dpartuuid-e0fd0285\x2d01.device - VBOX_HARDDISK 1
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda1.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda1
+
+● dev-disk-by\x2dpartuuid-e0fd0285\x2d02.device - VBOX_HARDDISK 2
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda2.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda2
+
+● dev-disk-by\x2dpath-pci\x2d0000:00:01.1\x2data\x2d2.0.device - VBOX_CD-ROM
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:01.1-ata2-host2-target2:0:0-2:0:0:0-block-sr0.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:01.1/ata2/host2/target2:0:0/2:0:0:0/block/sr0
+
+● dev-disk-by\x2dpath-pci\x2d0000:00:01.1\x2data\x2d2.device - VBOX_CD-ROM
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:01.1-ata2-host2-target2:0:0-2:0:0:0-block-sr0.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:01.1/ata2/host2/target2:0:0/2:0:0:0/block/sr0
+
+● dev-disk-by\x2dpath-pci\x2d0000:00:0d.0\x2data\x2d1.0.device - VBOX_HARDDISK
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda
+
+● dev-disk-by\x2dpath-pci\x2d0000:00:0d.0\x2data\x2d1.0\x2dpart1.device - VBOX_HARDDISK 1
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda1.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda1
+
+● dev-disk-by\x2dpath-pci\x2d0000:00:0d.0\x2data\x2d1.0\x2dpart2.device - VBOX_HARDDISK 2
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda2.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda2
+
+● dev-disk-by\x2dpath-pci\x2d0000:00:0d.0\x2data\x2d1.device - VBOX_HARDDISK
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda
+
+● dev-disk-by\x2dpath-pci\x2d0000:00:0d.0\x2data\x2d1\x2dpart1.device - VBOX_HARDDISK 1
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda1.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda1
+
+● dev-disk-by\x2dpath-pci\x2d0000:00:0d.0\x2data\x2d1\x2dpart2.device - VBOX_HARDDISK 2
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda2.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda2
+
+● dev-disk-by\x2duuid-1221f4bd\x2d3d52\x2d44aa\x2db0a0\x2d3688286d4efc.device - /dev/disk/by-uuid/1221f4bd-3d52-44aa-b0a0-3688286d4efc
+    Follows: unit currently follows state of sys-devices-virtual-block-dm\x2d0.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+     Device: /sys/devices/virtual/block/dm-0
+
+● dev-disk-by\x2duuid-904e93a5\x2dab77\x2d4633\x2dbd7a\x2d41482241a457.device - VBOX_HARDDISK 1
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda1.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda1
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Condition check resulted in VBOX_HARDDISK 1 being skipped.
+
+● dev-dm\x2d0.device - /dev/dm-0
+    Follows: unit currently follows state of sys-devices-virtual-block-dm\x2d0.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+     Device: /sys/devices/virtual/block/dm-0
+
+● dev-mapper-ol_vbox\x2droot.device - /dev/mapper/ol_vbox-root
+    Follows: unit currently follows state of sys-devices-virtual-block-dm\x2d0.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+     Device: /sys/devices/virtual/block/dm-0
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Found device /dev/mapper/ol_vbox-root.
+
+● dev-ol_vbox-root.device - /dev/ol_vbox/root
+    Follows: unit currently follows state of sys-devices-virtual-block-dm\x2d0.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+     Device: /sys/devices/virtual/block/dm-0
+
+● dev-rfkill.device - /dev/rfkill
+    Follows: unit currently follows state of sys-devices-virtual-misc-rfkill.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/virtual/misc/rfkill
+
+● dev-sda.device - VBOX_HARDDISK
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda
+
+● dev-sda1.device - VBOX_HARDDISK 1
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda1.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda1
+
+● dev-sda2.device - VBOX_HARDDISK 2
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda2.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda2
+
+● dev-snd-by\x2dpath-pci\x2d0000:00:05.0.device - /dev/snd/by-path/pci-0000:00:05.0
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:05.0-sound-card0-controlC0.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:05.0/sound/card0/controlC0
+
+● dev-snd-controlC0.device - /dev/snd/controlC0
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:05.0-sound-card0-controlC0.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:05.0/sound/card0/controlC0
+
+● dev-sr0.device - VBOX_CD-ROM
+    Follows: unit currently follows state of sys-devices-pci0000:00-0000:00:01.1-ata2-host2-target2:0:0-2:0:0:0-block-sr0.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:01.1/ata2/host2/target2:0:0/2:0:0:0/block/sr0
+
+● dev-ttyS0.device - /dev/ttyS0
+    Follows: unit currently follows state of sys-devices-platform-serial8250-tty-ttyS0.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/platform/serial8250/tty/ttyS0
+
+● dev-ttyS1.device - /dev/ttyS1
+    Follows: unit currently follows state of sys-devices-platform-serial8250-tty-ttyS1.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/platform/serial8250/tty/ttyS1
+
+● dev-ttyS2.device - /dev/ttyS2
+    Follows: unit currently follows state of sys-devices-platform-serial8250-tty-ttyS2.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/platform/serial8250/tty/ttyS2
+
+● dev-ttyS3.device - /dev/ttyS3
+    Follows: unit currently follows state of sys-devices-platform-serial8250-tty-ttyS3.device
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/platform/serial8250/tty/ttyS3
+
+● sys-devices-pci0000:00-0000:00:01.1-ata2-host2-target2:0:0-2:0:0:0-block-sr0.device - VBOX_CD-ROM
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:01.1/ata2/host2/target2:0:0/2:0:0:0/block/sr0
+
+● sys-devices-pci0000:00-0000:00:03.0-net-enp0s3.device - 82540EM Gigabit Ethernet Controller (PRO/1000 MT Desktop Adapter)
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:03.0/net/enp0s3
+
+● sys-devices-pci0000:00-0000:00:05.0-sound-card0-controlC0.device - /sys/devices/pci0000:00/0000:00:05.0/sound/card0/controlC0
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:05.0/sound/card0/controlC0
+
+● sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda1.device - VBOX_HARDDISK 1
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda1
+
+● sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda-sda2.device - VBOX_HARDDISK 2
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda/sda2
+
+● sys-devices-pci0000:00-0000:00:0d.0-ata3-host1-target1:0:0-1:0:0:0-block-sda.device - VBOX_HARDDISK
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:0d.0/ata3/host1/target1:0:0/1:0:0:0/block/sda
+
+● sys-devices-platform-serial8250-tty-ttyS0.device - /sys/devices/platform/serial8250/tty/ttyS0
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/platform/serial8250/tty/ttyS0
+
+● sys-devices-platform-serial8250-tty-ttyS1.device - /sys/devices/platform/serial8250/tty/ttyS1
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/platform/serial8250/tty/ttyS1
+
+● sys-devices-platform-serial8250-tty-ttyS2.device - /sys/devices/platform/serial8250/tty/ttyS2
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/platform/serial8250/tty/ttyS2
+
+● sys-devices-platform-serial8250-tty-ttyS3.device - /sys/devices/platform/serial8250/tty/ttyS3
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/platform/serial8250/tty/ttyS3
+
+● sys-devices-virtual-block-dm\x2d0.device - /sys/devices/virtual/block/dm-0
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+     Device: /sys/devices/virtual/block/dm-0
+
+● sys-devices-virtual-misc-rfkill.device - /sys/devices/virtual/misc/rfkill
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/virtual/misc/rfkill
+
+● sys-module-configfs.device - /sys/module/configfs
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/module/configfs
+
+● sys-module-fuse.device - /sys/module/fuse
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/module/fuse
+
+● sys-subsystem-net-devices-enp0s3.device - 82540EM Gigabit Ethernet Controller (PRO/1000 MT Desktop Adapter)
+     Loaded: loaded
+     Active: active (plugged) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+     Device: /sys/devices/pci0000:00/0000:00:03.0/net/enp0s3
+
+● -.mount - Root Mount
+     Loaded: loaded (/etc/fstab; generated)
+     Active: active (mounted)
+      Where: /
+       What: /dev/mapper/ol_vbox-root
+       Docs: man:fstab(5)
+             man:systemd-fstab-generator(8)
+
+● boot.mount - /boot
+     Loaded: loaded (/etc/fstab; generated)
+     Active: active (mounted) since Fri 2025-11-28 06:47Unit home.mount could not be found.
+:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Where: /boot
+       What: /dev/sda1
+       Docs: man:fstab(5)
+             man:systemd-fstab-generator(8)
+      Tasks: 0 (limit: 99150)
+     Memory: 8.0K
+        CPU: 3ms
+     CGroup: /system.slice/boot.mount
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Mounting /boot...
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Mounted /boot.
+
+● dev-hugepages.mount - Huge Pages File System
+     Loaded: loaded (/usr/lib/systemd/system/dev-hugepages.mount; static)
+     Active: active (mounted) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Where: /dev/hugepages
+       What: hugetlbfs
+       Docs: https://docs.kernel.org/admin-guide/mm/hugetlbpage.html
+             https://www.freedesktop.org/wiki/Software/systemd/APIFileSystems
+      Tasks: 0 (limit: 99150)
+     Memory: 52.0K
+        CPU: 1ms
+     CGroup: /dev-hugepages.mount
+
+● dev-mqueue.mount - POSIX Message Queue File System
+     Loaded: loaded (/usr/lib/systemd/system/dev-mqueue.mount; static)
+     Active: active (mounted) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Where: /dev/mqueue
+       What: mqueue
+       Docs: man:mq_overview(7)
+             https://www.freedesktop.org/wiki/Software/systemd/APIFileSystems
+      Tasks: 0 (limit: 99150)
+     Memory: 4.0K
+        CPU: 1ms
+     CGroup: /dev-mqueue.mount
+
+● proc-sys-fs-binfmt_misc.mount - Arbitrary Executable File Formats File System
+     Loaded: loaded (/usr/lib/systemd/system/proc-sys-fs-binfmt_misc.mount; disabled; preset: disabled)
+     Active: active (mounted) since Fri 2025-11-28 13:42:36 CST; 2 days ago
+      Until: Fri 2025-11-28 13:42:36 CST; 2 days ago
+TriggeredBy: ● proc-sys-fs-binfmt_misc.automount
+      Where: /proc/sys/fs/binfmt_misc
+       What: binfmt_misc
+       Docs: https://docs.kernel.org/admin-guide/binfmt-misc.html
+             https://www.freedesktop.org/wiki/Software/systemd/APIFileSystems
+      Tasks: 0 (limit: 99150)
+     Memory: 8.0K
+        CPU: 1ms
+     CGroup: /proc-sys-fs-binfmt_misc.mount
+
+Nov 28 13:42:36 localhost.localdomain systemd[1]: Mounting Arbitrary Executable File Formats File System...
+Nov 28 13:42:36 localhost.localdomain systemd[1]: Mounted Arbitrary Executable File Formats File System.
+
+● run-credentials-systemd\x2dsysctl.service.mount - /run/credentials/systemd-sysctl.service
+     Loaded: loaded (/proc/self/mountinfo)
+     Active: active (mounted) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Where: /run/credentials/systemd-sysctl.service
+       What: none
+
+● run-credentials-systemd\x2dtmpfiles\x2dsetup.service.mount - /run/credentials/systemd-tmpfiles-setup.service
+     Loaded: loaded (/proc/self/mountinfo)
+     Active: active (mounted) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Where: /run/credentials/systemd-tmpfiles-setup.service
+       What: none
+
+● run-credentials-systemd\x2dtmpfiles\x2dsetup\x2ddev.service.mount - /run/credentials/systemd-tmpfiles-setup-dev.service
+     Loaded: loaded (/proc/self/mountinfo)
+     Active: active (mounted) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Where: /run/credentials/systemd-tmpfiles-setup-dev.service
+       What: none
+
+● run-user-1000.mount - /run/user/1000
+     Loaded: loaded (/proc/self/mountinfo)
+     Active: active (mounted) since Sun 2025-11-30 18:42:17 CST; 27min ago
+      Until: Sun 2025-11-30 18:42:17 CST; 27min ago
+      Where: /run/user/1000
+       What: tmpfs
+
+● sys-fs-fuse-connections.mount - FUSE Control File System
+     Loaded: loaded (/usr/lib/systemd/system/sys-fs-fuse-connections.mount; static)
+     Active: active (mounted) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Where: /sys/fs/fuse/connections
+       What: fusectl
+       Docs: https://docs.kernel.org/filesyUnit sysroot.mount could not be found.
+stems/fuse.html
+             https://www.freedesktop.org/wiki/Software/systemd/APIFileSystems
+      Tasks: 0 (limit: 99150)
+     Memory: 8.0K
+        CPU: 1ms
+     CGroup: /sys-fs-fuse-connections.mount
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Mounting FUSE Control File System...
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Mounted FUSE Control File System.
+
+● sys-kernel-config.mount - Kernel Configuration File System
+     Loaded: loaded (/proc/self/mountinfo; static)
+     Active: active (mounted) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Where: /sys/kernel/config
+       What: configfs
+       Docs: https://docs.kernel.org/filesystems/configfs.html
+             https://www.freedesktop.org/wiki/Software/systemd/APIFileSystems
+
+● sys-kernel-debug-tracing.mount - /sys/kernel/debug/tracing
+     Loaded: loaded (/proc/self/mountinfo)
+     Active: active (mounted) since Fri 2025-11-28 13:42:35 CST; 2 days ago
+      Until: Fri 2025-11-28 13:42:35 CST; 2 days ago
+      Where: /sys/kernel/debug/tracing
+       What: tracefs
+
+● sys-kernel-debug.mount - Kernel Debug File System
+     Loaded: loaded (/usr/lib/systemd/system/sys-kernel-debug.mount; static)
+     Active: active (mounted) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Where: /sys/kernel/debug
+       What: debugfs
+       Docs: https://docs.kernel.org/filesystems/debugfs.html
+             https://www.freedesktop.org/wiki/Software/systemd/APIFileSystems
+      Tasks: 0 (limit: 99150)
+     Memory: 4.0K
+        CPU: 1ms
+     CGroup: /sys-kernel-debug.mount
+
+● sys-kernel-tracing.mount - Kernel Trace File System
+     Loaded: loaded (/usr/lib/systemd/system/sys-kernel-tracing.mount; static)
+     Active: active (mounted) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Where: /sys/kernel/tracing
+       What: tracefs
+       Docs: https://docs.kernel.org/trace/ftrace.html
+             https://www.freedesktop.org/wiki/Software/systemd/APIFileSystems
+      Tasks: 0 (limit: 99150)
+     Memory: 4.0K
+        CPU: 1ms
+     CGroup: /sys-kernel-tracing.mount
+
+○ tmp.mount - Temporary Directory /tmp
+     Loaded: loaded (/usr/lib/systemd/system/tmp.mount; disabled; preset: disabled)
+     Active: inactive (dead)
+      Where: /tmp
+       What: tmpfs
+       Docs: https://systemd.io/TEMPORARY_DIRECTORIES
+             man:file-hierarchy(7)
+             https://www.freedesktop.org/wiki/Software/systemd/APIFileSystems
+
+● systemd-ask-password-console.path - Dispatch Password Requests to Console Directory Watch
+     Loaded: loaded (/usr/lib/systemd/system/systemd-ask-password-console.path; static)
+     Active: active (waiting) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+   Triggers: ● systemd-ask-password-console.service
+       Docs: man:systemd-ask-password-console.path(8)
+
+● systemd-ask-password-wall.path - Forward Password Requests to Wall Directory Watch
+     Loaded: loaded (/usr/lib/systemd/system/systemd-ask-password-wall.path; static)
+     Active: active (waiting) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+   Triggers: ● systemd-ask-password-wall.service
+       Docs: man:systemd-ask-password-wall.path(8)
+
+● init.scope - System and Service Manager
+     Loaded: loaded
+  Transient: yes
+     Active: active (running) since Fri 2025-11-28 06:47:31 CST; 2 days ago
+       Docs: man:systemd(1)
+
+Nov 30 19:01:29 tinker9 systemd[1]: Started Hostname Service.
+Nov 30 19:01:59 tinker9 systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Nov 30 19:04:44 tinker9 systemd[1]: Starting Hostname Service...
+Nov 30 19:04:44 tinker9 systemd[1]: Started Hostname Service.
+Nov 30 19:05:14 tinker9 systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Nov 30 19:06:24 tinker9 systemd[1]: Starting Hostname Service...
+Nov 30 19:06:24 tinker9 systemd[1]: Started Hostname Service.
+Nov 30 19:06:59 tinker9 systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Nov 30 19:09:53 tinker9 systemd[1]: Starting Hostname Service...
+Nov 30 19:09:53 tinker9 systemd[1]: Started Hostname Service.
+
+● session-18.scope - Session 18 of User esteed
+     Loaded: loaded (/run/systemd/transient/session-18.scope; transient)
+  Transient: yes
+     Active: active (running) since Sun 2025-11-30 18:42:33 CST; 27min ago
+      Tasks: 3
+     Memory: 1.6M
+        CPU: 41ms
+     CGroup: /user.slice/user-1000.slice/session-18.scope
+             ├─21016 "sshd: esteed [priv]"
+             ├─21020 "sshd: esteed@pts/0"
+             └─21021 -bash
+
+Nov 30 18:42:33 tinker9 systemd[1]: Started Session 18 of User esteed.
+
+● session-20.scope - Session 20 of User esteed
+     Loaded: loaded (/run/systemd/transient/session-20.scope; transient)
+  Transient: yes
+     Active: active (running) since Sun 2025-11-30 18:53:03 CST; 16min ago
+      Tasks: 14
+     Memory: 653.9M
+        CPU: 1min 17.327s
+     CGroup: /user.slice/user-1000.slice/session-20.scope
+             ├─21771 "sshd: esteed [priv]"
+             ├─21775 "sshd: esteed@pts/1"
+             ├─21776 -bash
+             └─23132 claude
+
+Nov 30 18:53:03 tinker9 systemd[1]: Started Session 20 of User esteed.
+
+● session-21.scope - Session 21 of User esteed
+     Loaded: loaded (/run/systemd/transient/session-21.scope; transient)
+  Transient: yes
+     Active: active (running) since Sun 2025-11-30 19:01:29 CST; 8min ago
+      Tasks: 15
+     Memory: 151.7M
+        CPU: 32.138s
+     CGroup: /user.slice/user-1000.slice/session-21.scope
+             ├─25363 "sshd: esteed [priv]"
+             ├─25368 "sshd: esteed@pts/2"
+             ├─25370 -bash
+             ├─27848 sudo sos report
+             ├─27850 /usr/bin/python3 -s /sbin/sos report
+             ├─31056 timeout 180s rpm -qal
+             ├─31058 rpm -qal
+             ├─31158 timeout 300s systemctl status --all
+             └─31160 systemctl status --all
+
+Nov 30 19:09:26 tinker9 sudo[27840]: pam_unix(sudo:session): session opened for user root(uid=0) by esteed(uid=1000)
+Nov 30 19:09:26 tinker9 sudo[27840]: pam_unix(sudo:session): session closed for user root
+Nov 30 19:09:37 tinker9 sudo[27845]:   esteed : TTY=pts/2 ; PWD=/var/tmp ; USER=root ; COMMAND=/bin/rm -rf sosreport-localhost-2025-11-28-jirtnxj/
+Nov 30 19:09:37 tinker9 sudo[27845]: pam_unix(sudo:session): session opened for user root(uid=0) by esteed(uid=1000)
+Nov 30 19:09:37 tinker9 sudo[27845]: pam_unix(sudo:session): session closed for user root
+Nov 30 19:09:41 tinker9 sudo[27848]:   esteed : TTY=pts/2 ; PWD=/var/tmp ; USER=root ; COMMAND=/sbin/sos report
+Nov 30 19:09:41 tinker9 sudo[27848]: pam_unix(sudo:session): session opened for user root(uid=0) by esteed(uid=1000)
+Nov 30 19:09:47 tinker9 crontab[28251]: (root) LIST (root)
+Nov 30 19:09:48 tinker9 dracut[28423]: dracut-057-88.git20250311.0.1.el9_6
+Nov 30 19:09:48 tinker9 dracut[28425]: Executing: /usr/bin/dracut --list-modules
+
+● auditd.service - Security Auditing Service
+     Loaded: loaded (/usr/lib/systemd/system/auditd.service; enabled; preset: enabled)
+     Active: active (running) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:auditd(8)
+             https://github.com/linux-audit/audit-documentation
+    Process: 660 ExecStart=/sbin/auditd (code=exited, status=0/SUCCESS)
+    Process: 666 ExecStartPost=/sbin/augenrules --load (code=exited, status=0/SUCCESS)
+   Main PID: 661 (auditd)
+      Tasks: 2 (limit: 99150)
+     Memory: 4.9M
+        CPU: 137ms
+     CGroup: /system.slice/auditd.service
+             └─661 /sbin/auditd
+
+Nov 28 06:47:35 localhost.localdomain augenrules[684]: enabled 1
+Nov 28 06:47:35 localhost.localdomain augenrules[684]: failure 1
+Nov 28 06:47:35 localhost.localdomain augenrules[684]: pid 661
+Nov 28 06:47:35 localhost.localdomain augenrules[684]: rate_limit 0
+Nov 28 06:47:35 localhost.localdomain augenrules[684]: backlog_limit 8192
+Nov 28 06:47:35 localhost.localdomain augenrules[684]: lost 0
+Nov 28 06:47:35 localhost.Unit autofs.service could not be found.
+Unit display-manager.service could not be found.
+localdomain augenrules[684]: backlog 0
+Nov 28 06:47:35 localhost.localdomain augenrules[684]: backlog_wait_time 60000
+Nov 28 06:47:35 localhost.localdomain augenrules[684]: backlog_wait_time_actual 0
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Started Security Auditing Service.
+
+● chronyd.service - NTP client/server
+     Loaded: loaded (/usr/lib/systemd/system/chronyd.service; enabled; preset: enabled)
+     Active: active (running) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:chronyd(8)
+             man:chrony.conf(5)
+    Process: 728 ExecStart=/usr/sbin/chronyd $OPTIONS (code=exited, status=0/SUCCESS)
+   Main PID: 748 (chronyd)
+      Tasks: 1 (limit: 99150)
+     Memory: 1.6M
+        CPU: 252ms
+     CGroup: /system.slice/chronyd.service
+             └─748 /usr/sbin/chronyd -F 2
+
+Nov 28 06:47:35 localhost.localdomain chronyd[748]: Loaded 0 symmetric keys
+Nov 28 06:47:35 localhost.localdomain chronyd[748]: Using right/UTC timezone to obtain leap second data
+Nov 28 06:47:35 localhost.localdomain chronyd[748]: Frequency -25.730 +/- 0.016 ppm read from /var/lib/chrony/drift
+Nov 28 06:47:35 localhost.localdomain chronyd[748]: Loaded seccomp filter (level 2)
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Started NTP client/server.
+Nov 28 06:47:40 localhost.localdomain chronyd[748]: Selected source 149.248.12.167 (2.pool.ntp.org)
+Nov 28 06:47:40 localhost.localdomain chronyd[748]: System clock wrong by 1.215808 seconds
+Nov 28 06:47:41 localhost.localdomain chronyd[748]: System clock was stepped by 1.215808 seconds
+Nov 28 06:47:41 localhost.localdomain chronyd[748]: System clock TAI offset set to 37 seconds
+Nov 28 06:54:11 localhost.localdomain chronyd[748]: Selected source 144.202.0.197 (2.pool.ntp.org)
+
+● crond.service - Command Scheduler
+     Loaded: loaded (/usr/lib/systemd/system/crond.service; enabled; preset: enabled)
+     Active: active (running) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+   Main PID: 722 (crond)
+      Tasks: 1 (limit: 99150)
+     Memory: 1.3M
+        CPU: 1.159s
+     CGroup: /system.slice/crond.service
+             └─722 /usr/sbin/crond -n
+
+Nov 30 17:01:01 localhost.localdomain run-parts[20880]: (/etc/cron.hourly) starting 0anacron
+Nov 30 17:01:01 localhost.localdomain run-parts[20886]: (/etc/cron.hourly) finished 0anacron
+Nov 30 17:01:01 localhost.localdomain CROND[20876]: (root) CMDEND (run-parts /etc/cron.hourly)
+Nov 30 18:01:01 localhost.localdomain CROND[20939]: (root) CMD (run-parts /etc/cron.hourly)
+Nov 30 18:01:01 localhost.localdomain run-parts[20942]: (/etc/cron.hourly) starting 0anacron
+Nov 30 18:01:01 localhost.localdomain CROND[20938]: (root) CMDEND (run-parts /etc/cron.hourly)
+Nov 30 19:01:01 tinker9 CROND[25334]: (root) CMD (run-parts /etc/cron.hourly)
+Nov 30 19:01:01 tinker9 run-parts[25337]: (/etc/cron.hourly) starting 0anacron
+Nov 30 19:01:01 tinker9 run-parts[25343]: (/etc/cron.hourly) finished 0anacron
+Nov 30 19:01:01 tinker9 CROND[25333]: (root) CMDEND (run-parts /etc/cron.hourly)
+
+● dbus-broker.service - D-Bus System Message Bus
+     Loaded: loaded (/usr/lib/systemd/system/dbus-broker.service; enabled; preset: enabled)
+     Active: active (running) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+TriggeredBy: ● dbus.socket
+       Docs: man:dbus-broker-launch(1)
+   Main PID: 692 (dbus-broker-lau)
+      Tasks: 2 (limit: 99150)
+     Memory: 2.1M
+        CPU: 308ms
+     CGroup: /system.slice/dbus-broker.service
+             ├─692 /usr/bin/dbus-broker-launch --scope system --audit
+             └─693 dbus-broker --log 4 --controller 9 --machine-id f20e502270e94d1f9152a47b4f3194b7 --max-bytes 536870912 --max-fds 4096 --max-matches 131072 --audit
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Starting D-Bus System Message Bus...
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Started D-Bus System Message Bus.
+Nov 28 06:47:35 localhost.localdomain dbus-broker-lau[692]: Ready
+
+○ dm-event.service - Device-mapper event daemon
+     Loaded: loaded (/usr/lib/systemd/system/dm-event.service; static)
+     Active: inactive (dead)
+TriggeredBy: ● dm-event.socket
+       Docs: man:dmeventd(8)
+
+○ dnf-makecache.service - dnf makecache
+     Loaded: loaded (/usr/lib/systemd/system/dnf-makecache.service; static)
+     Active: inactive (dead) since Sun 2025-11-30 17:33:14 CST; 1h 36min ago
+TriggeredBy: ● dnf-makecache.timer
+    Process: 20895 ExecStart=/usr/bin/dnf makecache --timer (code=exited, status=0/SUCCESS)
+   Main PID: 20895 (code=exited, status=0/SUCCESS)
+        CPU: 1.211s
+
+Nov 30 17:33:13 localhost.localdomain dnf[20895]: MySQL 8.0 Community Server                       36 kB/s | 3.0 kB     00:00
+Nov 30 17:33:13 localhost.localdomain dnf[20895]: MySQL Connectors Community                       78 kB/s | 3.0 kB     00:00
+Nov 30 17:33:13 localhost.localdomain dnf[20895]: MySQL Tools Community                            88 kB/s | 3.0 kB     00:00
+Nov 30 17:33:13 localhost.localdomain dnf[20895]: Oracle Linux 9 BaseOS Latest (x86_64)            38 kB/s | 4.3 kB     00:00
+Nov 30 17:33:13 localhost.localdomain dnf[20895]: Oracle Linux 9 Application Stream Packages (x86  63 kB/s | 4.5 kB     00:00
+Nov 30 17:33:13 localhost.localdomain dnf[20895]: Oracle Linux 9 UEK Release 7 (x86_64)            55 kB/s | 3.5 kB     00:00
+Nov 30 17:33:14 localhost.localdomain dnf[20895]: Metadata cache created.
+Nov 30 17:33:14 localhost.localdomain systemd[1]: dnf-makecache.service: Deactivated successfully.
+Nov 30 17:33:14 localhost.localdomain systemd[1]: Finished dnf makecache.
+Nov 30 17:33:14 localhost.localdomain systemd[1]: dnf-makecache.service: Consumed 1.211s CPU time.
+
+○ dracut-cmdline.service - dracut cmdline hook
+     Loaded: loaded (/usr/lib/systemd/system/dracut-cmdline.service; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+   Duration: 2.304s
+       Docs: man:dracut-cmdline.service(8)
+             man:dracut.bootup(7)
+   Main PID: 182 (code=exited, status=0/SUCCESS)
+        CPU: 57ms
+
+Nov 28 06:47:32 localhost.localdomain systemd[1]: Starting dracut cmdline hook...
+Nov 28 06:47:32 localhost.localdomain dracut-cmdline[182]: dracut-9.6 dracut-057-88.git20250311.0.1.el9_6
+Nov 28 06:47:32 localhost.localdomain dracut-cmdline[182]: Using kernel command line parameters:    BOOT_IMAGE=(hd0,msdos1)/vmlinuz-5.15.0-313.189.5.2.el9uek.x86_64 root=/dev/mapper/ol_vbox-root ro crashkernel=1G-64G:448M,64G-:512M rd.lvm.lv=ol_vbox/root selinux=0
+Nov 28 06:47:32 localhost.localdomain systemd[1]: Finished dracut cmdline hook.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: dracut-cmdline.service: Deactivated successfully.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Stopped dracut cmdline hook.
+
+○ dracut-initqueue.service - dracut initqueue hook
+     Loaded: loaded (/usr/lib/systemd/system/dracut-initqueue.service; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+   Duration: 259ms
+       Docs: man:dracut-initqueue.service(8)
+             man:dracut.bootup(7)
+   Main PID: 314 (code=exited, status=0/SUCCESS)
+        CPU: 76ms
+
+Nov 28 06:47:32 localhost.localdomain systemd[1]: Starting dracut initqueue hook...
+Nov 28 06:47:34 localhost.localdomain dracut-initqueue[448]: Scanning devices sda2  for LVM logical volumes ol_vbox/root
+Nov 28 06:47:34 localhost.localdomain dracut-initqueue[448]:   ol_vbox/root linear
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Finished dracut initqueue hook.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: dracut-initqueue.service: Deactivated successfully.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Stopped dracut initqueue hook.
+
+○ dracut-mount.service - dracut mount hook
+     Loaded: loaded (/usr/lib/systemd/system/dracut-mount.service; static)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:dracut-mount.service(8)
+             man:dracut.bootup(7)
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: dracut mount hook was skipped because no trigger condition checks were met.
+
+○ dracut-pre-mount.service - dracut pre-mount hook
+     Loaded: loaded (/usr/lib/systemd/system/dracut-pre-mount.service; static)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:dracut-pre-mount.service(8)
+             man:dracut.bootup(7)
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: dracut pre-mount hook was skipped because no trigger condition checks were met.
+
+○ dracut-pre-pivot.service - dracut pre-pivot and cleanup hook
+     Loaded: loaded (/usr/lib/systemd/system/dracut-pre-pivot.service; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+   Duration: 8ms
+       Docs: man:dracut-pre-pivot.service(8)
+             man:dracut.bootup(7)
+   Main PID: 500 (code=exited, status=0/SUCCESS)
+        CPU: 33ms
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Starting dracut pre-pivot and cleanup hook...
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Finished dracut pre-pivot and cleanup hook.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: dracut-pre-pivot.service: Deactivated successfully.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Stopped dracut pre-pivot and cleanup hook.
+
+○ dracut-pre-trigger.service - dracut pre-trigger hook
+     Loaded: loaded (/usr/lib/systemd/system/dracut-pre-trigger.service; static)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:32 CST; 2 days ago
+       Docs: man:dracut-pre-trigger.service(8)
+             man:dracut.bootup(7)
+
+Nov 28 06:47:32 localhost.localdomain systemd[1]: dracut pre-trigger hook was skipped because no trigger condition checks were met.
+
+○ dracut-pre-udev.service - dracut pre-udev hook
+     Loaded: loaded (/usr/lib/systemd/system/dracut-pre-udev.service; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+   Duration: 2.255s
+       Docs: man:dracut-pre-udev.service(8)
+             man:dracut.bootup(7)
+   Main PID: 264 (code=exited, status=0/SUCCESS)
+        CPU: 47ms
+
+Nov 28 06:47:32 localhost.localdomain systemd[1]: Starting dracut pre-udev hook...
+Nov 28 06:47:32 localhost.localdomain systemd[1]: Finished dracut pre-udev hook.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: dracut-pre-udev.service: Deactivated successfully.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Stopped dracut pre-udev hook.
+
+○ dracut-shutdown-onfailure.service - Service executing upon dracut-shutdown failure to perform cleanup
+     Loaded: loaded (/usr/lib/systemd/system/dracut-shutdown-onfailure.service; static)
+     Active: inactive (dead)
+       Docs: man:dracut-shutdown.service(8)
+
+● dracut-shutdown.service - Restore /run/initramfs on shutdown
+     Loaded: loaded (/usr/lib/systemd/system/dracut-shutdown.service; static)
+     Active: active (exited) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:dracut-shutdown.service(8)
+    Process: 695 ExecStart=/bin/true (code=exited, status=0/SUCCESS)
+   Main PID: 695 (code=exited, status=0/SUCCESS)
+        CPU: 1ms
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Starting Restore /run/initramfs on shutdown...
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Finished Restore /run/initramfs on shutdown.
+
+○ emergency.service - Emergency Shell
+     Loaded: loaded (/usr/lib/systemd/system/emergency.service; static)
+     Active: inactive (dead)
+       Docs: man:sulogin(8)
+
+● getty@tty1.service - Getty on tty1
+     Loaded: loaded (/usr/lib/systemd/system/getty@.service; enabled; preset: enabled)
+     Active: active (running) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:agetty(8)
+             man:systemd-getty-generator(8)
+             http://0pointer.de/blog/projects/serial-console.html
+   Main PID: 723 (agetty)
+      Tasks: 1 (limit: 99150)
+     Memory: 272.0K
+        CPU: 2ms
+     CGroup: /system.slice/system-getty.slice/getty@tty1.service
+             └─723 /sbin/agetty -o "-p -- \\u" --noclear - linux
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Started Getty on tty1.
+
+○ initrd-cleanup.service - Cleaning Up and Shutting Down Daemons
+     Loaded: loaded (/usr/lib/systemd/system/initrd-cleanup.service; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+   Main PID: 533 (code=exited, status=0/SUCCESS)
+        CPU: 6ms
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Starting Cleaning Up and Shutting Down Daemons...
+Nov 28 06:47:34 localhost.localdomain systemd[1]: initrd-cleanup.service: Deactivated successfully.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Finished Cleaning Up and Shutting Down Daemons.
+
+○ initrd-parse-etc.service - Mountpoints Configured in the Real Root
+     Loaded: loaded (/usr/lib/systemd/system/initrd-parse-etc.service; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+   Main PID: 499 (code=exited, status=0/SUCCESS)
+        CPU: 8ms
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Starting Mountpoints Configured in the Real Root...
+Nov 28 06:47:34 localhost.localdomain systemd[1]: initrd-parse-etc.service: Deactivated successfully.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Finished Mountpoints Configured in the Real Root.
+
+○ initrd-switch-root.service - Switch Root
+     Loaded: loaded (/usr/lib/systemd/system/initrd-switch-root.service; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+    Process: 535 ExecStart=systemctl --no-block switch-root /sysroot (code=exited, status=0/SUCCESS)
+   Main PID: 535 (code=exited, status=0/SUCCESS)
+        CPU: 3ms
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Starting Switch Root...
+
+○ initrd-udevadm-cleanup-db.service - Cleanup udev Database
+     Loaded: loaded (/usr/lib/systemd/system/initrd-udevadm-cleanup-db.service; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+   Main PID: 534 (code=exited, status=0/SUCCESS)
+        CPU: 4ms
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Starting Cleanup udev Database...
+Nov 28 06:47:34 localhost.localdomain systemd[1]: initrd-udevadm-cleanup-db.service: Deactivated successfully.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Finished Cleanup udev Database.
+
+● irqbalance.service - irqbalance daemon
+     Loaded: loaded (/usr/lib/systemd/system/irqbalance.service; enabled; preset: enabled)
+     Active: active (running) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:irqbalance(1)
+             https://github.com/Irqbalance/irqbalance
+   Main PID: 696 (irqbalance)
+      Tasks: 2 (limit: 99150)
+     Memory: 912.0K
+        CPU: 3.395s
+     CGroup: /system.slice/irqbalance.service
+             └─696 /usr/sbin/irqbalance
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Started irqbalance daemon.
+
+● kdump.service - Crash recovery kernel arming
+     Loaded: loaded (/usr/lib/systemd/system/kdump.service; enabled; preset: enabled)
+     Active: active (exited) since Fri 2025-11-28 06:47:39 CST; 2 days ago
+    Process: 729 ExecCondition=/bin/sh -c grep -q -e "crashkernel" -e "fadump" /proc/cmdline (code=exited, status=0/SUCCESS)
+    Process: 734 ExecStart=/usr/bin/kdumpctl start (code=exited, status=0/SUCCESS)
+   Main PID: 734 (code=exited, status=0/SUCCESS)
+        CPU: 2.847s
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Starting Crash recovery kernel arming...
+Nov 28 06:47:39 localhost.localdomain kdumpctl[867]: kdump: kexec: loaded kdump kernel
+Nov 28 06:47:39 localhost.localdomain kdumpctl[867]: kdump: Starting kdump: [OK]
+Nov 28 06:47:39 localhost.localdomain systemd[1]: Finished Crash recovery kernel arming.
+
+● kmod-static-nodes.service - Create List of Static Device Nodes
+     Loaded: loaded (/usr/lib/systemd/system/kmod-static-nodes.service; static)
+     Active: active (exited) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+    Process: 560 ExecStart=/usr/bin/kmod static-nodes --format=tmpfiles --output=/run/tmpfiles.d/static-nodes.conf (code=exited, status=0/SUCCESS)
+   Main PID: 560 (code=exited, status=0/SUCCESS)
+        CPU: 1ms
+
+○ ldconfig.service - Rebuild Dynamic Linker Cache
+     Loaded: loaded (/usr/lib/systemd/system/ldconfig.service; static)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:35 CST; 2 days ago
+             ├─ ConditionNeedsUpdate=|/etc was not met
+             └─ ConditionFileNotEmpty=|!/etc/ld.so.cache was not met
+       Docs: man:ldconfig(8)
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Rebuild Dynamic Linker Cache was skipped because no trigger condition checks were met.
+
+○ logrotate.service - Rotate log files
+     Loaded: loaded (/usr/lib/systemd/system/logrotate.service; static)
+     Active: inactive (dead) since Sun 2025-11-30 00:00:12 CST; 19h ago
+TriggeredBy: ● logrotate.timer
+       Docs: man:logrotate(8)
+             man:logrotate.conf(5)
+    Process: 19832 ExecStart=/usr/sbin/logrotate /etc/logrotate.conf (code=exited, status=0/SUCCESS)
+   Main PID: 19832 (code=exited, status=0/SUCCESS)
+        CPU: 35ms
+
+Nov 30 00:00:12 localhost.localdomain systemd[1]: Starting Rotate log files...
+Nov 30 00:00:12 localhost.localdomain systemd[1]: logrotate.service: Deactivated successfully.
+Nov 30 00:00:12 localhost.localdomain systemd[1]: Finished Rotate log files.
+
+○ lvm2-lvmpolld.service - LVM2 poll daemon
+     Loaded: loaded (/usr/lib/systemd/system/lvm2-lvmpolld.service; static)
+     Active: inactive (dead)
+TriggeredBy: ● lvm2-lvmpolld.socket
+       Docs: man:lvmpolld(8)
+
+● lvm2-monitor.service - Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling
+     Loaded: loaded (/usr/lib/systemd/system/lvm2-monitor.service; enabled; preset: enabled)
+     Active: active (exited) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:dmeventd(8)
+             man:lvcreate(8)
+             man:lvchange(8)
+             man:vgchange(8)
+    Process: 561 ExecStart=/usr/sbin/lvm vgchange --monitor y (code=exited, status=0/SUCCESS)
+   Main PID: 561 (code=exited, status=0/SUCCESS)
+        CPU: 19ms
+
+Nov 28 06:47:34 localhost.localdomain lvm[561]:   1 logical volume(s) in volume group "ol_vbox" monitored
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Finished Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling.
+
+○ microcode.service - Load CPU microcode update
+     Loaded: loaded (/usr/lib/systemd/system/microcode.service; enabled; preset: enabled)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:35 CST; 2 days ago
+             └─ ConditionPathExists=/sys/devices/system/cpu/microcode/reload was not met
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Load CPU microcode update was skipped because of an unmet condition check (ConditionPathExists=/sys/devices/system/cpu/microcode/reload).
+
+○ modprobe@configfs.service - Load Kernel Module configfs
+     Loaded: loaded (/usr/lib/systemd/system/modprobe@.service; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:modprobe(8)
+    Process: 599 ExecStart=/sbin/modprobe -abq configfs (code=exited, status=0/SUCCESS)
+   Main PID: 599 (code=exited, status=0/SUCCESS)
+        CPU: 2ms
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Starting Load Kernel Module configfs...
+Nov 28 06:47:35 localhost.localdomain systemd[1]: modprobe@configfs.service: Deactivated successfully.
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Finished Load Kernel Module configfs.
+
+○ modprobe@drm.service - Load Kernel Module drm
+     Loaded: loaded (/usr/lib/systemd/system/modprobe@.service; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:modprobe(8)
+    Process: 563 ExecStart=/sbin/modprobe -abq drm (code=exited, status=0/SUCCESS)
+   Main PID: 563 (code=exited, status=0/SUCCESS)
+        CPU: 29ms
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: modprobe@drm.service: Deactivated successfully.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Finished Load Kernel Module drm.
+
+○ modprobe@fuse.service - Load Kernel Module fuse
+     Loaded: loaded (/usr/lib/systemd/system/modprobe@.service; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:modprobe(8)
+    Process: 564 ExecStart=/sbin/modprobe -abq fuse (coUnit network.service could not be found.
+de=exited, status=0/SUCCESS)
+   Main PID: 564 (code=exited, status=0/SUCCESS)
+        CPU: 18ms
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: modprobe@fuse.service: Deactivated successfully.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Finished Load Kernel Module fuse.
+
+● mysqld.service - MySQL Server
+     Loaded: loaded (/usr/lib/systemd/system/mysqld.service; enabled; preset: disabled)
+     Active: active (running) since Fri 2025-11-28 06:47:39 CST; 2 days ago
+       Docs: man:mysqld(8)
+             http://dev.mysql.com/doc/refman/en/using-systemd.html
+    Process: 730 ExecStartPre=/usr/bin/mysqld_pre_systemd (code=exited, status=0/SUCCESS)
+   Main PID: 797 (mysqld)
+     Status: "Server is operational"
+      Tasks: 37 (limit: 99150)
+     Memory: 454.1M
+        CPU: 4min 32.063s
+     CGroup: /system.slice/mysqld.service
+             └─797 /usr/sbin/mysqld
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Starting MySQL Server...
+Nov 28 06:47:39 localhost.localdomain systemd[1]: Started MySQL Server.
+
+● NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service
+     Loaded: loaded (/usr/lib/systemd/system/NetworkManager-dispatcher.service; enabled; preset: enabled)
+    Drop-In: /usr/lib/systemd/system/NetworkManager-dispatcher.service.d
+             └─10-persist.conf
+     Active: active (running) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:NetworkManager-dispatcher.service(8)
+   Main PID: 710 (nm-dispatcher)
+      Tasks: 3 (limit: 99150)
+     Memory: 4.8M
+        CPU: 293ms
+     CGroup: /system.slice/NetworkManager-dispatcher.service
+             └─710 /usr/libexec/nm-dispatcher --persist
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Starting Network Manager Script Dispatcher Service...
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Started Network Manager Script Dispatcher Service.
+
+● NetworkManager-wait-online.service - Network Manager Wait Online
+     Loaded: loaded (/usr/lib/systemd/system/NetworkManager-wait-online.service; enabled; preset: disabled)
+     Active: active (exited) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:NetworkManager-wait-online.service(8)
+    Process: 713 ExecStart=/usr/bin/nm-online -s -q (code=exited, status=0/SUCCESS)
+   Main PID: 713 (code=exited, status=0/SUCCESS)
+        CPU: 11ms
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Starting Network Manager Wait Online...
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Finished Network Manager Wait Online.
+
+● NetworkManager.service - Network Manager
+     Loaded: loaded (/usr/lib/systemd/system/NetworkManager.service; enabled; preset: enabled)
+     Active: active (running) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:NetworkManager(8)
+   Main PID: 694 (NetworkManager)
+      Tasks: 3 (limit: 99150)
+     Memory: 16.8M
+        CPU: 36.258s
+     CGroup: /system.slice/NetworkManager.service
+             └─694 /usr/sbin/NetworkManager --no-daemon
+
+Nov 28 06:48:37 localhost.localdomain NetworkManager[694]: <info>  [1764334117.1168] policy: set-hostname: set hostname to 'localhost.localdomain' (no hostname found)
+Nov 28 06:49:01 localhost.localdomain NetworkManager[694]: <info>  [1764334141.9359] policy: set-hostname: set hostname to 'localhost.localdomain' (no hostname found)
+Nov 28 06:49:04 localhost.localdomain NetworkManager[694]: <info>  [1764334144.9366] policy: set-hostname: set hostname to 'localhost.localdomain' (no hostname found)
+Nov 28 13:47:54 localhost.localdomain NetworkManager[694]: <info>  [1764359274.2921] policy: set-hostname: set hostname to 'localhost.localdomain' (no hostname found)
+Nov 28 18:47:36 localhost.localdomain NetworkManager[694]: <info>  [1764377256.9488] dhcp4 (enp0s3): state changed new lease, address=192.168.1.177
+Nov 29 05:57:19 localhost.localdomain NetworkManager[694]: <info>  [1764417439.9538] dhcp4 (enp0s3): state changed new lease, address=192.168.1.177
+Nov 29 16:43:23 localhost.localdomain NetworkManager[694]: <info>  [1764456203.9541] dhcp4 (enp0s3): state changed new lease, address=192.16Unit plymouth-quit-wait.service could not be found.
+Unit plymouth-start.service could not be found.
+8.1.177
+Nov 30 03:36:34 localhost.localdomain NetworkManager[694]: <info>  [1764495394.9551] dhcp4 (enp0s3): state changed new lease, address=192.168.1.177
+Nov 30 14:19:29 localhost.localdomain NetworkManager[694]: <info>  [1764533969.9560] dhcp4 (enp0s3): state changed new lease, address=192.168.1.177
+Nov 30 18:42:31 tinker9 NetworkManager[694]: <info>  [1764549751.1884] hostname: static hostname changed from "localhost.localdomain" to "tinker9"
+
+● nis-domainname.service - Read and set NIS domainname from /etc/sysconfig/network
+     Loaded: loaded (/usr/lib/systemd/system/nis-domainname.service; enabled; preset: enabled)
+     Active: active (exited) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+    Process: 565 ExecStart=/usr/libexec/hostname/nis-domainname (code=exited, status=0/SUCCESS)
+   Main PID: 565 (code=exited, status=0/SUCCESS)
+        CPU: 1ms
+
+○ nvmefc-boot-connections.service - Auto-connect to subsystems on FC-NVME devices found during boot
+     Loaded: loaded (/usr/lib/systemd/system/nvmefc-boot-connections.service; enabled; preset: enabled)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:34 CST; 2 days ago
+             └─ ConditionPathExists=/sys/class/fc/fc_udev_device/nvme_discovery was not met
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Auto-connect to subsystems on FC-NVME devices found during boot was skipped because of an unmet condition check (ConditionPathExists=/sys/class/fc/fc_udev_device/nvme_discovery).
+
+○ rc-local.service - /etc/rc.d/rc.local Compatibility
+     Loaded: loaded (/usr/lib/systemd/system/rc-local.service; static)
+     Active: inactive (dead)
+       Docs: man:systemd-rc-local-generator(8)
+
+○ rescue.service - Rescue Shell
+     Loaded: loaded (/usr/lib/systemd/system/rescue.service; static)
+     Active: inactive (dead)
+       Docs: man:sulogin(8)
+
+● rsyslog.service - System Logging Service
+     Loaded: loaded (/usr/lib/systemd/system/rsyslog.service; enabled; preset: enabled)
+     Active: active (running) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:rsyslogd(8)
+             https://www.rsyslog.com/doc/
+   Main PID: 731 (rsyslogd)
+      Tasks: 3 (limit: 99150)
+     Memory: 4.9M
+        CPU: 6.303s
+     CGroup: /system.slice/rsyslog.service
+             └─731 /usr/sbin/rsyslogd -n
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Starting System Logging Service...
+Nov 28 06:47:35 localhost.localdomain rsyslogd[731]: [origin software="rsyslogd" swVersion="8.2412.0-1.0.1.el9" x-pid="731" x-info="https://www.rsyslog.com"] start
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Started System Logging Service.
+Nov 28 06:47:35 localhost.localdomain rsyslogd[731]: imjournal: journal files changed, reloading...  [v8.2412.0-1.0.1.el9 try https://www.rsyslog.com/e/0 ]
+Nov 30 00:00:12 localhost.localdomain systemd[1]: rsyslog.service: Sent signal SIGHUP to main process 731 (rsyslogd) on client request.
+Nov 30 00:00:12 localhost.localdomain rsyslogd[731]: [origin software="rsyslogd" swVersion="8.2412.0-1.0.1.el9" x-pid="731" x-info="https://www.rsyslog.com"] rsyslogd was HUPed
+
+○ selinux-autorelabel-mark.service - Mark the need to relabel after reboot
+     Loaded: loaded (/usr/lib/systemd/system/selinux-autorelabel-mark.service; enabled; preset: enabled)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:35 CST; 2 days ago
+             └─ ConditionPathExists=!/.autorelabel was not met
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Mark the need to relabel after reboot was skipped because of an unmet condition check (ConditionPathExists=!/.autorelabel).
+
+○ sshd-keygen@ecdsa.service - OpenSSH ecdsa Server Key Generation
+     Loaded: loaded (/usr/lib/systemd/system/sshd-keygen@.service; disabled; preset: disabled)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:35 CST; 2 days ago
+             └─ ConditionFileNotEmpty=|!/etc/ssh/ssh_host_ecdsa_key was not met
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: OpenSSH ecdsa SUnit syslog.service could not be found.
+erver Key Generation was skipped because no trigger condition checks were met.
+
+○ sshd-keygen@ed25519.service - OpenSSH ed25519 Server Key Generation
+     Loaded: loaded (/usr/lib/systemd/system/sshd-keygen@.service; disabled; preset: disabled)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:35 CST; 2 days ago
+             └─ ConditionFileNotEmpty=|!/etc/ssh/ssh_host_ed25519_key was not met
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: OpenSSH ed25519 Server Key Generation was skipped because no trigger condition checks were met.
+
+○ sshd-keygen@rsa.service - OpenSSH rsa Server Key Generation
+     Loaded: loaded (/usr/lib/systemd/system/sshd-keygen@.service; disabled; preset: disabled)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:35 CST; 2 days ago
+             └─ ConditionFileNotEmpty=|!/etc/ssh/ssh_host_rsa_key was not met
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: OpenSSH rsa Server Key Generation was skipped because no trigger condition checks were met.
+
+● sshd.service - OpenSSH server daemon
+     Loaded: loaded (/usr/lib/systemd/system/sshd.service; enabled; preset: enabled)
+     Active: active (running) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:sshd(8)
+             man:sshd_config(5)
+   Main PID: 714 (sshd)
+      Tasks: 1 (limit: 99150)
+     Memory: 10.5M
+        CPU: 941ms
+     CGroup: /system.slice/sshd.service
+             └─714 "sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups"
+
+Nov 30 18:42:33 tinker9 sshd[21016]: Accepted password for esteed from 192.168.1.12 port 42201 ssh2
+Nov 30 18:42:33 tinker9 sshd[21016]: pam_unix(sshd:session): session opened for user esteed(uid=1000) by esteed(uid=0)
+Nov 30 18:47:52 tinker9 sshd[21050]: Accepted password for esteed from 192.168.1.12 port 35856 ssh2
+Nov 30 18:47:52 tinker9 sshd[21050]: pam_unix(sshd:session): session opened for user esteed(uid=1000) by esteed(uid=0)
+Nov 30 18:53:03 tinker9 sshd[21771]: Accepted password for esteed from 192.168.1.12 port 5594 ssh2
+Nov 30 18:53:03 tinker9 sshd[21771]: pam_unix(sshd:session): session opened for user esteed(uid=1000) by esteed(uid=0)
+Nov 30 19:01:29 tinker9 sshd[25363]: Accepted password for esteed from 192.168.1.12 port 64863 ssh2
+Nov 30 19:01:29 tinker9 sshd[25363]: pam_unix(sshd:session): session opened for user esteed(uid=1000) by esteed(uid=0)
+Nov 30 19:01:29 tinker9 sshd[25367]: Received disconnect from 192.168.1.12 port 64864:11: Unsupported cipher [preauth]
+Nov 30 19:01:29 tinker9 sshd[25367]: Disconnected from 192.168.1.12 port 64864 [preauth]
+
+○ sssd-kcm.service - SSSD Kerberos Cache Manager
+     Loaded: loaded (/usr/lib/systemd/system/sssd-kcm.service; indirect; preset: disabled)
+     Active: inactive (dead)
+TriggeredBy: ● sssd-kcm.socket
+       Docs: man:sssd-kcm(5)
+
+○ sssd.service - System Security Services Daemon
+     Loaded: loaded (/usr/lib/systemd/system/sssd.service; enabled; preset: enabled)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:35 CST; 2 days ago
+             ├─ ConditionPathExists=|/etc/sssd/sssd.conf was not met
+             └─ ConditionDirectoryNotEmpty=|/etc/sssd/conf.d was not met
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: System Security Services Daemon was skipped because no trigger condition checks were met.
+
+○ systemd-ask-password-console.service - Dispatch Password Requests to Console
+     Loaded: loaded (/usr/lib/systemd/system/systemd-ask-password-console.service; static)
+     Active: inactive (dead)
+TriggeredBy: ● systemd-ask-password-console.path
+       Docs: man:systemd-ask-password-console.service(8)
+
+○ systemd-ask-password-wall.service - Forward Password Requests to Wall
+     Loaded: loaded (/usr/lib/systemd/system/systemd-ask-password-wall.service; static)
+     Active: inactive (dead)
+TriggeredBy: ● systemd-ask-password-wall.path
+       Docs: man:systemd-ask-password-wall.service(8)
+
+○ systemd-binfmt.service - Set Up Additional Binary Formats
+     Loaded: loaded (/usr/lib/systemd/system/systemd-binfmt.service; static)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:35 CST; 2 days ago
+             ├─ ConditionDirectoryNotEmpty=|/lib/binfmt.d was not met
+             ├─ ConditionDirectoryNotEmpty=|/usr/lib/binfmt.d was not met
+             ├─ ConditionDirectoryNotEmpty=|/usr/local/lib/binfmt.d was not met
+             ├─ ConditionDirectoryNotEmpty=|/etc/binfmt.d was not met
+             └─ ConditionDirectoryNotEmpty=|/run/binfmt.d was not met
+       Docs: man:systemd-binfmt.service(8)
+             man:binfmt.d(5)
+             https://docs.kernel.org/admin-guide/binfmt-misc.html
+             https://www.freedesktop.org/wiki/Software/systemd/APIFileSystems
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Set Up Additional Binary Formats was skipped because no trigger condition checks were met.
+
+○ systemd-boot-random-seed.service - Update Boot Loader Random Seed
+     Loaded: loaded (/usr/lib/systemd/system/systemd-boot-random-seed.service; static)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:35 CST; 2 days ago
+             ├─ ConditionPathExists=|/sys/firmware/efi/efivars/LoaderFeatures-4a67b082-0a4c-41cf-b6c7-440b29bb8c4f was not met
+             └─ ConditionPathExists=|/sys/firmware/efi/efivars/StubFeatures-4a67b082-0a4c-41cf-b6c7-440b29bb8c4f was not met
+       Docs: man:systemd-boot-random-seed.service(8)
+             man:random(4)
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Update Boot Loader Random Seed was skipped because no trigger condition checks were met.
+
+● systemd-boot-update.service - Automatic Boot Loader Update
+     Loaded: loaded (/usr/lib/systemd/system/systemd-boot-update.service; enabled; preset: enabled)
+     Active: active (exited) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:bootctl(1)
+    Process: 655 ExecStart=bootctl --no-variables --graceful update (code=exited, status=0/SUCCESS)
+   Main PID: 655 (code=exited, status=0/SUCCESS)
+        CPU: 4ms
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Starting Automatic Boot Loader Update...
+Nov 28 06:47:35 localhost.localdomain bootctl[655]: Couldn't find EFI system partition, skipping.
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Finished Automatic Boot Loader Update.
+
+○ systemd-firstboot.service - First Boot Wizard
+     Loaded: loaded (/usr/lib/systemd/system/systemd-firstboot.service; static)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:34 CST; 2 days ago
+             └─ ConditionFirstBoot=yes was not met
+       Docs: man:systemd-firstboot(1)
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: First Boot Wizard was skipped because of an unmet condition check (ConditionFirstBoot=yes).
+
+○ systemd-fsck-root.service - File System Check on Root Device
+     Loaded: loaded (/usr/lib/systemd/system/systemd-fsck-root.service; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+   Duration: 564ms
+       Docs: man:systemd-fsck-root.service(8)
+   Main PID: 483 (code=exited, status=0/SUCCESS)
+        CPU: 9ms
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Starting File System Check on /dev/mapper/ol_vbox-root...
+Nov 28 06:47:34 localhost.localdomain systemd-fsck[485]: /usr/sbin/fsck.xfs: XFS file system.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Finished File System Check on /dev/mapper/ol_vbox-root.
+
+● systemd-hostnamed.service - Hostname Service
+     Loaded: loaded (/usr/lib/systemd/system/systemd-hostnamed.service; static)
+    Drop-In: /usr/lib/systemd/system/systemd-hostnamed.service.d
+             └─disable-privatedevices.conf
+     Active: active (running) since Sun 2025-11-30 19:09:53 CST; 8s ago
+       Docs: man:systemd-hostnamed.service(8)
+             man:hostname(5)
+             man:machine-info(5)
+             man:org.freedesktop.resolve1(5)
+   Main PID: 29713 (systemd-hostnam)
+      Tasks: 1 (limit: 99150)
+     Memory: 1.3M
+        CPU: 49ms
+     CGroup: /system.slice/systemd-hostnamed.service
+             └─29713 /usr/lib/systemd/systemd-hostnamed
+
+Nov 30 19:09:53 tinker9 systemd[1]: Starting Hostname Service...
+Nov 30 19:09:53 tinker9 systemd[1]: Started Hostname Service.
+
+○ systemd-hwdb-update.service - Rebuild Hardware Database
+     Loaded: loaded (/usr/lib/systemd/system/systemd-hwdb-update.service; static)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:34 CST; 2 days ago
+             ├─ ConditionNeedsUpdate=/etc was not met
+             └─ ConditionDirectoryNotEmpty=|/etc/udev/hwdb.d was not met
+       Docs: man:hwdb(7)
+             man:systemd-hwdb(8)
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Rebuild Hardware Database was skipped because of an unmet condition check (ConditionNeedsUpdate=/etc).
+
+○ systemd-initctl.service - initctl Compatibility Daemon
+     Loaded: loaded (/usr/lib/systemd/system/systemd-initctl.service; static)
+     Active: inactive (dead)
+TriggeredBy: ● systemd-initctl.socket
+       Docs: man:systemd-initctl.service(8)
+
+○ systemd-journal-catalog-update.service - Rebuild Journal Catalog
+     Loaded: loaded (/usr/lib/systemd/system/systemd-journal-catalog-update.service; static)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:35 CST; 2 days ago
+             └─ ConditionNeedsUpdate=/var was not met
+       Docs: man:systemd-journald.service(8)
+             man:journald.conf(5)
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Rebuild Journal Catalog was skipped because of an unmet condition check (ConditionNeedsUpdate=/var).
+
+● systemd-journal-flush.service - Flush Journal to Persistent Storage
+     Loaded: loaded (/usr/lib/systemd/system/systemd-journal-flush.service; static)
+     Active: active (exited) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd-journald.service(8)
+             man:journald.conf(5)
+    Process: 574 ExecStart=journalctl --flush (code=exited, status=0/SUCCESS)
+   Main PID: 574 (code=exited, status=0/SUCCESS)
+        CPU: 5ms
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Starting Flush Journal to Persistent Storage...
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Finished Flush Journal to Persistent Storage.
+
+● systemd-journald.service - Journal Service
+     Loaded: loaded (/usr/lib/systemd/system/systemd-journald.service; static)
+     Active: active (running) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+TriggeredBy: ● systemd-journald.socket
+             ● systemd-journald-dev-log.socket
+       Docs: man:systemd-journald.service(8)
+             man:journald.conf(5)
+   Main PID: 566 (systemd-journal)
+     Status: "Processing requests..."
+      Tasks: 1 (limit: 99150)
+     Memory: 1.8M
+        CPU: 423ms
+     CGroup: /system.slice/systemd-journald.service
+             └─566 /usr/lib/systemd/systemd-journald
+
+Nov 28 06:47:34 localhost.localdomain systemd-journald[566]: Journal started
+Nov 28 06:47:34 localhost.localdomain systemd-journald[566]: Runtime Journal (/run/log/journal/f20e502270e94d1f9152a47b4f3194b7) is 8.0M, max 310.7M, 302.7M free.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: systemd-journald.service: Deactivated successfully.
+Nov 28 06:47:34 localhost.localdomain systemd-journald[566]: Runtime Journal (/run/log/journal/f20e502270e94d1f9152a47b4f3194b7) is 8.0M, max 310.7M, 302.7M free.
+Nov 28 06:47:34 localhost.localdomain systemd-journald[566]: Received client request to flush runtime journal.
+
+● systemd-logind.service - User Login Management
+     Loaded: loaded (/usr/lib/systemd/system/systemd-logind.service; static)
+    Drop-In: /usr/lib/systemd/system/systemd-logind.service.d
+             └─10-grub2-logind-service.conf
+     Active: active (running) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:sd-login(3)
+             man:systemd-logind.service(8)
+             man:logind.conf(5)
+             man:org.freedesktop.login1(5)
+   Main PID: 697 (systemd-logind)
+     Status: "Processing requests..."
+      Tasks: 1 (limit: 99150)
+     Memory: 1.9M
+        CPU: 356ms
+     CGroup: /system.slice/systemd-logind.service
+             └─697 /usr/lib/systemd/systemd-logind
+
+Nov 28 19:13:50 localhost.localdomain systemd-logind[697]: Removed session 1.
+Nov 30 18:42:17 localhost.localdomain systemd-logind[697]: New session 16 of user esteed.
+Nov 30 18:42:33 tinker9 systemd-logind[697]: Session 16 logged out. Waiting for processes to exit.
+Nov 30 18:42:33 tinker9 systemd-logind[697]: Removed session 16.
+Nov 30 18:42:33 tinker9 systemd-logind[697]: New session 18 of user esteed.
+Nov 30 18:47:52 tinker9 systemd-logind[697]: New session 19 of user esteed.
+Nov 30 18:53:02 tinker9 systemd-logind[697]: Session 19 logged out. Waiting for processes to exit.
+Nov 30 18:53:02 tinker9 systemd-logind[697]: Removed session 19.
+Nov 30 18:53:03 tinker9 systemd-logind[697]: New session 20 of user esteed.
+Nov 30 19:01:29 tinker9 systemd-logind[697]: New session 21 of user esteed.
+
+○ systemd-machine-id-commit.service - Commit a transient machine-id on disk
+     Loaded: loaded (/usr/lib/systemd/system/systemd-machine-id-commit.service; static)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:35 CST; 2 days ago
+             └─ ConditionPathIsMountPoint=/etc/machine-id was not met
+       Docs: man:systemd-machine-id-commit.service(8)
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Commit a transient machine-id on disk was skipped because of an unmet condition check (ConditionPathIsMountPoint=/etc/machine-id).
+
+○ systemd-modules-load.service - Load Kernel Modules
+     Loaded: loaded (/usr/lib/systemd/system/systemd-modules-load.service; static)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:34 CST; 2 days ago
+             ├─ ConditionDirectoryNotEmpty=|/lib/modules-load.d was not met
+             ├─ ConditionDirectoryNotEmpty=|/usr/lib/modules-load.d was not met
+             ├─ ConditionDirectoryNotEmpty=|/usr/local/lib/modules-load.d was not met
+             ├─ ConditionDirectoryNotEmpty=|/etc/modules-load.d was not met
+             ├─ ConditionDirectoryNotEmpty=|/run/modules-load.d was not met
+             ├─ ConditionKernelCommandLine=|modules-load was not met
+             └─ ConditionKernelCommandLine=|rd.modules-load was not met
+       Docs: man:systemd-modules-load.service(8)
+             man:modules-load.d(5)
+
+● systemd-network-generator.service - Generate network units from Kernel command line
+     Loaded: loaded (/usr/lib/systemd/system/systemd-network-generator.service; enabled; preset: enabled)
+     Active: active (exited) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd-network-generator.service(8)
+    Process: 567 ExecStart=/usr/lib/systemd/systemd-network-generator (code=exited, status=0/SUCCESS)
+   Main PID: 567 (code=exited, status=0/SUCCESS)
+        CPU: 3ms
+
+○ systemd-pcrmachine.service - TPM2 PCR Machine ID Measurement
+     Loaded: loaded (/usr/lib/systemd/system/systemd-pcrmachine.service; static)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:34 CST; 2 days ago
+             └─ ConditionPathExists=/sys/firmware/efi/efivars/StubPcrKernelImage-4a67b082-0a4c-41cf-b6c7-440b29bb8c4f was not met
+       Docs: man:systemd-pcrmachine.service(8)
+
+○ systemd-pcrphase-initrd.service - TPM2 PCR Barrier (initrd)
+     Loaded: loaded (/usr/lib/systemd/system/systemd-pcrphase-initrd.service; static)
+     Active: inactive (dead)
+       Docs: man:systemd-pcrphase-initrd.service(8)
+
+○ systemd-pcrphase-sysinit.service - TPM2 PCR Barrier (Initialization)
+     Loaded: loaded (/usr/lib/systemd/system/systemd-pcrphase-sysinit.service; static)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:35 CST; 2 days ago
+             └─ ConditionPathExists=/sys/firmware/efi/efivars/StubPcrKernelImage-4a67b082-0a4c-41cf-b6c7-440b29bb8c4f was not met
+       Docs: man:systemd-pcrphase-sysinit.service(8)
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: TPM2 PCR Barrier (Initialization) was skipped because of an unmet condition check (ConditionPathExists=/sys/firmware/efi/efivars/StubPcrKernelImage-4a67b082-0a4c-41cf-b6c7-440b29bb8c4f).
+
+○ systemd-pcrphase.service - TPM2 PCR Barrier (User)
+     Loaded: loaded (/usr/lib/systemd/system/systemd-pcrphase.service; static)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:35 CST; 2 days ago
+             └─ ConditionPathExists=/sys/firmware/efi/efivars/StubPcrKernelImage-4a67b082-0a4c-41cf-b6c7-440b29bb8c4f was not met
+       Docs: man:systemd-pcrphase.service(8)
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: TPM2 PCR Barrier (User) was skipped because of an unmet condition check (ConditionPathExists=/sys/firmware/efi/efivars/StubPcrKernelImage-4a67b082-0a4c-41cf-b6c7-440b29bb8c4f).
+
+● systemd-random-seed.service - Load/Save OS Random Seed
+     Loaded: loaded (/usr/lib/systemd/system/systemd-random-seed.service; static)
+     Active: active (exited) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:systemd-random-seed.service(8)
+             man:random(4)
+    Process: 575 ExecStart=/usr/lib/systemd/systemd-random-seed load (code=exited, status=0/SUCCESS)
+   Main PID: 575 (code=exited, status=0/SUCCESS)
+        CPU: 107ms
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Starting Load/Save OS Random Seed...
+Nov 28 06:47:34 localhost.localdomain systemd-random-seed[575]: Kernel entropy pool is not initialized yet, waiting until it is.
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Finished Load/Save OS Random Seed.
+
+● systemd-remount-fs.service - Remount Root and Kernel File Systems
+     Loaded: loaded (/usr/lib/systemd/system/systemd-remount-fs.service; enabled-runtime; preset: disabled)
+     Active: active (exited) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd-remount-fs.service(8)
+             https://www.freedesktop.org/wiki/Software/systemd/APIFileSystems
+    Process: 568 ExecStart=/usr/lib/systemd/systemd-remount-fs (code=exited, status=0/SUCCESS)
+   Main PID: 568 (code=exited, status=0/SUCCESS)
+        CPU: 12ms
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Finished Remount Root and Kernel File Systems.
+
+○ systemd-repart.service - Repartition Root Disk
+     Loaded: loaded (/usr/lib/systemd/system/systemd-repart.service; static)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:34 CST; 2 days ago
+             ├─ ConditionDirectoryNotEmpty=|/usr/lib/repart.d was not met
+             ├─ ConditionDirectoryNotEmpty=|/usr/local/lib/repart.d was not met
+             ├─ ConditionDirectoryNotEmpty=|/etc/repart.d was not met
+             ├─ ConditionDirectoryNotEmpty=|/run/repart.d was not met
+             ├─ ConditionDirectoryNotEmpty=|/sysroot/usr/lib/repart.d was not met
+             ├─ ConditionDirectoryNotEmpty=|/sysroot/usr/local/lib/repart.d was not met
+             ├─ ConditionDirectoryNotEmpty=|/sysroot/etc/repart.d was not met
+             ├─ ConditionDirectoryNotEmpty=|/sysusr/usr/lib/repart.d was not met
+             └─ ConditionDirectoryNotEmpty=|/sysusr/usr/local/lib/repart.d was not met
+       Docs: man:systemd-repart.service(8)
+
+○ systemd-rfkill.service - Load/Save RF Kill Switch Status
+     Loaded: loaded (/usr/lib/systemd/system/systemd-rfkill.service; static)
+     Active: inactive (dead)
+TriggeredBy: ● systemd-rfkill.socket
+       Docs: man:systemd-rfkill.service(8)
+
+● systemd-sysctl.service - Apply Kernel Variables
+     Loaded: loaded (/usr/lib/systemd/system/systemd-sysctl.service; static)
+     Active: active (exited) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd-sysctl.service(8)
+             man:sysctl.d(5)
+    Process: 569 ExecStart=/usr/lib/systemd/systemd-sysctl (code=exited, status=0/SUCCESS)
+   Main PID: 569 (code=exited, status=0/SUCCESS)
+        CPU: 6ms
+
+○ systemd-sysext.service - Merge System Extension Images into /usr/ and /opt/
+     Loaded: loaded (/usr/lib/systemd/system/systemd-sysext.service; disabled; preset: disablUnit systemd-timesyncd.service could not be found.
+Unit systemd-tmpfiles.service could not be found.
+ed)
+     Active: inactive (dead)
+       Docs: man:systemd-sysext.service(8)
+
+○ systemd-sysusers.service - Create System Users
+     Loaded: loaded (/usr/lib/systemd/system/systemd-sysusers.service; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+   Duration: 2.476s
+  Condition: start condition failed at Fri 2025-11-28 06:47:34 CST; 2 days ago
+             ├─ ConditionNeedsUpdate=|/etc was not met
+             └─ ConditionCredential=|sysusers.extra was not met
+       Docs: man:sysusers.d(5)
+             man:systemd-sysusers.service(8)
+   Main PID: 170 (code=exited, status=0/SUCCESS)
+        CPU: 31ms
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: systemd-sysusers.service: Deactivated successfully.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Stopped Create System Users.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Create System Users was skipped because no trigger condition checks were met.
+Notice: journal has been rotated since unit was started, output may be incomplete.
+
+○ systemd-tmpfiles-clean.service - Cleanup of Temporary Directories
+     Loaded: loaded (/usr/lib/systemd/system/systemd-tmpfiles-clean.service; static)
+     Active: inactive (dead) since Sun 2025-11-30 07:03:12 CST; 12h ago
+TriggeredBy: ● systemd-tmpfiles-clean.timer
+       Docs: man:tmpfiles.d(5)
+             man:systemd-tmpfiles(8)
+    Process: 20279 ExecStart=systemd-tmpfiles --clean (code=exited, status=0/SUCCESS)
+   Main PID: 20279 (code=exited, status=0/SUCCESS)
+        CPU: 13ms
+
+Nov 30 07:03:12 localhost.localdomain systemd[1]: Starting Cleanup of Temporary Directories...
+Nov 30 07:03:12 localhost.localdomain systemd[1]: systemd-tmpfiles-clean.service: Deactivated successfully.
+Nov 30 07:03:12 localhost.localdomain systemd[1]: Finished Cleanup of Temporary Directories.
+
+● systemd-tmpfiles-setup-dev.service - Create Static Device Nodes in /dev
+     Loaded: loaded (/usr/lib/systemd/system/systemd-tmpfiles-setup-dev.service; static)
+     Active: active (exited) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:tmpfiles.d(5)
+             man:systemd-tmpfiles(8)
+    Process: 576 ExecStart=systemd-tmpfiles --prefix=/dev --create --boot (code=exited, status=0/SUCCESS)
+   Main PID: 576 (code=exited, status=0/SUCCESS)
+        CPU: 9ms
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Starting Create Static Device Nodes in /dev...
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Finished Create Static Device Nodes in /dev.
+
+● systemd-tmpfiles-setup.service - Create Volatile Files and Directories
+     Loaded: loaded (/usr/lib/systemd/system/systemd-tmpfiles-setup.service; static)
+     Active: active (exited) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:tmpfiles.d(5)
+             man:systemd-tmpfiles(8)
+    Process: 658 ExecStart=systemd-tmpfiles --create --remove --boot --exclude-prefix=/dev (code=exited, status=0/SUCCESS)
+   Main PID: 658 (code=exited, status=0/SUCCESS)
+        CPU: 12ms
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Starting Create Volatile Files and Directories...
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Finished Create Volatile Files and Directories.
+
+○ systemd-udev-settle.service - Wait for udev To Complete Device Initialization
+     Loaded: loaded (/usr/lib/systemd/system/systemd-udev-settle.service; static)
+     Active: inactive (dead)
+       Docs: man:systemd-udev-settle.service(8)
+
+● systemd-udev-trigger.service - Coldplug All udev Devices
+     Loaded: loaded (/usr/lib/systemd/system/systemd-udev-trigger.service; static)
+    Drop-In: /usr/lib/systemd/system/systemd-udev-trigger.service.d
+             └─systemd-udev-trigger-no-reload.conf
+     Active: active (exited) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:udev(7)
+             man:systemd-udevd.service(8)
+    Process: 570 ExecStart=udevadm trigger --type=all --action=add --prioritized-subsystem=module,block,tpmrm,net,tty,input (code=exited, status=0/SUCCESS)
+   Main PID: 570 (code=exited, status=0/SUCCESS)
+        CPU: 72ms
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Finished Coldplug All udev Devices.
+
+● systemd-udevd.service - Rule-based Manager for Device Events and Files
+     Loaded: loaded (/usr/lib/systemd/system/systemd-udevd.service; static)
+     Active: active (running) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+TriggeredBy: ● systemd-udevd-kernel.socket
+             ● systemd-udevd-control.socket
+       Docs: man:systemd-udevd.service(8)
+             man:udev(7)
+   Main PID: 578 (systemd-udevd)
+     Status: "Processing with 20 children at max"
+      Tasks: 3
+     Memory: 18.7M
+        CPU: 1.106s
+     CGroup: /system.slice/systemd-udevd.service
+             └─udev
+               ├─  578 /usr/lib/systemd/systemd-udevd
+               ├─30972 /usr/lib/systemd/systemd-udevd
+               └─30985 /usr/lib/systemd/systemd-udevd
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Starting Rule-based Manager for Device Events and Files...
+Nov 28 06:47:34 localhost.localdomain systemd-udevd[578]: Using default interface naming scheme 'rhel-9.0'.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Started Rule-based Manager for Device Events and Files.
+Nov 28 06:47:35 localhost.localdomain lvm[624]: PV /dev/sda2 online, VG ol_vbox is complete.
+
+○ systemd-update-done.service - Update is Completed
+     Loaded: loaded (/usr/lib/systemd/system/systemd-update-done.service; static)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:35 CST; 2 days ago
+             ├─ ConditionNeedsUpdate=|/etc was not met
+             └─ ConditionNeedsUpdate=|/var was not met
+       Docs: man:systemd-update-done.service(8)
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Update is Completed was skipped because no trigger condition checks were met.
+
+○ systemd-update-utmp-runlevel.service - Record Runlevel Change in UTMP
+     Loaded: loaded (/usr/lib/systemd/system/systemd-update-utmp-runlevel.service; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:39 CST; 2 days ago
+       Docs: man:systemd-update-utmp-runlevel.service(8)
+             man:utmp(5)
+    Process: 1350 ExecStart=/usr/lib/systemd/systemd-update-utmp runlevel (code=exited, status=0/SUCCESS)
+   Main PID: 1350 (code=exited, status=0/SUCCESS)
+        CPU: 5ms
+
+Nov 28 06:47:39 localhost.localdomain systemd[1]: Starting Record Runlevel Change in UTMP...
+Nov 28 06:47:39 localhost.localdomain systemd[1]: systemd-update-utmp-runlevel.service: Deactivated successfully.
+Nov 28 06:47:39 localhost.localdomain systemd[1]: Finished Record Runlevel Change in UTMP.
+
+● systemd-update-utmp.service - Record System Boot/Shutdown in UTMP
+     Loaded: loaded (/usr/lib/systemd/system/systemd-update-utmp.service; static)
+     Active: active (exited) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:systemd-update-utmp.service(8)
+             man:utmp(5)
+    Process: 691 ExecStart=/usr/lib/systemd/systemd-update-utmp reboot (code=exited, status=0/SUCCESS)
+   Main PID: 691 (code=exited, status=0/SUCCESS)
+        CPU: 4ms
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Starting Record System Boot/Shutdown in UTMP...
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Finished Record System Boot/Shutdown in UTMP.
+
+● systemd-user-sessions.service - Permit User Sessions
+     Loaded: loaded (/usr/lib/systemd/system/systemd-user-sessions.service; static)
+     Active: active (exited) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:systemd-user-sessions.service(8)
+    Process: 715 ExecStart=/usr/lib/systemd/systemd-user-sessions start (code=exited, status=0/SUCCESS)
+   Main PID: 715 (code=exited, status=0/SUCCESS)
+        CPU: 9ms
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Starting Permit User Sessions...
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Finished Permit User Sessions.
+
+○ systemd-vconsole-setup.service - Setup Virtual Console
+     Loaded: loaded (/usr/lib/systemd/system/systemd-vconsole-setup.service; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+   Duration: 2.3Unit ypbind.service could not be found.
+Unit yppasswdd.service could not be found.
+Unit ypserv.service could not be found.
+Unit ypxfrd.service could not be found.
+52s
+       Docs: man:systemd-vconsole-setup.service(8)
+             man:vconsole.conf(5)
+   Main PID: 171 (code=exited, status=0/SUCCESS)
+        CPU: 124ms
+
+Nov 28 06:47:32 localhost.localdomain systemd[1]: Finished Setup Virtual Console.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: systemd-vconsole-setup.service: Deactivated successfully.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Stopped Setup Virtual Console.
+Notice: journal has been rotated since unit was started, output may be incomplete.
+
+● user-runtime-dir@1000.service - User Runtime Directory /run/user/1000
+     Loaded: loaded (/usr/lib/systemd/system/user-runtime-dir@.service; static)
+     Active: active (exited) since Sun 2025-11-30 18:42:17 CST; 27min ago
+       Docs: man:user@.service(5)
+    Process: 20970 ExecStart=/usr/lib/systemd/systemd-user-runtime-dir start 1000 (code=exited, status=0/SUCCESS)
+   Main PID: 20970 (code=exited, status=0/SUCCESS)
+        CPU: 5ms
+
+Nov 30 18:42:17 localhost.localdomain systemd[1]: Starting User Runtime Directory /run/user/1000...
+Nov 30 18:42:17 localhost.localdomain systemd[1]: Finished User Runtime Directory /run/user/1000.
+
+● user@1000.service - User Manager for UID 1000
+     Loaded: loaded (/usr/lib/systemd/system/user@.service; static)
+    Drop-In: /usr/lib/systemd/system/user@.service.d
+             └─10-login-barrier.conf
+     Active: active (running) since Sun 2025-11-30 18:42:17 CST; 27min ago
+       Docs: man:user@.service(5)
+   Main PID: 20971 (systemd)
+     Status: "Ready."
+      Tasks: 2
+     Memory: 2.8M
+        CPU: 128ms
+     CGroup: /user.slice/user-1000.slice/user@1000.service
+             └─init.scope
+               ├─20971 /usr/lib/systemd/systemd --user
+               └─20975 "(sd-pam)"
+
+Nov 30 18:42:17 localhost.localdomain systemd[20971]: Reached target Sockets.
+Nov 30 18:42:17 localhost.localdomain systemd[20971]: Reached target Basic System.
+Nov 30 18:42:17 localhost.localdomain systemd[20971]: Reached target Main User Target.
+Nov 30 18:42:17 localhost.localdomain systemd[20971]: Startup finished in 77ms.
+Nov 30 18:42:17 localhost.localdomain systemd[1]: Started User Manager for UID 1000.
+Nov 30 18:44:32 tinker9 systemd[20971]: Starting Mark boot as successful...
+Nov 30 18:44:32 tinker9 systemd[20971]: Finished Mark boot as successful.
+Nov 30 18:47:32 tinker9 systemd[20971]: Created slice User Background Tasks Slice.
+Nov 30 18:47:32 tinker9 systemd[20971]: Starting Cleanup of User's Temporary Files and Directories...
+Nov 30 18:47:32 tinker9 systemd[20971]: Finished Cleanup of User's Temporary Files and Directories.
+
+● -.slice - Root Slice
+     Loaded: loaded
+     Active: active since Fri 2025-11-28 06:47:31 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:31 CST; 2 days ago
+       Docs: man:systemd.special(7)
+      Tasks: 201
+     Memory: 1.3G
+        CPU: 1h 16min 55.840s
+     CGroup: /
+             ├─init.scope
+             │ └─1 /usr/lib/systemd/systemd --switched-root --system --deserialize 31
+             ├─system.slice
+             │ ├─NetworkManager-dispatcher.service
+             │ │ └─710 /usr/libexec/nm-dispatcher --persist
+             │ ├─NetworkManager.service
+             │ │ └─694 /usr/sbin/NetworkManager --no-daemon
+             │ ├─auditd.service
+             │ │ └─661 /sbin/auditd
+             │ ├─chronyd.service
+             │ │ └─748 /usr/sbin/chronyd -F 2
+             │ ├─crond.service
+             │ │ └─722 /usr/sbin/crond -n
+             │ ├─dbus-broker.service
+             │ │ ├─692 /usr/bin/dbus-broker-launch --scope system --audit
+             │ │ └─693 dbus-broker --log 4 --controller 9 --machine-id f20e502270e94d1f9152a47b4f3194b7 --max-bytes 536870912 --max-fds 4096 --max-matches 131072 --audit
+             │ ├─irqbalance.service
+             │ │ └─696 /usr/sbin/irqbalance
+             │ ├─mysqld.service
+             │ │ └─797 /usr/sbin/mysqld
+             │ ├─rsyslog.service
+             │ │ └─731 /usr/sbin/rsyslogd -n
+             │ ├─sshd.service
+             │ │ └─714 "sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups"
+             │ ├─system-getty.slice
+             │ │ └─getty@tty1.service
+             │ │   └─723 /sbin/agetty -o "-p -- \\u" --noclear - linux
+             │ ├─systemd-hostnamed.service
+             │ │ └─29713 /usr/lib/systemd/systemd-hostnamed
+             │ ├─systemd-journald.service
+             │ │ └─566 /usr/lib/systemd/systemd-journald
+             │ ├─systemd-logind.service
+             │ │ └─697 /usr/lib/systemd/systemd-logind
+             │ └─systemd-udevd.service
+             │   └─udev
+             │     ├─  578 /usr/lib/systemd/systemd-udevd
+             │     ├─30972 /usr/lib/systemd/systemd-udevd
+             │     └─30985 /usr/lib/systemd/systemd-udevd
+             └─user.slice
+               └─user-1000.slice
+                 ├─session-18.scope
+                 │ ├─21016 "sshd: esteed [priv]"
+                 │ ├─21020 "sshd: esteed@pts/0"
+                 │ └─21021 -bash
+                 ├─session-20.scope
+                 │ ├─21771 "sshd: esteed [priv]"
+                 │ ├─21775 "sshd: esteed@pts/1"
+                 │ ├─21776 -bash
+                 │ └─23132 claude
+                 ├─session-21.scope
+                 │ ├─25363 "sshd: esteed [priv]"
+                 │ ├─25368 "sshd: esteed@pts/2"
+                 │ ├─25370 -bash
+                 │ ├─27848 sudo sos report
+                 │ ├─27850 /usr/bin/python3 -s /sbin/sos report
+                 │ ├─31158 timeout 300s systemctl status --all
+                 │ └─31160 systemctl status --all
+                 └─user@1000.service
+                   └─init.scope
+                     ├─20971 /usr/lib/systemd/systemd --user
+                     └─20975 "(sd-pam)"
+
+Nov 30 19:01:29 tinker9 systemd[1]: Started Hostname Service.
+Nov 30 19:01:59 tinker9 systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Nov 30 19:04:44 tinker9 systemd[1]: Starting Hostname Service...
+Nov 30 19:04:44 tinker9 systemd[1]: Started Hostname Service.
+Nov 30 19:05:14 tinker9 systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Nov 30 19:06:24 tinker9 systemd[1]: Starting Hostname Service...
+Nov 30 19:06:24 tinker9 systemd[1]: Started Hostname Service.
+Nov 30 19:06:59 tinker9 systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Nov 30 19:09:53 tinker9 systemd[1]: Starting Hostname Service...
+Nov 30 19:09:53 tinker9 systemd[1]: Started Hostname Service.
+
+● system-getty.slice - Slice /system/getty
+     Loaded: loaded
+     Active: active since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Tasks: 1
+     Memory: 280.0K
+        CPU: 2ms
+     CGroup: /system.slice/system-getty.slice
+             └─getty@tty1.service
+               └─723 /sbin/agetty -o "-p -- \\u" --noclear - linux
+
+● system-modprobe.slice - Slice /system/modprobe
+     Loaded: loaded
+     Active: active since Fri 2025-11-28 06:47:32 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:32 CST; 2 days ago
+      Tasks: 0
+     Memory: 952.0K
+        CPU: 54ms
+     CGroup: /system.slice/system-modprobe.slice
+
+Nov 28 06:47:32 localhost.localdomain systemd[1]: Created slice Slice /system/modprobe.
+
+● system-sshd\x2dkeygen.slice - Slice /system/sshd-keygen
+     Loaded: loaded
+     Active: active since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Tasks: 0
+     Memory: 0B
+        CPU: 0
+     CGroup: /system.slice/system-sshd\x2dkeygen.slice
+
+● system.slice - System Slice
+     Loaded: loaded
+     Active: active since Fri 2025-11-28 06:47:31 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:31 CST; 2 days ago
+       Docs: man:systemd.special(7)
+      Tasks: 62
+     Memory: 1.1G
+        CPU: 6min 56.503s
+     CGroup: /system.slice
+             ├─NetworkManager-dispatcher.service
+             │ └─710 /usr/libexec/nm-dispatcher --persist
+             ├─NetworkManager.service
+             │ └─694 /usr/sbin/NetworkManager --no-daemon
+             ├─auditd.service
+             │ └─661 /sbin/auditd
+             ├─chronyd.service
+             │ └─748 /usr/sbin/chronyd -F 2
+             ├─crond.service
+             │ └─722 /usr/sbin/crond -n
+             ├─dbus-broker.service
+             │ ├─692 /usr/bin/dbus-broker-launch --scope system --audit
+             │ └─693 dbus-broker --log 4 --controller 9 --machine-id f20e502270e94d1f9152a47b4f3194b7 --max-bytes 536870912 --max-fds 4096 --max-matches 131072 --audit
+             ├─irqbalance.service
+             │ └─696 /usr/sbin/irqbalance
+             ├─mysqld.service
+             │ └─797 /usr/sbin/mysqld
+             ├─rsyslog.service
+             │ └─731 /usr/sbin/rsyslogd -n
+             ├─sshd.service
+             │ └─714 "sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups"
+             ├─system-getty.slice
+             │ └─getty@tty1.service
+             │   └─723 /sbin/agetty -o "-p -- \\u" --noclear - linux
+             ├─systemd-hostnamed.service
+             │ └─29713 /usr/lib/systemd/systemd-hostnamed
+             ├─systemd-journald.service
+             │ └─566 /usr/lib/systemd/systemd-journald
+             ├─systemd-logind.service
+             │ └─697 /usr/lib/systemd/systemd-logind
+             └─systemd-udevd.service
+               └─udev
+                 ├─  578 /usr/lib/systemd/systemd-udevd
+                 ├─30972 /usr/lib/systemd/systemd-udevd
+                 └─30985 /usr/lib/systemd/systemd-udevd
+
+Nov 30 18:53:03 tinker9 sshd[21771]: pam_unix(sshd:session): session opened for user esteed(uid=1000) by esteed(uid=0)
+Nov 30 19:01:01 tinker9 CROND[25334]: (root) CMD (run-parts /etc/cron.hourly)
+Nov 30 19:01:01 tinker9 run-parts[25337]: (/etc/cron.hourly) starting 0anacron
+Nov 30 19:01:01 tinker9 run-parts[25343]: (/etc/cron.hourly) finished 0anacron
+Nov 30 19:01:01 tinker9 CROND[25333]: (root) CMDEND (run-parts /etc/cron.hourly)
+Nov 30 19:01:29 tinker9 sshd[25363]: Accepted password for esteed from 192.168.1.12 port 64863 ssh2
+Nov 30 19:01:29 tinker9 systemd-logind[697]: New session 21 of user esteed.
+Nov 30 19:01:29 tinker9 sshd[25363]: pam_unix(sshd:session): session opened for user esteed(uid=1000) by esteed(uid=0)
+Nov 30 19:01:29 tinker9 sshd[25367]: Received disconnect from 192.168.1.12 port 64864:11: Unsupported cipher [preauth]
+Nov 30 19:01:29 tinker9 sshd[25367]: Disconnected from 192.168.1.12 port 64864 [preauth]
+
+● user-1000.slice - User Slice of UID 1000
+     Loaded: loaded
+    Drop-In: /usr/lib/systemd/system/user-.slice.d
+             └─10-defaults.conf
+     Active: active since Sun 2025-11-30 18:42:17 CST; 27min ago
+      Until: Sun 2025-11-30 18:42:17 CST; 27min ago
+       Docs: man:user@.service(5)
+      Tasks: 31 (limit: 40899)
+     Memory: 1.1G
+        CPU: 2min 3.051s
+     CGroup: /user.slice/user-1000.slice
+             ├─session-18.scope
+             │ ├─21016 "sshd: esteed [priv]"
+             │ ├─21020 "sshd: esteed@pts/0"
+             │ └─21021 -bash
+             ├─session-20.scope
+             │ ├─21771 "sshd: esteed [priv]"
+             │ ├─21775 "sshd: esteed@pts/1"
+             │ ├─21776 -bash
+             │ └─23132 claude
+             ├─session-21.scope
+             │ ├─25363 "sshd: esteed [priv]"
+             │ ├─25368 "sshd: esteed@pts/2"
+             │ ├─25370 -bash
+             │ ├─27848 sudo sos report
+             │ ├─27850 /usr/bin/python3 -s /sbin/sos report
+             │ ├─31158 timeout 300s systemctl status --all
+             │ └─31160 systemctl status --all
+             └─user@1000.service
+               └─init.scope
+                 ├─20971 /usr/lib/systemd/systemd --user
+                 └─20975 "(sd-pam)"
+
+Nov 30 19:09:26 tinker9 sudo[27840]: pam_unix(sudo:session): session opened for user root(uid=0) by esteed(uid=1000)
+Nov 30 19:09:26 tinker9 sudo[27840]: pam_unix(sudo:session): session closed for user root
+Nov 30 19:09:37 tinker9 sudo[27845]:   esteed : TTY=pts/2 ; PWD=/var/tmp ; USER=root ; COMMAND=/bin/rm -rf sosreport-localhost-2025-11-28-jirtnxj/
+Nov 30 19:09:37 tinker9 sudo[27845]: pam_unix(sudo:session): session opened for user root(uid=0) by esteed(uid=1000)
+Nov 30 19:09:37 tinker9 sudo[27845]: pam_unix(sudo:session): session closed for user root
+Nov 30 19:09:41 tinker9 sudo[27848]:   esteed : TTY=pts/2 ; PWD=/var/tmp ; USER=root ; COMMAND=/sbin/sos report
+Nov 30 19:09:41 tinker9 sudo[27848]: pam_unix(sudo:session): session opened for user root(uid=0) by esteed(uid=1000)
+Nov 30 19:09:47 tinker9 crontab[28251]: (root) LIST (root)
+Nov 30 19:09:48 tinker9 dracut[28423]: dracut-057-88.git20250311.0.1.el9_6
+Nov 30 19:09:48 tinker9 dracut[28425]: Executing: /usr/bin/dracut --list-modules
+
+● user.slice - User and Session Slice
+     Loaded: loaded (/usr/lib/systemd/system/user.slice; static)
+     Active: active since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd.special(7)
+      Tasks: 31
+     Memory: 1.3G
+        CPU: 8min 16.426s
+     CGroup: /user.slice
+             └─user-1000.slice
+               ├─session-18.scope
+               │ ├─21016 "sshd: esteed [priv]"
+               │ ├─21020 "sshd: esteed@pts/0"
+               │ └─21021 -bash
+               ├─session-20.scope
+               │ ├─21771 "sshd: esteed [priv]"
+               │ ├─21775 "sshd: esteed@pts/1"
+               │ ├─21776 -bash
+               │ └─23132 claude
+               ├─session-21.scope
+               │ ├─25363 "sshd: esteed [priv]"
+               │ ├─25368 "sshd: esteed@pts/2"
+               │ ├─25370 -bash
+               │ ├─27848 sudo sos report
+               │ ├─27850 /usr/bin/python3 -s /sbin/sos report
+               │ ├─31158 timeout 300s systemctl status --all
+               │ └─31160 systemctl status --all
+               └─user@1000.service
+                 └─init.scope
+                   ├─20971 /usr/lib/systemd/systemd --user
+                   └─20975 "(sd-pam)"
+
+● dbus.socket - D-Bus System Message Bus Socket
+     Loaded: loaded (/usr/lib/systemd/system/dbus.socket; enabled; preset: enabled)
+     Active: active (running) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+   Triggers: ● dbus-broker.service
+     Listen: /run/dbus/system_bus_socket (Stream)
+     CGroup: /system.slice/dbus.socket
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Listening on D-Bus System Message Bus Socket.
+
+● dm-event.socket - Device-mapper event daemon FIFOs
+     Loaded: loaded (/usr/lib/systemd/system/dm-event.socket; enabled; preset: enabled)
+     Active: active (listening) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+   Triggers: ● dm-event.service
+       Docs: man:dmeventd(8)
+     Listen: /run/dmeventd-server (FIFO)
+             /run/dmeventd-client (FIFO)
+     CGroup: /system.slice/dm-event.socket
+
+● lvm2-lvmpolld.socket - LVM2 poll daemon socket
+     Loaded: loaded (/usr/lib/systemd/system/lvm2-lvmpolld.socket; enabled; preset: enabled)
+     Active: active (listening) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+   Triggers: ● lvm2-lvmpolld.service
+       Docs: man:lvmpolld(8)
+     Listen: /run/lvm/lvmpolld.socket (Stream)
+     CGroup: /system.slice/lvm2-lvmpolld.socket
+
+● sssd-kcm.socket - SSSD Kerberos Cache Manager responder socket
+     Loaded: loaded (/usr/lib/systemd/system/sssd-kcm.socket; enabled; preset: enabled)
+     Active: active (listening) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+   Triggers: ● sssd-kcm.service
+       Docs: man:sssd-kcm(8)
+     Listen: /run/.heim_org.h5l.kcm-socket (Stream)
+     CGroup: /system.slice/sssd-kcm.socket
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Listening on SSSD Kerberos Cache Manager responder socket.
+
+○ syslog.socket - Syslog Socket
+     Loaded: loaded (/usr/lib/systemd/system/syslog.socket; static)
+     Active: inactive (dead)
+   Triggers: ● syslog.service
+       Docs: man:systemd.special(7)
+             https://www.freedesktop.org/wiki/Software/systemd/syslog
+     Listen: /run/systemd/journal/syslog (Datagram)
+
+● systemd-coredump.socket - Process Core Dump Socket
+     Loaded: loaded (/usr/lib/systemd/system/systemd-coredump.socket; static)
+     Active: active (listening) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd-coredump(8)
+     Listen: /run/systemd/coredump (SequentialPacket)
+   Accepted: 0; Connected: 0;
+     CGroup: /system.slice/systemd-coredump.socket
+
+● systemd-initctl.socket - initctl Compatibility Named Pipe
+     Loaded: loaded (/usr/lib/systemd/system/systemd-initctl.socket; static)
+     Active: active (listening) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+   Triggers: ● systemd-initctl.service
+       Docs: man:systemd-initctl.socket(8)
+     Listen: /run/initctl (FIFO)
+     CGroup: /system.slice/systemd-initctl.socket
+
+● systemd-journald-dev-log.socket - Journal Socket (/dev/log)
+     Loaded: loaded (/usr/lib/systemd/system/systemd-journald-dev-log.socket; static)
+     Active: active (running) since Fri 2025-11-28 06:47:31 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:31 CST; 2 days ago
+   Triggers: ● systemd-journald.service
+       Docs: man:systemd-journald.service(8)
+             man:journald.conf(5)
+     Listen: /run/systemd/journal/dev-log (Datagram)
+     CGroup: /system.slice/systemd-journald-dev-log.socket
+
+Notice: journal has been rotated since unit was started, output may be incomplete.
+
+● systemd-journald.socket - Journal Socket
+     Loaded: loaded (/usr/lib/systemd/system/systemd-journald.socket; static)
+     Active: active (running) since Fri 2025-11-28 06:47:31 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:31 CST; 2 days ago
+   Triggers: ● systemd-journald.service
+       Docs: man:systemd-journald.service(8)
+             man:journald.conf(5)
+     Listen: /run/systemd/journal/socket (Datagram)
+             /run/systemd/journal/stdout (Stream)
+     CGroup: /system.slice/systemd-journald.socket
+
+Notice: journal has been rotated since unit was started, output may be incomplete.
+
+● systemd-rfkill.socket - Load/Save RF Kill Switch Status /dev/rfkill Watch
+     Loaded: loaded (/usr/lib/systemd/system/systemd-rfkill.socket; static)
+     Active: active (listening) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+   Triggers: ● systemd-rfkill.service
+       Docs: man:systemd-rfkill.socket(8)
+     Listen: /dev/rfkill (Special)
+     CGroup: /system.slice/systemd-rfkill.socket
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Listening on Load/Save RF Kill Switch Status /dev/rfkill Watch.
+
+● systemd-udevd-control.socket - udev Control Socket
+     Loaded: loaded (/usr/lib/systemd/system/systemd-udevd-control.socket; static)
+     Active: active (running) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+   Triggers: ● systemd-udevd.service
+       Docs: man:systemd-udevd-control.socket(8)
+             man:udev(7)
+     Listen: /run/udev/control (SequentialPacket)
+     CGroup: /system.slice/systemd-udevd-control.socket
+
+● systemd-udevd-kernel.socket - udev Kernel Socket
+     Loaded: loaded (/usr/lib/systemd/system/systemd-udevd-kernel.socket; static)
+     Active: active (running) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+   Triggers: ● systemd-udevd.service
+       Docs: man:systemd-udevd-kernel.socket(8)
+             man:udev(7)
+     Listen: kobject-uevent 1 (Netlink)
+     CGroup: /system.slice/systemd-udevd-kernel.socket
+
+● basic.target - Basic System
+     Loaded: loaded (/usr/lib/systemd/system/basic.target; static)
+     Active: active since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Reached target Basic System.
+
+○ blockdev@dev-disk-by\x2duuid-904e93a5\x2dab77\x2d4633\x2dbd7a\x2d41482241a457.target - Block Device Preparation for /dev/disk/by-uuid/904e93a5-ab77-4633-bd7a-41482241a457
+     Loaded: loaded (/usr/lib/systemd/system/blockdev@.target; static)
+     Active: inactive (dead)
+       Docs: man:systemd.special(7)
+
+○ blockdev@dev-mapper-ol_vbox\x2droot.target - Block Device Preparation for /dev/mapper/ol_vbox-root
+     Loaded: loaded (/usr/lib/systemd/system/blockdev@.target; static)
+     Active: inactive (dead)
+       Docs: man:systemd.special(7)
+
+○ blockdev@dev-sda1.target - Block Device Preparation for /dev/sda1
+     Loaded: loaded (/usr/lib/systemd/system/blockdev@.target; static)
+     Active: inactive (dead)
+       Docs: man:systemd.special(7)
+
+○ cryptsetup-pre.target - Local Encrypted Volumes (Pre)
+     Loaded: loaded (/usr/lib/systemd/system/cryptsetup-pre.target; static)
+     Active: inactive (dead)
+       Docs: man:systemd.special(7)
+
+● cryptsetup.target - Local Encrypted Volumes
+     Loaded: loaded (/usr/lib/systemd/system/cryptsetup.target; static)
+     Active: active since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+○ emergency.target - Emergency Mode
+     Loaded: loaded (/usr/lib/systemd/system/emergency.target; static)
+     Active: inactive (dead)
+       Docs: man:systemd.special(7)
+
+○ first-boot-complete.target - First Boot Complete
+     Loaded: loaded (/usr/lib/systemd/system/first-boot-complete.target; static)
+     Active: inactive (dead)
+  Condition: start condition failed at Fri 2025-11-28 06:47:35 CST; 2 days ago
+             └─ ConditionFirstBoot=yes was not met
+       Docs: man:systemd.special(7)
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: First Boot Complete was skipped because of an unmet condition check (ConditionFirstBoot=yes).
+
+○ getty-pre.target - Preparation for Logins
+     Loaded: loaded (/usr/lib/systemd/system/getty-pre.target; static)
+     Active: inactive (dead)
+       Docs: man:systemd.special(7)
+             man:systemd-getty-generator(8)
+             http://0pointer.de/blog/projects/serial-console.html
+
+● getty.target - Login Prompts
+     Loaded: loaded (/usr/lib/systemd/system/getty.target; static)
+     Active: active since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:systemd.special(7)
+             man:systemd-getty-generator(8)
+             http://0pointer.de/blog/projects/serial-console.html
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Reached target Login Prompts.
+
+○ graphical.target - Graphical Interface
+     Loaded: loaded (/usr/lib/systemd/system/graphical.target; static)
+     Active: inactive (dead)
+       Docs: man:systemd.special(7)
+
+○ initrd-fs.target - Initrd File Systems
+     Loaded: loaded (/usr/lib/systemd/system/initrd-fs.target; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Reached target Initrd File Systems.
+
+○ initrd-root-device.target - Initrd Root Device
+     Loaded: loaded (/usr/lib/systemd/system/initrd-root-device.target; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Reached target Initrd Root Device.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Stopped target Initrd Root Device.
+
+○ initrd-root-fs.target - Initrd Root File System
+     Loaded: loaded (/usr/lib/systemd/system/initrd-root-fs.target; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Reached target Initrd Root File System.
+
+○ initrd-switch-root.target - Switch Root
+     Loaded: loaded (/usr/lib/systemd/system/initrd-switch-root.target; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Reached target Switch Root.
+
+○ initrd-usr-fs.target - Initrd /usr File System
+     Loaded: loaded (/usr/lib/systemd/system/initrd-usr-fs.target; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Stopped target Initrd /usr File System.
+Notice: journal has been rotated since unit was started, output may be incomplete.
+
+○ initrd.target - Initrd Default Target
+     Loaded: loaded (/usr/lib/systemd/system/initrd.target; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Reached target Initrd Default Target.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Stopped target Initrd Default Target.
+
+● integritysetup.target - Local Integrity Protected Volumes
+     Loaded: loaded (/usr/lib/systemd/system/integritysetup.target; static)
+     Active: active since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+● local-fs-pre.target - Preparation for Local File Systems
+     Loaded: loaded (/usr/lib/systemd/system/local-fs-pre.target; static)
+     Active: active since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Reached target Preparation for Local File Systems.
+
+● local-fs.target - Local File Systems
+     Loaded: loaded (/usr/lib/systemd/system/local-fs.target; static)
+     Active: active since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Reached target Local File Systems.
+
+● multi-user.target - Multi-User System
+     Loaded: loaded (/usr/lib/systemd/system/multi-user.target; indirect; preset: disabled)
+     Active: active since Fri 2025-11-28 06:47:39 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:39 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+Nov 28 06:47:39 localhost.localdomain systemd[1]: Reached target Multi-User System.
+
+● network-online.target - Network is Online
+     Loaded: loaded (/usr/lib/systemd/system/network-online.target; static)
+     Active: active since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:systemd.special(7)
+             https://systemd.io/NETWORK_ONLINE
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Reached target Network is Online.
+
+● network-pre.target - Preparation for Network
+     Loaded: loaded (/usr/lib/systemd/system/network-pre.target; static)
+     Active: active since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd.special(7)
+             https://systemd.io/NETWORK_ONLINE
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Reached target Preparation for Network.
+
+● network.target - Network
+     Loaded: loaded (/usr/lib/systemd/system/network.target; static)
+     Active: active since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:systemd.special(7)
+             https://systemd.io/NETWORK_ONLINE
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Reached target Network.
+
+● nss-user-lookup.target - User and Group Name Lookups
+     Loaded: loaded (/usr/lib/systemd/system/nss-user-lookup.target; static)
+     Active: active sincUnit syslog.target could not be found.
+e Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Reached target User and Group Name Lookups.
+
+● paths.target - Path Units
+     Loaded: loaded (/usr/lib/systemd/system/paths.target; static)
+     Active: active since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+○ remote-cryptsetup.target - Remote Encrypted Volumes
+     Loaded: loaded (/usr/lib/systemd/system/remote-cryptsetup.target; disabled; preset: enabled)
+     Active: inactive (dead)
+       Docs: man:systemd.special(7)
+
+○ remote-fs-pre.target - Preparation for Remote File Systems
+     Loaded: loaded (/usr/lib/systemd/system/remote-fs-pre.target; static)
+     Active: inactive (dead) since Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Reached target Preparation for Remote File Systems.
+Nov 28 06:47:34 localhost.localdomain systemd[1]: Stopped target Preparation for Remote File Systems.
+
+● remote-fs.target - Remote File Systems
+     Loaded: loaded (/usr/lib/systemd/system/remote-fs.target; enabled; preset: enabled)
+     Active: active since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+○ remote-veritysetup.target - Remote Verity Protected Volumes
+     Loaded: loaded (/usr/lib/systemd/system/remote-veritysetup.target; disabled; preset: disabled)
+     Active: inactive (dead)
+       Docs: man:systemd.special(7)
+
+○ rescue.target - Rescue Mode
+     Loaded: loaded (/usr/lib/systemd/system/rescue.target; static)
+     Active: inactive (dead)
+       Docs: man:systemd.special(7)
+
+○ shutdown.target - System Shutdown
+     Loaded: loaded (/usr/lib/systemd/system/shutdown.target; static)
+     Active: inactive (dead)
+       Docs: man:systemd.special(7)
+
+● slices.target - Slice Units
+     Loaded: loaded (/usr/lib/systemd/system/slices.target; static)
+     Active: active since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+● sockets.target - Socket Units
+     Loaded: loaded (/usr/lib/systemd/system/sockets.target; static)
+     Active: active since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Reached target Socket Units.
+
+● sound.target - Sound Card
+     Loaded: loaded (/usr/lib/systemd/system/sound.target; static)
+     Active: active since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Reached target Sound Card.
+
+● sshd-keygen.target
+     Loaded: loaded (/usr/lib/systemd/system/sshd-keygen.target; static)
+     Active: active since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Reached target sshd-keygen.target.
+
+● swap.target - Swaps
+     Loaded: loaded (/usr/lib/systemd/system/swap.target; static)
+     Active: active since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+● sysinit.target - System Initialization
+     Loaded: loaded (/usr/lib/systemd/system/sysinit.target; static)
+     Active: active since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Reached target System Initialization.
+
+○ time-set.target - System Time Set
+     Loaded: loaded (/usr/lib/systemd/system/time-set.target; static)
+     Active: inactive (dead)
+       Docs: man:systemd.special(7)
+
+○ time-sync.target - System Time Synchronized
+     Loaded: loaded (/usr/lib/systemd/system/time-sync.target; static)
+     Active: inactive (dead)
+       Docs: man:systemd.special(7)
+
+● timers.target - Timer Units
+     Loaded: loaded (/usr/lib/systemd/system/timers.target; static)
+     Active: active since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Reached target Timer Units.
+
+○ umount.target - Unmount All Filesystems
+     Loaded: loaded (/usr/lib/systemd/system/umount.target; static)
+     Active: inactive (dead)
+       Docs: man:systemd.special(7)
+
+○ veritysetup-pre.target - Local Verity Protected Volumes (Pre)
+     Loaded: loaded (/usr/lib/systemd/system/veritysetup-pre.target; static)
+     Active: inactive (dead)
+       Docs: man:systemd.special(7)
+
+● veritysetup.target - Local Verity Protected Volumes
+     Loaded: loaded (/usr/lib/systemd/system/veritysetup.target; static)
+     Active: active since Fri 2025-11-28 06:47:34 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:34 CST; 2 days ago
+       Docs: man:systemd.special(7)
+
+● dnf-makecache.timer - dnf makecache --timer
+     Loaded: loaded (/usr/lib/systemd/system/dnf-makecache.timer; enabled; preset: enabled)
+     Active: active (waiting) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+    Trigger: Sun 2025-11-30 19:22:02 CST; 11min left
+   Triggers: ● dnf-makecache.service
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Started dnf makecache --timer.
+
+● logrotate.timer - Daily rotation of log files
+     Loaded: loaded (/usr/lib/systemd/system/logrotate.timer; enabled; preset: enabled)
+     Active: active (waiting) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+    Trigger: Mon 2025-12-01 00:00:00 CST; 4h 49min left
+   Triggers: ● logrotate.service
+       Docs: man:logrotate(8)
+             man:logrotate.conf(5)
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Started Daily rotation of log files.
+
+● systemd-tmpfiles-clean.timer - Daily Cleanup of Temporary Directories
+     Loaded: loaded (/usr/lib/systemd/system/systemd-tmpfiles-clean.timer; static)
+     Active: active (waiting) since Fri 2025-11-28 06:47:35 CST; 2 days ago
+      Until: Fri 2025-11-28 06:47:35 CST; 2 days ago
+    Trigger: Mon 2025-12-01 07:03:12 CST; 11h left
+   Triggers: ● systemd-tmpfiles-clean.service
+       Docs: man:tmpfiles.d(5)
+             man:systemd-tmpfiles(8)
+
+Nov 28 06:47:35 localhost.localdomain systemd[1]: Started Daily Cleanup of Temporary Directories.

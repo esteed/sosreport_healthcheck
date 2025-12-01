@@ -1,0 +1,8 @@
+total=57151205 N0=57151706
+file=57006013 N0=57006432
+anon=145192 N0=145274
+unevictable=0 N0=0
+hierarchical_total=57151205 N0=57151205
+hierarchical_file=57006013 N0=57006013
+hierarchical_anon=145192 N0=145192
+hierarchical_unevictable=0 N0=0

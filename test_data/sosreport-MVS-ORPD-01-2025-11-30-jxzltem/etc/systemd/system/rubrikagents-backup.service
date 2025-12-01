@@ -1,0 +1,32 @@
+[Unit]
+Description=Rubrik Backup agent
+
+# Converted the dependencies mentioned in rubrikagents LSB
+Before=shutdown.target
+
+After=local-fs.target
+After=remote-fs.target
+After=network-online.target
+After=systemd-journald-dev-log.socket
+After=nss-lookup.target
+After=rubrikagents-bootstrap.service
+Conflicts=shutdown.target
+
+Wants=network-online.target
+
+[Service]
+Type=forking
+TimeoutSec=5min
+KillMode=none
+
+SuccessExitStatus=0
+
+IgnoreSIGPIPE=no
+
+GuessMainPID=no
+PIDFile=/var/run/backup_agent_main.pid
+ExecStart=/etc/rubrik/start_stop_agent.sh internal start
+ExecStop=/etc/rubrik/start_stop_agent.sh internal stop
+
+[Install]
+WantedBy=multi-user.target

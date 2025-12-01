@@ -1,0 +1,22 @@
+Settings for eno5:
+	Supported ports: [ FIBRE ]
+	Supported link modes:   1000baseT/Full 
+	                        10000baseT/Full 
+	Supported pause frame use: Symmetric Receive-only
+	Supports auto-negotiation: No
+	Supported FEC modes: Not reported
+	Advertised link modes:  10000baseT/Full 
+	Advertised pause frame use: No
+	Advertised auto-negotiation: No
+	Advertised FEC modes: Not reported
+	Speed: 10000Mb/s
+	Duplex: Full
+	Port: Direct Attach Copper
+	PHYAD: 1
+	Transceiver: internal
+	Auto-negotiation: off
+	Supports Wake-on: g
+	Wake-on: g
+	Current message level: 0x00000000 (0)
+			       
+	Link detected: yes

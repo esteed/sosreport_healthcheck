@@ -1,0 +1,12 @@
+12:pids:/system.slice/rpc-statd.service
+11:perf_event:/
+10:cpuset:/
+9:rdma:/
+8:blkio:/system.slice/rpc-statd.service
+7:net_cls,net_prio:/
+6:devices:/system.slice/rpc-statd.service
+5:memory:/system.slice/rpc-statd.service
+4:freezer:/
+3:cpu,cpuacct:/
+2:hugetlb:/
+1:name=systemd:/system.slice/rpc-statd.service

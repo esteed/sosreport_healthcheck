@@ -1,0 +1,31 @@
+[Unit]
+Description=Rubrik Bootstrap agent
+
+# Converted the dependencies mentioned in rubrikagents LSB
+Before=shutdown.target
+
+After=local-fs.target
+After=remote-fs.target
+After=network-online.target
+After=systemd-journald-dev-log.socket
+After=nss-lookup.target
+Conflicts=shutdown.target
+
+Wants=network-online.target
+
+[Service]
+Type=forking
+TimeoutSec=5min
+KillMode=none
+
+SuccessExitStatus=0
+
+IgnoreSIGPIPE=no
+
+GuessMainPID=no
+PIDFile=/var/run/bootstrap_agent_main.pid
+ExecStart=/etc/rubrik/start_stop_bootstrap.sh internal start
+ExecStop=/etc/rubrik/start_stop_bootstrap.sh internal stop
+
+[Install]
+WantedBy=multi-user.target

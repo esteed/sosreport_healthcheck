@@ -1,0 +1,8 @@
+total=1343 N0=1112
+file=0 N0=0
+anon=1343 N0=1112
+unevictable=0 N0=0
+hierarchical_total=1862457 N0=1862457
+hierarchical_file=719409 N0=719409
+hierarchical_anon=1134336 N0=1134336
+hierarchical_unevictable=8712 N0=8712

@@ -1,0 +1,6 @@
+  Reloading config files
+  WARNING: File locking is disabled.
+  PV /dev/nimblestorage/ORPD-01-INSTALL-2a50ee239bdc452566c9ce900a0acdc80   VG VG_U01          lvm2 [<100.00 GiB / 0    free]
+  PV /dev/sda3                                                              VG ol              lvm2 [170.00 GiB / 4.00 MiB free]
+  Total: 2 [270.00 GiB] / in use: 2 [270.00 GiB] / in no VG: 0 [0   ]
+  Reloading config files

@@ -1,0 +1,10 @@
+
+Per-node numastat info (in MBs):
+                          Node 0           Total
+                 --------------- ---------------
+Numa_Hit            130241785.82    130241785.82
+Numa_Miss                   0.00            0.00
+Numa_Foreign                0.00            0.00
+Interleave_Hit             86.99           86.99
+Local_Node          130241785.82    130241785.82
+Other_Node                  0.00            0.00

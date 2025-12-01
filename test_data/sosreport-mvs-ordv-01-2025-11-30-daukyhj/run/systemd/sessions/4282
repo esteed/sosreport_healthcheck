@@ -1,0 +1,15 @@
+# This is private data. Do not parse.
+UID=54321
+USER=oracle
+ACTIVE=1
+IS_DISPLAY=0
+STATE=closing
+REMOTE=0
+TYPE=unspecified
+CLASS=background
+SCOPE=session-4282.scope
+SERVICE=crond
+POSITION=0
+AUDIT=4282
+REALTIME=1764495001159146
+MONOTONIC=3835735086682

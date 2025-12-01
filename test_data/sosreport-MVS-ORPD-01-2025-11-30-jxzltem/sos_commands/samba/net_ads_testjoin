@@ -1,0 +1,2 @@
+kerberos_kinit_password MVS-ORPD-01$@MAYVL.LOCAL failed: Preauthentication failed
+Join to domain is not valid: LDAP_INVALID_CREDENTIALS

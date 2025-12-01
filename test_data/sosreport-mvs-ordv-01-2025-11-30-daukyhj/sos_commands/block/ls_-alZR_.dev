@@ -1,0 +1,1265 @@
+/dev:
+total 4
+drwxr-xr-x  23 root root    ?                               6820 Nov 30 19:53 .
+dr-xr-xr-x. 24 root root    system_u:object_r:root_t:s0     4096 Oct 16 19:01 ..
+crw-r--r--   1 root root    ?                            10, 235 Oct 16 19:01 autofs
+drwxr-xr-x   2 root root    ?                               3020 Oct 16 19:02 block
+drwxr-xr-x   2 root root    ?                                320 Oct 16 19:01 bsg
+crw-------   1 root root    ?                            10, 234 Oct 16 19:01 btrfs-control
+drwxr-xr-x   3 root root    ?                                 60 Oct 16 19:01 bus
+drwxr-xr-x   2 root root    ?                               4980 Nov 30 19:53 char
+crw-------   1 root root    ?                             5,   1 Oct 25 21:07 console
+lrwxrwxrwx   1 root root    ?                                 11 Oct 16 19:01 core -> /proc/kcore
+drwxr-xr-x  26 root root    ?                                540 Oct 16 19:01 cpu
+crw-------   1 root root    ?                            10, 126 Oct 16 19:01 cpu_dma_latency
+crw-------   1 root root    ?                            10, 203 Oct 16 19:01 cuse
+drwxr-xr-x   7 root root    ?                                140 Oct 16 19:01 disk
+brw-rw----   1 root disk    ?                           252,   0 Oct 16 19:01 dm-0
+brw-rw----   1 root disk    ?                           252,   1 Oct 16 19:01 dm-1
+brw-rw----   1 root disk    ?                           252,   2 Oct 16 19:01 dm-2
+brw-rw----   1 root disk    ?                           252,   3 Nov 16 04:14 dm-3
+brw-rw----   1 root disk    ?                           252,   4 Nov 30 14:53 dm-4
+brw-rw----   1 root disk    ?                           252,   5 Oct 25 21:07 dm-5
+brw-rw----   1 root disk    ?                           252,   6 Nov 30 18:02 dm-6
+drwxr-xr-x   3 root root    ?                                 80 Oct 16 19:01 dri
+drwxr-xr-x   2 root root    ?                                 60 Oct 16 19:01 dtrace
+crw-rw----   1 root video   ?                            29,   0 Oct 16 19:01 fb0
+lrwxrwxrwx   1 root root    ?                                 13 Oct 16 19:01 fd -> /proc/self/fd
+crw-rw-rw-   1 root root    ?                             1,   7 Oct 16 19:01 full
+crw-rw-rw-   1 root root    ?                            10, 229 Oct 16 19:01 fuse
+crw-------   1 root root    ?                           242,   0 Oct 16 19:01 hidraw0
+crw-------   1 root root    ?                           242,   1 Oct 16 19:01 hidraw1
+crw-------   1 root root    ?                            10, 228 Oct 16 19:01 hpet
+drwxr-xr-x   2 root root    ?                                360 Oct 16 19:01 hpilo
+drwxr-xr-x   2 root root    ?                                  0 Oct 16 19:01 hugepages
+crw-------   1 root root    ?                            10, 183 Oct 16 19:01 hwrng
+lrwxrwxrwx   1 root root    ?                                 12 Oct 16 19:01 initctl -> /run/initctl
+drwxr-xr-x   4 root root    ?                                220 Oct 16 19:01 input
+crw-------   1 root root    ?                           239,   0 Oct 16 19:01 ipmi0
+crw-r--r--   1 root root    ?                             1,  11 Oct 16 19:01 kmsg
+crw-rw-rw-   1 root kvm     ?                            10, 232 Oct 16 19:01 kvm
+lrwxrwxrwx   1 root root    ?                                 28 Oct 16 19:01 log -> /run/systemd/journal/dev-log
+crw-rw----   1 root disk    ?                            10, 237 Oct 16 19:01 loop-control
+crw-rw----   1 root lp      ?                             6,   0 Oct 16 19:01 lp0
+crw-rw----   1 root lp      ?                             6,   1 Oct 16 19:01 lp1
+crw-rw----   1 root lp      ?                             6,   2 Oct 16 19:01 lp2
+crw-rw----   1 root lp      ?                             6,   3 Oct 16 19:01 lp3
+drwxr-xr-x   2 root root    ?                                200 Oct 16 19:01 mapper
+crw-------   1 root root    ?                            10, 227 Oct 16 19:01 mcelog
+brw-rw----   1 root disk    ?                             9,   0 Nov 30 07:54 md0
+crw-r-----   1 root kmem    ?                             1,   1 Oct 16 19:01 mem
+drwxrwxrwt   2 root root    ?                                 40 Oct 16 19:01 mqueue
+brw-rw----   1 root disk    ?                            43,   0 Oct 16 19:02 nbd0
+brw-rw----   1 root disk    ?                            43,   1 Nov 30 07:54 nbd1
+brw-rw----   1 root disk    ?                            43,  10 Oct 16 19:01 nbd10
+brw-rw----   1 root disk    ?                            43, 100 Oct 16 19:01 nbd100
+brw-rw----   1 root disk    ?                            43, 101 Oct 16 19:01 nbd101
+brw-rw----   1 root disk    ?                            43, 102 Oct 16 19:01 nbd102
+brw-rw----   1 root disk    ?                            43, 103 Oct 16 19:01 nbd103
+brw-rw----   1 root disk    ?                            43, 104 Oct 16 19:01 nbd104
+brw-rw----   1 root disk    ?                            43, 105 Oct 16 19:01 nbd105
+brw-rw----   1 root disk    ?                            43, 106 Oct 16 19:01 nbd106
+brw-rw----   1 root disk    ?                            43, 107 Oct 16 19:01 nbd107
+brw-rw----   1 root disk    ?                            43, 108 Oct 16 19:01 nbd108
+brw-rw----   1 root disk    ?                            43, 109 Oct 16 19:01 nbd109
+brw-rw----   1 root disk    ?                            43,  11 Oct 16 19:01 nbd11
+brw-rw----   1 root disk    ?                            43, 110 Oct 16 19:01 nbd110
+brw-rw----   1 root disk    ?                            43, 111 Oct 16 19:01 nbd111
+brw-rw----   1 root disk    ?                            43, 112 Oct 16 19:01 nbd112
+brw-rw----   1 root disk    ?                            43, 113 Oct 16 19:01 nbd113
+brw-rw----   1 root disk    ?                            43, 114 Oct 16 19:01 nbd114
+brw-rw----   1 root disk    ?                            43, 115 Oct 16 19:01 nbd115
+brw-rw----   1 root disk    ?                            43, 116 Oct 16 19:01 nbd116
+brw-rw----   1 root disk    ?                            43, 117 Oct 16 19:01 nbd117
+brw-rw----   1 root disk    ?                            43, 118 Oct 16 19:01 nbd118
+brw-rw----   1 root disk    ?                            43, 119 Oct 16 19:01 nbd119
+brw-rw----   1 root disk    ?                            43,  12 Oct 16 19:01 nbd12
+brw-rw----   1 root disk    ?                            43, 120 Oct 16 19:01 nbd120
+brw-rw----   1 root disk    ?                            43, 121 Oct 16 19:01 nbd121
+brw-rw----   1 root disk    ?                            43, 122 Oct 16 19:01 nbd122
+brw-rw----   1 root disk    ?                            43, 123 Oct 16 19:01 nbd123
+brw-rw----   1 root disk    ?                            43, 124 Oct 16 19:01 nbd124
+brw-rw----   1 root disk    ?                            43, 125 Oct 16 19:01 nbd125
+brw-rw----   1 root disk    ?                            43, 126 Oct 16 19:01 nbd126
+brw-rw----   1 root disk    ?                            43, 127 Oct 16 19:01 nbd127
+brw-rw----   1 root disk    ?                            43,  13 Oct 16 19:01 nbd13
+brw-rw----   1 root disk    ?                            43,  14 Oct 16 19:01 nbd14
+brw-rw----   1 root disk    ?                            43,  15 Oct 16 19:01 nbd15
+brw-rw----   1 root disk    ?                            43,  16 Oct 16 19:01 nbd16
+brw-rw----   1 root disk    ?                            43,  17 Oct 16 19:01 nbd17
+brw-rw----   1 root disk    ?                            43,  18 Oct 16 19:01 nbd18
+brw-rw----   1 root disk    ?                            43,  19 Oct 16 19:01 nbd19
+brw-rw----   1 root disk    ?                            43,   2 Oct 16 19:02 nbd2
+brw-rw----   1 root disk    ?                            43,  20 Oct 16 19:01 nbd20
+brw-rw----   1 root disk    ?                            43,  21 Oct 16 19:01 nbd21
+brw-rw----   1 root disk    ?                            43,  22 Oct 16 19:01 nbd22
+brw-rw----   1 root disk    ?                            43,  23 Oct 16 19:01 nbd23
+brw-rw----   1 root disk    ?                            43,  24 Oct 16 19:01 nbd24
+brw-rw----   1 root disk    ?                            43,  25 Oct 16 19:01 nbd25
+brw-rw----   1 root disk    ?                            43,  26 Oct 16 19:01 nbd26
+brw-rw----   1 root disk    ?                            43,  27 Oct 16 19:01 nbd27
+brw-rw----   1 root disk    ?                            43,  28 Oct 16 19:01 nbd28
+brw-rw----   1 root disk    ?                            43,  29 Oct 16 19:01 nbd29
+brw-rw----   1 root disk    ?                            43,   3 Oct 16 19:02 nbd3
+brw-rw----   1 root disk    ?                            43,  30 Oct 16 19:01 nbd30
+brw-rw----   1 root disk    ?                            43,  31 Oct 16 19:01 nbd31
+brw-rw----   1 root disk    ?                            43,  32 Oct 16 19:01 nbd32
+brw-rw----   1 root disk    ?                            43,  33 Oct 16 19:01 nbd33
+brw-rw----   1 root disk    ?                            43,  34 Oct 16 19:01 nbd34
+brw-rw----   1 root disk    ?                            43,  35 Oct 16 19:01 nbd35
+brw-rw----   1 root disk    ?                            43,  36 Oct 16 19:01 nbd36
+brw-rw----   1 root disk    ?                            43,  37 Oct 16 19:01 nbd37
+brw-rw----   1 root disk    ?                            43,  38 Oct 16 19:01 nbd38
+brw-rw----   1 root disk    ?                            43,  39 Oct 16 19:01 nbd39
+brw-rw----   1 root disk    ?                            43,   4 Oct 16 19:02 nbd4
+brw-rw----   1 root disk    ?                            43,  40 Oct 16 19:01 nbd40
+brw-rw----   1 root disk    ?                            43,  41 Oct 16 19:01 nbd41
+brw-rw----   1 root disk    ?                            43,  42 Oct 16 19:01 nbd42
+brw-rw----   1 root disk    ?                            43,  43 Oct 16 19:01 nbd43
+brw-rw----   1 root disk    ?                            43,  44 Oct 16 19:01 nbd44
+brw-rw----   1 root disk    ?                            43,  45 Oct 16 19:01 nbd45
+brw-rw----   1 root disk    ?                            43,  46 Oct 16 19:01 nbd46
+brw-rw----   1 root disk    ?                            43,  47 Oct 16 19:01 nbd47
+brw-rw----   1 root disk    ?                            43,  48 Oct 16 19:01 nbd48
+brw-rw----   1 root disk    ?                            43,  49 Oct 16 19:01 nbd49
+brw-rw----   1 root disk    ?                            43,   5 Oct 16 19:02 nbd5
+brw-rw----   1 root disk    ?                            43,  50 Oct 16 19:01 nbd50
+brw-rw----   1 root disk    ?                            43,  51 Oct 16 19:01 nbd51
+brw-rw----   1 root disk    ?                            43,  52 Oct 16 19:01 nbd52
+brw-rw----   1 root disk    ?                            43,  53 Oct 16 19:01 nbd53
+brw-rw----   1 root disk    ?                            43,  54 Oct 16 19:01 nbd54
+brw-rw----   1 root disk    ?                            43,  55 Oct 16 19:01 nbd55
+brw-rw----   1 root disk    ?                            43,  56 Oct 16 19:01 nbd56
+brw-rw----   1 root disk    ?                            43,  57 Oct 16 19:01 nbd57
+brw-rw----   1 root disk    ?                            43,  58 Oct 16 19:01 nbd58
+brw-rw----   1 root disk    ?                            43,  59 Oct 16 19:01 nbd59
+brw-rw----   1 root disk    ?                            43,   6 Oct 16 19:02 nbd6
+brw-rw----   1 root disk    ?                            43,  60 Oct 16 19:01 nbd60
+brw-rw----   1 root disk    ?                            43,  61 Oct 16 19:01 nbd61
+brw-rw----   1 root disk    ?                            43,  62 Oct 16 19:01 nbd62
+brw-rw----   1 root disk    ?                            43,  63 Oct 16 19:01 nbd63
+brw-rw----   1 root disk    ?                            43,  64 Oct 16 19:01 nbd64
+brw-rw----   1 root disk    ?                            43,  65 Oct 16 19:01 nbd65
+brw-rw----   1 root disk    ?                            43,  66 Oct 16 19:01 nbd66
+brw-rw----   1 root disk    ?                            43,  67 Oct 16 19:01 nbd67
+brw-rw----   1 root disk    ?                            43,  68 Oct 16 19:01 nbd68
+brw-rw----   1 root disk    ?                            43,  69 Oct 16 19:01 nbd69
+brw-rw----   1 root disk    ?                            43,   7 Oct 16 19:02 nbd7
+brw-rw----   1 root disk    ?                            43,  70 Oct 16 19:01 nbd70
+brw-rw----   1 root disk    ?                            43,  71 Oct 16 19:01 nbd71
+brw-rw----   1 root disk    ?                            43,  72 Oct 16 19:01 nbd72
+brw-rw----   1 root disk    ?                            43,  73 Oct 16 19:01 nbd73
+brw-rw----   1 root disk    ?                            43,  74 Oct 16 19:01 nbd74
+brw-rw----   1 root disk    ?                            43,  75 Oct 16 19:01 nbd75
+brw-rw----   1 root disk    ?                            43,  76 Oct 16 19:01 nbd76
+brw-rw----   1 root disk    ?                            43,  77 Oct 16 19:01 nbd77
+brw-rw----   1 root disk    ?                            43,  78 Oct 16 19:01 nbd78
+brw-rw----   1 root disk    ?                            43,  79 Oct 16 19:01 nbd79
+brw-rw----   1 root disk    ?                            43,   8 Oct 16 19:01 nbd8
+brw-rw----   1 root disk    ?                            43,  80 Oct 16 19:01 nbd80
+brw-rw----   1 root disk    ?                            43,  81 Oct 16 19:01 nbd81
+brw-rw----   1 root disk    ?                            43,  82 Oct 16 19:01 nbd82
+brw-rw----   1 root disk    ?                            43,  83 Oct 16 19:01 nbd83
+brw-rw----   1 root disk    ?                            43,  84 Oct 16 19:01 nbd84
+brw-rw----   1 root disk    ?                            43,  85 Oct 16 19:01 nbd85
+brw-rw----   1 root disk    ?                            43,  86 Oct 16 19:01 nbd86
+brw-rw----   1 root disk    ?                            43,  87 Oct 16 19:01 nbd87
+brw-rw----   1 root disk    ?                            43,  88 Oct 16 19:01 nbd88
+brw-rw----   1 root disk    ?                            43,  89 Oct 16 19:01 nbd89
+brw-rw----   1 root disk    ?                            43,   9 Oct 16 19:01 nbd9
+brw-rw----   1 root disk    ?                            43,  90 Oct 16 19:01 nbd90
+brw-rw----   1 root disk    ?                            43,  91 Oct 16 19:01 nbd91
+brw-rw----   1 root disk    ?                            43,  92 Oct 16 19:01 nbd92
+brw-rw----   1 root disk    ?                            43,  93 Oct 16 19:01 nbd93
+brw-rw----   1 root disk    ?                            43,  94 Oct 16 19:01 nbd94
+brw-rw----   1 root disk    ?                            43,  95 Oct 16 19:01 nbd95
+brw-rw----   1 root disk    ?                            43,  96 Oct 16 19:01 nbd96
+brw-rw----   1 root disk    ?                            43,  97 Oct 16 19:01 nbd97
+brw-rw----   1 root disk    ?                            43,  98 Oct 16 19:01 nbd98
+brw-rw----   1 root disk    ?                            43,  99 Oct 16 19:01 nbd99
+drwxr-xr-x   2 root root    ?                                 60 Oct 16 19:01 net
+drwxr-xr-x   2 root root    ?                                120 Oct 16 19:01 nimblestorage
+crw-rw-rw-   1 root root    ?                             1,   3 Oct 16 19:01 null
+crw-------   1 root root    ?                            10, 144 Oct 16 19:01 nvram
+drwxr-xr-x   2 root root    ?                                100 Oct 16 19:01 ol_mvs-orpd-02
+crw-r-----   1 root kmem    ?                             1,   4 Oct 16 19:01 port
+crw-------   1 root root    ?                           108,   0 Oct 16 19:01 ppp
+crw-rw-rw-   1 root tty     ?                             5,   2 Nov 30 19:53 ptmx
+crw-------   1 root root    ?                           248,   0 Oct 16 19:01 ptp0
+crw-------   1 root root    ?                           248,   1 Oct 16 19:01 ptp1
+crw-------   1 root root    ?                           248,   2 Oct 16 19:01 ptp2
+crw-------   1 root root    ?                           248,   3 Oct 16 19:01 ptp3
+crw-------   1 root root    ?                           248,   4 Oct 16 19:01 ptp4
+crw-------   1 root root    ?                           248,   5 Oct 16 19:01 ptp5
+crw-------   1 root root    ?                           248,   6 Oct 16 19:01 ptp6
+crw-------   1 root root    ?                           248,   7 Oct 16 19:01 ptp7
+drwxr-xr-x   2 root root    ?                                  0 Oct 16 19:01 pts
+crw-rw-rw-   1 root root    ?                             1,   8 Oct 16 19:01 random
+drwxr-xr-x   2 root root    ?                                 60 Oct 16 19:01 raw
+crw-rw-r--   1 root root    ?                            10, 242 Oct 16 19:01 rfkill
+lrwxrwxrwx   1 root root    ?                                  4 Oct 16 19:01 rtc -> rtc0
+crw-------   1 root root    ?                           251,   0 Oct 16 19:01 rtc0
+brw-rw----   1 root disk    ?                             8,   0 Oct 16 19:01 sda
+brw-rw----   1 root disk    ?                             8,   1 Oct 16 19:01 sda1
+brw-rw----   1 root disk    ?                             8,   2 Oct 16 19:01 sda2
+brw-rw----   1 root disk    ?                             8,   3 Oct 16 19:01 sda3
+brw-rw----   1 root disk    ?                             8,  16 Oct 16 19:01 sdb
+brw-rw----   1 root disk    ?                             8,  32 Oct 25 21:07 sdc
+brw-rw----   1 root disk    ?                             8,  48 Oct 25 21:07 sdd
+brw-rw----   1 root disk    ?                             8,  64 Oct 25 21:07 sde
+brw-rw----   1 root disk    ?                             8,  80 Oct 25 21:07 sdf
+brw-rw----   1 root disk    ?                             8,  96 Oct 25 21:07 sdg
+brw-rw----   1 root disk    ?                             8, 112 Oct 25 21:07 sdh
+brw-rw----   1 root disk    ?                             8, 128 Oct 25 21:07 sdi
+brw-rw----   1 root disk    ?                             8, 144 Oct 25 21:07 sdj
+crw-------   1 root root    ?                            21,   0 Oct 16 19:01 sg0
+crw-rw----   1 root disk    ?                            21,   1 Oct 16 19:01 sg1
+crw-rw----   1 root disk    ?                            21,  10 Oct 16 19:01 sg10
+crw-rw----   1 root disk    ?                            21,  11 Oct 16 19:01 sg11
+crw-------   1 root root    ?                            21,   2 Oct 16 19:01 sg2
+crw-rw----   1 root disk    ?                            21,   3 Oct 16 19:01 sg3
+crw-rw----   1 root disk    ?                            21,   4 Oct 16 19:01 sg4
+crw-rw----   1 root disk    ?                            21,   5 Oct 16 19:01 sg5
+crw-rw----   1 root disk    ?                            21,   6 Oct 16 19:01 sg6
+crw-rw----   1 root disk    ?                            21,   7 Oct 16 19:01 sg7
+crw-rw----   1 root disk    ?                            21,   8 Oct 16 19:01 sg8
+crw-rw----   1 root disk    ?                            21,   9 Oct 16 19:01 sg9
+drwxrwxrwt   4 root root    ?                                100 Nov 30 19:42 shm
+crw-------   1 root root    ?                            10, 231 Oct 16 19:01 snapshot
+drwxr-xr-x   2 root root    ?                                 80 Oct 16 19:01 snd
+lrwxrwxrwx   1 root root    ?                                 15 Oct 16 19:01 stderr -> /proc/self/fd/2
+lrwxrwxrwx   1 root root    ?                                 15 Oct 16 19:01 stdin -> /proc/self/fd/0
+lrwxrwxrwx   1 root root    ?                                 15 Oct 16 19:01 stdout -> /proc/self/fd/1
+crw-rw-rw-   1 root tty     ?                             5,   0 Nov 19 09:16 tty
+crw--w----   1 root tty     ?                             4,   0 Oct 16 19:01 tty0
+crw--w----   1 root tty     ?                             4,   1 Oct 16 19:01 tty1
+crw--w----   1 root tty     ?                             4,  10 Oct 16 19:01 tty10
+crw--w----   1 root tty     ?                             4,  11 Oct 16 19:01 tty11
+crw--w----   1 root tty     ?                             4,  12 Oct 16 19:01 tty12
+crw--w----   1 root tty     ?                             4,  13 Oct 16 19:01 tty13
+crw--w----   1 root tty     ?                             4,  14 Oct 16 19:01 tty14
+crw--w----   1 root tty     ?                             4,  15 Oct 16 19:01 tty15
+crw--w----   1 root tty     ?                             4,  16 Oct 16 19:01 tty16
+crw--w----   1 root tty     ?                             4,  17 Oct 16 19:01 tty17
+crw--w----   1 root tty     ?                             4,  18 Oct 16 19:01 tty18
+crw--w----   1 root tty     ?                             4,  19 Oct 16 19:01 tty19
+crw--w----   1 root tty     ?                             4,   2 Oct 16 19:01 tty2
+crw--w----   1 root tty     ?                             4,  20 Oct 16 19:01 tty20
+crw--w----   1 root tty     ?                             4,  21 Oct 16 19:01 tty21
+crw--w----   1 root tty     ?                             4,  22 Oct 16 19:01 tty22
+crw--w----   1 root tty     ?                             4,  23 Oct 16 19:01 tty23
+crw--w----   1 root tty     ?                             4,  24 Oct 16 19:01 tty24
+crw--w----   1 root tty     ?                             4,  25 Oct 16 19:01 tty25
+crw--w----   1 root tty     ?                             4,  26 Oct 16 19:01 tty26
+crw--w----   1 root tty     ?                             4,  27 Oct 16 19:01 tty27
+crw--w----   1 root tty     ?                             4,  28 Oct 16 19:01 tty28
+crw--w----   1 root tty     ?                             4,  29 Oct 16 19:01 tty29
+crw--w----   1 root tty     ?                             4,   3 Oct 16 19:01 tty3
+crw--w----   1 root tty     ?                             4,  30 Oct 16 19:01 tty30
+crw--w----   1 root tty     ?                             4,  31 Oct 16 19:01 tty31
+crw--w----   1 root tty     ?                             4,  32 Oct 16 19:01 tty32
+crw--w----   1 root tty     ?                             4,  33 Oct 16 19:01 tty33
+crw--w----   1 root tty     ?                             4,  34 Oct 16 19:01 tty34
+crw--w----   1 root tty     ?                             4,  35 Oct 16 19:01 tty35
+crw--w----   1 root tty     ?                             4,  36 Oct 16 19:01 tty36
+crw--w----   1 root tty     ?                             4,  37 Oct 16 19:01 tty37
+crw--w----   1 root tty     ?                             4,  38 Oct 16 19:01 tty38
+crw--w----   1 root tty     ?                             4,  39 Oct 16 19:01 tty39
+crw--w----   1 root tty     ?                             4,   4 Oct 16 19:01 tty4
+crw--w----   1 root tty     ?                             4,  40 Oct 16 19:01 tty40
+crw--w----   1 root tty     ?                             4,  41 Oct 16 19:01 tty41
+crw--w----   1 root tty     ?                             4,  42 Oct 16 19:01 tty42
+crw--w----   1 root tty     ?                             4,  43 Oct 16 19:01 tty43
+crw--w----   1 root tty     ?                             4,  44 Oct 16 19:01 tty44
+crw--w----   1 root tty     ?                             4,  45 Oct 16 19:01 tty45
+crw--w----   1 root tty     ?                             4,  46 Oct 16 19:01 tty46
+crw--w----   1 root tty     ?                             4,  47 Oct 16 19:01 tty47
+crw--w----   1 root tty     ?                             4,  48 Oct 16 19:01 tty48
+crw--w----   1 root tty     ?                             4,  49 Oct 16 19:01 tty49
+crw--w----   1 root tty     ?                             4,   5 Oct 16 19:01 tty5
+crw--w----   1 root tty     ?                             4,  50 Oct 16 19:01 tty50
+crw--w----   1 root tty     ?                             4,  51 Oct 16 19:01 tty51
+crw--w----   1 root tty     ?                             4,  52 Oct 16 19:01 tty52
+crw--w----   1 root tty     ?                             4,  53 Oct 16 19:01 tty53
+crw--w----   1 root tty     ?                             4,  54 Oct 16 19:01 tty54
+crw--w----   1 root tty     ?                             4,  55 Oct 16 19:01 tty55
+crw--w----   1 root tty     ?                             4,  56 Oct 16 19:01 tty56
+crw--w----   1 root tty     ?                             4,  57 Oct 16 19:01 tty57
+crw--w----   1 root tty     ?                             4,  58 Oct 16 19:01 tty58
+crw--w----   1 root tty     ?                             4,  59 Oct 16 19:01 tty59
+crw--w----   1 root tty     ?                             4,   6 Oct 16 19:01 tty6
+crw--w----   1 root tty     ?                             4,  60 Oct 16 19:01 tty60
+crw--w----   1 root tty     ?                             4,  61 Oct 16 19:01 tty61
+crw--w----   1 root tty     ?                             4,  62 Oct 16 19:01 tty62
+crw--w----   1 root tty     ?                             4,  63 Oct 16 19:01 tty63
+crw--w----   1 root tty     ?                             4,   7 Oct 16 19:01 tty7
+crw--w----   1 root tty     ?                             4,   8 Oct 16 19:01 tty8
+crw--w----   1 root tty     ?                             4,   9 Oct 16 19:01 tty9
+crw-rw----   1 root dialout ?                             4,  64 Oct 16 19:01 ttyS0
+crw-rw----   1 root dialout ?                             4,  65 Oct 16 19:01 ttyS1
+crw-rw----   1 root dialout ?                             4,  66 Oct 16 19:01 ttyS2
+crw-rw----   1 root dialout ?                             4,  67 Oct 16 19:01 ttyS3
+crw-------   1 root root    ?                            10, 239 Oct 16 19:01 uhid
+crw-------   1 root root    ?                            10, 223 Oct 16 19:01 uinput
+crw-rw-rw-   1 root root    ?                             1,   9 Oct 16 19:01 urandom
+crw-------   1 root root    ?                           244,   0 Oct 16 19:01 usbmon0
+crw-------   1 root root    ?                           244,   1 Oct 16 19:01 usbmon1
+crw-------   1 root root    ?                           244,   2 Oct 16 19:01 usbmon2
+crw-------   1 root root    ?                           244,   3 Oct 16 19:01 usbmon3
+crw-rw----   1 root tty     ?                             7,   0 Oct 16 19:01 vcs
+crw-rw----   1 root tty     ?                             7,   1 Oct 16 19:01 vcs1
+crw-rw----   1 root tty     ?                             7,   2 Oct 16 19:01 vcs2
+crw-rw----   1 root tty     ?                             7,   3 Oct 16 19:01 vcs3
+crw-rw----   1 root tty     ?                             7,   4 Oct 16 19:01 vcs4
+crw-rw----   1 root tty     ?                             7,   5 Oct 16 19:01 vcs5
+crw-rw----   1 root tty     ?                             7,   6 Oct 16 19:01 vcs6
+crw-rw----   1 root tty     ?                             7,   7 Nov 30 19:53 vcs7
+crw-rw----   1 root tty     ?                             7,   8 Nov 30 19:53 vcs8
+crw-rw----   1 root tty     ?                             7, 128 Oct 16 19:01 vcsa
+crw-rw----   1 root tty     ?                             7, 129 Oct 16 19:01 vcsa1
+crw-rw----   1 root tty     ?                             7, 130 Oct 16 19:01 vcsa2
+crw-rw----   1 root tty     ?                             7, 131 Oct 16 19:01 vcsa3
+crw-rw----   1 root tty     ?                             7, 132 Oct 16 19:01 vcsa4
+crw-rw----   1 root tty     ?                             7, 133 Oct 16 19:01 vcsa5
+crw-rw----   1 root tty     ?                             7, 134 Oct 16 19:01 vcsa6
+crw-rw----   1 root tty     ?                             7, 135 Nov 30 19:53 vcsa7
+crw-rw----   1 root tty     ?                             7, 136 Nov 30 19:53 vcsa8
+crw-rw----   1 root tty     ?                             7,  64 Oct 16 19:01 vcsu
+crw-rw----   1 root tty     ?                             7,  65 Oct 16 19:01 vcsu1
+crw-rw----   1 root tty     ?                             7,  66 Oct 16 19:01 vcsu2
+crw-rw----   1 root tty     ?                             7,  67 Oct 16 19:01 vcsu3
+crw-rw----   1 root tty     ?                             7,  68 Oct 16 19:01 vcsu4
+crw-rw----   1 root tty     ?                             7,  69 Oct 16 19:01 vcsu5
+crw-rw----   1 root tty     ?                             7,  70 Oct 16 19:01 vcsu6
+crw-rw----   1 root tty     ?                             7,  71 Nov 30 19:53 vcsu7
+crw-rw----   1 root tty     ?                             7,  72 Nov 30 19:53 vcsu8
+drwxr-xr-x   2 root root    ?                                 60 Oct 16 19:01 vfio
+crw-------   1 root root    ?                            10, 127 Oct 16 19:01 vga_arbiter
+crw-------   1 root root    ?                            10, 137 Oct 16 19:01 vhci
+crw-------   1 root root    ?                            10, 238 Oct 16 19:01 vhost-net
+crw-------   1 root root    ?                            10, 241 Oct 16 19:01 vhost-vsock
+crw-------   1 root root    ?                            10, 130 Oct 16 19:01 watchdog
+crw-------   1 root root    ?                           247,   0 Oct 16 19:01 watchdog0
+crw-rw-rw-   1 root root    ?                             1,   5 Oct 16 19:01 zero
+
+/dev/block:
+total 0
+drwxr-xr-x  2 root root ? 3020 Oct 16 19:02 .
+drwxr-xr-x 23 root root ? 6820 Nov 30 19:53 ..
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 252:0 -> ../dm-0
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 252:1 -> ../dm-1
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 252:2 -> ../dm-2
+lrwxrwxrwx  1 root root ?    7 Nov 16 04:14 252:3 -> ../dm-3
+lrwxrwxrwx  1 root root ?    7 Nov 30 03:52 252:4 -> ../dm-4
+lrwxrwxrwx  1 root root ?    7 Oct 25 21:07 252:5 -> ../dm-5
+lrwxrwxrwx  1 root root ?    7 Nov 30 18:02 252:6 -> ../dm-6
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:02 43:0 -> ../nbd0
+lrwxrwxrwx  1 root root ?    7 Nov 30 07:54 43:1 -> ../nbd1
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:10 -> ../nbd10
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:100 -> ../nbd100
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:101 -> ../nbd101
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:102 -> ../nbd102
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:103 -> ../nbd103
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:104 -> ../nbd104
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:105 -> ../nbd105
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:106 -> ../nbd106
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:107 -> ../nbd107
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:108 -> ../nbd108
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:109 -> ../nbd109
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:11 -> ../nbd11
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:110 -> ../nbd110
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:111 -> ../nbd111
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:112 -> ../nbd112
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:113 -> ../nbd113
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:114 -> ../nbd114
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:115 -> ../nbd115
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:116 -> ../nbd116
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:117 -> ../nbd117
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:118 -> ../nbd118
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:119 -> ../nbd119
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:12 -> ../nbd12
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:120 -> ../nbd120
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:121 -> ../nbd121
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:122 -> ../nbd122
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:123 -> ../nbd123
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:124 -> ../nbd124
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:125 -> ../nbd125
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:126 -> ../nbd126
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 43:127 -> ../nbd127
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:13 -> ../nbd13
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:14 -> ../nbd14
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:15 -> ../nbd15
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:16 -> ../nbd16
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:17 -> ../nbd17
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:18 -> ../nbd18
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:19 -> ../nbd19
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:02 43:2 -> ../nbd2
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:20 -> ../nbd20
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:21 -> ../nbd21
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:22 -> ../nbd22
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:23 -> ../nbd23
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:24 -> ../nbd24
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:25 -> ../nbd25
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:26 -> ../nbd26
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:27 -> ../nbd27
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:28 -> ../nbd28
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:29 -> ../nbd29
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:02 43:3 -> ../nbd3
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:30 -> ../nbd30
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:31 -> ../nbd31
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:32 -> ../nbd32
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:33 -> ../nbd33
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:34 -> ../nbd34
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:35 -> ../nbd35
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:36 -> ../nbd36
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:37 -> ../nbd37
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:38 -> ../nbd38
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:39 -> ../nbd39
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:02 43:4 -> ../nbd4
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:40 -> ../nbd40
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:41 -> ../nbd41
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:42 -> ../nbd42
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:43 -> ../nbd43
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:44 -> ../nbd44
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:45 -> ../nbd45
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:46 -> ../nbd46
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:47 -> ../nbd47
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:48 -> ../nbd48
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:49 -> ../nbd49
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:02 43:5 -> ../nbd5
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:50 -> ../nbd50
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:51 -> ../nbd51
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:52 -> ../nbd52
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:53 -> ../nbd53
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:54 -> ../nbd54
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:55 -> ../nbd55
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:56 -> ../nbd56
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:57 -> ../nbd57
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:58 -> ../nbd58
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:59 -> ../nbd59
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:02 43:6 -> ../nbd6
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:60 -> ../nbd60
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:61 -> ../nbd61
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:62 -> ../nbd62
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:63 -> ../nbd63
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:64 -> ../nbd64
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:65 -> ../nbd65
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:66 -> ../nbd66
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:67 -> ../nbd67
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:68 -> ../nbd68
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:69 -> ../nbd69
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:02 43:7 -> ../nbd7
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:70 -> ../nbd70
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:71 -> ../nbd71
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:72 -> ../nbd72
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:73 -> ../nbd73
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:74 -> ../nbd74
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:75 -> ../nbd75
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:76 -> ../nbd76
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:77 -> ../nbd77
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:78 -> ../nbd78
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:79 -> ../nbd79
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 43:8 -> ../nbd8
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:80 -> ../nbd80
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:81 -> ../nbd81
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:82 -> ../nbd82
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:83 -> ../nbd83
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:84 -> ../nbd84
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:85 -> ../nbd85
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:86 -> ../nbd86
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:87 -> ../nbd87
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:88 -> ../nbd88
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:89 -> ../nbd89
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 43:9 -> ../nbd9
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:90 -> ../nbd90
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:91 -> ../nbd91
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:92 -> ../nbd92
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:93 -> ../nbd93
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:94 -> ../nbd94
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:95 -> ../nbd95
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:96 -> ../nbd96
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:97 -> ../nbd97
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:98 -> ../nbd98
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 43:99 -> ../nbd99
+lrwxrwxrwx  1 root root ?    6 Oct 16 19:01 8:0 -> ../sda
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 8:1 -> ../sda1
+lrwxrwxrwx  1 root root ?    6 Oct 25 21:07 8:112 -> ../sdh
+lrwxrwxrwx  1 root root ?    6 Oct 25 21:07 8:128 -> ../sdi
+lrwxrwxrwx  1 root root ?    6 Oct 25 21:07 8:144 -> ../sdj
+lrwxrwxrwx  1 root root ?    6 Oct 16 19:01 8:16 -> ../sdb
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 8:2 -> ../sda2
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 8:3 -> ../sda3
+lrwxrwxrwx  1 root root ?    6 Oct 25 21:07 8:32 -> ../sdc
+lrwxrwxrwx  1 root root ?    6 Oct 25 21:07 8:48 -> ../sdd
+lrwxrwxrwx  1 root root ?    6 Oct 25 21:07 8:64 -> ../sde
+lrwxrwxrwx  1 root root ?    6 Oct 25 21:07 8:80 -> ../sdf
+lrwxrwxrwx  1 root root ?    6 Oct 25 21:07 8:96 -> ../sdg
+lrwxrwxrwx  1 root root ?    6 Nov 30 07:54 9:0 -> ../md0
+
+/dev/bsg:
+total 0
+drwxr-xr-x  2 root root ?     320 Oct 16 19:01 .
+drwxr-xr-x 23 root root ?    6820 Nov 30 19:53 ..
+crw-------  1 root root ? 246,  5 Oct 16 19:01 0:0:0:0
+crw-------  1 root root ? 246,  2 Oct 16 19:01 1:0:0:0
+crw-------  1 root root ? 246,  3 Oct 16 19:01 1:1:0:0
+crw-------  1 root root ? 246,  4 Oct 16 19:01 1:2:0:0
+crw-------  1 root root ? 246,  6 Oct 16 19:01 2:0:0:1
+crw-------  1 root root ? 246,  8 Oct 16 19:01 2:0:0:10
+crw-------  1 root root ? 246, 10 Oct 16 19:01 2:0:0:20
+crw-------  1 root root ? 246, 11 Oct 16 19:01 2:0:0:31
+crw-------  1 root root ? 246,  7 Oct 16 19:01 3:0:0:1
+crw-------  1 root root ? 246,  9 Oct 16 19:01 3:0:0:10
+crw-------  1 root root ? 246, 12 Oct 16 19:01 3:0:0:20
+crw-------  1 root root ? 246, 13 Oct 16 19:01 3:0:0:31
+crw-------  1 root root ? 246,  1 Oct 16 19:01 end_device-1:1
+crw-------  1 root root ? 246,  0 Oct 16 19:01 sas_host1
+
+/dev/bus:
+total 0
+drwxr-xr-x  3 root root ?   60 Oct 16 19:01 .
+drwxr-xr-x 23 root root ? 6820 Nov 30 19:53 ..
+drwxr-xr-x  5 root root ?  100 Oct 16 19:01 usb
+
+/dev/bus/usb:
+total 0
+drwxr-xr-x 5 root root ? 100 Oct 16 19:01 .
+drwxr-xr-x 3 root root ?  60 Oct 16 19:01 ..
+drwxr-xr-x 2 root root ?  60 Oct 16 19:01 001
+drwxr-xr-x 2 root root ? 120 Oct 16 22:26 002
+drwxr-xr-x 2 root root ?  80 Oct 16 19:01 003
+
+/dev/bus/usb/001:
+total 0
+drwxr-xr-x 2 root root ?     60 Oct 16 19:01 .
+drwxr-xr-x 5 root root ?    100 Oct 16 19:01 ..
+crw-rw-r-- 1 root root ? 189, 0 Oct 16 19:01 001
+
+/dev/bus/usb/002:
+total 0
+drwxr-xr-x 2 root root ?      120 Oct 16 22:26 .
+drwxr-xr-x 5 root root ?      100 Oct 16 19:01 ..
+crw-rw-r-- 1 root root ? 189, 128 Oct 16 19:01 001
+crw-rw-r-- 1 root root ? 189, 130 Oct 16 19:01 003
+crw-rw-r-- 1 root root ? 189, 131 Oct 16 19:01 004
+crw-rw-r-- 1 root root ? 189, 132 Oct 16 22:26 005
+
+/dev/bus/usb/003:
+total 0
+drwxr-xr-x 2 root root ?       80 Oct 16 19:01 .
+drwxr-xr-x 5 root root ?      100 Oct 16 19:01 ..
+crw-rw-r-- 1 root root ? 189, 256 Oct 16 19:01 001
+crw-rw-r-- 1 root root ? 189, 257 Oct 16 19:01 002
+
+/dev/char:
+total 0
+drwxr-xr-x  2 root root ? 4980 Nov 30 19:53 .
+drwxr-xr-x 23 root root ? 6820 Nov 30 19:53 ..
+lrwxrwxrwx  1 root root ?   18 Oct 16 19:01 10:126 -> ../cpu_dma_latency
+lrwxrwxrwx  1 root root ?   14 Oct 16 19:01 10:127 -> ../vga_arbiter
+lrwxrwxrwx  1 root root ?   11 Oct 16 19:01 10:130 -> ../watchdog
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 10:144 -> ../nvram
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 10:183 -> ../hwrng
+lrwxrwxrwx  1 root root ?   16 Oct 16 19:01 10:184 -> ../cpu/microcode
+lrwxrwxrwx  1 root root ?   12 Oct 16 19:01 10:196 -> ../vfio/vfio
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 10:203 -> ../cuse
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 10:227 -> ../mcelog
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 10:228 -> ../hpet
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 10:229 -> ../fuse
+lrwxrwxrwx  1 root root ?   11 Oct 16 19:01 10:231 -> ../snapshot
+lrwxrwxrwx  1 root root ?    6 Oct 16 19:01 10:232 -> ../kvm
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 10:235 -> ../autofs
+lrwxrwxrwx  1 root root ?   17 Oct 16 19:01 10:236 -> ../mapper/control
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 10:242 -> ../rfkill
+lrwxrwxrwx  1 root root ?   12 Oct 16 19:01 13:0 -> ../input/js0
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 13:32 -> ../input/mouse0
+lrwxrwxrwx  1 root root ?   13 Oct 16 19:01 13:63 -> ../input/mice
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 13:64 -> ../input/event0
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 13:65 -> ../input/event1
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 13:66 -> ../input/event2
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 13:67 -> ../input/event3
+lrwxrwxrwx  1 root root ?   13 Oct 16 19:01 162:0 -> ../raw/rawctl
+lrwxrwxrwx  1 root root ?   18 Oct 16 19:01 189:0 -> ../bus/usb/001/001
+lrwxrwxrwx  1 root root ?   18 Oct 16 19:01 189:128 -> ../bus/usb/002/001
+lrwxrwxrwx  1 root root ?   18 Oct 16 19:01 189:130 -> ../bus/usb/002/003
+lrwxrwxrwx  1 root root ?   18 Oct 16 19:01 189:131 -> ../bus/usb/002/004
+lrwxrwxrwx  1 root root ?   18 Oct 16 22:26 189:132 -> ../bus/usb/002/005
+lrwxrwxrwx  1 root root ?   18 Oct 16 19:01 189:256 -> ../bus/usb/003/001
+lrwxrwxrwx  1 root root ?   18 Oct 16 19:01 189:257 -> ../bus/usb/003/002
+lrwxrwxrwx  1 root root ?    6 Oct 16 19:01 1:1 -> ../mem
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 1:11 -> ../kmsg
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 1:3 -> ../null
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 1:4 -> ../port
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 1:5 -> ../zero
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 1:7 -> ../full
+lrwxrwxrwx  1 root root ?    9 Oct 16 19:01 1:8 -> ../random
+lrwxrwxrwx  1 root root ?   10 Oct 16 19:01 1:9 -> ../urandom
+lrwxrwxrwx  1 root root ?   12 Oct 16 19:01 202:0 -> ../cpu/0/msr
+lrwxrwxrwx  1 root root ?   12 Oct 16 19:01 202:1 -> ../cpu/1/msr
+lrwxrwxrwx  1 root root ?   13 Oct 16 19:01 202:10 -> ../cpu/10/msr
+lrwxrwxrwx  1 root root ?   13 Oct 16 19:01 202:11 -> ../cpu/11/msr
+lrwxrwxrwx  1 root root ?   13 Oct 16 19:01 202:12 -> ../cpu/12/msr
+lrwxrwxrwx  1 root root ?   13 Oct 16 19:01 202:13 -> ../cpu/13/msr
+lrwxrwxrwx  1 root root ?   13 Oct 16 19:01 202:14 -> ../cpu/14/msr
+lrwxrwxrwx  1 root root ?   13 Oct 16 19:01 202:15 -> ../cpu/15/msr
+lrwxrwxrwx  1 root root ?   13 Oct 16 19:01 202:16 -> ../cpu/16/msr
+lrwxrwxrwx  1 root root ?   13 Oct 16 19:01 202:17 -> ../cpu/17/msr
+lrwxrwxrwx  1 root root ?   13 Oct 16 19:01 202:18 -> ../cpu/18/msr
+lrwxrwxrwx  1 root root ?   13 Oct 16 19:01 202:19 -> ../cpu/19/msr
+lrwxrwxrwx  1 root root ?   12 Oct 16 19:01 202:2 -> ../cpu/2/msr
+lrwxrwxrwx  1 root root ?   13 Oct 16 19:01 202:20 -> ../cpu/20/msr
+lrwxrwxrwx  1 root root ?   13 Oct 16 19:01 202:21 -> ../cpu/21/msr
+lrwxrwxrwx  1 root root ?   13 Oct 16 19:01 202:22 -> ../cpu/22/msr
+lrwxrwxrwx  1 root root ?   13 Oct 16 19:01 202:23 -> ../cpu/23/msr
+lrwxrwxrwx  1 root root ?   12 Oct 16 19:01 202:3 -> ../cpu/3/msr
+lrwxrwxrwx  1 root root ?   12 Oct 16 19:01 202:4 -> ../cpu/4/msr
+lrwxrwxrwx  1 root root ?   12 Oct 16 19:01 202:5 -> ../cpu/5/msr
+lrwxrwxrwx  1 root root ?   12 Oct 16 19:01 202:6 -> ../cpu/6/msr
+lrwxrwxrwx  1 root root ?   12 Oct 16 19:01 202:7 -> ../cpu/7/msr
+lrwxrwxrwx  1 root root ?   12 Oct 16 19:01 202:8 -> ../cpu/8/msr
+lrwxrwxrwx  1 root root ?   12 Oct 16 19:01 202:9 -> ../cpu/9/msr
+lrwxrwxrwx  1 root root ?   14 Oct 16 19:01 203:0 -> ../cpu/0/cpuid
+lrwxrwxrwx  1 root root ?   14 Oct 16 19:01 203:1 -> ../cpu/1/cpuid
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 203:10 -> ../cpu/10/cpuid
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 203:11 -> ../cpu/11/cpuid
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 203:12 -> ../cpu/12/cpuid
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 203:13 -> ../cpu/13/cpuid
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 203:14 -> ../cpu/14/cpuid
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 203:15 -> ../cpu/15/cpuid
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 203:16 -> ../cpu/16/cpuid
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 203:17 -> ../cpu/17/cpuid
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 203:18 -> ../cpu/18/cpuid
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 203:19 -> ../cpu/19/cpuid
+lrwxrwxrwx  1 root root ?   14 Oct 16 19:01 203:2 -> ../cpu/2/cpuid
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 203:20 -> ../cpu/20/cpuid
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 203:21 -> ../cpu/21/cpuid
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 203:22 -> ../cpu/22/cpuid
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 203:23 -> ../cpu/23/cpuid
+lrwxrwxrwx  1 root root ?   14 Oct 16 19:01 203:3 -> ../cpu/3/cpuid
+lrwxrwxrwx  1 root root ?   14 Oct 16 19:01 203:4 -> ../cpu/4/cpuid
+lrwxrwxrwx  1 root root ?   14 Oct 16 19:01 203:5 -> ../cpu/5/cpuid
+lrwxrwxrwx  1 root root ?   14 Oct 16 19:01 203:6 -> ../cpu/6/cpuid
+lrwxrwxrwx  1 root root ?   14 Oct 16 19:01 203:7 -> ../cpu/7/cpuid
+lrwxrwxrwx  1 root root ?   14 Oct 16 19:01 203:8 -> ../cpu/8/cpuid
+lrwxrwxrwx  1 root root ?   14 Oct 16 19:01 203:9 -> ../cpu/9/cpuid
+lrwxrwxrwx  1 root root ?    6 Oct 16 19:01 21:0 -> ../sg0
+lrwxrwxrwx  1 root root ?    6 Oct 16 19:01 21:1 -> ../sg1
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 21:10 -> ../sg10
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 21:11 -> ../sg11
+lrwxrwxrwx  1 root root ?    6 Oct 16 19:01 21:2 -> ../sg2
+lrwxrwxrwx  1 root root ?    6 Oct 16 19:01 21:3 -> ../sg3
+lrwxrwxrwx  1 root root ?    6 Oct 16 19:01 21:4 -> ../sg4
+lrwxrwxrwx  1 root root ?    6 Oct 16 19:01 21:5 -> ../sg5
+lrwxrwxrwx  1 root root ?    6 Oct 16 19:01 21:6 -> ../sg6
+lrwxrwxrwx  1 root root ?    6 Oct 16 19:01 21:7 -> ../sg7
+lrwxrwxrwx  1 root root ?    6 Oct 16 19:01 21:8 -> ../sg8
+lrwxrwxrwx  1 root root ?    6 Oct 16 19:01 21:9 -> ../sg9
+lrwxrwxrwx  1 root root ?   12 Oct 16 19:01 226:0 -> ../dri/card0
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 239:0 -> ../ipmi0
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 240:0 -> ../hpilo/d0ccb0
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 240:1 -> ../hpilo/d0ccb1
+lrwxrwxrwx  1 root root ?   16 Oct 16 19:01 240:10 -> ../hpilo/d0ccb10
+lrwxrwxrwx  1 root root ?   16 Oct 16 19:01 240:11 -> ../hpilo/d0ccb11
+lrwxrwxrwx  1 root root ?   16 Oct 16 19:01 240:12 -> ../hpilo/d0ccb12
+lrwxrwxrwx  1 root root ?   16 Oct 16 19:01 240:13 -> ../hpilo/d0ccb13
+lrwxrwxrwx  1 root root ?   16 Oct 16 19:01 240:14 -> ../hpilo/d0ccb14
+lrwxrwxrwx  1 root root ?   16 Oct 16 19:01 240:15 -> ../hpilo/d0ccb15
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 240:2 -> ../hpilo/d0ccb2
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 240:3 -> ../hpilo/d0ccb3
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 240:4 -> ../hpilo/d0ccb4
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 240:5 -> ../hpilo/d0ccb5
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 240:6 -> ../hpilo/d0ccb6
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 240:7 -> ../hpilo/d0ccb7
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 240:8 -> ../hpilo/d0ccb8
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 240:9 -> ../hpilo/d0ccb9
+lrwxrwxrwx  1 root root ?   10 Oct 16 19:01 242:0 -> ../hidraw0
+lrwxrwxrwx  1 root root ?   10 Oct 16 19:01 242:1 -> ../hidraw1
+lrwxrwxrwx  1 root root ?   10 Oct 16 19:01 244:0 -> ../usbmon0
+lrwxrwxrwx  1 root root ?   10 Oct 16 19:01 244:1 -> ../usbmon1
+lrwxrwxrwx  1 root root ?   10 Oct 16 19:01 244:2 -> ../usbmon2
+lrwxrwxrwx  1 root root ?   10 Oct 16 19:01 244:3 -> ../usbmon3
+lrwxrwxrwx  1 root root ?   16 Oct 16 19:01 246:0 -> ../bsg/sas_host1
+lrwxrwxrwx  1 root root ?   21 Oct 16 19:01 246:1 -> ../bsg/end_device-1:1
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 246:10 -> ../bsg/2:0:0:20
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 246:11 -> ../bsg/2:0:0:31
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 246:12 -> ../bsg/3:0:0:20
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 246:13 -> ../bsg/3:0:0:31
+lrwxrwxrwx  1 root root ?   14 Oct 16 19:01 246:2 -> ../bsg/1:0:0:0
+lrwxrwxrwx  1 root root ?   14 Oct 16 19:01 246:3 -> ../bsg/1:1:0:0
+lrwxrwxrwx  1 root root ?   14 Oct 16 19:01 246:4 -> ../bsg/1:2:0:0
+lrwxrwxrwx  1 root root ?   14 Oct 16 19:01 246:5 -> ../bsg/0:0:0:0
+lrwxrwxrwx  1 root root ?   14 Oct 16 19:01 246:6 -> ../bsg/2:0:0:1
+lrwxrwxrwx  1 root root ?   14 Oct 16 19:01 246:7 -> ../bsg/3:0:0:1
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 246:8 -> ../bsg/2:0:0:10
+lrwxrwxrwx  1 root root ?   15 Oct 16 19:01 246:9 -> ../bsg/3:0:0:10
+lrwxrwxrwx  1 root root ?   12 Oct 16 19:01 247:0 -> ../watchdog0
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 248:0 -> ../ptp0
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 248:1 -> ../ptp1
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 248:2 -> ../ptp2
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 248:3 -> ../ptp3
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 248:4 -> ../ptp4
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 248:5 -> ../ptp5
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 248:6 -> ../ptp6
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 248:7 -> ../ptp7
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 251:0 -> ../rtc0
+lrwxrwxrwx  1 root root ?    6 Oct 16 19:01 29:0 -> ../fb0
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 4:0 -> ../tty0
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 4:1 -> ../tty1
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:10 -> ../tty10
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:11 -> ../tty11
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:12 -> ../tty12
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:13 -> ../tty13
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:14 -> ../tty14
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:15 -> ../tty15
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:16 -> ../tty16
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:17 -> ../tty17
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:18 -> ../tty18
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:19 -> ../tty19
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 4:2 -> ../tty2
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:20 -> ../tty20
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:21 -> ../tty21
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:22 -> ../tty22
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:23 -> ../tty23
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:24 -> ../tty24
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:25 -> ../tty25
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:26 -> ../tty26
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:27 -> ../tty27
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:28 -> ../tty28
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:29 -> ../tty29
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 4:3 -> ../tty3
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:30 -> ../tty30
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:31 -> ../tty31
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:32 -> ../tty32
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:33 -> ../tty33
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:34 -> ../tty34
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:35 -> ../tty35
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:36 -> ../tty36
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:37 -> ../tty37
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:38 -> ../tty38
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:39 -> ../tty39
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 4:4 -> ../tty4
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:40 -> ../tty40
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:41 -> ../tty41
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:42 -> ../tty42
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:43 -> ../tty43
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:44 -> ../tty44
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:45 -> ../tty45
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:46 -> ../tty46
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:47 -> ../tty47
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:48 -> ../tty48
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:49 -> ../tty49
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 4:5 -> ../tty5
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:50 -> ../tty50
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:51 -> ../tty51
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:52 -> ../tty52
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:53 -> ../tty53
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:54 -> ../tty54
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:55 -> ../tty55
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:56 -> ../tty56
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:57 -> ../tty57
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:58 -> ../tty58
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:59 -> ../tty59
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 4:6 -> ../tty6
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:60 -> ../tty60
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:61 -> ../tty61
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:62 -> ../tty62
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:63 -> ../tty63
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:64 -> ../ttyS0
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:65 -> ../ttyS1
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:66 -> ../ttyS2
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 4:67 -> ../ttyS3
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 4:7 -> ../tty7
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 4:8 -> ../tty8
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 4:9 -> ../tty9
+lrwxrwxrwx  1 root root ?   16 Oct 16 19:01 511:0 -> ../dtrace/helper
+lrwxrwxrwx  1 root root ?    6 Oct 16 19:01 5:0 -> ../tty
+lrwxrwxrwx  1 root root ?   10 Oct 16 19:01 5:1 -> ../console
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 5:2 -> ../ptmx
+lrwxrwxrwx  1 root root ?    6 Oct 16 19:01 7:0 -> ../vcs
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 7:1 -> ../vcs1
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 7:128 -> ../vcsa
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 7:129 -> ../vcsa1
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 7:130 -> ../vcsa2
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 7:131 -> ../vcsa3
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 7:132 -> ../vcsa4
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 7:133 -> ../vcsa5
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 7:134 -> ../vcsa6
+lrwxrwxrwx  1 root root ?    8 Nov 30 19:53 7:135 -> ../vcsa7
+lrwxrwxrwx  1 root root ?    8 Nov 30 19:53 7:136 -> ../vcsa8
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 7:2 -> ../vcs2
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 7:3 -> ../vcs3
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 7:4 -> ../vcs4
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 7:5 -> ../vcs5
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 7:6 -> ../vcs6
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 7:64 -> ../vcsu
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 7:65 -> ../vcsu1
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 7:66 -> ../vcsu2
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 7:67 -> ../vcsu3
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 7:68 -> ../vcsu4
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 7:69 -> ../vcsu5
+lrwxrwxrwx  1 root root ?    7 Nov 30 19:53 7:7 -> ../vcs7
+lrwxrwxrwx  1 root root ?    8 Oct 16 19:01 7:70 -> ../vcsu6
+lrwxrwxrwx  1 root root ?    8 Nov 30 19:53 7:71 -> ../vcsu7
+lrwxrwxrwx  1 root root ?    8 Nov 30 19:53 7:72 -> ../vcsu8
+lrwxrwxrwx  1 root root ?    7 Nov 30 19:53 7:8 -> ../vcs8
+
+/dev/cpu:
+total 0
+drwxr-xr-x 26 root root ?     540 Oct 16 19:01 .
+drwxr-xr-x 23 root root ?    6820 Nov 30 19:53 ..
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 0
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 1
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 10
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 11
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 12
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 13
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 14
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 15
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 16
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 17
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 18
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 19
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 2
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 20
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 21
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 22
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 23
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 3
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 4
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 5
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 6
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 7
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 8
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 9
+crw-------  1 root root ? 10, 184 Oct 16 19:01 microcode
+
+/dev/cpu/0:
+total 0
+drwxr-xr-x  2 root root ?     80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?    540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 0 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 0 Oct 16 19:01 msr
+
+/dev/cpu/1:
+total 0
+drwxr-xr-x  2 root root ?     80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?    540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 1 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 1 Oct 16 19:01 msr
+
+/dev/cpu/10:
+total 0
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?     540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 10 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 10 Oct 16 19:01 msr
+
+/dev/cpu/11:
+total 0
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?     540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 11 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 11 Oct 16 19:01 msr
+
+/dev/cpu/12:
+total 0
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?     540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 12 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 12 Oct 16 19:01 msr
+
+/dev/cpu/13:
+total 0
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?     540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 13 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 13 Oct 16 19:01 msr
+
+/dev/cpu/14:
+total 0
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?     540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 14 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 14 Oct 16 19:01 msr
+
+/dev/cpu/15:
+total 0
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?     540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 15 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 15 Oct 16 19:01 msr
+
+/dev/cpu/16:
+total 0
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?     540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 16 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 16 Oct 16 19:01 msr
+
+/dev/cpu/17:
+total 0
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?     540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 17 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 17 Oct 16 19:01 msr
+
+/dev/cpu/18:
+total 0
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?     540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 18 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 18 Oct 16 19:01 msr
+
+/dev/cpu/19:
+total 0
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?     540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 19 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 19 Oct 16 19:01 msr
+
+/dev/cpu/2:
+total 0
+drwxr-xr-x  2 root root ?     80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?    540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 2 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 2 Oct 16 19:01 msr
+
+/dev/cpu/20:
+total 0
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?     540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 20 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 20 Oct 16 19:01 msr
+
+/dev/cpu/21:
+total 0
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?     540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 21 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 21 Oct 16 19:01 msr
+
+/dev/cpu/22:
+total 0
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?     540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 22 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 22 Oct 16 19:01 msr
+
+/dev/cpu/23:
+total 0
+drwxr-xr-x  2 root root ?      80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?     540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 23 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 23 Oct 16 19:01 msr
+
+/dev/cpu/3:
+total 0
+drwxr-xr-x  2 root root ?     80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?    540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 3 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 3 Oct 16 19:01 msr
+
+/dev/cpu/4:
+total 0
+drwxr-xr-x  2 root root ?     80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?    540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 4 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 4 Oct 16 19:01 msr
+
+/dev/cpu/5:
+total 0
+drwxr-xr-x  2 root root ?     80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?    540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 5 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 5 Oct 16 19:01 msr
+
+/dev/cpu/6:
+total 0
+drwxr-xr-x  2 root root ?     80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?    540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 6 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 6 Oct 16 19:01 msr
+
+/dev/cpu/7:
+total 0
+drwxr-xr-x  2 root root ?     80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?    540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 7 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 7 Oct 16 19:01 msr
+
+/dev/cpu/8:
+total 0
+drwxr-xr-x  2 root root ?     80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?    540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 8 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 8 Oct 16 19:01 msr
+
+/dev/cpu/9:
+total 0
+drwxr-xr-x  2 root root ?     80 Oct 16 19:01 .
+drwxr-xr-x 26 root root ?    540 Oct 16 19:01 ..
+crw-------  1 root root ? 203, 9 Oct 16 19:01 cpuid
+crw-------  1 root root ? 202, 9 Oct 16 19:01 msr
+
+/dev/disk:
+total 0
+drwxr-xr-x  7 root root ?  140 Oct 16 19:01 .
+drwxr-xr-x 23 root root ? 6820 Nov 30 19:53 ..
+drwxr-xr-x  2 root root ?  860 Oct 16 19:02 by-id
+drwxr-xr-x  2 root root ?   60 Oct 16 19:01 by-partlabel
+drwxr-xr-x  2 root root ?  100 Oct 16 19:01 by-partuuid
+drwxr-xr-x  2 root root ?  300 Oct 16 19:01 by-path
+drwxr-xr-x  2 root root ?  220 Oct 25 21:07 by-uuid
+
+/dev/disk/by-id:
+total 0
+drwxr-xr-x 2 root root ? 860 Oct 16 19:02 .
+drwxr-xr-x 7 root root ? 140 Oct 16 19:01 ..
+lrwxrwxrwx 1 root root ?  10 Oct 25 21:07 dm-name-mpathh -> ../../dm-5
+lrwxrwxrwx 1 root root ?  10 Nov 30 18:02 dm-name-mpathm -> ../../dm-6
+lrwxrwxrwx 1 root root ?  10 Nov 30 03:52 dm-name-mpathn -> ../../dm-4
+lrwxrwxrwx 1 root root ?  10 Nov 16 04:14 dm-name-mpatho -> ../../dm-3
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 dm-name-ol_mvs--orpd--02-home -> ../../dm-2
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 dm-name-ol_mvs--orpd--02-root -> ../../dm-0
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 dm-name-ol_mvs--orpd--02-swap -> ../../dm-1
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 dm-uuid-LVM-t8fGBJyFBiOenBsh8g3ufj3xW5x2JpIfHeQM6yDnx3mg0tSqSAurCCP9MqbEnc1w -> ../../dm-0
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 dm-uuid-LVM-t8fGBJyFBiOenBsh8g3ufj3xW5x2JpIffXrvUeWt8oN2sRtmy2WVVppeXXTOpCU4 -> ../../dm-1
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 dm-uuid-LVM-t8fGBJyFBiOenBsh8g3ufj3xW5x2JpIfwyv9Q0k7MPqt0b0I54nenMV2okPlLSkJ -> ../../dm-2
+lrwxrwxrwx 1 root root ?  10 Nov 30 18:02 dm-uuid-mpath-2099aed450ea2df5e6c9ce900a0acdc80 -> ../../dm-6
+lrwxrwxrwx 1 root root ?  10 Oct 25 21:07 dm-uuid-mpath-2561fcb46c3315e106c9ce900a0acdc80 -> ../../dm-5
+lrwxrwxrwx 1 root root ?  10 Nov 16 04:14 dm-uuid-mpath-25e9e36cbb179f1e56c9ce900a0acdc80 -> ../../dm-3
+lrwxrwxrwx 1 root root ?  10 Nov 30 03:52 dm-uuid-mpath-26340a1d74a94db036c9ce900a0acdc80 -> ../../dm-4
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 lvm-pv-uuid-uz2fDf-14Bb-EIOh-h4hk-5v04-SmjX-lCJ1DP -> ../../sda3
+lrwxrwxrwx 1 root root ?   9 Nov 30 07:54 md-uuid-00000000:00000000:00000000:00000000 -> ../../md0
+lrwxrwxrwx 1 root root ?   9 Oct 16 19:01 scsi-0HPE_LOGICAL_VOLUME_00000000 -> ../../sda
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 scsi-0HPE_LOGICAL_VOLUME_00000000-part1 -> ../../sda1
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 scsi-0HPE_LOGICAL_VOLUME_00000000-part2 -> ../../sda2
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 scsi-0HPE_LOGICAL_VOLUME_00000000-part3 -> ../../sda3
+lrwxrwxrwx 1 root root ?  10 Nov 30 18:02 scsi-2099aed450ea2df5e6c9ce900a0acdc80 -> ../../dm-6
+lrwxrwxrwx 1 root root ?  10 Oct 25 21:07 scsi-2561fcb46c3315e106c9ce900a0acdc80 -> ../../dm-5
+lrwxrwxrwx 1 root root ?  10 Nov 16 04:14 scsi-25e9e36cbb179f1e56c9ce900a0acdc80 -> ../../dm-3
+lrwxrwxrwx 1 root root ?  10 Nov 30 03:52 scsi-26340a1d74a94db036c9ce900a0acdc80 -> ../../dm-4
+lrwxrwxrwx 1 root root ?   9 Oct 16 19:01 scsi-3600508b1001cd455ab42011909865c4d -> ../../sda
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 scsi-3600508b1001cd455ab42011909865c4d-part1 -> ../../sda1
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 scsi-3600508b1001cd455ab42011909865c4d-part2 -> ../../sda2
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 scsi-3600508b1001cd455ab42011909865c4d-part3 -> ../../sda3
+lrwxrwxrwx 1 root root ?   9 Oct 16 19:01 scsi-SHPE_LOGICAL_VOLUME_PWXKV0CRHF3EBW -> ../../sda
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 scsi-SHPE_LOGICAL_VOLUME_PWXKV0CRHF3EBW-part1 -> ../../sda1
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 scsi-SHPE_LOGICAL_VOLUME_PWXKV0CRHF3EBW-part2 -> ../../sda2
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 scsi-SHPE_LOGICAL_VOLUME_PWXKV0CRHF3EBW-part3 -> ../../sda3
+lrwxrwxrwx 1 root root ?   9 Oct 16 19:01 usb-Generic-_SD_MMC_CRW_29203008282014000-0:0 -> ../../sdb
+lrwxrwxrwx 1 root root ?  10 Nov 30 18:02 wwn-0x099aed450ea2df5e6c9ce900a0acdc80 -> ../../dm-6
+lrwxrwxrwx 1 root root ?  10 Oct 25 21:07 wwn-0x561fcb46c3315e106c9ce900a0acdc80 -> ../../dm-5
+lrwxrwxrwx 1 root root ?  10 Nov 16 04:14 wwn-0x5e9e36cbb179f1e56c9ce900a0acdc80 -> ../../dm-3
+lrwxrwxrwx 1 root root ?   9 Oct 16 19:01 wwn-0x600508b1001cd455ab42011909865c4d -> ../../sda
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 wwn-0x600508b1001cd455ab42011909865c4d-part1 -> ../../sda1
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 wwn-0x600508b1001cd455ab42011909865c4d-part2 -> ../../sda2
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 wwn-0x600508b1001cd455ab42011909865c4d-part3 -> ../../sda3
+lrwxrwxrwx 1 root root ?  10 Nov 30 03:52 wwn-0x6340a1d74a94db036c9ce900a0acdc80 -> ../../dm-4
+
+/dev/disk/by-partlabel:
+total 0
+drwxr-xr-x 2 root root ?  60 Oct 16 19:01 .
+drwxr-xr-x 7 root root ? 140 Oct 16 19:01 ..
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 EFI\x20System\x20Partition -> ../../sda1
+
+/dev/disk/by-partuuid:
+total 0
+drwxr-xr-x 2 root root ? 100 Oct 16 19:01 .
+drwxr-xr-x 7 root root ? 140 Oct 16 19:01 ..
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 3d9961b3-5900-4f34-ab5a-366a1b289362 -> ../../sda2
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 86cb97a3-38ab-4625-bcab-10ae3df611b4 -> ../../sda3
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 a4a4245f-6425-46fe-a4b6-f5e1b6c5aacc -> ../../sda1
+
+/dev/disk/by-path:
+total 0
+drwxr-xr-x 2 root root ? 300 Oct 16 19:01 .
+drwxr-xr-x 7 root root ? 140 Oct 16 19:01 ..
+lrwxrwxrwx 1 root root ?   9 Oct 25 21:07 ip-10.120.220.21:3260-iscsi-iqn.2007-11.com.nimblestorage:mvs-dhci-grp-01-g64498ce4e4952044-lun-1 -> ../../sdc
+lrwxrwxrwx 1 root root ?   9 Oct 25 21:07 ip-10.120.220.21:3260-iscsi-iqn.2007-11.com.nimblestorage:mvs-dhci-grp-01-g64498ce4e4952044-lun-10 -> ../../sde
+lrwxrwxrwx 1 root root ?   9 Oct 25 21:07 ip-10.120.220.21:3260-iscsi-iqn.2007-11.com.nimblestorage:mvs-dhci-grp-01-g64498ce4e4952044-lun-20 -> ../../sdg
+lrwxrwxrwx 1 root root ?   9 Oct 25 21:07 ip-10.120.220.21:3260-iscsi-iqn.2007-11.com.nimblestorage:mvs-dhci-grp-01-g64498ce4e4952044-lun-31 -> ../../sdh
+lrwxrwxrwx 1 root root ?   9 Oct 25 21:07 ip-10.120.221.21:3260-iscsi-iqn.2007-11.com.nimblestorage:mvs-dhci-grp-01-g64498ce4e4952044-lun-1 -> ../../sdd
+lrwxrwxrwx 1 root root ?   9 Oct 25 21:07 ip-10.120.221.21:3260-iscsi-iqn.2007-11.com.nimblestorage:mvs-dhci-grp-01-g64498ce4e4952044-lun-10 -> ../../sdf
+lrwxrwxrwx 1 root root ?   9 Oct 25 21:07 ip-10.120.221.21:3260-iscsi-iqn.2007-11.com.nimblestorage:mvs-dhci-grp-01-g64498ce4e4952044-lun-20 -> ../../sdi
+lrwxrwxrwx 1 root root ?   9 Oct 25 21:07 ip-10.120.221.21:3260-iscsi-iqn.2007-11.com.nimblestorage:mvs-dhci-grp-01-g64498ce4e4952044-lun-31 -> ../../sdj
+lrwxrwxrwx 1 root root ?   9 Oct 16 19:01 pci-0000:00:14.0-usb-0:4:1.0-scsi-0:0:0:0 -> ../../sdb
+lrwxrwxrwx 1 root root ?   9 Oct 16 19:01 pci-0000:b1:00.0-scsi-0:1:0:0 -> ../../sda
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 pci-0000:b1:00.0-scsi-0:1:0:0-part1 -> ../../sda1
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 pci-0000:b1:00.0-scsi-0:1:0:0-part2 -> ../../sda2
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 pci-0000:b1:00.0-scsi-0:1:0:0-part3 -> ../../sda3
+
+/dev/disk/by-uuid:
+total 0
+drwxr-xr-x 2 root root ? 220 Oct 25 21:07 .
+drwxr-xr-x 7 root root ? 140 Oct 16 19:01 ..
+lrwxrwxrwx 1 root root ?  10 Nov 30 03:52 33136b5f-b5b6-42bf-9f19-036f650996e4 -> ../../dm-4
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 4ee7e2ab-0684-47b6-8cbb-14cc46525944 -> ../../dm-2
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 54DB-07FC -> ../../sda1
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 6483f66d-166d-470f-952d-98bcd640f479 -> ../../dm-0
+lrwxrwxrwx 1 root root ?  10 Nov 30 18:02 6595ed8d-b370-4f23-b216-4864b92fdead -> ../../dm-6
+lrwxrwxrwx 1 root root ?  10 Oct 25 21:07 91f9c96f-cceb-4dd8-90dd-cd55463359d5 -> ../../dm-5
+lrwxrwxrwx 1 root root ?   9 Nov 30 07:54 d52ff41a-49d8-4679-bc48-86103edf4c32 -> ../../md0
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 d7a3eaae-ef3e-4240-84bb-2e2521163820 -> ../../dm-1
+lrwxrwxrwx 1 root root ?  10 Oct 16 19:01 ecfd71bd-58e9-41c0-b10b-971f97a37d6f -> ../../sda2
+
+/dev/dri:
+total 0
+drwxr-xr-x  3 root root  ?     80 Oct 16 19:01 .
+drwxr-xr-x 23 root root  ?   6820 Nov 30 19:53 ..
+drwxr-xr-x  2 root root  ?     60 Oct 16 19:01 by-path
+crw-rw----  1 root video ? 226, 0 Oct 16 19:01 card0
+
+/dev/dri/by-path:
+total 0
+drwxr-xr-x 2 root root ? 60 Oct 16 19:01 .
+drwxr-xr-x 3 root root ? 80 Oct 16 19:01 ..
+lrwxrwxrwx 1 root root ?  8 Oct 16 19:01 pci-0000:01:00.1-card -> ../card0
+
+/dev/dtrace:
+total 0
+drwxr-xr-x  2 root root ?     60 Oct 16 19:01 .
+drwxr-xr-x 23 root root ?   6820 Nov 30 19:53 ..
+crw-rw-rw-  1 root root ? 511, 0 Oct 16 19:01 helper
+
+/dev/hpilo:
+total 0
+drwxr-xr-x  2 root root ?     360 Oct 16 19:01 .
+drwxr-xr-x 23 root root ?    6820 Nov 30 19:53 ..
+crw-------  1 root root ? 240,  0 Oct 16 19:01 d0ccb0
+crw-------  1 root root ? 240,  1 Oct 16 19:01 d0ccb1
+crw-------  1 root root ? 240, 10 Oct 16 19:01 d0ccb10
+crw-------  1 root root ? 240, 11 Oct 16 19:01 d0ccb11
+crw-------  1 root root ? 240, 12 Oct 16 19:01 d0ccb12
+crw-------  1 root root ? 240, 13 Oct 16 19:01 d0ccb13
+crw-------  1 root root ? 240, 14 Oct 16 19:01 d0ccb14
+crw-------  1 root root ? 240, 15 Oct 16 19:01 d0ccb15
+crw-------  1 root root ? 240,  2 Oct 16 19:01 d0ccb2
+crw-------  1 root root ? 240,  3 Oct 16 19:01 d0ccb3
+crw-------  1 root root ? 240,  4 Oct 16 19:01 d0ccb4
+crw-------  1 root root ? 240,  5 Oct 16 19:01 d0ccb5
+crw-------  1 root root ? 240,  6 Oct 16 19:01 d0ccb6
+crw-------  1 root root ? 240,  7 Oct 16 19:01 d0ccb7
+crw-------  1 root root ? 240,  8 Oct 16 19:01 d0ccb8
+crw-------  1 root root ? 240,  9 Oct 16 19:01 d0ccb9
+
+/dev/hugepages:
+total 0
+drwxr-xr-x  2 root root ?    0 Oct 16 19:01 .
+drwxr-xr-x 23 root root ? 6820 Nov 30 19:53 ..
+
+/dev/input:
+total 0
+drwxr-xr-x  4 root root  ?    220 Oct 16 19:01 .
+drwxr-xr-x 23 root root  ?   6820 Nov 30 19:53 ..
+drwxr-xr-x  2 root root  ?    100 Oct 16 19:01 by-id
+drwxr-xr-x  2 root root  ?    120 Oct 16 19:01 by-path
+crw-rw----  1 root input ? 13, 64 Oct 16 19:01 event0
+crw-rw----  1 root input ? 13, 65 Oct 16 19:01 event1
+crw-rw----  1 root input ? 13, 66 Oct 16 19:01 event2
+crw-rw----  1 root input ? 13, 67 Oct 16 19:01 event3
+crw-rw-r--  1 root input ? 13,  0 Oct 16 19:01 js0
+crw-rw----  1 root input ? 13, 63 Oct 16 19:01 mice
+crw-rw----  1 root input ? 13, 32 Oct 16 19:01 mouse0
+
+/dev/input/by-id:
+total 0
+drwxr-xr-x 2 root root ? 100 Oct 16 19:01 .
+drwxr-xr-x 4 root root ? 220 Oct 16 19:01 ..
+lrwxrwxrwx 1 root root ?   9 Oct 16 19:01 usb-AVOCENT_HP_AF629A_VMCHS_PACER-II_520914-02A953-0000-event-kbd -> ../event1
+lrwxrwxrwx 1 root root ?   9 Oct 16 19:01 usb-AVOCENT_HP_AF629A_VMCHS_PACER-II_520914-02A953-0000-if01-event-mouse -> ../event2
+lrwxrwxrwx 1 root root ?   6 Oct 16 19:01 usb-AVOCENT_HP_AF629A_VMCHS_PACER-II_520914-02A953-0000-if01-mouse -> ../js0
+
+/dev/input/by-path:
+total 0
+drwxr-xr-x 2 root root ? 120 Oct 16 19:01 .
+drwxr-xr-x 4 root root ? 220 Oct 16 19:01 ..
+lrwxrwxrwx 1 root root ?   9 Oct 16 19:01 pci-0000:00:14.0-usb-0:13.1:1.0-event-kbd -> ../event1
+lrwxrwxrwx 1 root root ?   9 Oct 16 19:01 pci-0000:00:14.0-usb-0:13.1:1.1-event-mouse -> ../event2
+lrwxrwxrwx 1 root root ?   6 Oct 16 19:01 pci-0000:00:14.0-usb-0:13.1:1.1-mouse -> ../js0
+lrwxrwxrwx 1 root root ?   9 Oct 16 19:01 platform-pcspkr-event-spkr -> ../event3
+
+/dev/mapper:
+total 0
+drwxr-xr-x  2 root root ?     200 Oct 16 19:01 .
+drwxr-xr-x 23 root root ?    6820 Nov 30 19:53 ..
+crw-------  1 root root ? 10, 236 Oct 16 19:01 control
+lrwxrwxrwx  1 root root ?       7 Oct 25 21:07 mpathh -> ../dm-5
+lrwxrwxrwx  1 root root ?       7 Nov 30 18:02 mpathm -> ../dm-6
+lrwxrwxrwx  1 root root ?       7 Nov 30 03:52 mpathn -> ../dm-4
+lrwxrwxrwx  1 root root ?       7 Nov 16 04:14 mpatho -> ../dm-3
+lrwxrwxrwx  1 root root ?       7 Oct 16 19:01 ol_mvs--orpd--02-home -> ../dm-2
+lrwxrwxrwx  1 root root ?       7 Oct 16 19:01 ol_mvs--orpd--02-root -> ../dm-0
+lrwxrwxrwx  1 root root ?       7 Oct 16 19:01 ol_mvs--orpd--02-swap -> ../dm-1
+
+/dev/mqueue:
+total 0
+drwxrwxrwt  2 root root ?   40 Oct 16 19:01 .
+drwxr-xr-x 23 root root ? 6820 Nov 30 19:53 ..
+
+/dev/net:
+total 0
+drwxr-xr-x  2 root root ?      60 Oct 16 19:01 .
+drwxr-xr-x 23 root root ?    6820 Nov 30 19:53 ..
+crw-rw-rw-  1 root root ? 10, 200 Oct 16 19:01 tun
+
+/dev/nimblestorage:
+total 0
+drwxr-xr-x  2 root root ?  120 Oct 16 19:01 .
+drwxr-xr-x 23 root root ? 6820 Nov 30 19:53 ..
+lrwxrwxrwx  1 root root ?    7 Nov 30 18:02 IGN-DB-2099aed450ea2df5e6c9ce900a0acdc80 -> ../dm-6
+lrwxrwxrwx  1 root root ?    7 Oct 25 21:07 ORDV-01-INSTALL-2561fcb46c3315e106c9ce900a0acdc80 -> ../dm-5
+lrwxrwxrwx  1 root root ?    7 Nov 16 04:14 TOR-DB-25e9e36cbb179f1e56c9ce900a0acdc80 -> ../dm-3
+lrwxrwxrwx  1 root root ?    7 Nov 30 03:52 TPDM-DB-26340a1d74a94db036c9ce900a0acdc80 -> ../dm-4
+
+/dev/ol_mvs-orpd-02:
+total 0
+drwxr-xr-x  2 root root ?  100 Oct 16 19:01 .
+drwxr-xr-x 23 root root ? 6820 Nov 30 19:53 ..
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 home -> ../dm-2
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 root -> ../dm-0
+lrwxrwxrwx  1 root root ?    7 Oct 16 19:01 swap -> ../dm-1
+
+/dev/pts:
+total 0
+drwxr-xr-x  2 root         root ?      0 Oct 16 19:01 .
+drwxr-xr-x 23 root         root ?   6820 Nov 30 19:53 ..
+crw--w----  1 vaske.esteed tty  ? 136, 0 Nov 30 19:53 0
+c---------  1 root         root ?   5, 2 Oct 16 19:01 ptmx
+
+/dev/raw:
+total 0
+drwxr-xr-x  2 root root ?     60 Oct 16 19:01 .
+drwxr-xr-x 23 root root ?   6820 Nov 30 19:53 ..
+crw-rw----  1 root disk ? 162, 0 Oct 16 19:01 rawctl
+
+/dev/shm:
+total 16384
+drwxrwxrwt  4 root   root     ?      100 Nov 30 19:42 .
+drwxr-xr-x 23 root   root     ?     6820 Nov 30 19:53 ..
+-rwxrwx---  1 oracle oinstall ? 16777216 Nov 30 07:53 JOEZSHM_TOR_1_0_0_0_0_18446744071592479199
+drwxr-x---  2 oracle oinstall ?       40 Oct 16 19:01 orahpatch_DPA
+drwxr-x---  2 oracle oinstall ?       40 Oct 16 19:02 orahpatch_TOR
+
+/dev/shm/orahpatch_DPA:
+total 0
+drwxr-x--- 2 oracle oinstall ?  40 Oct 16 19:01 .
+drwxrwxrwt 4 root   root     ? 100 Nov 30 19:42 ..
+
+/dev/shm/orahpatch_TOR:
+total 0
+drwxr-x--- 2 oracle oinstall ?  40 Oct 16 19:02 .
+drwxrwxrwt 4 root   root     ? 100 Nov 30 19:42 ..
+
+/dev/snd:
+total 0
+drwxr-xr-x  2 root root  ?      80 Oct 16 19:01 .
+drwxr-xr-x 23 root root  ?    6820 Nov 30 19:53 ..
+crw-rw----  1 root audio ? 116,  1 Oct 16 19:01 seq
+crw-rw----  1 root audio ? 116, 33 Oct 16 19:01 timer
+
+/dev/vfio:
+total 0
+drwxr-xr-x  2 root root ?      60 Oct 16 19:01 .
+drwxr-xr-x 23 root root ?    6820 Nov 30 19:53 ..
+crw-rw-rw-  1 root root ? 10, 196 Oct 16 19:01 vfio

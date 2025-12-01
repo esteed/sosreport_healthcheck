@@ -1,0 +1,4 @@
+netid: local
+addr:  /var/run/gssproxy.sock
+port:  0
+state: 0x10

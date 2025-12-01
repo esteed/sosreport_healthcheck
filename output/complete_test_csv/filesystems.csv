@@ -1,0 +1,3 @@
+Device,Mount Point,Type,Options,Mounted
+/dev/mapper/ol_vbox-root,/,xfs,defaults,True
+UUID=904e93a5-ab77-4633-bd7a-41482241a457,/boot,xfs,defaults,True

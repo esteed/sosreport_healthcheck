@@ -1,0 +1,10 @@
+ID     | Command line                                                                                                                            | Date and time    | Action(s)      | Altered
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+     8 | install -y npm                                                                                                                          | 2025-11-30 18:49 | Install        |    5   
+     7 | install -y sos                                                                                                                          | 2025-11-28 13:42 | Install        |   11   
+     6 | install -y tar                                                                                                                          | 2025-10-27 20:31 | Install        |    1   
+     5 | install filebeat                                                                                                                        | 2025-10-27 20:20 | Install        |    1  <
+     4 | install -y mysql-community-server                                                                                                       | 2025-10-27 17:38 | Install        |   65 ><
+     3 | install https://repo.mysql.com/mysql80-community-release-el9-1.noarch.rpm                                                               | 2025-10-27 17:33 | Install        |    1 > 
+     2 | update -y                                                                                                                               | 2025-10-27 17:26 | I, U           |  261 E<
+     1 |                                                                                                                                         | 2025-06-11 21:31 | Install        |  386 >E

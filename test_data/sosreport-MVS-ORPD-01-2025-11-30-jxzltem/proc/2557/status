@@ -1,0 +1,56 @@
+Name:	s1-agent
+Umask:	0077
+State:	S (sleeping)
+Tgid:	2557
+Ngid:	0
+Pid:	2557
+PPid:	2553
+TracerPid:	0
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+FDSize:	64
+Groups:	 
+NStgid:	2557
+NSpid:	2557
+NSpgid:	2552
+NSsid:	2552
+VmPeak:	 2697620 kB
+VmSize:	 2681804 kB
+VmLck:	       0 kB
+VmPin:	       0 kB
+VmHWM:	  569072 kB
+VmRSS:	  514016 kB
+RssAnon:	  501692 kB
+RssFile:	   12324 kB
+RssShmem:	       0 kB
+VmData:	 1415444 kB
+VmStk:	     132 kB
+VmExe:	   56720 kB
+VmLib:	    2068 kB
+VmPTE:	    2952 kB
+VmSwap:	  174244 kB
+HugetlbPages:	       0 kB
+CoreDumping:	0
+THP_enabled:	1
+Threads:	34
+SigQ:	10/1543438
+SigPnd:	0000000000000000
+ShdPnd:	0000000000000000
+SigBlk:	0000000000000000
+SigIgn:	0000000000001000
+SigCgt:	00000001800044ff
+CapInh:	0000000000000000
+CapPrm:	0000003fffffffff
+CapEff:	0000003fffffffff
+CapBnd:	0000003fffffffff
+CapAmb:	0000000000000000
+NoNewPrivs:	0
+Seccomp:	0
+Speculation_Store_Bypass:	thread vulnerable
+SpeculationIndirectBranch:	conditional enabled
+Cpus_allowed:	ffffff
+Cpus_allowed_list:	0-23
+Mems_allowed:	00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001
+Mems_allowed_list:	0
+voluntary_ctxt_switches:	140774
+nonvoluntary_ctxt_switches:	1836

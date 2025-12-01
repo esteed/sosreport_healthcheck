@@ -1,0 +1,628 @@
+Control group /:
+-.slice
+├─cohesity.slice
+│ └─cohesity-agent.service
+│   ├─2140 /opt/cohesity/agent/software/crux/bin/linux_agent_exec --log_dir=/...
+│   └─2174 /opt/cohesity/agent/software/crux/bin/linux_agent_exec --log_dir=/...
+├─user.slice
+│ ├─user-54321.slice
+│ │ ├─session-c27.scope
+│ │ │ ├─  25426 ora_pmon_PPDM
+│ │ │ ├─  25430 ora_clmn_PPDM
+│ │ │ ├─  25434 ora_psp0_PPDM
+│ │ │ ├─  25528 ora_vktm_PPDM
+│ │ │ ├─  25534 ora_gen0_PPDM
+│ │ │ ├─  25543 ora_mman_PPDM
+│ │ │ ├─  25549 ora_gen1_PPDM
+│ │ │ ├─  25555 ora_diag_PPDM
+│ │ │ ├─  25557 ora_ofsd_PPDM
+│ │ │ ├─  25563 ora_dbrm_PPDM
+│ │ │ ├─  25567 ora_vkrm_PPDM
+│ │ │ ├─  25569 ora_svcb_PPDM
+│ │ │ ├─  25572 ora_pman_PPDM
+│ │ │ ├─  25576 ora_dia0_PPDM
+│ │ │ ├─  25578 ora_dbw0_PPDM
+│ │ │ ├─  25582 ora_dbw1_PPDM
+│ │ │ ├─  25586 ora_dbw2_PPDM
+│ │ │ ├─  25590 ora_lgwr_PPDM
+│ │ │ ├─  25594 ora_ckpt_PPDM
+│ │ │ ├─  25598 ora_lg00_PPDM
+│ │ │ ├─  25600 ora_smon_PPDM
+│ │ │ ├─  25604 ora_lg01_PPDM
+│ │ │ ├─  25606 ora_smco_PPDM
+│ │ │ ├─  25608 ora_reco_PPDM
+│ │ │ ├─  25612 ora_lreg_PPDM
+│ │ │ ├─  25618 ora_pxmn_PPDM
+│ │ │ ├─  25624 ora_mmon_PPDM
+│ │ │ ├─  25626 ora_mmnl_PPDM
+│ │ │ ├─  25628 ora_d000_PPDM
+│ │ │ ├─  25630 ora_s000_PPDM
+│ │ │ ├─  25632 ora_tmon_PPDM
+│ │ │ ├─  25899 ora_m000_PPDM
+│ │ │ ├─  25985 ora_tt00_PPDM
+│ │ │ ├─  25987 ora_arc0_PPDM
+│ │ │ ├─  25989 ora_tt01_PPDM
+│ │ │ ├─  26012 ora_arc1_PPDM
+│ │ │ ├─  26014 ora_arc2_PPDM
+│ │ │ ├─  26016 ora_arc3_PPDM
+│ │ │ ├─  26024 ora_tt02_PPDM
+│ │ │ ├─  26078 ora_aqpc_PPDM
+│ │ │ ├─  26109 ora_cjq0_PPDM
+│ │ │ ├─  26724 ora_m001_PPDM
+│ │ │ ├─  26761 ora_qm02_PPDM
+│ │ │ ├─  26767 ora_q003_PPDM
+│ │ │ ├─  27671 ora_m003_PPDM
+│ │ │ ├─  27708 ora_cl00_PPDM
+│ │ │ ├─ 110505 ora_w016_PPDM
+│ │ │ ├─ 181123 ora_m004_PPDM
+│ │ │ ├─ 418736 ora_w015_PPDM
+│ │ │ ├─ 470028 ora_w007_PPDM
+│ │ │ ├─ 624121 ora_w012_PPDM
+│ │ │ ├─ 675073 ora_w00o_PPDM
+│ │ │ ├─ 726229 ora_w00r_PPDM
+│ │ │ ├─ 776967 ora_w018_PPDM
+│ │ │ ├─ 827802 ora_w00k_PPDM
+│ │ │ ├─ 880323 ora_w00a_PPDM
+│ │ │ ├─ 931585 ora_w00t_PPDM
+│ │ │ ├─ 983063 ora_w00b_PPDM
+│ │ │ ├─ 985298 ora_w002_PPDM
+│ │ │ ├─1035072 ora_w008_PPDM
+│ │ │ ├─1035120 ora_w013_PPDM
+│ │ │ ├─1090035 ora_w00l_PPDM
+│ │ │ ├─1090220 ora_w00c_PPDM
+│ │ │ ├─1090224 ora_w00i_PPDM
+│ │ │ ├─1140896 ora_w00f_PPDM
+│ │ │ ├─1191858 ora_w00n_PPDM
+│ │ │ ├─1192132 ora_w00g_PPDM
+│ │ │ ├─1242806 ora_w014_PPDM
+│ │ │ ├─1243437 ora_w00z_PPDM
+│ │ │ ├─1293641 ora_w010_PPDM
+│ │ │ ├─1345104 ora_w00d_PPDM
+│ │ │ ├─1395374 ora_w01a_PPDM
+│ │ │ ├─1398032 ora_w006_PPDM
+│ │ │ ├─1446249 ora_w00v_PPDM
+│ │ │ ├─1446304 ora_w000_PPDM
+│ │ │ ├─1451001 ora_w003_PPDM
+│ │ │ ├─1497241 ora_w00m_PPDM
+│ │ │ ├─1548497 ora_w00u_PPDM
+│ │ │ ├─1548611 ora_w011_PPDM
+│ │ │ ├─1548794 ora_w00y_PPDM
+│ │ │ ├─1552627 ora_w00x_PPDM
+│ │ │ ├─1599560 ora_w00s_PPDM
+│ │ │ ├─1599564 ora_w00p_PPDM
+│ │ │ ├─1599734 ora_w005_PPDM
+│ │ │ ├─1653028 ora_w00w_PPDM
+│ │ │ ├─1653034 ora_w00q_PPDM
+│ │ │ ├─1653141 ora_w00j_PPDM
+│ │ │ ├─1653215 ora_w00h_PPDM
+│ │ │ ├─1704843 ora_w019_PPDM
+│ │ │ ├─1704919 ora_w01b_PPDM
+│ │ │ ├─1704955 ora_w004_PPDM
+│ │ │ ├─1705002 ora_w001_PPDM
+│ │ │ ├─1705009 ora_w017_PPDM
+│ │ │ ├─3106181 ora_q00h_PPDM
+│ │ │ ├─3930138 ora_w009_PPDM
+│ │ │ └─4100225 ora_w00e_PPDM
+│ │ ├─session-c24.scope
+│ │ │ ├─  20830 ora_pmon_ORD
+│ │ │ ├─  20834 ora_clmn_ORD
+│ │ │ ├─  20838 ora_psp0_ORD
+│ │ │ ├─  20917 ora_vktm_ORD
+│ │ │ ├─  20923 ora_gen0_ORD
+│ │ │ ├─  20927 ora_mman_ORD
+│ │ │ ├─  20933 ora_gen1_ORD
+│ │ │ ├─  20936 ora_diag_ORD
+│ │ │ ├─  20938 ora_ofsd_ORD
+│ │ │ ├─  20941 ora_dbrm_ORD
+│ │ │ ├─  20945 ora_vkrm_ORD
+│ │ │ ├─  20947 ora_svcb_ORD
+│ │ │ ├─  20949 ora_pman_ORD
+│ │ │ ├─  20953 ora_dia0_ORD
+│ │ │ ├─  20955 ora_dbw0_ORD
+│ │ │ ├─  20959 ora_dbw1_ORD
+│ │ │ ├─  20963 ora_dbw2_ORD
+│ │ │ ├─  20967 ora_lgwr_ORD
+│ │ │ ├─  20971 ora_ckpt_ORD
+│ │ │ ├─  20975 ora_lg00_ORD
+│ │ │ ├─  20977 ora_smon_ORD
+│ │ │ ├─  20981 ora_lg01_ORD
+│ │ │ ├─  20983 ora_smco_ORD
+│ │ │ ├─  20985 ora_reco_ORD
+│ │ │ ├─  20989 ora_lreg_ORD
+│ │ │ ├─  20995 ora_pxmn_ORD
+│ │ │ ├─  21001 ora_mmon_ORD
+│ │ │ ├─  21003 ora_mmnl_ORD
+│ │ │ ├─  21005 ora_d000_ORD
+│ │ │ ├─  21007 ora_s000_ORD
+│ │ │ ├─  21009 ora_tmon_ORD
+│ │ │ ├─  21220 ora_m000_ORD
+│ │ │ ├─  21401 ora_tt00_ORD
+│ │ │ ├─  21403 ora_arc0_ORD
+│ │ │ ├─  21405 ora_tt01_ORD
+│ │ │ ├─  21558 ora_arc1_ORD
+│ │ │ ├─  21560 ora_arc2_ORD
+│ │ │ ├─  21562 ora_arc3_ORD
+│ │ │ ├─  21564 ora_tt02_ORD
+│ │ │ ├─  22030 ora_aqpc_ORD
+│ │ │ ├─  22044 ora_cjq0_ORD
+│ │ │ ├─  22752 ora_qm02_ORD
+│ │ │ ├─  22758 ora_q003_ORD
+│ │ │ ├─  22762 ora_m001_ORD
+│ │ │ ├─  22764 ora_m002_ORD
+│ │ │ ├─  23499 ora_cl00_ORD
+│ │ │ ├─  23508 ora_cl01_ORD
+│ │ │ ├─  23510 ora_cl02_ORD
+│ │ │ ├─  23512 ora_cl03_ORD
+│ │ │ ├─ 235896 ora_w00i_ORD
+│ │ │ ├─ 337601 ora_w008_ORD
+│ │ │ ├─ 355527 ora_m003_ORD
+│ │ │ ├─ 493633 ora_w006_ORD
+│ │ │ ├─ 647634 ora_w015_ORD
+│ │ │ ├─ 647643 ora_w00a_ORD
+│ │ │ ├─ 698689 ora_w00l_ORD
+│ │ │ ├─ 698694 ora_w00t_ORD
+│ │ │ ├─ 851458 ora_w00j_ORD
+│ │ │ ├─ 955596 ora_w00y_ORD
+│ │ │ ├─ 955600 ora_w003_ORD
+│ │ │ ├─1006486 ora_w004_ORD
+│ │ │ ├─1062635 ora_w007_ORD
+│ │ │ ├─1164634 ora_w00p_ORD
+│ │ │ ├─1215679 ora_w005_ORD
+│ │ │ ├─1215682 ora_w00r_ORD
+│ │ │ ├─1266256 ora_w00v_ORD
+│ │ │ ├─1266929 ora_w00b_ORD
+│ │ │ ├─1317355 ora_w00x_ORD
+│ │ │ ├─1317384 ora_w014_ORD
+│ │ │ ├─1319945 ora_q004_ORD
+│ │ │ ├─1368065 ora_w00u_ORD
+│ │ │ ├─1368149 ora_w000_ORD
+│ │ │ ├─1387045 ora_mz00_ORD
+│ │ │ ├─1419998 ora_w002_ORD
+│ │ │ ├─1520610 ora_w00g_ORD
+│ │ │ ├─1520614 ora_w016_ORD
+│ │ │ ├─1520625 ora_w013_ORD
+│ │ │ ├─1520662 ora_w00z_ORD
+│ │ │ ├─1571414 ora_w00k_ORD
+│ │ │ ├─1571419 ora_w00c_ORD
+│ │ │ ├─1571474 ora_w001_ORD
+│ │ │ ├─1571681 ora_w00e_ORD
+│ │ │ ├─1571888 ora_w00h_ORD
+│ │ │ ├─1622897 ora_w01b_ORD
+│ │ │ ├─1623008 ora_w018_ORD
+│ │ │ ├─1676936 ora_w009_ORD
+│ │ │ ├─1677158 ora_w00f_ORD
+│ │ │ ├─1677263 ora_w00o_ORD
+│ │ │ ├─1677271 ora_w019_ORD
+│ │ │ ├─1677276 ora_w011_ORD
+│ │ │ ├─1679319 ora_w017_ORD
+│ │ │ ├─1679998 ora_w00d_ORD
+│ │ │ ├─1700292 ora_j000_ORD
+│ │ │ ├─1704095 ora_j001_ORD
+│ │ │ ├─1717553 ora_j002_ORD
+│ │ │ ├─1721280 ora_j003_ORD
+│ │ │ ├─1742924 ora_j004_ORD
+│ │ │ ├─2927126 ora_w00m_ORD
+│ │ │ └─4123227 ora_w00s_ORD
+│ │ ├─session-c1.scope
+│ │ │ ├─   6382 /u01/app/oracle/product/19.0.0/dbhome_1/bin/tnslsnr LISTENER...
+│ │  ├─ 144812 oracleORD (LOCAL=NO)
+│ │ │ ├─ 147420 oracleORD (LOCAL=NO)
+│ │ │ ├─ 206724 oracleORD (LOCAL=NO)
+│ │ │ ├─ 217236 oracleORD (LOCAL=NO)
+│ │ │ ├─ 229294 oracleORD (LOCAL=NO)
+│ │ │ ├─ 234654 oracleORD (LOCAL=NO)
+│ │ │ ├─ 266789 oracleORD (LOCAL=NO)
+│ │ │ ├─ 291727 oracleORD (LOCAL=NO)
+│ │ │ ├─ 301256 oracleORD (LOCAL=NO)
+│ │ │ ├─ 315390 oracleORD (LOCAL=NO)
+│ │ │ ├─ 325894 oracleORD (LOCAL=NO)
+│ │ │ ├─ 329922 oracleORD (LOCAL=NO)
+│ │ │ ├─ 365771 oracleORD (LOCAL=NO)
+│ │ │ ├─ 365774 oracleORD (LOCAL=NO)
+│ │ │ ├─ 369712 oracleORD (LOCAL=NO)
+│ │ │ ├─ 374439 oracleORD (LOCAL=NO)
+│ │ │ ├─ 379715 oracleORD (LOCAL=NO)
+│ │ │ ├─ 394949 oracleORD (LOCAL=NO)
+│ │ │ ├─ 415789 oracleORD (LOCAL=NO)
+│ │ │ ├─ 417240 oracleORD (LOCAL=NO)
+│ │ │ ├─ 423141 oracleORD (LOCAL=NO)
+│ │ │ ├─ 433773 oracleORD (LOCAL=NO)
+│ │ │ ├─ 459925 oracleORD (LOCAL=NO)
+│ │ │ ├─ 471289 oracleORD (LOCAL=NO)
+│ │ │ ├─ 504473 oracleORD (LOCAL=NO)
+│ │ │ ├─ 550456 oracleORD (LOCAL=NO)
+│ │ │ ├─ 576040 oracleORD (LOCAL=NO)
+│ │ │ ├─ 581321 oracleORD (LOCAL=NO)
+│ │ │ ├─ 584004 oracleORD (LOCAL=NO)
+│ │ │ ├─ 598281 oracleORD (LOCAL=NO)
+│ │ │ ├─ 606093 ora_pmon_ORDPILOT
+│ │ │ ├─ 606097 ora_clmn_ORDPILOT
+│ │ │ ├─ 606101 ora_psp0_ORDPILOT
+│ │ │ ├─ 606106 ora_vktm_ORDPILOT
+│ │ │ ├─ 606112 ora_gen0_ORDPILOT
+│ │ │ ├─ 606116 ora_mman_ORDPILOT
+│ │ │ ├─ 606122 ora_gen1_ORDPILOT
+│ │ │ ├─ 606125 ora_diag_ORDPILOT
+│ │ │ ├─ 606127 ora_ofsd_ORDPILOT
+│ │ │ ├─ 606130 ora_dbrm_ORDPILOT
+│ │ │ ├─ 606134 ora_vkrm_ORDPILOT
+│ │ │ ├─ 606136 ora_svcb_ORDPILOT
+│ │ │ ├─ 606138 ora_pman_ORDPILOT
+│ │ │ ├─ 606142 ora_dia0_ORDPILOT
+│ │ │ ├─ 606144 ora_dbw0_ORDPILOT
+│ │ │ ├─ 606148 ora_dbw1_ORDPILOT
+│ │ │ ├─ 606152 ora_dbw2_ORDPILOT
+│ │ │ ├─ 606156 ora_lgwr_ORDPILOT
+│ │ │ ├─ 606160 ora_ckpt_ORDPILOT
+│ │ │ ├─ 606164 ora_lg00_ORDPILOT
+│ │ │ ├─ 606166 ora_smon_ORDPILOT
+│ │ │ ├─ 606170 ora_lg01_ORDPILOT
+│ │ │ ├─ 606174 ora_reco_ORDPILOT
+│ │ │ ├─ 606178 ora_lreg_ORDPILOT
+│ │ │ ├─ 606184 ora_pxmn_ORDPILOT
+│ │ │ ├─ 606190 ora_mmon_ORDPILOT
+│ │ │ ├─ 606192 ora_mmnl_ORDPILOT
+│ │ │ ├─ 606194 ora_tmon_ORDPILOT
+│ │ │ ├─ 621154 oracleORD (LOCAL=NO)
+│ │ │ ├─ 669104 oracleORD (LOCAL=NO)
+│ │ │ ├─ 680580 oracleORD (LOCAL=NO)
+│ │ │ ├─ 683864 oracleORD (LOCAL=NO)
+│ │ │ ├─ 684517 oracleORD (LOCAL=NO)
+│ │ │ ├─ 695014 oracleORD (LOCAL=NO)
+│ │ │ ├─ 744929 oracleORD (LOCAL=NO)
+│ │ │ ├─ 899360 oracleORD (LOCAL=NO)
+│ │ │ ├─ 899368 oracleORD (LOCAL=NO)
+│ │ │ ├─1049749 ora_pmon_ORDQ
+│ │ │ ├─1049753 ora_clmn_ORDQ
+│ │ │ ├─1049757 ora_psp0_ORDQ
+│ │ │ ├─1049763 ora_vktm_ORDQ
+│ │ │ ├─1049769 ora_gen0_ORDQ
+│ │ │ ├─1049773 ora_mman_ORDQ
+│ │ │ ├─1049779 ora_gen1_ORDQ
+│ │ │ ├─1049782 ora_diag_ORDQ
+│ │ │ ├─1049784 ora_ofsd_ORDQ
+│ │ │ ├─1049787 ora_dbrm_ORDQ
+│ │ │ ├─1049791 ora_vkrm_ORDQ
+│ │ │ ├─1049793 ora_svcb_ORDQ
+│ │ │ ├─1049795 ora_pman_ORDQ
+│ │ │ ├─1049799 ora_dia0_ORDQ
+│ │ │ ├─1049801 ora_dbw0_ORDQ
+│ │ │ ├─1049805 ora_dbw1_ORDQ
+│ │ │ ├─1049809 ora_dbw2_ORDQ
+│ │ │ ├─1049813 ora_lgwr_ORDQ
+│ │ │ ├─1049817 ora_ckpt_ORDQ
+│ │ │ ├─1049821 ora_lg00_ORDQ
+│ │ │ ├─1049823 ora_smon_ORDQ
+│ │ │ ├─1049827 ora_lg01_ORDQ
+│ │ │ ├─1049829 ora_smco_ORDQ
+│ │ │ ├─1049831 ora_reco_ORDQ
+│ │ │ ├─1049835 ora_lreg_ORDQ
+│ │ │ ├─1049841 ora_pxmn_ORDQ
+│ │ │ ├─1049847 ora_mmon_ORDQ
+│ │ │ ├─1049849 ora_mmnl_ORDQ
+│ │ │ ├─1049851 ora_tmon_ORDQ
+│ │ │ ├─1049871 ora_m000_ORDQ
+│ │ │ ├─1049895 ora_tt00_ORDQ
+│ │ │ ├─1049897 ora_arc0_ORDQ
+│ │ │ ├─1049899 ora_tt01_ORDQ
+│ │ │ ├─1049901 ora_arc1_ORDQ
+│ │ │ ├─1049903 ora_arc2_ORDQ
+│ │ │ ├─1049905 ora_arc3_ORDQ
+│ │ │ ├─1049907 ora_tt02_ORDQ
+│ │ │ ├─1049976 ora_aqpc_ORDQ
+│ │ │ ├─1050700 ora_w003_ORDQ
+│ │ │ ├─1050946 ora_qm02_ORDQ
+│ │ │ ├─1050950 ora_q002_ORDQ
+│ │ │ ├─1050952 ora_q003_ORDQ
+│ │ │ ├─1050970 ora_m001_ORDQ
+│ │ │ ├─1050972 ora_m002_ORDQ
+│ │ │ ├─1051990 ora_cl00_ORDQ
+│ │ │ ├─1051992 ora_cl01_ORDQ
+│ │ │ ├─1051994 ora_cl02_ORDQ
+│ │ │ ├─1051998 ora_cl03_ORDQ
+│ │ │ ├─1061415 ora_m003_ORDQ
+│ │ │ ├─1062053 ora_w008_ORDQ
+│ │ │ ├─1062086 ora_w009_ORDQ
+│ │ │ ├─1062094 ora_w00a_ORDQ
+│ │ │ ├─1062112 ora_w00c_ORDQ
+│ │ │ ├─1062162 ora_w00h_ORDQ
+│ │ │ ├─1062338 ora_w00k_ORDQ
+│ │ │ ├─1062358 ora_w00l_ORDQ
+│ │ │ ├─1062368 ora_w00n_ORDQ
+│ │ │ ├─1062382 ora_w00p_ORDQ
+│ │ │ ├─1062698 ora_w00x_ORDQ
+│ │ │ ├─1062705 ora_w00z_ORDQ
+│ │ │ ├─1062707 ora_w010_ORDQ
+│ │ │ ├─1062890 ora_w013_ORDQ
+│ │ │ ├─1062918 ora_w015_ORDQ
+│ │ │ ├─1062923 ora_w016_ORDQ
+│ │ │ ├─1062929 ora_w017_ORDQ
+│ │ │ ├─1063028 ora_w018_ORDQ
+│ │ │ ├─1063342 ora_w01a_ORDQ
+│ │ │ ├─1063436 ora_w01b_ORDQ
+│ │ │ ├─1112952 ora_w019_ORDQ
+│ │ │ ├─1163689 ora_w00t_ORDQ
+│ │ │ ├─1163869 ora_w00d_ORDQ
+│ │ │ ├─1214751 ora_w00o_ORDQ
+│ │ │ ├─1214778 ora_w00v_ORDQ
+│ │ │ ├─1214886 ora_w005_ORDQ
+│ │ │ ├─1316393 ora_w001_ORDQ
+│ │ │ ├─1316500 ora_w007_ORDQ
+│ │ │ ├─1367272 ora_w00e_ORDQ
+│ │ │ ├─1368978 ora_w004_ORDQ
+│ │ │ ├─1400912 ora_m004_ORDQ
+│ │ │ ├─1418097 ora_w00w_ORDQ
+│ │ │ ├─1418202 ora_w011_ORDQ
+│ │ │ ├─1418217 ora_w00m_ORDQ
+│ │ │ ├─1471240 oraclePPDM (LOCAL=NO)
+│ │ │ ├─1471306 oraclePPDM (LOCAL=NO)
+│ │ │ ├─1478788 ora_w00f_ORDQ
+│ │ │ ├─1478823 ora_w006_ORDQ
+│ │ │ ├─1478830 ora_w00r_ORDQ
+│ │ │ ├─1498310 oraclePPDM (LOCAL=NO)
+│ │ │ ├─1505696 oracleORD (LOCAL=NO)
+│ │ │ ├─1508565 oracleORD (LOCAL=NO)
+│ │ │ ├─1508567 oracleORD (LOCAL=NO)
+│ │ │ ├─1547685 oracleORD (LOCAL=NO)
+│ │ │ ├─1566118 oraclePPDM (LOCAL=NO)
+│ │ │ ├─1580519 ora_w00y_ORDQ
+│ │ │ ├─1580624 ora_w00q_ORDQ
+│ │ │ ├─1580650 ora_w00j_ORDQ
+│ │ │ ├─1641212 ora_w014_ORDQ
+│ │ │ ├─1641218 ora_w002_ORDQ
+│ │ │ ├─1641350 ora_w00i_ORDQ
+│ │ │ ├─1643573 ora_w000_ORDQ
+│ │ │ ├─1654680 oracleORD (LOCAL=NO)
+│ │ │ ├─1666241 oracleORD (LOCAL=NO)
+│ │ │ ├─1679585 oraclePPDM (LOCAL=NO)
+│ │ │ ├─1693567 ora_w00g_ORDQ
+│ │ │ ├─1693645 ora_w012_ORDQ
+│ │ │ ├─1694976 ora_w00b_ORDQ
+│ │ │ ├─1696380 oracleORD (LOCAL=NO)
+│ │ │ ├─1705486 oracleORD (LOCAL=NO)
+│ │ │ ├─1706697 oracleORD (LOCAL=NO)
+│ │ │ ├─1706699 oracleORD (LOCAL=NO)
+│ │ │ ├─1708661 oracleORD (LOCAL=NO)
+│ │ │ ├─1708673 oracleORD (LOCAL=NO)
+│ │ │ ├─1711934 oracleORD (LOCAL=NO)
+│ │ │ ├─1717594 oracleORD (LOCAL=NO)
+│ │ │ ├─1717603 oracleORD (LOCAL=NO)
+│ │ │ ├─1718076 oracleORD (LOCAL=NO)
+│ │ │ ├─1719330 oracleORD (LOCAL=NO)
+│ │ │ ├─1719332 oracleORD (LOCAL=NO)
+│ │ │ ├─1719338 oracleORD (LOCAL=NO)
+│ │ │ ├─1719605 oracleORD (LOCAL=NO)
+│ │ │ ├─1719776 ora_m000_ORDPILOT
+│ │ │ ├─1720278 oracleORD (LOCAL=NO)
+│ │ │ ├─1720280 oracleORD (LOCAL=NO)
+│ │ │ ├─1720483 oracleORD (LOCAL=NO)
+│ │ │ ├─1720948 oracleORD (LOCAL=NO)
+│ │ │ ├─1720952 oracleORD (LOCAL=NO)
+│ │ │ ├─1721065 oracleORD (LOCAL=NO)
+│ │ │ ├─1731039 oracleORD (LOCAL=NO)
+│ │ │ ├─1800658 oracleORD (LOCAL=NO)
+│ │ │ ├─1801973 oracleORD (LOCAL=NO)
+│ │ │ ├─1962914 oracleORD (LOCAL=NO)
+│ │ │ ├─1975613 oracleORD (LOCAL=NO)
+│ │ │ ├─2015830 oracleORD (LOCAL=NO)
+│ │ │ ├─2149501 oracleORD (LOCAL=NO)
+│ │ │ ├─2167303 oracleORD (LOCAL=NO)
+│ │ │ ├─2187837 oracleORD (LOCAL=NO)
+│ │ │ ├─2197820 oracleORD (LOCAL=NO)
+│ │ │ ├─2209969 oracleORD (LOCAL=NO)
+│ │ │ ├─2235850 oracleORD (LOCAL=NO)
+│ │ │ ├─2273013 oracleORD (LOCAL=NO)
+│ │ │ ├─2312632 oracleORD (LOCAL=NO)
+│ │ │ ├─2324504 oracleORD (LOCAL=NO)
+│ │ │ ├─2330003 oracleORD (LOCAL=NO)
+│ │ │ ├─2330588 oracleORD (LOCAL=NO)
+│ │ │ ├─2333354 oracleORD (LOCAL=NO)
+│ │ │ ├─3099396 oracleORD (LOCAL=NO)
+│ │ │ ├─3133740 oracleORD (LOCAL=NO)
+│ │ │ ├─3167915 oracleORD (LOCAL=NO)
+│ │ │ ├─3175069 oracleORD (LOCAL=NO)
+│ │ │ ├─3206385 oracleORD (LOCAL=NO)
+│ │ │ ├─3215498 oracleORD (LOCAL=NO)
+│ │ │ ├─3331452 oracleORD (LOCAL=NO)
+│ │ │ ├─3362634 oracleORD (LOCAL=NO)
+│ │ │ ├─3448693 oracleORD (LOCAL=NO)
+│ │ │ ├─3449729 oracleORD (LOCAL=NO)
+│ │ │ ├─3456635 oracleORD (LOCAL=NO)
+│ │ │ ├─3484724 oracleORD (LOCAL=NO)
+│ │ │ ├─3528000 oracleORD (LOCAL=NO)
+│ │ │ ├─3534514 oracleORD (LOCAL=NO)
+│ │ │ ├─3562637 oracleORD (LOCAL=NO)
+│ │ │ ├─3563995 oracleORD (LOCAL=NO)
+│ │ │ ├─3565098 oracleORD (LOCAL=NO)
+│ │ │ ├─3573730 oracleORD (LOCAL=NO)
+│ │ │ ├─3582542 oracleORD (LOCAL=NO)
+│ │ │ ├─3593005 oracleORD (LOCAL=NO)
+│ │ │ ├─3607279 oracleORD (LOCAL=NO)
+│ │ │ ├─3607772 oracleORD (LOCAL=NO)
+│ │ │ ├─3722288 oracleORD (LOCAL=NO)
+│ │ │ ├─3757672 oracleORD (LOCAL=NO)
+│ │ │ ├─3757948 oracleORD (LOCAL=NO)
+│ │ │ └─3779047 oracleORD (LOCAL=NO)
+│ │ ├─user@54321.service
+│ │ │ └─init.scope
+│ │ │   ├─4534 /usr/lib/systemd/systemd --user
+│ │ │   └─4578 (sd-pam)
+│ │ └─session-c3.scope
+│ │   ├─  11186 /bin/sh ./OSWatcher.sh 30 48 /bin/gzip /opt/oracle.ahf/data/r...
+│ │   ├─  12229 /bin/sh ./OSWatcherFM.sh 48 /opt/oracle.ahf/data/repository/s...
+│ │   ├─1742560 sleep 60
+│ │   └─1743055 sleep 30
+│ └─user-932044302.slice
+│   ├─session-1629.scope
+│   │ ├─1721190 sshd: vaske.esteed [priv]
+│   │ ├─1721218 sshd: vaske.esteed@pts/0
+│   │ ├─1721219 -bash
+│   │ ├─1721251 sudo su -
+│   │ ├─1721252 su -
+│   │ ├─1721253 -bash
+│   │ ├─1742488 /usr/libexec/platform-python -s /usr/sbin/sos report
+│   │ ├─1744368 timeout 300s dnf module list
+│   │ ├─1744373 /usr/libexec/platform-python /usr/bin/dnf module list
+│   │ ├─1744499 timeout 300s dracut --print-cmdline
+│   │ ├─1744500 /bin/bash -p /usr/bin/dracut --print-cmdline
+│   │ ├─1744937 timeout 300s systemd-cgls
+│   │ ├─1744946 systemd-cgls
+│   │ └─1744989 /bin/bash -p /usr/bin/dracut --print-cmdline
+│   └─user@932044302.service
+│     └─init.scope
+│       ├─1721208 /usr/lib/systemd/systemd --user
+│       └─1721210 (sd-pam)
+├─init.scope
+│ └─1 /usr/lib/systemd/systemd --switched-root --system --deserialize 16
+└─system.slice
+  ├─irqbalance.service
+  │ └─1403 /usr/sbin/irqbalance --foreground
+  ├─libstoragemgmt.service
+  │ └─1414 /usr/bin/lsmd -d
+  ├─sssd-ifp.service
+  │ └─1742861 /usr/libexec/sssd/sssd_ifp --uid 0 --gid 0 --dbus-activated --l...
+  ├─NetworkManager-dispatcher.service
+  │ └─1599 /usr/libexec/nm-dispatcher --persist
+  ├─rubrikagents-backup.service
+  │ └─4740 /usr/bin/rubrik/backup_agent_main --conf_dir=/etc/rubrik/conf --da...
+  ├─systemd-udevd.service
+  │ └─950 /usr/lib/systemd/systemd-udevd
+  ├─oddjobd.service
+  │ └─1476 /usr/sbin/oddjobd -n -p /run/oddjobd.pid -t 300
+  ├─nfs-mountd.service
+  │ └─2794 /usr/sbin/rpc.mountd
+  ├─polkit.service
+  │ └─1743 /usr/lib/polkit-1/polkitd --no-debug
+  ├─dtprobed.service
+  │ ├─1393 /usr/sbin/dtprobed -F
+  │ └─1399 /usr/sbin/dtprobed -F
+  ├─chronyd.service
+  │ └─2781 /usr/sbin/chronyd
+  ├─multipathd.service
+  │ └─1294 /sbin/multipathd -d -s
+  ├─tuned.service
+  │ └─1491 /usr/libexec/platform-python -Es /usr/sbin/tuned -l -P
+  ├─nfsdcld.service
+  │ └─1392 /usr/sbin/nfsdcld
+  ├─rubrikagents-bootstrap.service
+  │ └─8568 /usr/bin/rubrik/bootstrap_agent_main --bin_dir=/usr/bin/rubrik --c...
+  ├─systemd-journald.service
+  │ └─872 /usr/lib/systemd/systemd-journald
+  ├─oracle-tfa.service
+  │ ├─   4312 /bin/sh /etc/init.d/init.tfa run >/dev/null 2>&1 </dev/null
+  │ ├─   5852 /opt/oracle.ahf/jre/bin/java -server -Xms512m -Xmx1024m -Djava....
+  │ └─1742462 /bin/sleep 30
+  ├─atd.service
+  │ └─4330 /usr/sbin/atd -f
+  ├─winbind.service
+  │ ├─   1483 /usr/sbin/winbindd --foreground --no-process-group
+  │ ├─   2111 /usr/sbin/winbindd --foreground --no-process-group
+  │ ├─   2132 /usr/sbin/winbindd --foreground --no-process-group
+  │ ├─   2808 /usr/sbin/winbindd --foreground --no-process-group
+  │ ├─1721193 /usr/libexec/samba/samba-dcerpcd --libexec-rpcds --ready-signal...
+  │ ├─1721202 /usr/libexec/samba/rpcd_lsad --configfile=/etc/samba/smb.conf -...
+  │ └─1721204 /usr/libexec/samba/rpcd_lsad --configfile=/etc/samba/smb.conf -...
+  ├─sshd.service
+  │ └─1489 /usr/sbin/sshd -D -oCiphers=aes256-gcm@openssh.com,chacha20-poly13...
+  ├─crond.service
+  │ └─4336 /usr/sbin/crond -n
+  ├─NetworkManager.service
+  │ └─1409 /usr/sbin/NetworkManager --no-daemon
+  ├─rpc-statd.service
+  │ └─2779 /usr/sbin/rpc.statd
+  ├─nlt.service
+  │ └─920 /opt/NimbleStorage//jre/bin/java -Djava.library.path=/opt/NimbleSto...
+  ├─gssproxy.service
+  │ └─1507 /usr/sbin/gssproxy -D
+  ├─rpc-gssd.service
+  │ └─1515 /usr/sbin/rpc.gssd
+  ├─rsyslog.service
+  │ └─2770 /usr/sbin/rsyslogd -n
+  ├─rpcbind.service
+  │ └─1386 /usr/bin/rpcbind -w -f
+  ├─sssd.service
+  │ ├─1412 /usr/sbin/sssd -i --logger=files
+  │ ├─1513 /usr/libexec/sssd/sssd_be --domain mayvl.local --uid 0 --gid 0 --l...
+  │ ├─1609 /usr/libexec/sssd/sssd_nss --uid 0 --gid 0 --logger=files
+  │ ├─1610 /usr/libexec/sssd/sssd_pam --uid 0 --gid 0 --logger=files
+  │ └─1611 /usr/libexec/sssd/sssd_pac --uid 0 --gid 0 --logger=files
+  ├─nfs-idmapd.service
+  │ └─1391 /usr/sbin/rpc.idmapd
+  ├─autofs.service
+  │ └─4310 /usr/sbin/automount --systemd-service --dont-check-daemon
+  ├─postfix.service
+  │ ├─   2606 /usr/libexec/postfix/master -w
+  │ ├─   2647 qmgr -l -t unix -u
+  │ ├─  13238 tlsmgr -l -t unix -u
+  │ └─1652266 pickup -l -t unix -u
+  ├─cups.service
+  │ └─1712 /usr/sbin/cupsd -l
+  ├─smb.service
+  │ ├─   2777 /usr/sbin/smbd --foreground --no-process-group
+  │ ├─   2799 /usr/sbin/smbd --foreground --no-process-group
+  │ ├─   2800 /usr/sbin/smbd --foreground --no-process-group
+  │ ├─ 743771 /usr/sbin/smbd --foreground --no-process-group
+  │ ├─1975822 /usr/sbin/smbd --foreground --no-process-group
+  │ └─3756186 /usr/sbin/smbd --foreground --no-process-group
+  ├─iscsid.service
+  │ └─2778 /usr/sbin/iscsid -f -d2
+  ├─steeleye-runit.service
+  │ ├─   1415 /opt/LifeKeeper/sbin/runsvdir -P /opt/LifeKeeper/etc/service
+  │ ├─   1421 /opt/LifeKeeper/sbin/runsv lcd
+  │ ├─   1423 /opt/LifeKeeper/sbin/runsv lcm
+  │ ├─   1424 /opt/LifeKeeper/sbin/runsv lk_logmgr
+  │ ├─   1425 /opt/LifeKeeper/sbin/runsv lkcheck
+  │ ├─   1426 /opt/LifeKeeper/sbin/runsv lkscsid
+  │ ├─   1427 /opt/LifeKeeper/sbin/runsv lkvmhad
+  │ ├─   1429 /opt/LifeKeeper/sbin/runsv steeleye-lighttpd
+  │ ├─   1430 /opt/LifeKeeper/sbin/runsv ttymonlcm
+  │ ├─   1431 /opt/LifeKeeper/sbin/runsv lkguiserver
+  │ ├─   1432 /opt/LifeKeeper/bin/lk_logmgr -l/opt/LifeKeeper/out -d/etc/defa...
+  │ ├─  12547 /opt/LifeKeeper/bin/lcm
+  │ ├─  12549 /opt/LifeKeeper/bin/lklogmsg -p lcm -l LK_ERROR -s runit -t -a...
+  │ ├─  12555 /opt/LifeKeeper/bin/ttymonlcm
+  │ ├─  12557 /opt/LifeKeeper/bin/lklogmsg -p ttymonlcm -l LK_INFO -s runit -...
+  │ ├─  12580 /opt/LifeKeeper/bin/lcd
+  │ ├─  12582 /opt/LifeKeeper/bin/lklogmsg -p lcd -l LK_ERROR -s runit -t -a...
+  │ ├─  13288 /opt/LifeKeeper/bin/lkcheck
+  │ ├─  13290 /opt/LifeKeeper/bin/lklogmsg -p lkcheck -l LK_ERROR -s runit -t...
+  │ ├─  13299 /opt/LifeKeeper/bin/lkscsid
+  │ ├─  13301 /opt/LifeKeeper/bin/lklogmsg -p lkscsid -l LK_ERROR -s runit -t...
+  │ ├─  13327 /opt/LifeKeeper/bin/lkvmhad
+  │ ├─  13329 /opt/LifeKeeper/bin/lklogmsg -p lkvmhad -l LK_INFO -s lkvmhad -...
+  │ ├─  13333 /opt/LifeKeeper/sbin/steeleye-lighttpd -D -f /opt/LifeKeeper/et...
+  │ ├─  13339 /opt/LifeKeeper/bin/lklogmsg -p steeleye-lighttpd -l LK_ERROR -...
+  │ ├─  13343 /opt/LifeKeeper/bin/perl /opt/LifeKeeper/htdoc/cgi-bin/DoReques...
+  │ ├─  13402 /bin/sh /opt/LifeKeeper/bin/runGuiServer
+  │ ├─  13403 /opt/LifeKeeper/bin/lklogmsg -p java -l LK_INFO -s GUI_Server -...
+  │ ├─  13517 java -Xint -Xss3M -DS_LK=true -Djava.rmi.server.hostname=MVS-OR...
+  │ ├─  13519 lklogmsg -p java -l LK_INFO -s GUI -a -t -i 930 -c java -- -Xin...
+  │ ├─  18181 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─  23817 mdadm -F /dev/md1 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─ 131782 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─ 715346 mdadm -F /dev/md1 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─ 884627 mdadm -F /dev/md1 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─1407118 mdadm -F /dev/md1 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─1597330 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ ├─1731939 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  │ └─3311932 mdadm -F /dev/md0 -p /opt/LifeKeeper/lkadm/subsys/scsi/netraid/...
+  ├─dbus.service
+  │ └─1406 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidf...
+  ├─system-getty.slice
+  │ └─getty@tty1.service
+  │   └─4338 /sbin/agetty -o -p -- \u --noclear tty1 linux
+  ├─sentinelone.service
+  │ ├─2553 s1-orchestrator
+  │ ├─2554 s1-network
+  │ ├─2556 s1-scanner
+  │ ├─2557 s1-agent
+  │ ├─2560 s1-firewall
+  │ ├─2563 s1-fanotify
+  │ └─2564 s1-perf
+  ├─avahi-daemon.service
+  │ ├─1413 avahi-daemon: running [MVS-ORPD-01.local]
+  │ └─1455 avahi-daemon: chroot helper
+  ├─smartd.service
+  │ └─1416 /usr/sbin/smartd -n -q never
+  └─systemd-logind.service
+    └─1713 /usr/lib/systemd/systemd-logind

@@ -1,0 +1,202 @@
+This system is receiving updates from Unbreakable Linux Network or Spacewalk.
+Last metadata expiration check: 1:02:27 ago on Sun Nov 30 18:48:36 2025.
+===============================================================================
+   cups security update
+===============================================================================
+  Update ID: ELSA-2025-22063
+       Type: security
+    Updated: 2025-11-24 18:00:00
+       CVEs: CVE-2025-58364
+Description: [1:2.2.6-64]
+           : - RHEL-122666 CVE-2025-58364 cups: Null Pointer Dereference in CUPS ipp_read_io() Leading to Remote DoS
+   Severity: Moderate
+
+===============================================================================
+   expat security update
+===============================================================================
+  Update ID: ELSA-2025-21776
+       Type: security
+    Updated: 2025-11-19 18:00:00
+       CVEs: CVE-2025-59375
+Description: [2.5.0-1]
+           : - Rebase to version 2.5.0
+           : - Fix CVE-2025-59375
+           : - Resolves: RHEL-114618
+   Severity: Important
+
+===============================================================================
+   kernel security update
+===============================================================================
+  Update ID: ELSA-2025-21917
+       Type: security
+    Updated: 2025-11-23 18:00:00
+       CVEs: CVE-2025-39697
+           : CVE-2025-39971
+Description: [4.18.0-553.85.1]
+           : - Update Oracle Linux certificates (Kevin Lyons)
+           : - Disable signing for aarch64 (Ilya Okomin)
+           : - Oracle Linux RHCK Module Signing Key was added to the kernel trusted keys list (olkmod_signing_key.pem) [Orabug: 29539237]
+           : - Update x509.genkey [Orabug: 24817676]
+           : - Conflict with shim-ia32 and shim-x64 <= 15.3-1.0.3
+           : - Remove upstream reference during boot (Kevin Lyons) [Orabug: 34750652]
+           : - Add new Oracle Linux Driver Signing (key 1) certificate [Orabug: 37985772]
+           : 
+           : [4.18.0-553.85.1]
+           : - i40e: add mask to apply valid bits for itr_idx (Michal Schmidt) [RHEL-123799]
+           : - i40e: add max boundary check for VF filters (Michal Schmidt) [RHEL-123799] {CVE-2025-39968}
+           : - i40e: fix validation of VF state in get resources (Michal Schmidt) [RHEL-123799] {CVE-2025-39969}
+           : - i40e: fix input validation logic for action_meta (Michal Schmidt) [RHEL-123799] {CVE-2025-39970}
+           : - i40e: Fix filter input checks to prevent config with invalid values (Michal Schmidt) [RHEL-123799]
+           : - i40e: fix idx validation in config queues msg (Michal Schmidt) [RHEL-123799] {CVE-2025-39971}
+           : - i40e: fix: remove needless retries of NVM update (Michal Schmidt) [RHEL-123799]
+           : - i40e: remove i40e_status (Michal Schmidt) [RHEL-123799]
+           : - i40e: fix idx validation in i40e_validate_queue_map (Michal Schmidt) [RHEL-123799] {CVE-2025-39972}
+           : - i40e: add validation for ring_len param (Michal Schmidt) [RHEL-123799] {CVE-2025-39973}
+           : - i40e: increase max descriptors for XL710 (Michal Schmidt) [RHEL-123799]
+           : - drm/nouveau: Don't create connectors that aren't in disp.conn_mask (Lyude Paul) [RHEL-22122]
+           : - NFS: Fix a race when updating an existing write (Olga Kornievskaia) [RHEL-113849] {CVE-2025-39697}
+           : - nfs: fold nfs_page_group_lock_subrequests into nfs_lock_and_join_requests (Olga Kornievskaia) [RHEL-113849] {CVE-2025-39697}
+           : - The rpminspect.yaml emptyrpm list needs to be expanded (Alexandra Hajkova)
+   Severity: Moderate
+
+===============================================================================
+   libssh security update
+===============================================================================
+  Update ID: ELSA-2025-21977
+       Type: security
+    Updated: 2025-11-23 18:00:00
+       CVEs: CVE-2025-5372
+Description: [0.9.6-16]
+           : - Fix CVE-2025-5372
+           :   Resolves: RHEL-121232
+   Severity: Moderate
+
+===============================================================================
+   perl:5.32 security update
+===============================================================================
+  Update ID: ELSA-2024-3128
+       Type: security
+    Updated: 2024-05-23 19:00:00
+       CVEs: CVE-2023-47038
+Description: perl-Algorithm-Diff
+           : perl-Archive-Tar
+           : perl-Archive-Zip
+           : perl-autodie
+           : perl-bignum
+           : perl-Carp
+           : perl-Compress-Bzip2
+           : perl-Compress-Raw-Bzip2
+           : perl-Compress-Raw-Lzma
+           : perl-Compress-Raw-Zlib
+           : [2.096-2]
+           : - Fix test broken by update in zlib on s390x
+           : - Related: RHEL-16371
+           : 
+           : perl-Config-Perl-V
+           : perl-constant
+           : perl-CPAN-DistnameInfo
+           : perl-CPAN-Meta
+           : perl-CPAN-Meta-Requirements
+           : perl-CPAN-Meta-YAML
+           : perl-CPAN
+           : perl-Data-Dumper
+           : perl-Data-OptList
+           : perl-Data-Section
+           : perl-DB_File
+           : perl-Devel-PPPort
+           : perl-Devel-Size
+           : perl-Digest-MD5
+           : perl-Digest
+           : perl-Digest-SHA
+           : perl-Encode-Locale
+           : perl-Encode
+           : perl-Env
+           : perl-experimental
+           : perl-Exporter
+           : perl-ExtUtils-CBuilder
+           : perl-ExtUtils-Install
+           : perl-ExtUtils-MakeMaker
+           : perl-ExtUtils-Manifest
+           : perl-ExtUtils-ParseXS
+           : perl-Fedora-VSP
+           : perl-File-Fetch
+           : perl-File-HomeDir
+           : perl-File-Path
+           : perl-File-Temp
+           : perl-File-Which
+           : perl-Filter
+           : perl-Filter-Simple
+           : perl-generators
+           : perl-Getopt-Long
+           : perl-HTTP-Tiny
+           : perl-Importer
+           : perl-inc-latest
+           : perl-IO-Compress-Lzma
+           : perl-IO-Compress
+           : perl-IO-Socket-IP
+           : perl-IPC-Cmd
+           : perl-IPC-System-Simple
+           : perl-IPC-SysV
+           : perl-JSON-PP
+           : perl-libnet
+           : perl-Locale-Maketext
+           : perl-local-lib
+           : perl-Math-BigInt-FastCalc
+           : perl-Math-BigInt
+           : perl-Math-BigRat
+           : perl-MIME-Base64
+           : perl-Module-Build
+           : perl-Module-CoreList
+           : perl-Module-Load-Conditional
+           : perl-Module-Load
+           : perl-Module-Metadata
+           : perl-MRO-Compat
+           : perl-Object-HashBase
+           : perl-Package-Generator
+           : perl-Params-Check
+           : perl-Params-Util
+           : perl-parent
+           : perl-PathTools
+           : perl
+           : [4:5.32.1-473]
+           : - Fix CVE-2023-47038
+           : - Added perl-autouse and perl-ExtUtils-MM-Utils to perl run-requires
+           : 
+           : perl-perlfaq
+           : perl-PerlIO-via-QuotedPrint
+           : perl-Perl-OSType
+           : perl-Pod-Checker
+           : perl-Pod-Escapes
+           : perl-podlators
+           : perl-Pod-Parser
+           : perl-Pod-Perldoc
+           : perl-Pod-Simple
+           : perl-Pod-Usage
+           : perl-Scalar-List-Utils
+           : perl-Socket
+           : perl-Software-License
+           : perl-Storable
+           : perl-Sub-Exporter
+           : perl-Sub-Install
+           : perl-Sys-Syslog
+           : perl-Term-ANSIColor
+           : perl-Term-Cap
+           : perl-Term-Table
+           : perl-Test-Harness
+           : perl-Test-Simple
+           : perl-Text-Balanced
+           : perl-Text-Diff
+           : perl-Text-Glob
+           : perl-Text-ParseWords
+           : perl-Text-Tabs+Wrap
+           : perl-Text-Template
+           : perl-Thread-Queue
+           : perl-threads
+           : perl-threads-shared
+           : perl-Time-HiRes
+           : perl-Time-Local
+           : perl-Unicode-Collate
+           : perl-Unicode-Normalize
+           : perl-URI
+           : perl-version
+   Severity: Moderate

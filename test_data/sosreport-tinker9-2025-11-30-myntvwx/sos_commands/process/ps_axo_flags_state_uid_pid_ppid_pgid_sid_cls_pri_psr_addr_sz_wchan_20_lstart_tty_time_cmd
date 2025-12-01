@@ -1,0 +1,147 @@
+F S   UID     PID    PPID    PGID     SID CLS PRI PSR ADDR    SZ WCHAN                                 STARTED TT           TIME CMD
+4 S     0       1       0       1       1  TS  19   1    - 26290 ep_poll              Fri Nov 28 06:47:31 2025 ?        00:00:03 /usr/lib/systemd/systemd --switched-root --system --deserialize 31
+1 S     0       2       0       0       0  TS  19   1    -     0 kthreadd             Fri Nov 28 06:47:31 2025 ?        00:00:00 [kthreadd]
+1 I     0       3       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:31 2025 ?        00:00:00 [rcu_gp]
+1 I     0       4       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:31 2025 ?        00:00:00 [rcu_par_gp]
+1 I     0       5       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:31 2025 ?        00:00:00 [slub_flushwq]
+1 I     0       6       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:31 2025 ?        00:00:00 [netns]
+1 I     0       8       2       0       0  TS  39   0    -     0 worker_thread        Fri Nov 28 06:47:31 2025 ?        00:00:00 [kworker/0:0H-events_highpri]
+1 I     0      10       2       0       0  TS  39   0    -     0 worker_thread        Fri Nov 28 06:47:31 2025 ?        00:00:00 [kworker/0:1H-events_highpri]
+1 I     0      11       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:31 2025 ?        00:00:00 [mm_percpu_wq]
+1 S     0      12       2       0       0  TS  19   0    -     0 rcu_tasks_kthread    Fri Nov 28 06:47:31 2025 ?        00:00:00 [rcu_tasks_rude_]
+1 S     0      13       2       0       0  TS  19   0    -     0 rcu_tasks_kthread    Fri Nov 28 06:47:31 2025 ?        00:00:00 [rcu_tasks_trace]
+1 S     0      14       2       0       0  TS  19   0    -     0 smpboot_thread_fn    Fri Nov 28 06:47:31 2025 ?        00:00:00 [ksoftirqd/0]
+1 I     0      15       2       0       0  TS  19   1    -     0 rcu_gp_fqs_loop      Fri Nov 28 06:47:31 2025 ?        00:00:31 [rcu_sched]
+1 S     0      16       2       0       0  FF 139   0    -     0 smpboot_thread_fn    Fri Nov 28 06:47:31 2025 ?        00:00:00 [migration/0]
+1 S     0      18       2       0       0  TS  19   0    -     0 smpboot_thread_fn    Fri Nov 28 06:47:31 2025 ?        00:00:00 [cpuhp/0]
+1 S     0      19       2       0       0  TS  19   1    -     0 smpboot_thread_fn    Fri Nov 28 06:47:31 2025 ?        00:00:00 [cpuhp/1]
+1 S     0      20       2       0       0  FF 139   1    -     0 smpboot_thread_fn    Fri Nov 28 06:47:31 2025 ?        00:00:01 [migration/1]
+1 S     0      21       2       0       0  TS  19   1    -     0 smpboot_thread_fn    Fri Nov 28 06:47:31 2025 ?        00:00:02 [ksoftirqd/1]
+1 I     0      23       2       0       0  TS  39   1    -     0 worker_thread        Fri Nov 28 06:47:31 2025 ?        00:00:00 [kworker/1:0H-events_highpri]
+5 S     0      26       2       0       0  TS  19   1    -     0 devtmpfs_work_loop   Fri Nov 28 06:47:32 2025 ?        00:00:00 [kdevtmpfs]
+1 I     0      27       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [inet_frag_wq]
+1 S     0      28       2       0       0  TS  19   1    -     0 kauditd_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [kauditd]
+1 S     0      29       2       0       0  TS  19   0    -     0 watchdog             Fri Nov 28 06:47:32 2025 ?        00:00:00 [khungtaskd]
+1 S     0      30       2       0       0  TS  19   0    -     0 oom_reaper           Fri Nov 28 06:47:32 2025 ?        00:00:00 [oom_reaper]
+1 I     0      31       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [writeback]
+1 S     0      32       2       0       0  TS  19   1    -     0 kcompactd            Fri Nov 28 06:47:32 2025 ?        00:00:02 [kcompactd0]
+1 S     0      33       2       0       0  TS  14   0    -     0 ksm_scan_thread      Fri Nov 28 06:47:32 2025 ?        00:00:00 [ksmd]
+1 S     0      34       2       0       0  TS   0   0    -     0 khugepaged_wait_work Fri Nov 28 06:47:32 2025 ?        00:00:00 [khugepaged]
+1 I     0      90       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [kintegrityd]
+1 I     0      91       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [kblockd]
+1 I     0      92       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [blkcg_punt_bio]
+1 I     0      94       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [tpm_dev_wq]
+1 I     0      95       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [md]
+1 I     0      96       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [edac-poller]
+1 I     0      97       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [devfreq_wq]
+1 S     0      98       2       0       0  FF  90   0    -     0 kthread_worker_fn    Fri Nov 28 06:47:32 2025 ?        00:00:00 [watchdogd]
+1 I     0      99       2       0       0  TS  39   1    -     0 worker_thread        Fri Nov 28 06:47:32 2025 ?        00:00:00 [kworker/1:1H-events_highpri]
+1 S     0     101       2       0       0  TS  19   0    -     0 kswapd_try_to_sleep  Fri Nov 28 06:47:32 2025 ?        00:00:00 [kswapd0:0]
+1 I     0     105       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [kthrotld]
+1 I     0     107       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [acpi_thermal_pm]
+1 I     0     109       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [kmpath_rdacd]
+1 I     0     110       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [kaluad]
+1 I     0     112       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [bch_btree_io]
+1 I     0     113       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [bcache]
+1 I     0     114       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [bch_journal]
+1 I     0     115       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [mld]
+1 I     0     116       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [ipv6_addrconf]
+1 I     0     117       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [dsa_ordered]
+1 I     0     118       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [kstrp]
+1 S     0     119       2       0       0  TS  19   0    -     0 printk_thread_fn     Fri Nov 28 06:47:32 2025 ?        00:00:00 [kprintkd]
+1 I     0     122       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:32 2025 ?        00:00:00 [zswap-shrink]
+1 I     0     124       2       0       0  TS  39   0    -     0 worker_thread        Fri Nov 28 06:47:32 2025 ?        00:00:00 [kworker/u5:0]
+1 I     0     129       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:33 2025 ?        00:00:00 [charger_manager]
+1 I     0     325       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:33 2025 ?        00:00:00 [cryptd]
+1 I     0     326       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:33 2025 ?        00:00:00 [ata_sff]
+1 S     0     327       2       0       0  TS  19   1    -     0 scsi_error_handler   Fri Nov 28 06:47:33 2025 ?        00:00:00 [scsi_eh_0]
+1 S     0     328       2       0       0  TS  19   1    -     0 scsi_error_handler   Fri Nov 28 06:47:33 2025 ?        00:00:00 [scsi_eh_1]
+1 I     0     329       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 06:47:33 2025 ?        00:00:00 [scsi_tmf_0]
+1 S     0     332       2       0       0  TS  19   1    -     0 scsi_error_handler   Fri Nov 28 06:47:33 2025 ?        00:00:00 [scsi_eh_2]
+1 I     0     333       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 06:47:33 2025 ?        00:00:00 [scsi_tmf_1]
+1 I     0     335       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 06:47:33 2025 ?        00:00:00 [scsi_tmf_2]
+1 I     0     472       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:35 2025 ?        00:00:00 [kdmflush]
+1 I     0     488       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 06:47:35 2025 ?        00:00:00 [xfsalloc]
+1 I     0     489       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:35 2025 ?        00:00:00 [xfs_mru_cache]
+1 I     0     490       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 06:47:35 2025 ?        00:00:00 [xfs-buf/dm-0]
+1 I     0     491       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 06:47:35 2025 ?        00:00:00 [xfs-conv/dm-0]
+1 I     0     492       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:35 2025 ?        00:00:00 [xfs-reclaim/dm-]
+1 I     0     493       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:35 2025 ?        00:00:00 [xfs-blockgc/dm-]
+1 I     0     494       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:35 2025 ?        00:00:00 [xfs-inodegc/dm-]
+1 I     0     495       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 06:47:35 2025 ?        00:00:00 [xfs-log/dm-0]
+1 I     0     496       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 06:47:35 2025 ?        00:00:00 [xfs-cil/dm-0]
+1 S     0     497       2       0       0  TS  19   0    -     0 xfsaild              Fri Nov 28 06:47:35 2025 ?        00:00:00 [xfsaild/dm-0]
+4 S     0     566       1     566     566  TS  19   1    -  6895 ep_poll              Fri Nov 28 06:47:35 2025 ?        00:00:00 /usr/lib/systemd/systemd-journald
+4 S     0     578       1     578     578  TS  19   1    -  8769 ep_poll              Fri Nov 28 06:47:36 2025 ?        00:00:00 /usr/lib/systemd/systemd-udevd
+1 I     0     630       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 06:47:36 2025 ?        00:00:00 [xfs-buf/sda1]
+1 I     0     631       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 06:47:36 2025 ?        00:00:00 [xfs-conv/sda1]
+1 I     0     632       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 06:47:36 2025 ?        00:00:00 [xfs-reclaim/sda]
+1 I     0     634       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:36 2025 ?        00:00:00 [xfs-blockgc/sda]
+1 I     0     636       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:36 2025 ?        00:00:00 [xfs-inodegc/sda]
+1 I     0     637       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:36 2025 ?        00:00:00 [xfs-log/sda1]
+1 I     0     638       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 06:47:36 2025 ?        00:00:00 [xfs-cil/sda1]
+1 S     0     639       2       0       0  TS  19   1    -     0 xfsaild              Fri Nov 28 06:47:36 2025 ?        00:00:00 [xfsaild/sda1]
+1 I     0     643       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 06:47:36 2025 ?        00:00:00 [ttm_swap]
+1 S     0     646       2       0       0  FF  90   1    -     0 irq_thread           Fri Nov 28 06:47:36 2025 ?        00:00:00 [irq/18-vmwgfx]
+1 S     0     647       2       0       0  FF  90   1    -     0 kthread_worker_fn    Fri Nov 28 06:47:36 2025 ?        00:00:00 [card0-crtc0]
+1 S     0     648       2       0       0  FF  90   1    -     0 kthread_worker_fn    Fri Nov 28 06:47:36 2025 ?        00:00:00 [card0-crtc1]
+1 S     0     649       2       0       0  FF  90   0    -     0 kthread_worker_fn    Fri Nov 28 06:47:36 2025 ?        00:00:00 [card0-crtc2]
+1 S     0     650       2       0       0  FF  90   0    -     0 kthread_worker_fn    Fri Nov 28 06:47:36 2025 ?        00:00:00 [card0-crtc3]
+1 S     0     651       2       0       0  FF  90   0    -     0 kthread_worker_fn    Fri Nov 28 06:47:36 2025 ?        00:00:00 [card0-crtc4]
+1 S     0     652       2       0       0  FF  90   0    -     0 kthread_worker_fn    Fri Nov 28 06:47:36 2025 ?        00:00:00 [card0-crtc5]
+1 S     0     653       2       0       0  FF  90   0    -     0 kthread_worker_fn    Fri Nov 28 06:47:36 2025 ?        00:00:00 [card0-crtc6]
+1 S     0     654       2       0       0  FF  90   0    -     0 kthread_worker_fn    Fri Nov 28 06:47:36 2025 ?        00:00:00 [card0-crtc7]
+5 S     0     661       1     661     661  TS  23   1    -  4772 do_select            Fri Nov 28 06:47:36 2025 ?        00:00:00 /sbin/auditd
+4 S    81     692       1     692     692  TS  19   1    -  2676 ep_poll              Fri Nov 28 06:47:36 2025 ?        00:00:00 /usr/bin/dbus-broker-launch --scope system --audit
+4 S    81     693     692     692     692  TS  19   0    -  1273 ep_poll              Fri Nov 28 06:47:36 2025 ?        00:00:00 dbus-broker --log 4 --controller 9 --machine-id f20e502270e94d1f9152a47b4f3194b7 --max-bytes 536870912 --max-fds 4096 --max-matches 131072 --audit
+4 S     0     694       1     694     694  TS  19   1    - 64807 do_poll.constprop.0  Fri Nov 28 06:47:36 2025 ?        00:00:34 /usr/sbin/NetworkManager --no-daemon
+4 S     0     696       1     696     696  TS  19   0    - 20659 do_poll.constprop.0  Fri Nov 28 06:47:36 2025 ?        00:00:03 /usr/sbin/irqbalance
+4 S     0     697       1     697     697  TS  19   1    -  7060 ep_poll              Fri Nov 28 06:47:36 2025 ?        00:00:00 /usr/lib/systemd/systemd-logind
+4 S     0     710       1     710     710  TS  19   0    - 59540 do_poll.constprop.0  Fri Nov 28 06:47:36 2025 ?        00:00:00 /usr/libexec/nm-dispatcher --persist
+4 S     0     714       1     714     714  TS  19   1    -  4171 do_select            Fri Nov 28 06:47:36 2025 ?        00:00:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+4 S     0     722       1     722     722  TS  19   0    -  2156 hrtimer_nanosleep    Fri Nov 28 06:47:36 2025 ?        00:00:00 /usr/sbin/crond -n
+4 S     0     723       1     723     723  TS  19   1    -   761 wait_woken           Fri Nov 28 06:47:36 2025 tty1     00:00:00 /sbin/agetty -o -p -- \u --noclear - linux
+4 S     0     731       1     731     731  TS  19   0    - 57569 do_select            Fri Nov 28 06:47:36 2025 ?        00:00:06 /usr/sbin/rsyslogd -n
+5 S   997     748       1     746     746  TS  19   0    - 21187 do_select            Fri Nov 28 06:47:36 2025 ?        00:00:00 /usr/sbin/chronyd -F 2
+4 S    27     797       1     797     797  TS  19   1    - 435562 do_poll.constprop.0 Fri Nov 28 06:47:36 2025 ?        00:04:32 /usr/sbin/mysqld
+1 I     0   16793       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 13:42:47 2025 ?        00:00:00 [nvme-wq]
+1 I     0   16796       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 13:42:47 2025 ?        00:00:00 [nvme-reset-wq]
+1 I     0   16797       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 13:42:47 2025 ?        00:00:00 [nvme-delete-wq]
+1 I     0   16802       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 13:42:47 2025 ?        00:00:00 [nvmet-zbd-wq]
+1 I     0   16803       2       0       0  TS  39   1    -     0 rescuer_thread       Fri Nov 28 13:42:47 2025 ?        00:00:00 [nvmet-buffered-]
+1 I     0   16804       2       0       0  TS  39   0    -     0 rescuer_thread       Fri Nov 28 13:42:47 2025 ?        00:00:00 [nvmet-wq]
+4 S  1000   20971       1   20971   20971  TS  19   1    -  5418 ep_poll              Sun Nov 30 18:42:17 2025 ?        00:00:00 /usr/lib/systemd/systemd --user
+1 I     0   20974       2       0       0  TS  19   1    -     0 worker_thread        Sun Nov 30 18:42:17 2025 ?        00:00:00 [kworker/u4:1-events_unbound]
+5 S  1000   20975   20971   20971   20971  TS  19   0    - 26606 do_sigtimedwait      Sun Nov 30 18:42:17 2025 ?        00:00:00 (sd-pam)
+4 S     0   21016     714   21016   21016  TS  19   1    -  5010 do_poll.constprop.0  Sun Nov 30 18:42:33 2025 ?        00:00:00 sshd: esteed [priv]
+5 S  1000   21020   21016   21016   21016  TS  19   1    -  5095 do_select            Sun Nov 30 18:42:33 2025 ?        00:00:00 sshd: esteed@pts/0
+0 S  1000   21021   21020   21021   21021  TS  19   0    -  1861 do_select            Sun Nov 30 18:42:33 2025 pts/0    00:00:00 -bash
+1 I     0   21628       2       0       0  TS  19   0    -     0 worker_thread        Sun Nov 30 18:49:07 2025 ?        00:00:00 [kworker/0:2-ata_sff]
+4 S     0   21771     714   21771   21771  TS  19   0    -  5010 do_poll.constprop.0  Sun Nov 30 18:53:03 2025 ?        00:00:00 sshd: esteed [priv]
+5 S  1000   21775   21771   21771   21771  TS  19   0    -  5096 do_select            Sun Nov 30 18:53:03 2025 ?        00:00:00 sshd: esteed@pts/1
+0 S  1000   21776   21775   21776   21776  TS  19   1    -  2686 do_wait              Sun Nov 30 18:53:03 2025 pts/1    00:00:00 -bash
+1 I     0   22421       2       0       0  TS  19   1    -     0 worker_thread        Sun Nov 30 18:53:13 2025 ?        00:00:00 [kworker/u4:4-events_unbound]
+1 I     0   23097       2       0       0  TS  19   1    -     0 worker_thread        Sun Nov 30 18:53:54 2025 ?        00:00:00 [kworker/1:0-ata_sff]
+0 S  1000   23132   21776   23132   21776  TS  19   1    - 6791423 ep_poll            Sun Nov 30 18:54:45 2025 pts/1    00:01:02 claude
+1 I     0   23827       2       0       0  TS  19   0    -     0 worker_thread        Sun Nov 30 18:55:26 2025 ?        00:00:00 [kworker/0:1-xfs-conv/dm-0]
+1 I     0   24823       2       0       0  TS  19   1    -     0 worker_thread        Sun Nov 30 19:00:06 2025 ?        00:00:00 [kworker/u4:0-writeback]
+1 I     0   25327       2       0       0  TS  19   1    -     0 worker_thread        Sun Nov 30 19:00:16 2025 ?        00:00:00 [kworker/u4:2-events_unbound]
+1 I     0   25331       2       0       0  TS  19   1    -     0 worker_thread        Sun Nov 30 19:00:46 2025 ?        00:00:00 [kworker/1:2-cgroup_destroy]
+4 S     0   25363     714   25363   25363  TS  19   1    -  5011 do_poll.constprop.0  Sun Nov 30 19:01:28 2025 ?        00:00:00 sshd: esteed [priv]
+5 S  1000   25368   25363   25363   25363  TS  19   1    -  5096 do_select            Sun Nov 30 19:01:29 2025 ?        00:00:00 sshd: esteed@pts/2
+0 S  1000   25370   25368   25370   25370  TS  19   0    -  2818 do_wait              Sun Nov 30 19:01:29 2025 pts/2    00:00:00 -bash
+1 I     0   25796       2       0       0  TS  19   0    -     0 worker_thread        Sun Nov 30 19:03:29 2025 ?        00:00:00 [kworker/0:3-ata_sff]
+1 I     0   27814       2       0       0  TS  19   1    -     0 worker_thread        Sun Nov 30 19:06:59 2025 ?        00:00:00 [kworker/1:1-cgroup_destroy]
+1 I     0   27815       2       0       0  TS  19   1    -     0 worker_thread        Sun Nov 30 19:06:59 2025 ?        00:00:00 [kworker/1:3-events]
+1 I     0   27844       2       0       0  TS  19   0    -     0 worker_thread        Sun Nov 30 19:09:32 2025 ?        00:00:00 [kworker/0:0-ata_sff]
+4 S     0   27848   25370   27848   25370  TS  19   1    -  5222 do_poll.constprop.0  Sun Nov 30 19:09:40 2025 pts/2    00:00:00 sudo sos report
+4 S     0   27850   27848   27848   25370  TS  19   0    - 236732 futex_wait_queue_me Sun Nov 30 19:09:40 2025 pts/2    00:00:03 /usr/bin/python3 -s /sbin/sos report
+4 S     0   29713       1   29713   29713  TS  19   0    -  4776 ep_poll              Sun Nov 30 19:09:53 2025 ?        00:00:00 /usr/lib/systemd/systemd-hostnamed
+0 S     0   30720   27850   30720   25370  TS  19   1    -   767 sigsuspend           Sun Nov 30 19:09:58 2025 pts/2    00:00:00 timeout 300s dnf -C repolist --verbose
+0 R     0   30723   30720   30720   25370  TS  19   0    - 44842 -                    Sun Nov 30 19:09:58 2025 pts/2    00:00:00 /usr/bin/python3.9 /usr/bin/dnf -C repolist --verbose
+0 S     0   30881   27850   30881   25370  TS  19   1    -   767 sigsuspend           Sun Nov 30 19:09:59 2025 pts/2    00:00:00 timeout 300s rpm --nodigest -qa --qf=%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\t%{INSTALLTIME:date}\t%{INSTALLTIME}\t%{VENDOR}\t%{BUILDHOST}\t%{SIGPGP}\t%{SIGPGP:pgpsig}\n
+0 R     0   30883   30881   30881   25370  TS  19   1    -  7905 -                    Sun Nov 30 19:09:59 2025 pts/2    00:00:00 rpm --nodigest -qa --qf=%{NAME}-%{VERSION}-%{RELEASE}.%{ARCH}\t%{INSTALLTIME:date}\t%{INSTALLTIME}\t%{VENDOR}\t%{BUILDHOST}\t%{SIGPGP}\t%{SIGPGP:pgpsig}\n
+0 S     0   30890   27850   30890   25370  TS  19   0    -   767 sigsuspend           Sun Nov 30 19:09:59 2025 pts/2    00:00:00 timeout 300s sg_map -x
+0 R     0   30892   30890   30890   25370  TS  19   0    -   801 -                    Sun Nov 30 19:09:59 2025 pts/2    00:00:00 sg_map -x
+0 S     0   30896   27850   30896   25370  TS  19   1    -   767 sigsuspend           Sun Nov 30 19:09:59 2025 pts/2    00:00:00 timeout 300s ps axo flags,state,uid,pid,ppid,pgid,sid,cls,pri,psr,addr,sz,wchan:20,lstart,tty,time,cmd
+4 R     0   30898   30896   30896   25370  TS  19   1    -  1863 -                    Sun Nov 30 19:09:59 2025 pts/2    00:00:00 ps axo flags,state,uid,pid,ppid,pgid,sid,cls,pri,psr,addr,sz,wchan:20,lstart,tty,time,cmd

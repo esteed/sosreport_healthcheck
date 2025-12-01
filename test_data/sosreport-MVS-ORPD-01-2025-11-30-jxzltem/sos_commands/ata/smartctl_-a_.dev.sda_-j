@@ -1,0 +1,56 @@
+{
+  "json_format_version": [
+    1,
+    0
+  ],
+  "smartctl": {
+    "version": [
+      7,
+      1
+    ],
+    "svn_revision": "5022",
+    "platform_info": "x86_64-linux-5.4.17-2136.349.3.1.el8uek.x86_64",
+    "build_info": "(local build)",
+    "argv": [
+      "smartctl",
+      "-a",
+      "/dev/sda",
+      "-j"
+    ],
+    "exit_status": 4
+  },
+  "device": {
+    "name": "/dev/sda",
+    "info_name": "/dev/sda",
+    "type": "scsi",
+    "protocol": "SCSI"
+  },
+  "vendor": "HPE",
+  "product": "LOGICAL VOLUME",
+  "model_name": "HPE LOGICAL VOLUME",
+  "revision": "3.53",
+  "scsi_version": "SPC-3",
+  "user_capacity": {
+    "blocks": 468776700,
+    "bytes": 240013670400
+  },
+  "logical_block_size": 512,
+  "physical_block_size": 4096,
+  "rotation_rate": 0,
+  "serial_number": "PWXKV0CRHF3EQM",
+  "device_type": {
+    "scsi_value": 0,
+    "name": "disk"
+  },
+  "local_time": {
+    "time_t": 1764553849,
+    "asctime": "Sun Nov 30 19:50:49 2025 CST"
+  },
+  "smart_status": {
+    "passed": true
+  },
+  "temperature": {
+    "current": 0,
+    "drive_trip": 0
+  }
+}

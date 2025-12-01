@@ -1,0 +1,12 @@
+P: /devices/virtual/block/nbd56
+N: nbd56
+E: DEVNAME=/dev/nbd56
+E: DEVPATH=/devices/virtual/block/nbd56
+E: DEVTYPE=disk
+E: MAJOR=43
+E: MINOR=56
+E: SUBSYSTEM=block
+E: SYSTEMD_READY=0
+E: TAGS=:systemd:
+E: USEC_INITIALIZED=44169747
+

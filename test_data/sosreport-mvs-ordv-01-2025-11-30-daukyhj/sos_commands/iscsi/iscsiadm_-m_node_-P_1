@@ -1,0 +1,5 @@
+Target: iqn.2007-11.com.nimblestorage:mvs-dhci-grp-01-g64498ce4e4952044
+	Portal: 10.120.220.21:3260,2461
+		Iface Name: default
+	Portal: 10.120.221.21:3260,2461
+		Iface Name: default

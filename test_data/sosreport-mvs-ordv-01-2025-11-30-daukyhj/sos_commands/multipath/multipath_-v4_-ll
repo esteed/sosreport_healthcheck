@@ -1,0 +1,973 @@
+Nov 30 19:53:45 | set open fds limit to 1048576/1048576
+Nov 30 19:53:45 | loading /lib64/multipath/libchecktur.so checker
+Nov 30 19:53:45 | checker tur: message table size = 3
+Nov 30 19:53:45 | loading /lib64/multipath/libprioconst.so prioritizer
+Nov 30 19:53:45 | _init_foreign: found libforeign-nvme.so
+Nov 30 19:53:45 | foreign library "nvme" loaded successfully
+Nov 30 19:53:45 | released_to_systemd: DM_MULTIPATH_DEVICE_PATH=(null) -> 0
+Nov 30 19:53:45 | Discover device /sys/devices/pci0000:00/0000:00:14.0/usb3/3-4/3-4:1.0/host0/target0:0:0/0:0:0:0/block/sdb
+Nov 30 19:53:45 | sdb: dev not found in pathvec
+Nov 30 19:53:45 | 8:16: dev_t not found in pathvec
+Nov 30 19:53:45 | sdb: udev property ID_SERIAL whitelisted
+Nov 30 19:53:45 | sdb: mask = 0x27
+Nov 30 19:53:45 | sdb: dev_t = 8:16
+Nov 30 19:53:45 | open '/sys/devices/pci0000:00/0000:00:14.0/usb3/3-4/3-4:1.0/host0/target0:0:0/0:0:0:0/block/sdb/size'
+Nov 30 19:53:45 | sdb: size = 0
+Nov 30 19:53:45 | sdb: vendor = Generic-
+Nov 30 19:53:45 | sdb: product = SD/MMC CRW
+Nov 30 19:53:45 | sdb: rev = 1.00
+Nov 30 19:53:45 | find_hwe: found 0 hwtable matches for Generic-:SD/MMC CRW:1.00
+Nov 30 19:53:45 | sdb: h:b:t:l = 0:0:0:0
+Nov 30 19:53:45 | sdb: skip USB device 3-4:1.0
+Nov 30 19:53:45 | Discover device /sys/devices/pci0000:b0/0000:b0:00.0/0000:b1:00.0/host1/target1:1:0/1:1:0:0/block/sda
+Nov 30 19:53:45 | sda: dev not found in pathvec
+Nov 30 19:53:45 | 8:0: dev_t not found in pathvec
+Nov 30 19:53:45 | sda: udev property ID_SERIAL whitelisted
+Nov 30 19:53:45 | sda: mask = 0x27
+Nov 30 19:53:45 | sda: dev_t = 8:0
+Nov 30 19:53:45 | open '/sys/devices/pci0000:b0/0000:b0:00.0/0000:b1:00.0/host1/target1:1:0/1:1:0:0/block/sda/size'
+Nov 30 19:53:45 | sda: size = 468776700
+Nov 30 19:53:45 | sda: vendor = HPE
+Nov 30 19:53:45 | sda: product = LOGICAL VOLUME
+Nov 30 19:53:45 | sda: rev = 3.53
+Nov 30 19:53:45 | find_hwe: found match /HP:LOGICAL VOLUME:(null)/ for 'HPE:LOGICAL VOLUME:3.53'
+Nov 30 19:53:45 | find_hwe: found 1 hwtable matches for HPE:LOGICAL VOLUME:3.53
+Nov 30 19:53:45 | sda: h:b:t:l = 1:1:0:0
+Nov 30 19:53:45 | sda: tgt_node_name = 
+Nov 30 19:53:45 | sda: (HPE:LOGICAL VOLUME) vendor/product blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/pci0000:b0/0000:b0:00.0/0000:b1:00.0/host1/target1:1:0/1:1:0:0/block/sda/sda1
+Nov 30 19:53:45 | Discover device /sys/devices/pci0000:b0/0000:b0:00.0/0000:b1:00.0/host1/target1:1:0/1:1:0:0/block/sda/sda2
+Nov 30 19:53:45 | Discover device /sys/devices/pci0000:b0/0000:b0:00.0/0000:b1:00.0/host1/target1:1:0/1:1:0:0/block/sda/sda3
+Nov 30 19:53:45 | Discover device /sys/devices/platform/host2/session1/target2:0:0/2:0:0:1/block/sdc
+Nov 30 19:53:45 | sdc: dev not found in pathvec
+Nov 30 19:53:45 | 8:32: dev_t not found in pathvec
+Nov 30 19:53:45 | sdc: udev property ID_SERIAL whitelisted
+Nov 30 19:53:45 | sdc: mask = 0x27
+Nov 30 19:53:45 | sdc: dev_t = 8:32
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:1/block/sdc/size'
+Nov 30 19:53:45 | sdc: size = 209715200
+Nov 30 19:53:45 | sdc: vendor = Nimble
+Nov 30 19:53:45 | sdc: product = Server
+Nov 30 19:53:45 | sdc: rev = 1.0
+Nov 30 19:53:45 | find_hwe: found match /Nimble:Server:(null)/ for 'Nimble:Server:1.0'
+Nov 30 19:53:45 | find_hwe: found 1 hwtable matches for Nimble:Server:1.0
+Nov 30 19:53:45 | sdc: h:b:t:l = 2:0:0:1
+Nov 30 19:53:45 | sdc: tgt_node_name = iqn.2007-11.com.nimblestorage:mvs-dhci-grp-01-g64498ce4e4952044
+Nov 30 19:53:45 | sdc: (Nimble:Server) vendor/product whitelisted
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:1/state'
+Nov 30 19:53:45 | sdc: path state = running
+Nov 30 19:53:45 | sdc: 13054 cyl, 255 heads, 63 sectors/track, start at 0
+Nov 30 19:53:45 | sdc: vpd_vendor_id = 0 "undef" (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:1/vpd_pg80'
+Nov 30 19:53:45 | sdc: serial = 561fcb46c3315e106c9ce900a0acdc80
+Nov 30 19:53:45 | sdc: detect_checker = yes (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:1/inquiry'
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:1/vpd_pg83'
+Nov 30 19:53:45 | sdc: path_checker = tur (setting: storage device autodetected)
+Nov 30 19:53:45 | sdc: checker timeout = 30 s (setting: kernel sysfs)
+Nov 30 19:53:45 | sdc: tur state = up
+Nov 30 19:53:45 | Discover device /sys/devices/platform/host2/session1/target2:0:0/2:0:0:10/block/sde
+Nov 30 19:53:45 | sde: dev not found in pathvec
+Nov 30 19:53:45 | 8:64: dev_t not found in pathvec
+Nov 30 19:53:45 | sde: udev property ID_SERIAL whitelisted
+Nov 30 19:53:45 | sde: mask = 0x27
+Nov 30 19:53:45 | sde: dev_t = 8:64
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:10/block/sde/size'
+Nov 30 19:53:45 | sde: size = 6442450944
+Nov 30 19:53:45 | sde: vendor = Nimble
+Nov 30 19:53:45 | sde: product = Server
+Nov 30 19:53:45 | sde: rev = 1.0
+Nov 30 19:53:45 | find_hwe: found match /Nimble:Server:(null)/ for 'Nimble:Server:1.0'
+Nov 30 19:53:45 | find_hwe: found 1 hwtable matches for Nimble:Server:1.0
+Nov 30 19:53:45 | sde: h:b:t:l = 2:0:0:10
+Nov 30 19:53:45 | sde: tgt_node_name = iqn.2007-11.com.nimblestorage:mvs-dhci-grp-01-g64498ce4e4952044
+Nov 30 19:53:45 | sde: (Nimble:Server) vendor/product whitelisted
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:10/state'
+Nov 30 19:53:45 | sde: path state = running
+Nov 30 19:53:45 | sde: 65535 cyl, 255 heads, 63 sectors/track, start at 0
+Nov 30 19:53:45 | sde: vpd_vendor_id = 0 "undef" (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:10/vpd_pg80'
+Nov 30 19:53:45 | sde: serial = 5e9e36cbb179f1e56c9ce900a0acdc80
+Nov 30 19:53:45 | sde: detect_checker = yes (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:10/inquiry'
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:10/vpd_pg83'
+Nov 30 19:53:45 | sde: path_checker = tur (setting: storage device autodetected)
+Nov 30 19:53:45 | sde: checker timeout = 30 s (setting: kernel sysfs)
+Nov 30 19:53:45 | sde: tur state = up
+Nov 30 19:53:45 | Discover device /sys/devices/platform/host2/session1/target2:0:0/2:0:0:20/block/sdg
+Nov 30 19:53:45 | sdg: dev not found in pathvec
+Nov 30 19:53:45 | 8:96: dev_t not found in pathvec
+Nov 30 19:53:45 | sdg: udev property ID_SERIAL whitelisted
+Nov 30 19:53:45 | sdg: mask = 0x27
+Nov 30 19:53:45 | sdg: dev_t = 8:96
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:20/block/sdg/size'
+Nov 30 19:53:45 | sdg: size = 157286400
+Nov 30 19:53:45 | sdg: vendor = Nimble
+Nov 30 19:53:45 | sdg: product = Server
+Nov 30 19:53:45 | sdg: rev = 1.0
+Nov 30 19:53:45 | find_hwe: found match /Nimble:Server:(null)/ for 'Nimble:Server:1.0'
+Nov 30 19:53:45 | find_hwe: found 1 hwtable matches for Nimble:Server:1.0
+Nov 30 19:53:45 | sdg: h:b:t:l = 2:0:0:20
+Nov 30 19:53:45 | sdg: tgt_node_name = iqn.2007-11.com.nimblestorage:mvs-dhci-grp-01-g64498ce4e4952044
+Nov 30 19:53:45 | sdg: (Nimble:Server) vendor/product whitelisted
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:20/state'
+Nov 30 19:53:45 | sdg: path state = running
+Nov 30 19:53:45 | sdg: 9790 cyl, 255 heads, 63 sectors/track, start at 0
+Nov 30 19:53:45 | sdg: vpd_vendor_id = 0 "undef" (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:20/vpd_pg80'
+Nov 30 19:53:45 | sdg: serial = 6340a1d74a94db036c9ce900a0acdc80
+Nov 30 19:53:45 | sdg: detect_checker = yes (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:20/inquiry'
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:20/vpd_pg83'
+Nov 30 19:53:45 | sdg: path_checker = tur (setting: storage device autodetected)
+Nov 30 19:53:45 | sdg: checker timeout = 30 s (setting: kernel sysfs)
+Nov 30 19:53:45 | sdg: tur state = up
+Nov 30 19:53:45 | Discover device /sys/devices/platform/host2/session1/target2:0:0/2:0:0:31/block/sdh
+Nov 30 19:53:45 | sdh: dev not found in pathvec
+Nov 30 19:53:45 | 8:112: dev_t not found in pathvec
+Nov 30 19:53:45 | sdh: udev property ID_SERIAL whitelisted
+Nov 30 19:53:45 | sdh: mask = 0x27
+Nov 30 19:53:45 | sdh: dev_t = 8:112
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:31/block/sdh/size'
+Nov 30 19:53:45 | sdh: size = 419430400
+Nov 30 19:53:45 | sdh: vendor = Nimble
+Nov 30 19:53:45 | sdh: product = Server
+Nov 30 19:53:45 | sdh: rev = 1.0
+Nov 30 19:53:45 | find_hwe: found match /Nimble:Server:(null)/ for 'Nimble:Server:1.0'
+Nov 30 19:53:45 | find_hwe: found 1 hwtable matches for Nimble:Server:1.0
+Nov 30 19:53:45 | sdh: h:b:t:l = 2:0:0:31
+Nov 30 19:53:45 | sdh: tgt_node_name = iqn.2007-11.com.nimblestorage:mvs-dhci-grp-01-g64498ce4e4952044
+Nov 30 19:53:45 | sdh: (Nimble:Server) vendor/product whitelisted
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:31/state'
+Nov 30 19:53:45 | sdh: path state = running
+Nov 30 19:53:45 | sdh: 26108 cyl, 255 heads, 63 sectors/track, start at 0
+Nov 30 19:53:45 | sdh: vpd_vendor_id = 0 "undef" (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:31/vpd_pg80'
+Nov 30 19:53:45 | sdh: serial = 099aed450ea2df5e6c9ce900a0acdc80
+Nov 30 19:53:45 | sdh: detect_checker = yes (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:31/inquiry'
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:31/vpd_pg83'
+Nov 30 19:53:45 | sdh: path_checker = tur (setting: storage device autodetected)
+Nov 30 19:53:45 | sdh: checker timeout = 30 s (setting: kernel sysfs)
+Nov 30 19:53:45 | sdh: tur state = up
+Nov 30 19:53:45 | Discover device /sys/devices/platform/host3/session2/target3:0:0/3:0:0:1/block/sdd
+Nov 30 19:53:45 | sdd: dev not found in pathvec
+Nov 30 19:53:45 | 8:48: dev_t not found in pathvec
+Nov 30 19:53:45 | sdd: udev property ID_SERIAL whitelisted
+Nov 30 19:53:45 | sdd: mask = 0x27
+Nov 30 19:53:45 | sdd: dev_t = 8:48
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:1/block/sdd/size'
+Nov 30 19:53:45 | sdd: size = 209715200
+Nov 30 19:53:45 | sdd: vendor = Nimble
+Nov 30 19:53:45 | sdd: product = Server
+Nov 30 19:53:45 | sdd: rev = 1.0
+Nov 30 19:53:45 | find_hwe: found match /Nimble:Server:(null)/ for 'Nimble:Server:1.0'
+Nov 30 19:53:45 | find_hwe: found 1 hwtable matches for Nimble:Server:1.0
+Nov 30 19:53:45 | sdd: h:b:t:l = 3:0:0:1
+Nov 30 19:53:45 | sdd: tgt_node_name = iqn.2007-11.com.nimblestorage:mvs-dhci-grp-01-g64498ce4e4952044
+Nov 30 19:53:45 | sdd: (Nimble:Server) vendor/product whitelisted
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:1/state'
+Nov 30 19:53:45 | sdd: path state = running
+Nov 30 19:53:45 | sdd: 13054 cyl, 255 heads, 63 sectors/track, start at 0
+Nov 30 19:53:45 | sdd: vpd_vendor_id = 0 "undef" (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:1/vpd_pg80'
+Nov 30 19:53:45 | sdd: serial = 561fcb46c3315e106c9ce900a0acdc80
+Nov 30 19:53:45 | sdd: detect_checker = yes (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:1/inquiry'
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:1/vpd_pg83'
+Nov 30 19:53:45 | sdd: path_checker = tur (setting: storage device autodetected)
+Nov 30 19:53:45 | sdd: checker timeout = 30 s (setting: kernel sysfs)
+Nov 30 19:53:45 | sdd: tur state = up
+Nov 30 19:53:45 | Discover device /sys/devices/platform/host3/session2/target3:0:0/3:0:0:10/block/sdf
+Nov 30 19:53:45 | sdf: dev not found in pathvec
+Nov 30 19:53:45 | 8:80: dev_t not found in pathvec
+Nov 30 19:53:45 | sdf: udev property ID_SERIAL whitelisted
+Nov 30 19:53:45 | sdf: mask = 0x27
+Nov 30 19:53:45 | sdf: dev_t = 8:80
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:10/block/sdf/size'
+Nov 30 19:53:45 | sdf: size = 6442450944
+Nov 30 19:53:45 | sdf: vendor = Nimble
+Nov 30 19:53:45 | sdf: product = Server
+Nov 30 19:53:45 | sdf: rev = 1.0
+Nov 30 19:53:45 | find_hwe: found match /Nimble:Server:(null)/ for 'Nimble:Server:1.0'
+Nov 30 19:53:45 | find_hwe: found 1 hwtable matches for Nimble:Server:1.0
+Nov 30 19:53:45 | sdf: h:b:t:l = 3:0:0:10
+Nov 30 19:53:45 | sdf: tgt_node_name = iqn.2007-11.com.nimblestorage:mvs-dhci-grp-01-g64498ce4e4952044
+Nov 30 19:53:45 | sdf: (Nimble:Server) vendor/product whitelisted
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:10/state'
+Nov 30 19:53:45 | sdf: path state = running
+Nov 30 19:53:45 | sdf: 65535 cyl, 255 heads, 63 sectors/track, start at 0
+Nov 30 19:53:45 | sdf: vpd_vendor_id = 0 "undef" (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:10/vpd_pg80'
+Nov 30 19:53:45 | sdf: serial = 5e9e36cbb179f1e56c9ce900a0acdc80
+Nov 30 19:53:45 | sdf: detect_checker = yes (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:10/inquiry'
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:10/vpd_pg83'
+Nov 30 19:53:45 | sdf: path_checker = tur (setting: storage device autodetected)
+Nov 30 19:53:45 | sdf: checker timeout = 30 s (setting: kernel sysfs)
+Nov 30 19:53:45 | sdf: tur state = up
+Nov 30 19:53:45 | Discover device /sys/devices/platform/host3/session2/target3:0:0/3:0:0:20/block/sdi
+Nov 30 19:53:45 | sdi: dev not found in pathvec
+Nov 30 19:53:45 | 8:128: dev_t not found in pathvec
+Nov 30 19:53:45 | sdi: udev property ID_SERIAL whitelisted
+Nov 30 19:53:45 | sdi: mask = 0x27
+Nov 30 19:53:45 | sdi: dev_t = 8:128
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:20/block/sdi/size'
+Nov 30 19:53:45 | sdi: size = 157286400
+Nov 30 19:53:45 | sdi: vendor = Nimble
+Nov 30 19:53:45 | sdi: product = Server
+Nov 30 19:53:45 | sdi: rev = 1.0
+Nov 30 19:53:45 | find_hwe: found match /Nimble:Server:(null)/ for 'Nimble:Server:1.0'
+Nov 30 19:53:45 | find_hwe: found 1 hwtable matches for Nimble:Server:1.0
+Nov 30 19:53:45 | sdi: h:b:t:l = 3:0:0:20
+Nov 30 19:53:45 | sdi: tgt_node_name = iqn.2007-11.com.nimblestorage:mvs-dhci-grp-01-g64498ce4e4952044
+Nov 30 19:53:45 | sdi: (Nimble:Server) vendor/product whitelisted
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:20/state'
+Nov 30 19:53:45 | sdi: path state = running
+Nov 30 19:53:45 | sdi: 9790 cyl, 255 heads, 63 sectors/track, start at 0
+Nov 30 19:53:45 | sdi: vpd_vendor_id = 0 "undef" (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:20/vpd_pg80'
+Nov 30 19:53:45 | sdi: serial = 6340a1d74a94db036c9ce900a0acdc80
+Nov 30 19:53:45 | sdi: detect_checker = yes (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:20/inquiry'
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:20/vpd_pg83'
+Nov 30 19:53:45 | sdi: path_checker = tur (setting: storage device autodetected)
+Nov 30 19:53:45 | sdi: checker timeout = 30 s (setting: kernel sysfs)
+Nov 30 19:53:45 | sdi: tur state = up
+Nov 30 19:53:45 | Discover device /sys/devices/platform/host3/session2/target3:0:0/3:0:0:31/block/sdj
+Nov 30 19:53:45 | sdj: dev not found in pathvec
+Nov 30 19:53:45 | 8:144: dev_t not found in pathvec
+Nov 30 19:53:45 | sdj: udev property ID_SERIAL whitelisted
+Nov 30 19:53:45 | sdj: mask = 0x27
+Nov 30 19:53:45 | sdj: dev_t = 8:144
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:31/block/sdj/size'
+Nov 30 19:53:45 | sdj: size = 419430400
+Nov 30 19:53:45 | sdj: vendor = Nimble
+Nov 30 19:53:45 | sdj: product = Server
+Nov 30 19:53:45 | sdj: rev = 1.0
+Nov 30 19:53:45 | find_hwe: found match /Nimble:Server:(null)/ for 'Nimble:Server:1.0'
+Nov 30 19:53:45 | find_hwe: found 1 hwtable matches for Nimble:Server:1.0
+Nov 30 19:53:45 | sdj: h:b:t:l = 3:0:0:31
+Nov 30 19:53:45 | sdj: tgt_node_name = iqn.2007-11.com.nimblestorage:mvs-dhci-grp-01-g64498ce4e4952044
+Nov 30 19:53:45 | sdj: (Nimble:Server) vendor/product whitelisted
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:31/state'
+Nov 30 19:53:45 | sdj: path state = running
+Nov 30 19:53:45 | sdj: 26108 cyl, 255 heads, 63 sectors/track, start at 0
+Nov 30 19:53:45 | sdj: vpd_vendor_id = 0 "undef" (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:31/vpd_pg80'
+Nov 30 19:53:45 | sdj: serial = 099aed450ea2df5e6c9ce900a0acdc80
+Nov 30 19:53:45 | sdj: detect_checker = yes (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:31/inquiry'
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:31/vpd_pg83'
+Nov 30 19:53:45 | sdj: path_checker = tur (setting: storage device autodetected)
+Nov 30 19:53:45 | sdj: checker timeout = 30 s (setting: kernel sysfs)
+Nov 30 19:53:45 | sdj: tur state = up
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd0
+Nov 30 19:53:45 | nbd0: dev not found in pathvec
+Nov 30 19:53:45 | 43:0: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd0: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd1
+Nov 30 19:53:45 | nbd1: dev not found in pathvec
+Nov 30 19:53:45 | 43:1: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd1: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd10
+Nov 30 19:53:45 | nbd10: dev not found in pathvec
+Nov 30 19:53:45 | 43:10: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd10: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd100
+Nov 30 19:53:45 | nbd100: dev not found in pathvec
+Nov 30 19:53:45 | 43:100: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd100: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd101
+Nov 30 19:53:45 | nbd101: dev not found in pathvec
+Nov 30 19:53:45 | 43:101: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd101: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd102
+Nov 30 19:53:45 | nbd102: dev not found in pathvec
+Nov 30 19:53:45 | 43:102: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd102: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd103
+Nov 30 19:53:45 | nbd103: dev not found in pathvec
+Nov 30 19:53:45 | 43:103: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd103: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd104
+Nov 30 19:53:45 | nbd104: dev not found in pathvec
+Nov 30 19:53:45 | 43:104: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd104: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd105
+Nov 30 19:53:45 | nbd105: dev not found in pathvec
+Nov 30 19:53:45 | 43:105: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd105: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd106
+Nov 30 19:53:45 | nbd106: dev not found in pathvec
+Nov 30 19:53:45 | 43:106: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd106: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd107
+Nov 30 19:53:45 | nbd107: dev not found in pathvec
+Nov 30 19:53:45 | 43:107: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd107: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd108
+Nov 30 19:53:45 | nbd108: dev not found in pathvec
+Nov 30 19:53:45 | 43:108: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd108: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd109
+Nov 30 19:53:45 | nbd109: dev not found in pathvec
+Nov 30 19:53:45 | 43:109: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd109: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd11
+Nov 30 19:53:45 | nbd11: dev not found in pathvec
+Nov 30 19:53:45 | 43:11: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd11: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd110
+Nov 30 19:53:45 | nbd110: dev not found in pathvec
+Nov 30 19:53:45 | 43:110: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd110: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd111
+Nov 30 19:53:45 | nbd111: dev not found in pathvec
+Nov 30 19:53:45 | 43:111: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd111: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd112
+Nov 30 19:53:45 | nbd112: dev not found in pathvec
+Nov 30 19:53:45 | 43:112: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd112: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd113
+Nov 30 19:53:45 | nbd113: dev not found in pathvec
+Nov 30 19:53:45 | 43:113: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd113: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd114
+Nov 30 19:53:45 | nbd114: dev not found in pathvec
+Nov 30 19:53:45 | 43:114: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd114: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd115
+Nov 30 19:53:45 | nbd115: dev not found in pathvec
+Nov 30 19:53:45 | 43:115: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd115: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd116
+Nov 30 19:53:45 | nbd116: dev not found in pathvec
+Nov 30 19:53:45 | 43:116: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd116: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd117
+Nov 30 19:53:45 | nbd117: dev not found in pathvec
+Nov 30 19:53:45 | 43:117: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd117: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd118
+Nov 30 19:53:45 | nbd118: dev not found in pathvec
+Nov 30 19:53:45 | 43:118: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd118: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd119
+Nov 30 19:53:45 | nbd119: dev not found in pathvec
+Nov 30 19:53:45 | 43:119: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd119: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd12
+Nov 30 19:53:45 | nbd12: dev not found in pathvec
+Nov 30 19:53:45 | 43:12: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd12: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd120
+Nov 30 19:53:45 | nbd120: dev not found in pathvec
+Nov 30 19:53:45 | 43:120: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd120: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd121
+Nov 30 19:53:45 | nbd121: dev not found in pathvec
+Nov 30 19:53:45 | 43:121: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd121: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd122
+Nov 30 19:53:45 | nbd122: dev not found in pathvec
+Nov 30 19:53:45 | 43:122: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd122: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd123
+Nov 30 19:53:45 | nbd123: dev not found in pathvec
+Nov 30 19:53:45 | 43:123: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd123: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd124
+Nov 30 19:53:45 | nbd124: dev not found in pathvec
+Nov 30 19:53:45 | 43:124: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd124: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd125
+Nov 30 19:53:45 | nbd125: dev not found in pathvec
+Nov 30 19:53:45 | 43:125: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd125: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd126
+Nov 30 19:53:45 | nbd126: dev not found in pathvec
+Nov 30 19:53:45 | 43:126: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd126: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd127
+Nov 30 19:53:45 | nbd127: dev not found in pathvec
+Nov 30 19:53:45 | 43:127: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd127: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd13
+Nov 30 19:53:45 | nbd13: dev not found in pathvec
+Nov 30 19:53:45 | 43:13: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd13: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd14
+Nov 30 19:53:45 | nbd14: dev not found in pathvec
+Nov 30 19:53:45 | 43:14: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd14: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd15
+Nov 30 19:53:45 | nbd15: dev not found in pathvec
+Nov 30 19:53:45 | 43:15: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd15: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd16
+Nov 30 19:53:45 | nbd16: dev not found in pathvec
+Nov 30 19:53:45 | 43:16: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd16: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd17
+Nov 30 19:53:45 | nbd17: dev not found in pathvec
+Nov 30 19:53:45 | 43:17: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd17: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd18
+Nov 30 19:53:45 | nbd18: dev not found in pathvec
+Nov 30 19:53:45 | 43:18: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd18: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd19
+Nov 30 19:53:45 | nbd19: dev not found in pathvec
+Nov 30 19:53:45 | 43:19: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd19: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd2
+Nov 30 19:53:45 | nbd2: dev not found in pathvec
+Nov 30 19:53:45 | 43:2: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd2: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd20
+Nov 30 19:53:45 | nbd20: dev not found in pathvec
+Nov 30 19:53:45 | 43:20: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd20: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd21
+Nov 30 19:53:45 | nbd21: dev not found in pathvec
+Nov 30 19:53:45 | 43:21: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd21: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd22
+Nov 30 19:53:45 | nbd22: dev not found in pathvec
+Nov 30 19:53:45 | 43:22: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd22: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd23
+Nov 30 19:53:45 | nbd23: dev not found in pathvec
+Nov 30 19:53:45 | 43:23: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd23: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd24
+Nov 30 19:53:45 | nbd24: dev not found in pathvec
+Nov 30 19:53:45 | 43:24: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd24: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd25
+Nov 30 19:53:45 | nbd25: dev not found in pathvec
+Nov 30 19:53:45 | 43:25: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd25: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd26
+Nov 30 19:53:45 | nbd26: dev not found in pathvec
+Nov 30 19:53:45 | 43:26: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd26: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd27
+Nov 30 19:53:45 | nbd27: dev not found in pathvec
+Nov 30 19:53:45 | 43:27: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd27: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd28
+Nov 30 19:53:45 | nbd28: dev not found in pathvec
+Nov 30 19:53:45 | 43:28: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd28: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd29
+Nov 30 19:53:45 | nbd29: dev not found in pathvec
+Nov 30 19:53:45 | 43:29: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd29: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd3
+Nov 30 19:53:45 | nbd3: dev not found in pathvec
+Nov 30 19:53:45 | 43:3: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd3: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd30
+Nov 30 19:53:45 | nbd30: dev not found in pathvec
+Nov 30 19:53:45 | 43:30: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd30: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd31
+Nov 30 19:53:45 | nbd31: dev not found in pathvec
+Nov 30 19:53:45 | 43:31: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd31: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd32
+Nov 30 19:53:45 | nbd32: dev not found in pathvec
+Nov 30 19:53:45 | 43:32: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd32: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd33
+Nov 30 19:53:45 | nbd33: dev not found in pathvec
+Nov 30 19:53:45 | 43:33: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd33: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd34
+Nov 30 19:53:45 | nbd34: dev not found in pathvec
+Nov 30 19:53:45 | 43:34: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd34: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd35
+Nov 30 19:53:45 | nbd35: dev not found in pathvec
+Nov 30 19:53:45 | 43:35: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd35: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd36
+Nov 30 19:53:45 | nbd36: dev not found in pathvec
+Nov 30 19:53:45 | 43:36: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd36: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd37
+Nov 30 19:53:45 | nbd37: dev not found in pathvec
+Nov 30 19:53:45 | 43:37: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd37: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd38
+Nov 30 19:53:45 | nbd38: dev not found in pathvec
+Nov 30 19:53:45 | 43:38: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd38: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd39
+Nov 30 19:53:45 | nbd39: dev not found in pathvec
+Nov 30 19:53:45 | 43:39: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd39: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd4
+Nov 30 19:53:45 | nbd4: dev not found in pathvec
+Nov 30 19:53:45 | 43:4: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd4: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd40
+Nov 30 19:53:45 | nbd40: dev not found in pathvec
+Nov 30 19:53:45 | 43:40: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd40: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd41
+Nov 30 19:53:45 | nbd41: dev not found in pathvec
+Nov 30 19:53:45 | 43:41: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd41: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd42
+Nov 30 19:53:45 | nbd42: dev not found in pathvec
+Nov 30 19:53:45 | 43:42: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd42: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd43
+Nov 30 19:53:45 | nbd43: dev not found in pathvec
+Nov 30 19:53:45 | 43:43: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd43: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd44
+Nov 30 19:53:45 | nbd44: dev not found in pathvec
+Nov 30 19:53:45 | 43:44: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd44: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd45
+Nov 30 19:53:45 | nbd45: dev not found in pathvec
+Nov 30 19:53:45 | 43:45: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd45: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd46
+Nov 30 19:53:45 | nbd46: dev not found in pathvec
+Nov 30 19:53:45 | 43:46: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd46: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd47
+Nov 30 19:53:45 | nbd47: dev not found in pathvec
+Nov 30 19:53:45 | 43:47: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd47: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd48
+Nov 30 19:53:45 | nbd48: dev not found in pathvec
+Nov 30 19:53:45 | 43:48: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd48: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd49
+Nov 30 19:53:45 | nbd49: dev not found in pathvec
+Nov 30 19:53:45 | 43:49: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd49: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd5
+Nov 30 19:53:45 | nbd5: dev not found in pathvec
+Nov 30 19:53:45 | 43:5: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd5: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd50
+Nov 30 19:53:45 | nbd50: dev not found in pathvec
+Nov 30 19:53:45 | 43:50: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd50: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd51
+Nov 30 19:53:45 | nbd51: dev not found in pathvec
+Nov 30 19:53:45 | 43:51: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd51: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd52
+Nov 30 19:53:45 | nbd52: dev not found in pathvec
+Nov 30 19:53:45 | 43:52: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd52: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd53
+Nov 30 19:53:45 | nbd53: dev not found in pathvec
+Nov 30 19:53:45 | 43:53: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd53: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd54
+Nov 30 19:53:45 | nbd54: dev not found in pathvec
+Nov 30 19:53:45 | 43:54: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd54: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd55
+Nov 30 19:53:45 | nbd55: dev not found in pathvec
+Nov 30 19:53:45 | 43:55: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd55: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd56
+Nov 30 19:53:45 | nbd56: dev not found in pathvec
+Nov 30 19:53:45 | 43:56: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd56: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd57
+Nov 30 19:53:45 | nbd57: dev not found in pathvec
+Nov 30 19:53:45 | 43:57: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd57: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd58
+Nov 30 19:53:45 | nbd58: dev not found in pathvec
+Nov 30 19:53:45 | 43:58: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd58: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd59
+Nov 30 19:53:45 | nbd59: dev not found in pathvec
+Nov 30 19:53:45 | 43:59: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd59: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd6
+Nov 30 19:53:45 | nbd6: dev not found in pathvec
+Nov 30 19:53:45 | 43:6: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd6: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd60
+Nov 30 19:53:45 | nbd60: dev not found in pathvec
+Nov 30 19:53:45 | 43:60: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd60: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd61
+Nov 30 19:53:45 | nbd61: dev not found in pathvec
+Nov 30 19:53:45 | 43:61: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd61: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd62
+Nov 30 19:53:45 | nbd62: dev not found in pathvec
+Nov 30 19:53:45 | 43:62: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd62: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd63
+Nov 30 19:53:45 | nbd63: dev not found in pathvec
+Nov 30 19:53:45 | 43:63: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd63: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd64
+Nov 30 19:53:45 | nbd64: dev not found in pathvec
+Nov 30 19:53:45 | 43:64: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd64: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd65
+Nov 30 19:53:45 | nbd65: dev not found in pathvec
+Nov 30 19:53:45 | 43:65: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd65: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd66
+Nov 30 19:53:45 | nbd66: dev not found in pathvec
+Nov 30 19:53:45 | 43:66: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd66: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd67
+Nov 30 19:53:45 | nbd67: dev not found in pathvec
+Nov 30 19:53:45 | 43:67: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd67: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd68
+Nov 30 19:53:45 | nbd68: dev not found in pathvec
+Nov 30 19:53:45 | 43:68: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd68: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd69
+Nov 30 19:53:45 | nbd69: dev not found in pathvec
+Nov 30 19:53:45 | 43:69: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd69: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd7
+Nov 30 19:53:45 | nbd7: dev not found in pathvec
+Nov 30 19:53:45 | 43:7: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd7: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd70
+Nov 30 19:53:45 | nbd70: dev not found in pathvec
+Nov 30 19:53:45 | 43:70: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd70: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd71
+Nov 30 19:53:45 | nbd71: dev not found in pathvec
+Nov 30 19:53:45 | 43:71: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd71: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd72
+Nov 30 19:53:45 | nbd72: dev not found in pathvec
+Nov 30 19:53:45 | 43:72: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd72: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd73
+Nov 30 19:53:45 | nbd73: dev not found in pathvec
+Nov 30 19:53:45 | 43:73: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd73: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd74
+Nov 30 19:53:45 | nbd74: dev not found in pathvec
+Nov 30 19:53:45 | 43:74: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd74: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd75
+Nov 30 19:53:45 | nbd75: dev not found in pathvec
+Nov 30 19:53:45 | 43:75: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd75: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd76
+Nov 30 19:53:45 | nbd76: dev not found in pathvec
+Nov 30 19:53:45 | 43:76: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd76: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd77
+Nov 30 19:53:45 | nbd77: dev not found in pathvec
+Nov 30 19:53:45 | 43:77: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd77: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd78
+Nov 30 19:53:45 | nbd78: dev not found in pathvec
+Nov 30 19:53:45 | 43:78: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd78: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd79
+Nov 30 19:53:45 | nbd79: dev not found in pathvec
+Nov 30 19:53:45 | 43:79: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd79: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd8
+Nov 30 19:53:45 | nbd8: dev not found in pathvec
+Nov 30 19:53:45 | 43:8: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd8: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd80
+Nov 30 19:53:45 | nbd80: dev not found in pathvec
+Nov 30 19:53:45 | 43:80: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd80: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd81
+Nov 30 19:53:45 | nbd81: dev not found in pathvec
+Nov 30 19:53:45 | 43:81: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd81: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd82
+Nov 30 19:53:45 | nbd82: dev not found in pathvec
+Nov 30 19:53:45 | 43:82: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd82: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd83
+Nov 30 19:53:45 | nbd83: dev not found in pathvec
+Nov 30 19:53:45 | 43:83: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd83: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd84
+Nov 30 19:53:45 | nbd84: dev not found in pathvec
+Nov 30 19:53:45 | 43:84: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd84: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd85
+Nov 30 19:53:45 | nbd85: dev not found in pathvec
+Nov 30 19:53:45 | 43:85: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd85: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd86
+Nov 30 19:53:45 | nbd86: dev not found in pathvec
+Nov 30 19:53:45 | 43:86: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd86: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd87
+Nov 30 19:53:45 | nbd87: dev not found in pathvec
+Nov 30 19:53:45 | 43:87: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd87: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd88
+Nov 30 19:53:45 | nbd88: dev not found in pathvec
+Nov 30 19:53:45 | 43:88: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd88: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd89
+Nov 30 19:53:45 | nbd89: dev not found in pathvec
+Nov 30 19:53:45 | 43:89: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd89: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd9
+Nov 30 19:53:45 | nbd9: dev not found in pathvec
+Nov 30 19:53:45 | 43:9: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd9: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd90
+Nov 30 19:53:45 | nbd90: dev not found in pathvec
+Nov 30 19:53:45 | 43:90: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd90: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd91
+Nov 30 19:53:45 | nbd91: dev not found in pathvec
+Nov 30 19:53:45 | 43:91: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd91: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd92
+Nov 30 19:53:45 | nbd92: dev not found in pathvec
+Nov 30 19:53:45 | 43:92: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd92: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd93
+Nov 30 19:53:45 | nbd93: dev not found in pathvec
+Nov 30 19:53:45 | 43:93: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd93: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd94
+Nov 30 19:53:45 | nbd94: dev not found in pathvec
+Nov 30 19:53:45 | 43:94: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd94: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd95
+Nov 30 19:53:45 | nbd95: dev not found in pathvec
+Nov 30 19:53:45 | 43:95: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd95: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd96
+Nov 30 19:53:45 | nbd96: dev not found in pathvec
+Nov 30 19:53:45 | 43:96: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd96: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd97
+Nov 30 19:53:45 | nbd97: dev not found in pathvec
+Nov 30 19:53:45 | 43:97: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd97: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd98
+Nov 30 19:53:45 | nbd98: dev not found in pathvec
+Nov 30 19:53:45 | 43:98: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd98: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/nbd99
+Nov 30 19:53:45 | nbd99: dev not found in pathvec
+Nov 30 19:53:45 | 43:99: dev_t not found in pathvec
+Nov 30 19:53:45 | nbd99: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/dm-0
+Nov 30 19:53:45 | dm-0: dev not found in pathvec
+Nov 30 19:53:45 | 252:0: dev_t not found in pathvec
+Nov 30 19:53:45 | dm-0: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/dm-1
+Nov 30 19:53:45 | dm-1: dev not found in pathvec
+Nov 30 19:53:45 | 252:1: dev_t not found in pathvec
+Nov 30 19:53:45 | dm-1: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/dm-2
+Nov 30 19:53:45 | dm-2: dev not found in pathvec
+Nov 30 19:53:45 | 252:2: dev_t not found in pathvec
+Nov 30 19:53:45 | dm-2: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/dm-3
+Nov 30 19:53:45 | dm-3: dev not found in pathvec
+Nov 30 19:53:45 | 252:3: dev_t not found in pathvec
+Nov 30 19:53:45 | dm-3: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/dm-4
+Nov 30 19:53:45 | dm-4: dev not found in pathvec
+Nov 30 19:53:45 | 252:4: dev_t not found in pathvec
+Nov 30 19:53:45 | dm-4: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/dm-5
+Nov 30 19:53:45 | dm-5: dev not found in pathvec
+Nov 30 19:53:45 | 252:5: dev_t not found in pathvec
+Nov 30 19:53:45 | dm-5: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/dm-6
+Nov 30 19:53:45 | dm-6: dev not found in pathvec
+Nov 30 19:53:45 | 252:6: dev_t not found in pathvec
+Nov 30 19:53:45 | dm-6: device node name blacklisted
+Nov 30 19:53:45 | Discover device /sys/devices/virtual/block/md0
+Nov 30 19:53:45 | md0: dev not found in pathvec
+Nov 30 19:53:45 | 9:0: dev_t not found in pathvec
+Nov 30 19:53:45 | md0: device node name blacklisted
+Nov 30 19:53:45 | Discovered 8/146 paths
+Nov 30 19:53:45 | libdevmapper version 1.02.181-RHEL8 (2021-10-20)
+Nov 30 19:53:45 | DM multipath kernel driver v1.13.0
+Nov 30 19:53:45 | params = 1 queue_if_no_path 1 alua 1 1 service-time 0 2 2 8:80 1 1 8:64 1 1 
+Nov 30 19:53:45 | status = 2 0 1 0 1 1 A 0 2 2 8:80 A 1 0 1 8:64 A 1 0 1 
+Nov 30 19:53:45 | mpatho: disassemble map [1 queue_if_no_path 1 alua 1 1 service-time 0 2 2 8:80 1 1 8:64 1 1 ]
+Nov 30 19:53:45 | sdf: udev property ID_SERIAL whitelisted
+Nov 30 19:53:45 | sdf: mask = 0x8
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:10/state'
+Nov 30 19:53:45 | sdf: path state = running
+Nov 30 19:53:45 | sdf: detect_prio = yes (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:10/access_state'
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:10/preferred_path'
+Nov 30 19:53:45 | loading /lib64/multipath/libpriosysfs.so prioritizer
+Nov 30 19:53:45 | sdf: prio = sysfs (setting: storage device autodetected)
+Nov 30 19:53:45 | sdf: prio args = "" (setting: storage device autodetected)
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:10/access_state'
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:10/preferred_path'
+Nov 30 19:53:45 | sdf: sysfs prio = 50
+Nov 30 19:53:45 | sde: udev property ID_SERIAL whitelisted
+Nov 30 19:53:45 | sde: mask = 0x8
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:10/state'
+Nov 30 19:53:45 | sde: path state = running
+Nov 30 19:53:45 | sde: detect_prio = yes (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:10/access_state'
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:10/preferred_path'
+Nov 30 19:53:45 | sde: prio = sysfs (setting: storage device autodetected)
+Nov 30 19:53:45 | sde: prio args = "" (setting: storage device autodetected)
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:10/access_state'
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:10/preferred_path'
+Nov 30 19:53:45 | sde: sysfs prio = 50
+Nov 30 19:53:45 | mpatho: disassemble status [2 0 1 0 1 1 A 0 2 2 8:80 A 1 0 1 8:64 A 1 0 1 ]
+Nov 30 19:53:45 | params = 1 queue_if_no_path 1 alua 1 1 service-time 0 2 2 8:128 1 1 8:96 1 1 
+Nov 30 19:53:45 | status = 2 0 1 0 1 1 A 0 2 2 8:128 A 1 0 1 8:96 A 1 0 1 
+Nov 30 19:53:45 | mpathn: disassemble map [1 queue_if_no_path 1 alua 1 1 service-time 0 2 2 8:128 1 1 8:96 1 1 ]
+Nov 30 19:53:45 | sdi: udev property ID_SERIAL whitelisted
+Nov 30 19:53:45 | sdi: mask = 0x8
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:20/state'
+Nov 30 19:53:45 | sdi: path state = running
+Nov 30 19:53:45 | sdi: detect_prio = yes (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:20/access_state'
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:20/preferred_path'
+Nov 30 19:53:45 | sdi: prio = sysfs (setting: storage device autodetected)
+Nov 30 19:53:45 | sdi: prio args = "" (setting: storage device autodetected)
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:20/access_state'
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:20/preferred_path'
+Nov 30 19:53:45 | sdi: sysfs prio = 50
+Nov 30 19:53:45 | sdg: udev property ID_SERIAL whitelisted
+Nov 30 19:53:45 | sdg: mask = 0x8
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:20/state'
+Nov 30 19:53:45 | sdg: path state = running
+Nov 30 19:53:45 | sdg: detect_prio = yes (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:20/access_state'
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:20/preferred_path'
+Nov 30 19:53:45 | sdg: prio = sysfs (setting: storage device autodetected)
+Nov 30 19:53:45 | sdg: prio args = "" (setting: storage device autodetected)
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:20/access_state'
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:20/preferred_path'
+Nov 30 19:53:45 | sdg: sysfs prio = 50
+Nov 30 19:53:45 | mpathn: disassemble status [2 0 1 0 1 1 A 0 2 2 8:128 A 1 0 1 8:96 A 1 0 1 ]
+Nov 30 19:53:45 | params = 1 queue_if_no_path 1 alua 1 1 service-time 0 2 2 8:144 1 1 8:112 1 1 
+Nov 30 19:53:45 | status = 2 0 1 0 1 1 A 0 2 2 8:144 A 1 0 1 8:112 A 1 0 1 
+Nov 30 19:53:45 | mpathm: disassemble map [1 queue_if_no_path 1 alua 1 1 service-time 0 2 2 8:144 1 1 8:112 1 1 ]
+Nov 30 19:53:45 | sdj: udev property ID_SERIAL whitelisted
+Nov 30 19:53:45 | sdj: mask = 0x8
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:31/state'
+Nov 30 19:53:45 | sdj: path state = running
+Nov 30 19:53:45 | sdj: detect_prio = yes (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:31/access_state'
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:31/preferred_path'
+Nov 30 19:53:45 | sdj: prio = sysfs (setting: storage device autodetected)
+Nov 30 19:53:45 | sdj: prio args = "" (setting: storage device autodetected)
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:31/access_state'
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:31/preferred_path'
+Nov 30 19:53:45 | sdj: sysfs prio = 50
+Nov 30 19:53:45 | sdh: udev property ID_SERIAL whitelisted
+Nov 30 19:53:45 | sdh: mask = 0x8
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:31/state'
+Nov 30 19:53:45 | sdh: path state = running
+Nov 30 19:53:45 | sdh: detect_prio = yes (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:31/access_state'
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:31/preferred_path'
+Nov 30 19:53:45 | sdh: prio = sysfs (setting: storage device autodetected)
+Nov 30 19:53:45 | sdh: prio args = "" (setting: storage device autodetected)
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:31/access_state'
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:31/preferred_path'
+Nov 30 19:53:45 | sdh: sysfs prio = 50
+Nov 30 19:53:45 | mpathm: disassemble status [2 0 1 0 1 1 A 0 2 2 8:144 A 1 0 1 8:112 A 1 0 1 ]
+Nov 30 19:53:45 | params = 1 queue_if_no_path 1 alua 1 1 service-time 0 2 2 8:48 1 1 8:32 1 1 
+Nov 30 19:53:45 | status = 2 0 1 0 1 1 A 0 2 2 8:48 A 1 0 1 8:32 A 1 0 1 
+Nov 30 19:53:45 | mpathh: disassemble map [1 queue_if_no_path 1 alua 1 1 service-time 0 2 2 8:48 1 1 8:32 1 1 ]
+Nov 30 19:53:45 | sdd: udev property ID_SERIAL whitelisted
+Nov 30 19:53:45 | sdd: mask = 0x8
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:1/state'
+Nov 30 19:53:45 | sdd: path state = running
+Nov 30 19:53:45 | sdd: detect_prio = yes (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:1/access_state'
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:1/preferred_path'
+Nov 30 19:53:45 | sdd: prio = sysfs (setting: storage device autodetected)
+Nov 30 19:53:45 | sdd: prio args = "" (setting: storage device autodetected)
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:1/access_state'
+Nov 30 19:53:45 | open '/sys/devices/platform/host3/session2/target3:0:0/3:0:0:1/preferred_path'
+Nov 30 19:53:45 | sdd: sysfs prio = 50
+Nov 30 19:53:45 | sdc: udev property ID_SERIAL whitelisted
+Nov 30 19:53:45 | sdc: mask = 0x8
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:1/state'
+Nov 30 19:53:45 | sdc: path state = running
+Nov 30 19:53:45 | sdc: detect_prio = yes (setting: multipath internal)
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:1/access_state'
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:1/preferred_path'
+Nov 30 19:53:45 | sdc: prio = sysfs (setting: storage device autodetected)
+Nov 30 19:53:45 | sdc: prio args = "" (setting: storage device autodetected)
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:1/access_state'
+Nov 30 19:53:45 | open '/sys/devices/platform/host2/session1/target2:0:0/2:0:0:1/preferred_path'
+Nov 30 19:53:45 | sdc: sysfs prio = 50
+Nov 30 19:53:45 | mpathh: disassemble status [2 0 1 0 1 1 A 0 2 2 8:48 A 1 0 1 8:32 A 1 0 1 ]
+Nov 30 19:53:45 | tur checker refcount 8
+Nov 30 19:53:45 | sysfs prioritizer refcount 8
+Nov 30 19:53:45 | tur checker refcount 7
+Nov 30 19:53:45 | sysfs prioritizer refcount 7
+Nov 30 19:53:45 | tur checker refcount 6
+Nov 30 19:53:45 | sysfs prioritizer refcount 6
+Nov 30 19:53:45 | tur checker refcount 5
+Nov 30 19:53:45 | sysfs prioritizer refcount 5
+Nov 30 19:53:45 | tur checker refcount 4
+Nov 30 19:53:45 | sysfs prioritizer refcount 4
+Nov 30 19:53:45 | tur checker refcount 3
+Nov 30 19:53:45 | sysfs prioritizer refcount 3
+Nov 30 19:53:45 | tur checker refcount 2
+Nov 30 19:53:45 | sysfs prioritizer refcount 2
+Nov 30 19:53:45 | tur checker refcount 1
+Nov 30 19:53:45 | sysfs prioritizer refcount 1
+Nov 30 19:53:45 | unloading sysfs prioritizer
+Nov 30 19:53:45 | unloading const prioritizer
+Nov 30 19:53:45 | unloading tur checker
+===== paths list =====
+uuid hcil     dev dev_t pri dm_st chk_st vend/prod/rev dev_st 
+     2:0:0:1  sdc 8:32  -1  undef undef  Nimble,Server unknown
+     2:0:0:10 sde 8:64  -1  undef undef  Nimble,Server unknown
+     2:0:0:20 sdg 8:96  -1  undef undef  Nimble,Server unknown
+     2:0:0:31 sdh 8:112 -1  undef undef  Nimble,Server unknown
+     3:0:0:1  sdd 8:48  -1  undef undef  Nimble,Server unknown
+     3:0:0:10 sdf 8:80  -1  undef undef  Nimble,Server unknown
+     3:0:0:20 sdi 8:128 -1  undef undef  Nimble,Server unknown
+     3:0:0:31 sdj 8:144 -1  undef undef  Nimble,Server unknown
+mpatho (25e9e36cbb179f1e56c9ce900a0acdc80) dm-3 Nimble,Server
+size=3.0T features='1 queue_if_no_path' hwhandler='1 alua' wp=rw
+`-+- policy='service-time 0' prio=50 status=active
+  |- 3:0:0:10 sdf 8:80  active ready running
+  `- 2:0:0:10 sde 8:64  active ready running
+mpathn (26340a1d74a94db036c9ce900a0acdc80) dm-4 Nimble,Server
+size=75G features='1 queue_if_no_path' hwhandler='1 alua' wp=rw
+`-+- policy='service-time 0' prio=50 status=active
+  |- 3:0:0:20 sdi 8:128 active ready running
+  `- 2:0:0:20 sdg 8:96  active ready running
+mpathm (2099aed450ea2df5e6c9ce900a0acdc80) dm-6 Nimble,Server
+size=200G features='1 queue_if_no_path' hwhandler='1 alua' wp=rw
+`-+- policy='service-time 0' prio=50 status=active
+  |- 3:0:0:31 sdj 8:144 active ready running
+  `- 2:0:0:31 sdh 8:112 active ready running
+mpathh (2561fcb46c3315e106c9ce900a0acdc80) dm-5 Nimble,Server
+size=100G features='1 queue_if_no_path' hwhandler='1 alua' wp=rw
+`-+- policy='service-time 0' prio=50 status=active
+  |- 3:0:0:1  sdd 8:48  active ready running
+  `- 2:0:0:1  sdc 8:32  active ready running

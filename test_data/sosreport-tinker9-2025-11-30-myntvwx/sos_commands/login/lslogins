@@ -1,0 +1,22 @@
+  UID USER             PROC PWD-LOCK PWD-DENY  LAST-LOGIN GECOS
+    0 root              138        0        0 Oct27/17:30 root
+    1 bin                 0        0        0             bin
+    2 daemon              0        0        0             daemon
+    3 adm                 0        0        0             adm
+    4 lp                  0        0        0             lp
+    5 sync                0        0        0             sync
+    6 shutdown            0        0        0 Oct27/17:56 shutdown
+    7 halt                0        0        0             halt
+    8 mail                0        0        0             mail
+   11 operator            0        0        0             operator
+   12 games               0        0        0             games
+   14 ftp                 0        0        0             FTP User
+   27 mysql               1        1        0             MySQL Server
+   59 tss                 0        1        0             Account used for TPM access
+   74 sshd                0        1        0             Privilege-separated SSH
+   81 dbus                2        1        0             System message bus
+  997 chrony              1        1        0             chrony system user
+  998 sssd                0        1        0             User for sssd
+  999 systemd-coredump    0        1        0             systemd Core Dumper
+ 1000 esteed              9        0        0       19:01 
+65534 nobody              0        0        0             Kernel Overflow User

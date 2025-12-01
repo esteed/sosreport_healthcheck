@@ -1,0 +1,4 @@
+[snowflake-odbc]
+name=snowflake-odbc
+baseurl=https://sfc-repo.snowflakecomputing.com/odbc/linux/3.0.1/
+gpgkey=https://sfc-repo.snowflakecomputing.com/odbc/Snowkey-630D9F3CAB551AF3-gpg

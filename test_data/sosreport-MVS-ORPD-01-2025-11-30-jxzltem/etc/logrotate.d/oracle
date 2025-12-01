@@ -1,0 +1,7 @@
+/var/log/oracle/*.log{
+        daily
+        rotate 7
+        dateext
+        nocreate
+}
+

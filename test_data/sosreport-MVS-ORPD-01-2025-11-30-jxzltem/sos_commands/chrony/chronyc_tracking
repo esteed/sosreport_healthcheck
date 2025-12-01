@@ -1,0 +1,13 @@
+Reference ID    : 8D0BE4AD (nyc2.us.ntp.li)
+Stratum         : 3
+Ref time (UTC)  : Mon Dec 01 01:36:08 2025
+System time     : 0.000074190 seconds fast of NTP time
+Last offset     : +0.000372512 seconds
+RMS offset      : 0.000210846 seconds
+Frequency       : 0.760 ppm slow
+Residual freq   : +0.011 ppm
+Skew            : 0.131 ppm
+Root delay      : 0.031217266 seconds
+Root dispersion : 0.001681694 seconds
+Update interval : 1036.1 seconds
+Leap status     : Normal

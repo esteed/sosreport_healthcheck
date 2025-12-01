@@ -1,0 +1,38 @@
+##
+## Copyright 2014-2015 Nimble Storage, Inc.  All rights reserved.
+##
+#
+# This program exports udev environment variables to be used for switch device management.
+# NIMBLE_DEVICE_TYPE : either mpath or switch based on the uuid from dmsetup info.
+# NIMBLE_VOLNAME: friendly name given by user on array.
+# 
+# This is needed because in 7.x systems DM_UUID will not be populated for dm-switch devices without cookie
+# For mpath devices we can still use DM_UUID
+
+#ignore unwanted devices
+SUBSYSTEM!="block", GOTO="end_nimble_rules"
+KERNEL!="dm-[0-9]*", GOTO="end_nimble_rules"
+ACTION!="add|change", GOTO="end_nimble_rules"
+ENV{DM_UUID}=="part[0-9]*-mpath-?*", GOTO="end_nimble_rules"
+
+# import NLT_HOME to invoke other scripts
+KERNEL=="dm-*", IMPORT{program}="/etc/udev/get_nlt_home.sh"
+# check if dm_switch module is present and loaded
+ENV{DM_UUID}=="mpath-*", IMPORT{program}="$env{NLT_HOME}/bin/test_dm_switch.sh"
+
+# attempt creating switch devices if dm-switch present, ignore partitions.
+ENV{DM_UUID}=="mpath-*6c9ce9*_*", ENV{DISABLE_DMSWITCH}=="no", PROGRAM="$env{NLT_HOME}/bin/create_switch_devices.sh $env{DM_UUID} $name", SYMLINK+="nimblestorage/lower_tier_devices/$env{DM_NAME}"
+
+# get volume name on mpath device only if dm-switch is not present, export env variables and create symlinks
+ENV{DM_UUID}=="mpath-*", ENV{DISABLE_DMSWITCH}=="yes", IMPORT{program}="$env{NLT_HOME}/bin/get_volume_name.sh /dev/%k", SYMLINK+="nimblestorage/$env{NIMBLE_VOLNAME}"
+
+#export env variables and populate volume name only for switch devices
+KERNEL=="dm-*", ENV{DM_UUID}!="mpath-?*", IMPORT{program}="$env{NLT_HOME}/bin/get_volume_name.sh /dev/%k"
+
+# set link priority of switch devices to higher than multipath
+ENV{NIMBLE_DEVICE_TYPE}=="switch", OPTIONS+="link_priority=20"
+
+# create SYMLINKS under /dev/nimblestorage for switch devices
+ENV{NIMBLE_DEVICE_TYPE}=="switch", SYMLINK+="nimblestorage/$env{NIMBLE_VOLNAME}"
+
+LABEL="end_nimble_rules"

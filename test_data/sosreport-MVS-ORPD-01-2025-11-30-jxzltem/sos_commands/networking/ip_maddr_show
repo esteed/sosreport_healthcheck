@@ -1,0 +1,78 @@
+1:	lo
+	inet  224.0.0.1
+	inet6 ff02::1
+	inet6 ff01::1
+2:	ens2f0
+	link  01:00:5e:00:00:01
+	link  33:33:00:00:00:01
+	inet  224.0.0.1
+	inet6 ff02::1
+	inet6 ff01::1
+3:	eno5
+	link  01:00:5e:00:00:01
+	link  33:33:00:00:00:01
+	link  01:00:5e:00:00:fb
+	link  33:33:ff:47:34:88
+	link  33:33:00:00:00:fb
+	inet  224.0.0.251
+	inet  224.0.0.1
+	inet6 ff02::fb
+	inet6 ff02::1:ff47:3488
+	inet6 ff02::1
+	inet6 ff01::1
+4:	ens2f1
+	link  01:00:5e:00:00:01
+	link  33:33:00:00:00:01
+	inet  224.0.0.1
+	inet6 ff02::1
+	inet6 ff01::1
+5:	ens2f2
+	link  33:33:00:00:00:01
+	link  01:00:5e:00:00:01
+	inet  224.0.0.1
+	inet6 ff02::1
+	inet6 ff01::1
+6:	eno6
+	link  01:00:5e:00:00:01 users 2
+	link  33:33:00:00:00:01
+	link  01:00:5e:00:00:fb
+	link  33:33:00:00:00:fb
+	link  33:33:ff:b8:e3:ec
+	inet  224.0.0.1
+	inet6 ff02::1
+	inet6 ff01::1
+7:	ens2f3
+	link  33:33:00:00:00:01
+	link  01:00:5e:00:00:01
+	inet  224.0.0.1
+	inet6 ff02::1
+	inet6 ff01::1
+8:	ens1f0
+	link  01:00:5e:00:00:01 users 2
+	inet  224.0.0.1
+	inet6 ff02::1
+	inet6 ff01::1
+9:	ens1f1
+	link  01:00:5e:00:00:01 users 2
+	link  33:33:00:00:00:01 users 2
+	link  01:00:5e:00:00:fb users 2
+	link  33:33:ff:35:23:98 users 2
+	link  33:33:00:00:00:fb users 2
+	inet  224.0.0.251
+	inet  224.0.0.1
+	inet6 ff02::fb
+	inet6 ff02::1:ff35:2398
+	inet6 ff02::1
+	inet6 ff01::1
+10:	LAN-bond
+	link  33:33:00:00:00:01 users 2
+	link  01:00:5e:00:00:01 users 2
+	link  01:00:5e:00:00:fb users 2
+	link  33:33:00:00:00:fb users 2
+	link  33:33:ff:b8:e3:ec users 2
+	inet  224.0.0.251
+	inet  224.0.0.1
+	inet6 ff02::1:ffb8:e3ec
+	inet6 ff02::fb
+	inet6 ff02::1
+	inet6 ff01::1

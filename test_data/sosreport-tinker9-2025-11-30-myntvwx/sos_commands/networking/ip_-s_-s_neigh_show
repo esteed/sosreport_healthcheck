@@ -1,0 +1,9 @@
+192.168.1.1 dev enp0s3 lladdr f4:92:bf:7f:c6:1c  ref 1 used 11/4/11probes 1 REACHABLE 
+192.168.1.133 dev enp0s3 lladdr cc:f7:35:cc:fa:61  used 200557/200617/200557probes 0 STALE 
+192.168.1.12 dev enp0s3 lladdr 04:7c:16:40:a6:65  ref 1 used 211/0/211probes 1 REACHABLE 
+192.168.1.191 dev enp0s3 lladdr 20:a1:71:f1:8a:a9  used 205225/205285/205225probes 0 STALE 
+192.168.1.198 dev enp0s3 lladdr 24:4c:e3:e9:7f:51  used 135691/135751/135691probes 0 STALE 
+192.168.1.10 dev enp0s3 lladdr fc:34:97:18:48:f0  ref 1 used 4/4/4probes 1 REACHABLE 
+192.168.1.129 dev enp0s3 lladdr 1c:fe:2b:a3:9a:86  used 212944/213004/212944probes 0 STALE 
+192.168.1.159 dev enp0s3 lladdr 68:9a:87:17:1d:4d  used 193198/193258/193198probes 0 STALE 
+fe80::aaca:77ff:fe8d:c5da dev enp0s3 lladdr a8:ca:77:8d:c5:da router  used 217338/217397/217337probes 0 STALE 

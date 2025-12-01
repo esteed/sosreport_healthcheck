@@ -1,0 +1,8 @@
+total=5756 N0=5731
+file=2011 N0=1976
+anon=3745 N0=3734
+unevictable=0 N0=21
+hierarchical_total=5756 N0=5756
+hierarchical_file=2011 N0=2011
+hierarchical_anon=3745 N0=3745
+hierarchical_unevictable=0 N0=0

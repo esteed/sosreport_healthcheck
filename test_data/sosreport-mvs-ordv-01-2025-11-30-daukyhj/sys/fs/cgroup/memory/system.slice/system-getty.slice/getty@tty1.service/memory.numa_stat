@@ -1,0 +1,8 @@
+total=99 N0=131
+file=66 N0=99
+anon=33 N0=32
+unevictable=0 N0=0
+hierarchical_total=99 N0=99
+hierarchical_file=66 N0=66
+hierarchical_anon=33 N0=33
+hierarchical_unevictable=0 N0=0

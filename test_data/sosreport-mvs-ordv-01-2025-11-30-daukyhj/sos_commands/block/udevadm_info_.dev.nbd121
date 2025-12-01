@@ -1,0 +1,12 @@
+P: /devices/virtual/block/nbd121
+N: nbd121
+E: DEVNAME=/dev/nbd121
+E: DEVPATH=/devices/virtual/block/nbd121
+E: DEVTYPE=disk
+E: MAJOR=43
+E: MINOR=121
+E: SUBSYSTEM=block
+E: SYSTEMD_READY=0
+E: TAGS=:systemd:
+E: USEC_INITIALIZED=44315418
+
