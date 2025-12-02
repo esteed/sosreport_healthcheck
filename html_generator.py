@@ -7,6 +7,14 @@ Creates a navigable interface with sections for system info, storage, and more.
 
 from typing import Dict
 from datetime import datetime
+import base64
+from pathlib import Path
+import sys
+import os
+
+# Add utils to path for imports
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'utils'))
+from formatting import format_kb_human_readable, format_bytes_human_readable
 
 
 class HTMLReportGenerator:
@@ -22,6 +30,7 @@ class HTMLReportGenerator:
         """
         self.data = data
         self.output_path = output_path
+        self.branding_image_data = self._load_branding_image()
 
     def generate(self):
         """Generate the complete HTML report."""
@@ -29,6 +38,22 @@ class HTMLReportGenerator:
 
         with open(self.output_path, 'w', encoding='utf-8') as f:
             f.write(html)
+
+    def _load_branding_image(self) -> str:
+        """Load and encode the branding image as base64."""
+        # Try to find branding image relative to this script
+        script_dir = Path(__file__).parent
+        branding_path = script_dir / 'branding' / 'NewVaske.png'
+
+        if branding_path.exists():
+            try:
+                with open(branding_path, 'rb') as f:
+                    image_data = base64.b64encode(f.read()).decode('utf-8')
+                    return f'data:image/png;base64,{image_data}'
+            except Exception as e:
+                print(f"Warning: Could not load branding image: {e}")
+
+        return ''
 
     def _generate_html(self) -> str:
         """Generate the complete HTML document."""
@@ -675,9 +700,10 @@ class HTMLReportGenerator:
         nav_html += '</ul>'
 
         # Add branding logo at bottom of navigation
-        nav_html += '''
+        if self.branding_image_data:
+            nav_html += f'''
         <div class="nav-branding">
-            <img src="../branding/NewVaske.png" alt="Branding" class="nav-logo" />
+            <img src="{self.branding_image_data}" alt="Branding" class="nav-logo" />
         </div>
         '''
 
@@ -741,7 +767,16 @@ class HTMLReportGenerator:
 
         memory = system_data.get('memory', {})
         mem_total = memory.get('memtotal', {})
-        mem_total_str = f"{mem_total.get('value', 'Unknown')} {mem_total.get('unit', '')}" if mem_total else 'Unknown'
+        if mem_total and isinstance(mem_total, dict):
+            mem_value = mem_total.get('value', 0)
+            mem_unit = mem_total.get('unit', '').lower()
+            # Convert to human-readable format
+            if mem_unit == 'kb':
+                mem_total_str = format_kb_human_readable(mem_value)
+            else:
+                mem_total_str = f"{mem_value} {mem_unit}"
+        else:
+            mem_total_str = 'Unknown'
 
         filesystems = storage_data.get('filesystems', [])
         fs_count = len(filesystems)
@@ -954,7 +989,13 @@ class HTMLReportGenerator:
             html += '<table><tr><th>Property</th><th>Value</th></tr>'
             for key, value in memory.items():
                 if isinstance(value, dict):
-                    val_str = f"{value.get('value', '')} {value.get('unit', '')}"
+                    mem_value = value.get('value', 0)
+                    mem_unit = value.get('unit', '').lower()
+                    # Convert to human-readable format
+                    if mem_unit == 'kb':
+                        val_str = format_kb_human_readable(mem_value)
+                    else:
+                        val_str = f"{mem_value} {mem_unit}"
                 else:
                     val_str = str(value)
                 html += f'<tr><td>{key.replace("_", " ").title()}</td><td>{val_str}</td></tr>'
@@ -1395,7 +1436,50 @@ class HTMLReportGenerator:
             html += f'<div class="info-card"><label>1 minute</label><value>{load_avg.get("1min", "N/A")}</value></div>'
             html += f'<div class="info-card"><label>5 minutes</label><value>{load_avg.get("5min", "N/A")}</value></div>'
             html += f'<div class="info-card"><label>15 minutes</label><value>{load_avg.get("15min", "N/A")}</value></div>'
+            if 'running_processes' in load_avg and 'total_processes' in load_avg:
+                html += f'<div class="info-card"><label>Running/Total Processes</label><value>{load_avg["running_processes"]}/{load_avg["total_processes"]}</value></div>'
             html += '</div>'
+
+        # Add vmstat data
+        vmstat = performance_data.get('vmstat', {})
+        if vmstat:
+            html += '<h3>Virtual Memory Statistics (vmstat)</h3>'
+            html += '<div class="info-grid">'
+            if 'procs_running' in vmstat:
+                html += f'<div class="info-card"><label>Processes Running</label><value>{vmstat["procs_running"]}</value></div>'
+            if 'procs_blocked' in vmstat:
+                html += f'<div class="info-card"><label>Processes Blocked</label><value>{vmstat["procs_blocked"]}</value></div>'
+            if 'memory_free' in vmstat:
+                mem_free_readable = format_kb_human_readable(vmstat["memory_free"])
+                html += f'<div class="info-card"><label>Free Memory</label><value>{mem_free_readable}</value></div>'
+            if 'memory_cache' in vmstat:
+                mem_cache_readable = format_kb_human_readable(vmstat["memory_cache"])
+                html += f'<div class="info-card"><label>Cache</label><value>{mem_cache_readable}</value></div>'
+            if 'swap_si' in vmstat:
+                html += f'<div class="info-card"><label>Swap In (KB/s)</label><value>{vmstat["swap_si"]}</value></div>'
+            if 'swap_so' in vmstat:
+                html += f'<div class="info-card"><label>Swap Out (KB/s)</label><value>{vmstat["swap_so"]}</value></div>'
+            if 'cpu_us' in vmstat:
+                html += f'<div class="info-card"><label>CPU User %</label><value>{vmstat["cpu_us"]}</value></div>'
+            if 'cpu_sy' in vmstat:
+                html += f'<div class="info-card"><label>CPU System %</label><value>{vmstat["cpu_sy"]}</value></div>'
+            if 'cpu_id' in vmstat:
+                html += f'<div class="info-card"><label>CPU Idle %</label><value>{vmstat["cpu_id"]}</value></div>'
+            if 'cpu_wa' in vmstat:
+                html += f'<div class="info-card"><label>CPU Wait %</label><value>{vmstat["cpu_wa"]}</value></div>'
+            html += '</div>'
+
+        # Add SAR data info
+        sar_data = performance_data.get('sar_data', {})
+        if sar_data.get('available'):
+            html += '<h3>System Activity Reporter (SAR)</h3>'
+            html += '<p>SAR data is available in this SOS report. The following SAR files were detected:</p>'
+            html += '<ul>'
+            for sar_file in sar_data.get('files', [])[:10]:
+                html += f'<li><code>{sar_file}</code></li>'
+            html += '</ul>'
+            if len(sar_data.get('files', [])) > 10:
+                html += f'<p><em>... and {len(sar_data.get("files", [])) - 10} more SAR files</em></p>'
 
         top_processes = performance_data.get('top_processes', [])
         if top_processes:
@@ -1458,29 +1542,57 @@ class HTMLReportGenerator:
         all_critical = messages_critical + journal_critical + kernel_panics + kernel_oom
         if all_critical:
             html += '<h3>Critical Events</h3>'
-            html += '<p style="font-size: 0.9em; color: #7f8c8d;">Click on any entry to view detailed explanation</p>'
-            for entry in all_critical[:20]:
-                if isinstance(entry, dict):
-                    line = entry.get('line', str(entry))
-                    explanation = entry.get('explanation', '')
-                    source = entry.get('source', 'unknown')
-                else:
-                    line = str(entry)
-                    explanation = ''
-                    source = 'unknown'
+            html += '<p style="font-size: 0.9em; color: #7f8c8d;">Similar entries are grouped together. Click on any group to expand and see individual entries.</p>'
 
+            # Group similar entries
+            grouped = self._group_log_entries(all_critical)
+
+            for group in grouped[:15]:  # Show top 15 groups
+                count = group['count']
+                sample = group['sample_entry']
+
+                if not sample:
+                    continue
+
+                line = sample.get('line', '')
+                explanation = sample.get('explanation', '')
+                source = sample.get('source', 'unknown')
+
+                # Group header with count badge
                 html += f'<div class="log-entry critical">'
                 html += f'<div class="log-header">'
-                html += f'<span class="log-line">{self._escape_html(line)}</span>'
-                if explanation:
-                    html += '<span class="log-toggle">▶</span>'
+                html += f'<span class="log-line">'
+                if count > 1:
+                    html += f'<span class="badge badge-danger">{count}x</span> '
+                html += f'{self._escape_html(line[:150])}'
+                if len(line) > 150:
+                    html += '...'
+                html += '</span>'
+                html += '<span class="log-toggle">▶</span>'
                 html += '</div>'
+
+                # Explanation section
+                html += f'<div class="log-explanation">'
                 if explanation:
-                    html += f'<div class="log-explanation">'
                     html += f'<strong>Explanation:</strong> {self._escape_html(explanation)}<br>'
-                    html += f'<strong>Source:</strong> {source}'
-                    html += '</div>'
+                html += f'<strong>Source:</strong> {source}<br>'
+                html += f'<strong>Occurrences:</strong> {count}<br>'
+
+                # Show first few individual entries if there are multiple
+                if count > 1:
+                    html += f'<br><strong>Sample entries:</strong><ul>'
+                    for entry in group['entries'][:3]:
+                        entry_line = entry.get('line', '')
+                        html += f'<li><code style="font-size: 0.8em;">{self._escape_html(entry_line[:200])}</code></li>'
+                    if count > 3:
+                        html += f'<li><em>... and {count - 3} more similar entries</em></li>'
+                    html += '</ul>'
+
                 html += '</div>'
+                html += '</div>'
+
+            if len(grouped) > 15:
+                html += f'<p style="color: #7f8c8d; font-style: italic;">... and {len(grouped) - 15} more event type(s)</p>'
 
         # Errors
         messages_errors = logs_data.get('messages', {}).get('errors', [])
@@ -1490,29 +1602,52 @@ class HTMLReportGenerator:
         all_errors = messages_errors + journal_errors + kernel_errors
         if all_errors:
             html += '<h3>Errors</h3>'
-            html += '<p style="font-size: 0.9em; color: #7f8c8d;">Click on any entry to view detailed explanation</p>'
-            for entry in all_errors[:30]:
-                if isinstance(entry, dict):
-                    line = entry.get('line', str(entry))
-                    explanation = entry.get('explanation', '')
-                    source = entry.get('source', 'unknown')
-                else:
-                    line = str(entry)
-                    explanation = ''
-                    source = 'unknown'
+            html += '<p style="font-size: 0.9em; color: #7f8c8d;">Similar entries are grouped together. Click on any group to expand.</p>'
+
+            # Group similar entries
+            grouped = self._group_log_entries(all_errors)
+
+            for group in grouped[:20]:  # Show top 20 error groups
+                count = group['count']
+                sample = group['sample_entry']
+
+                if not sample:
+                    continue
+
+                line = sample.get('line', '')
+                explanation = sample.get('explanation', '')
+                source = sample.get('source', 'unknown')
 
                 html += f'<div class="log-entry error">'
                 html += f'<div class="log-header">'
-                html += f'<span class="log-line">{self._escape_html(line)}</span>'
-                if explanation:
-                    html += '<span class="log-toggle">▶</span>'
+                html += f'<span class="log-line">'
+                if count > 1:
+                    html += f'<span class="badge badge-warning">{count}x</span> '
+                html += f'{self._escape_html(line[:150])}'
+                if len(line) > 150:
+                    html += '...'
+                html += '</span>'
+                html += '<span class="log-toggle">▶</span>'
                 html += '</div>'
+
+                html += f'<div class="log-explanation">'
                 if explanation:
-                    html += f'<div class="log-explanation">'
                     html += f'<strong>Explanation:</strong> {self._escape_html(explanation)}<br>'
-                    html += f'<strong>Source:</strong> {source}'
-                    html += '</div>'
+                html += f'<strong>Source:</strong> {source}<br>'
+                html += f'<strong>Occurrences:</strong> {count}'
+
+                if count > 1 and count <= 5:
+                    html += f'<br><br><strong>All entries:</strong><ul>'
+                    for entry in group['entries']:
+                        entry_line = entry.get('line', '')
+                        html += f'<li><code style="font-size: 0.8em;">{self._escape_html(entry_line[:200])}</code></li>'
+                    html += '</ul>'
+
                 html += '</div>'
+                html += '</div>'
+
+            if len(grouped) > 20:
+                html += f'<p style="color: #7f8c8d; font-style: italic;">... and {len(grouped) - 20} more error type(s)</p>'
 
         # Warnings
         messages_warnings = logs_data.get('messages', {}).get('warnings', [])
@@ -1521,29 +1656,44 @@ class HTMLReportGenerator:
         all_warnings = messages_warnings + journal_warnings
         if all_warnings:
             html += '<h3>Warnings</h3>'
-            html += '<p style="font-size: 0.9em; color: #7f8c8d;">Click on any entry to view detailed explanation</p>'
-            for entry in all_warnings[:30]:
-                if isinstance(entry, dict):
-                    line = entry.get('line', str(entry))
-                    explanation = entry.get('explanation', '')
-                    source = entry.get('source', 'unknown')
-                else:
-                    line = str(entry)
-                    explanation = ''
-                    source = 'unknown'
+            html += '<p style="font-size: 0.9em; color: #7f8c8d;">Similar entries are grouped together. Click on any group to expand.</p>'
+
+            # Group similar entries
+            grouped = self._group_log_entries(all_warnings)
+
+            for group in grouped[:20]:  # Show top 20 warning groups
+                count = group['count']
+                sample = group['sample_entry']
+
+                if not sample:
+                    continue
+
+                line = sample.get('line', '')
+                explanation = sample.get('explanation', '')
+                source = sample.get('source', 'unknown')
 
                 html += f'<div class="log-entry warning">'
                 html += f'<div class="log-header">'
-                html += f'<span class="log-line">{self._escape_html(line)}</span>'
-                if explanation:
-                    html += '<span class="log-toggle">▶</span>'
+                html += f'<span class="log-line">'
+                if count > 1:
+                    html += f'<span class="badge badge-info">{count}x</span> '
+                html += f'{self._escape_html(line[:150])}'
+                if len(line) > 150:
+                    html += '...'
+                html += '</span>'
+                html += '<span class="log-toggle">▶</span>'
                 html += '</div>'
+
+                html += f'<div class="log-explanation">'
                 if explanation:
-                    html += f'<div class="log-explanation">'
                     html += f'<strong>Explanation:</strong> {self._escape_html(explanation)}<br>'
-                    html += f'<strong>Source:</strong> {source}'
-                    html += '</div>'
+                html += f'<strong>Source:</strong> {source}<br>'
+                html += f'<strong>Occurrences:</strong> {count}'
                 html += '</div>'
+                html += '</div>'
+
+            if len(grouped) > 20:
+                html += f'<p style="color: #7f8c8d; font-style: italic;">... and {len(grouped) - 20} more warning type(s)</p>'
 
         html += '</section>'
         return html
@@ -1556,6 +1706,54 @@ class HTMLReportGenerator:
                 .replace('>', '&gt;')
                 .replace('"', '&quot;')
                 .replace("'", '&#39;'))
+
+    def _group_log_entries(self, entries):
+        """
+        Group similar log entries together by their type/pattern.
+
+        Args:
+            entries: List of log entry dictionaries
+
+        Returns:
+            List of grouped entries with counts
+        """
+        from collections import defaultdict
+        import re
+
+        groups = defaultdict(list)
+
+        for entry in entries:
+            if isinstance(entry, dict):
+                line = entry.get('line', '')
+                explanation = entry.get('explanation', '')
+
+                # Create a signature for grouping - remove timestamps, numbers, etc.
+                signature = re.sub(r'\d{4}-\d{2}-\d{2}', 'DATE', line)
+                signature = re.sub(r'\d{2}:\d{2}:\d{2}', 'TIME', signature)
+                signature = re.sub(r'\b\d+\b', 'NUM', signature)
+                signature = re.sub(r'0x[0-9a-fA-F]+', 'ADDR', signature)
+
+                # Group by explanation (type of error) if available
+                group_key = explanation if explanation else signature[:100]
+                groups[group_key].append(entry)
+            else:
+                # Plain string entry
+                groups['uncategorized'].append({'line': str(entry), 'explanation': ''})
+
+        # Convert to list of grouped entries
+        result = []
+        for group_key, group_entries in groups.items():
+            result.append({
+                'type': group_key,
+                'count': len(group_entries),
+                'entries': group_entries,
+                'sample_entry': group_entries[0] if group_entries else None
+            })
+
+        # Sort by count (most frequent first)
+        result.sort(key=lambda x: x['count'], reverse=True)
+
+        return result
 
     def _generate_auditd_section(self) -> str:
         """Generate auditd security analysis section."""

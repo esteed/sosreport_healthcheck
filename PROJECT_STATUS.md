@@ -348,6 +348,7 @@ The analyzer can successfully process Oracle Linux/RHEL SOS reports from both vi
 ### High Priority Features (v4.0 Candidates)
 
 #### UI/UX Enhancements
+- [ ] if main.py is run against a .tar.xz or .tar file, peek inside the file to determine if it's a valid sosreport, extract it to a temporary folder, run your health check code against it and then delete the temporary files.  If the file is not an sos report then exit with an error.
 - [ ] fix the navigation pane branding.  Currenty it shows just the word Branding at the bottom, it should show the actual .png file that is referenced in the branding folder.
 - [ ] incorporate vmstat and sar data in the performance metrics section as additional datapoints
 - [ ] include any findings of note in the recommendations section at the top.  Example, any filesystems above the safe threshold or network adapters down that shouldn't be.

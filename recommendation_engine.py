@@ -353,6 +353,14 @@ class RecommendationEngine:
                         f'Plan to free up space or extend filesystem soon',
                         'High disk usage may impact system performance'
                     )
+                elif use_pct_int >= 75:
+                    self._add_recommendation(
+                        'info',
+                        'Disk Space',
+                        f'Filesystem {mount_point} is {use_pct}% full',
+                        f'Monitor disk usage and plan for cleanup or expansion',
+                        'Disk usage is approaching recommended thresholds'
+                    )
             except (ValueError, AttributeError):
                 pass
 
@@ -367,13 +375,30 @@ class RecommendationEngine:
         if down_interfaces:
             for iface in down_interfaces:
                 name = iface.get('name', 'unknown')
-                if name not in ['lo']:  # Ignore loopback
+                # Ignore loopback and common virtual interfaces
+                if name in ['lo'] or name.startswith('virbr') or name.startswith('docker'):
+                    continue
+
+                # Check if interface has IP addresses configured (suggests it should be up)
+                ip_addresses = iface.get('ip_addresses', [])
+
+                if ip_addresses and len(ip_addresses) > 0:
+                    # Interface has IPs but is down - this is more serious
+                    self._add_recommendation(
+                        'medium',
+                        'Network',
+                        f'Network interface {name} is down but has IP addresses configured',
+                        f'Investigate why interface is down. Bring it up if needed: ip link set {name} up; systemctl restart NetworkManager',
+                        'Configured interface being down may indicate network connectivity issues'
+                    )
+                else:
+                    # Interface is down with no IPs - less critical
                     self._add_recommendation(
                         'info',
                         'Network',
-                        f'Network interface {name} is down',
-                        f'If this interface should be active, bring it up: ip link set {name} up',
-                        'Inactive interfaces may indicate configuration or hardware issues'
+                        f'Network interface {name} is inactive',
+                        f'If this interface should be active, configure and bring it up: ip link set {name} up',
+                        'Inactive interfaces may indicate unused hardware or configuration issues'
                     )
 
     def _analyze_performance(self):

@@ -51,11 +51,75 @@ class SOSReportAnalyzer:
         if output_path:
             self.output_path = Path(output_path)
         else:
-            self.output_path = Path("output") / f"sosreport_{datetime.now().strftime('%Y%m%d_%H%M%S')}.html"
+            # Extract hostname and date from sosreport directory name or parse early
+            hostname, sos_date = self._extract_sosreport_info()
+            self.output_path = Path("output") / f"sosreport_{hostname}_{sos_date}.html"
+
+        # Ensure we don't overwrite existing files
+        self.output_path = self._get_unique_output_path(self.output_path)
 
         self.export_json = export_json
         self.export_csv = export_csv
         self.data = {}
+
+    def _extract_sosreport_info(self):
+        """
+        Extract hostname and date from sosreport directory name or contents.
+
+        Returns:
+            Tuple of (hostname, date_string)
+        """
+        import re
+
+        # Try to parse from directory name (format: sosreport-hostname-YYYY-MM-DD-xxxxxx)
+        dirname = self.sosreport_path.name
+        match = re.match(r'sosreport-([^-]+)-(\d{4})-(\d{2})-(\d{2})', dirname)
+
+        if match:
+            hostname = match.group(1)
+            date_str = f"{match.group(2)}{match.group(3)}{match.group(4)}"
+            return hostname, date_str
+
+        # Fall back to parsing hostname from file
+        hostname_file = self.sosreport_path / 'etc' / 'hostname'
+        if hostname_file.exists():
+            try:
+                with open(hostname_file, 'r') as f:
+                    hostname = f.read().strip().split('.')[0]  # Get short hostname
+            except:
+                hostname = 'unknown'
+        else:
+            hostname = 'unknown'
+
+        # Use current date if can't extract from directory
+        date_str = datetime.now().strftime('%Y%m%d')
+
+        return hostname, date_str
+
+    def _get_unique_output_path(self, base_path: Path) -> Path:
+        """
+        Ensure output path is unique by incrementing counter if file exists.
+
+        Args:
+            base_path: Initial desired output path
+
+        Returns:
+            Unique path that doesn't exist yet
+        """
+        if not base_path.exists():
+            return base_path
+
+        # File exists, need to increment
+        stem = base_path.stem
+        suffix = base_path.suffix
+        parent = base_path.parent
+
+        counter = 1
+        while True:
+            new_path = parent / f"{stem}_{counter}{suffix}"
+            if not new_path.exists():
+                return new_path
+            counter += 1
 
     def validate_sosreport(self):
         """
